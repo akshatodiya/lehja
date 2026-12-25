@@ -1,6 +1,6 @@
 # /// script
-# requires-python = ">=3.11"
-# dependencies = ["numpy"]
+# requires-python = ">=3.11,<3.14"
+# dependencies = ["numpy", "praat-parselmouth"]
 # ///
 """Generate every line in every emotion, check each clip, write results.csv.
 
@@ -21,6 +21,7 @@ import uuid
 import wave
 
 import numpy as np
+import parselmouth
 
 from say import EMOTIONS, call, say
 
@@ -55,7 +56,10 @@ def word_errors(line, heard):
 
 
 def measure(audio, words):
-    """Pitch, loudness and speed of the spoken part, and any sound after the last word."""
+    """Pitch, breathiness, loudness and speed of the spoken part, and any sound after the last word.
+
+    Pitch is in semitones above 100 Hz. clear_voice is harmonics-to-noise in dB: lower means breathier.
+    """
     with wave.open(io.BytesIO(audio)) as w:
         rate = w.getframerate()
         x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
@@ -68,22 +72,14 @@ def measure(audio, words):
     active = loud > loud.max() - 35
     spoken = active & (when >= start) & (when <= end)
 
-    pitch = []
-    low, high = int(rate / 500), int(rate / 90)
-    for frame in frames[spoken]:
-        frame = frame - frame.mean()
-        spectrum = np.fft.rfft(frame, 2 * size)
-        r = np.fft.irfft(abs(spectrum) ** 2)[:high]
-        r = r / (r[0] + 1e-9) / (1 - np.arange(high) / size)
-        # The true period also peaks at its multiples, so take the first strong peak.
-        peaks = [i for i in range(low, high - 1) if r[i - 1] < r[i] >= r[i + 1] and r[i] > 0.9 * r[low:].max()]
-        lag = peaks[0] if peaks else low + r[low:].argmax()
-        if r[lag] > 0.6:
-            pitch.append(12 * np.log2(rate / lag / 100))
-    pitch = np.array(pitch or [np.nan])
+    voice = parselmouth.Sound(x, rate).extract_part(start, max(end, start + 0.1))
+    hertz = voice.to_pitch(pitch_floor=90, pitch_ceiling=500).selected_array["frequency"]
+    pitch = 12 * np.log2(hertz[hertz > 0] / 100) if (hertz > 0).any() else np.array([np.nan])
+    harmonicity = voice.to_harmonicity().values
     return {
         "pitch": np.median(pitch),
         "pitch_range": np.percentile(pitch, 90) - np.percentile(pitch, 10),
+        "clear_voice": harmonicity[harmonicity > -200].mean() if (harmonicity > -200).any() else np.nan,
         "loudness": loud[spoken].mean() if spoken.any() else np.nan,
         "seconds": end - start,
         "sound_after": float((active & (when > end + 0.15)).sum() * hop / rate),
