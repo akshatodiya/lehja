@@ -7,36 +7,52 @@ import base64
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 
 EMOTIONS = ["neutral", "happy", "sad", "angry", "fear"]
+VOICE = "ritu_hi_conversation"
 
 
-def say(text, emotion, voice="ritu_hi_conversation"):
-    if emotion != "neutral":
-        text = f"<{emotion}>{text}"
+def call(path, body, content_type="application/json"):
+    """POST to the Sarvam API. Waits and retries when the server is busy."""
     request = urllib.request.Request(
-        "https://api.sarvam.ai/text-to-speech",
-        json.dumps({
-            "text": text,
-            "language_code": "hi-IN",
-            "model": os.environ.get("TTS_MODEL", "bulbul:v4-flash"),
-            "speaker": voice,
-        }).encode(),
+        "https://api.sarvam.ai/" + path,
+        body if isinstance(body, bytes) else json.dumps(body).encode(),
         {
             "api-subscription-key": os.environ["SARVAM_API_KEY"],
-            "Content-Type": "application/json",
+            "Content-Type": content_type,
         },
     )
-    with urllib.request.urlopen(request, timeout=90) as response:
-        return base64.b64decode(json.load(response)["audios"][0])
+    for wait in (5, 15, 30, None):
+        try:
+            with urllib.request.urlopen(request, timeout=90) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 503, 504) or wait is None:
+                sys.exit(f"{path} failed: {error.code} {error.read().decode()}")
+            time.sleep(wait)
+
+
+def say(text, emotion, voice=VOICE):
+    """Return (wav bytes, request id, warnings)."""
+    if emotion != "neutral":
+        text = f"<{emotion}>{text}"
+    reply = call("text-to-speech", {
+        "text": text,
+        "language_code": "hi-IN",
+        "model": os.environ.get("TTS_MODEL", "bulbul:v4-flash"),
+        "speaker": voice,
+    })
+    return base64.b64decode(reply["audios"][0]), reply.get("request_id"), reply.get("warnings")
 
 
 if __name__ == "__main__":
     emotion, text, path = sys.argv[1:]
     if emotion not in EMOTIONS:
         sys.exit(f"Pick one of: {', '.join(EMOTIONS)}")
-    audio = say(text, emotion)
+    audio = say(text, emotion)[0]
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "wb") as f:
         f.write(audio)
