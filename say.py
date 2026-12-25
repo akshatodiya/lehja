@@ -1,7 +1,7 @@
 """Say one line with a feeling and save the clip.
 
     set -a; . ./.env; set +a
-    python3 say.py sad "कल से office नहीं जाना है मुझे।" clips/sad.wav
+    python3 say.py sad "गाड़ी घर के बाहर खड़ी है।" clips/sad.wav
 """
 import base64
 import json

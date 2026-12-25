@@ -91,15 +91,15 @@ def measure(audio, words):
 
 
 def make(line, name, emotion):
-    """Generate and transcribe one clip, or load it if it already exists."""
+    """Generate and transcribe one clip, or load it if this line was already done."""
     wav, note = CLIPS / f"{name}.wav", CLIPS / f"{name}.json"
-    if not note.exists():
+    if not note.exists() or json.loads(note.read_text())["line"] != line:
         started = time.time()
         text = " ".join(token.split("|")[0] for token in line.split())
         audio, request_id, warnings = say(text, emotion)
         heard = transcribe(audio)
         wav.write_bytes(audio)
-        note.write_text(json.dumps({"request_id": request_id, "warnings": warnings, "heard": heard["transcript"], "words": heard["words"]}, ensure_ascii=False))
+        note.write_text(json.dumps({"line": line, "request_id": request_id, "warnings": warnings, "heard": heard["transcript"], "words": heard["words"]}, ensure_ascii=False))
         time.sleep(max(0, 3.2 - (time.time() - started)))  # 20 requests a minute
     return wav.read_bytes(), json.loads(note.read_text())
 
