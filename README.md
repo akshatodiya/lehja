@@ -1,11 +1,11 @@
-# Rasa
+# Lehja
 
-Rasa is the old Indian word for the feeling a performance leaves in the listener. This project asks if an AI voice can do that too.
+Lehja means tone of voice: not what you say, but how you say it. This project checks if an AI voice can get that right.
 
-We take Sarvam's latest TTS model, give it everyday Hinglish lines, and check how well it carries emotion. People listen and tell us what they feel, and we share what works and what doesn't.
+We take Sarvam's latest TTS model, give it everyday Hinglish lines, and check how well it carries emotion. Scripts do the first check, people have the final say, and we share what works and what doesn't.
 
 Built for the Sarvam Year-End Hackathon, Beta Testers track.
 
 ## Status
 
-Day 1. Just getting started.
+Day 1. `say.py` can say one line with a chosen emotion. The test harness comes next.
