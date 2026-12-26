@@ -24,6 +24,30 @@ It says each line in `lines.txt` in five emotions, three times each, and writes 
 
 A flag only means "listen to this one". It does not say what a clip feels like. People decide that.
 
+## Check the lines
+
+```
+python3 text_check.py
+```
+
+Sarvam 105B reads each line as plain text, five times, and says which feeling the words suggest. A line is fair only if it reads as neutral, because then any feeling must come from the voice. Four emotional lines are mixed in to show it does not call everything neutral. All 10 of our lines read as neutral every time, and all four emotional lines were caught.
+
+## Listen
+
+```
+python3 listen.py your_name 16
+```
+
+A blind test: it plays clips without saying which emotion was asked for, and you type what you hear. This is the part that decides.
+
+## Automatic judges
+
+```
+uv run judges.py
+```
+
+Tools that guess the emotion from the sound alone. We compare them with people to see which ones can be trusted.
+
 ## Status
 
-Day 1. The harness works on a first set of clips. The listening test comes next.
+Day 2. 150 clips made and checked, the lines are checked, and the first listening test is done. Next: more listeners, more judges, and a page where anyone can listen and guess.
