@@ -59,6 +59,7 @@ dt{color:var(--soft)}dd{margin:0;font-weight:600}
 .short b{display:block;font-size:32px;font-weight:800;line-height:1.15}
 .gaps{display:grid;grid-template-columns:auto 1fr auto;gap:6px 14px;align-items:center;margin:14px 0;font-size:16px}
 .gaps i{height:12px;border-radius:0 4px 4px 0;background:var(--angry)}.gaps i.no{background:var(--soft)}
+.more{margin-top:24px}.more summary{cursor:pointer;font-weight:600;font-size:20px;padding:10px 0}
 .example{margin-top:12px}.example p{margin-top:8px}
 footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padding-top:22px}
 </style>
@@ -99,49 +100,15 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
-    <h3>The AI judge names a feeling even where people hear none</h3>
-    <p>Is this only about AI voices? We tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
-    <div id="human"></div>
-    <p class="soft small" id="human-note"></p>
-    <div id="ex-human"></div>
-  </section>
-
-  <section class="card">
-    <h3>Change the judge and the verdict flips</h3>
+    <h3>Two AI judges give opposite verdicts, until they compare</h3>
     <p>We gave 30 angry clips from our first voice to two AI judges. UTMOST, the second one, learned from 262 people rating emotional AI voices. How many did each one call angry?</p>
     <div id="flip"></div>
     <p id="flip-text"></p>
     <p class="soft small" id="flip-note"></p>
-  </section>
-
-  <section class="card">
-    <h3>Ask a judge to compare, not to name, and they agree</h3>
-    <p>We gave the same two judges the same 30 angry clips again, now next to a happy clip with the same line and voice. Each angry clip meets three happy ones, which makes 90 pairs. Which of the two is angrier?</p>
+    <p>Then both judges got the same 30 clips again, now next to a happy clip with the same line and voice. Each angry clip meets three happy ones, which makes 90 pairs. Which of the two is angrier?</p>
     <div id="versus"></div>
     <p id="versus-text"></p>
     <p class="soft small" id="versus-note"></p>
-  </section>
-
-  <section class="card">
-    <h3>A wider gap on paper did not help the ear</h3>
-    <p>Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
-    <div class="plots" id="plots"></div>
-    <p class="soft small">Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral.</p>
-    <p>So we tried eight more voices. The bar is the gap between angry and happy.</p>
-    <div class="gaps" id="gaps"></div>
-    <p id="gap-text"></p>
-  </section>
-
-  <section class="card">
-    <h3>Happy can add a laugh nobody asked for</h3>
-    <p id="happy"></p>
-    <div id="ex-happy"></div>
-  </section>
-
-  <section class="card">
-    <h3>When words and voice fight, the feeling often disappears</h3>
-    <p id="clash"></p>
-    <div id="ex-clash"></div>
   </section>
 
   <section class="card">
@@ -152,10 +119,17 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
-    <h3>Three more tests, still early</h3>
-    <p id="more-fade"></p>
-    <p id="more-turn"></p>
-    <p id="more-fixes"></p>
+    <h3>The AI judge names a feeling even where people hear none</h3>
+    <p>Is this only about AI voices? We tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
+    <div id="human"></div>
+    <p class="soft small" id="human-note"></p>
+    <div id="ex-human"></div>
+  </section>
+
+  <section class="card">
+    <h3>Happy can add a laugh nobody asked for</h3>
+    <p id="happy"></p>
+    <div id="ex-happy"></div>
   </section>
 
   <section class="card">
@@ -163,6 +137,30 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
     <p id="same"></p>
     <div id="ex-same"></div>
   </section>
+
+  <details class="more">
+    <summary>More tests: eight voices, words against voice, long text</summary>
+  <section class="card">
+    <h3>A wider gap on paper did not help the ear</h3>
+    <p>Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
+    <div class="plots" id="plots"></div>
+    <p class="soft small">Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral.</p>
+    <p>So we tried eight more voices. The bar is the gap between angry and happy.</p>
+    <div class="gaps" id="gaps"></div>
+    <p id="gap-text"></p>
+  </section>
+  <section class="card">
+    <h3>When words and voice fight, the feeling often disappears</h3>
+    <p id="clash"></p>
+    <div id="ex-clash"></div>
+  </section>
+  <section class="card">
+    <h3>Three more tests, still early</h3>
+    <p id="more-fade"></p>
+    <p id="more-turn"></p>
+    <p id="more-fixes"></p>
+  </section>
+  </details>
 
   <h2>How we tested</h2>
   <p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said. The AI judge in the game is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen.</p>
