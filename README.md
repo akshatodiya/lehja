@@ -65,6 +65,7 @@ uv run sharpness.py        # pitch and sharpness against neutral
 uv run voice_gap.py        # do angry and happy come apart?
 uv run listener_judge.py   # ask a judge that learned from 262 listeners
 python3 listen_same.py your_name
+python3 listen_pairs.py your_name
 python3 fixes.py           # ways to make a weak emotion stronger
 python3 listen_scenes.py your_name scenes   # or pieces, fixes, voices
 ```

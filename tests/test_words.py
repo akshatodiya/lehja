@@ -4,6 +4,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1]))
 
+import listen_pairs
 import listen_scenes
 from harness import plain, word_errors
 
@@ -41,3 +42,11 @@ def test_the_two_voice_round_is_balanced():
     assert len(clips) == len(set(clips)) == 40
     assert sum("_angry_" in c for c in clips) == 20
     assert len({c.split("/")[1].split("_")[0] for c in clips}) == 2
+
+
+def test_pairs_share_line_and_voice():
+    pairs = listen_pairs.pairs("L1")
+    assert len(pairs) == 24 and pairs == listen_pairs.pairs("L1")
+    for feeling, other, first, second in pairs:
+        a, b = (c.split("/")[1].split("_") for c in (first, second))
+        assert a[:2] == b[:2] and {a[2], b[2]} == {feeling, other}

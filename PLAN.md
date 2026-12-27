@@ -25,6 +25,15 @@ The idea came from two voices, so those two do not count as proof. The test uses
 - **Result:** the share with the same answer, and Cohen's kappa. In CREMA-D, raters repeated their own answer about 70% of the time.
 - **If it is low,** we say so next to every listening number.
 
+## 4. Is the feeling missing, or only weak?
+
+Added on 27 December after parts 1 and 2, before anyone heard a pair. Naming a feeling in one clip is hard. Telling two clips apart is easier.
+
+- **Clips:** 24 pairs, three from each of the eight voices: angry against neutral, angry against happy, sad against neutral. Same line and voice in both, random order.
+- **Question:** which one sounds more angry, or more sad? Guessing gives half right. "Not sure" counts as wrong.
+- **Guess, made now:** more than half right for angry against neutral, about half for angry against happy.
+- **Result:** counts for each kind, and an exact binomial test on all 24. If pairs are easy and single clips are not, the feeling is there but too weak to name.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
