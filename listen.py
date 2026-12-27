@@ -16,6 +16,8 @@ CHOICES = {"1": "neutral", "2": "happy", "3": "sad", "4": "angry", "5": "fear", 
 
 def ask(label, paths, choices):
     """Play the clips and return what was typed: a choice, then maybe a note. r plays them again."""
+    if not all(map(os.path.exists, paths)):
+        sys.exit("A clip is missing. Make the clips first.")  # never print its name, it holds the answer
     answer = "r"
     while answer == "r":
         for path in paths:

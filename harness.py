@@ -15,6 +15,7 @@ import csv
 import io
 import json
 import pathlib
+import re
 import time
 import unicodedata
 import uuid
@@ -31,7 +32,14 @@ CLIPS = pathlib.Path("clips")
 def plain(word):
     """Drop case, punctuation and spelling marks that do not change the word."""
     word = unicodedata.normalize("NFD", word.lower()).replace("\u0901", "\u0902")
-    return "".join(c for c in word if c.isalnum() or (unicodedata.category(c) in ("Mn", "Mc") and c != "\u093c"))
+    word = "".join(str(unicodedata.digit(c)) if c.isdigit() else c for c in word)  # ५ and 5 are the same
+    keep = {m.start() for m in re.finditer(r"[.:,-](?=\d)", word)}  # 2.5 is not 25, and -5 is not 5
+    return "".join(c for i, c in enumerate(word) if i in keep or c.isalnum() or (unicodedata.category(c) in ("Mn", "Mc") and c != "\u093c"))
+
+
+def words_of(text):
+    """Split into words. A hyphen between letters is a space, so एक-दो is एक दो."""
+    return re.sub(r"(?<=[^\s\d])-(?=[^\s\d])", " ", text).split()
 
 
 def transcribe(audio, language="hi-IN"):
@@ -44,14 +52,19 @@ def transcribe(audio, language="hi-IN"):
 
 def word_errors(line, heard):
     """Fewest words to add, drop or swap to turn what was heard into the line."""
-    want = [{plain(w) for w in token.split("|")} for token in line.split()]
-    got = [plain(w) for w in heard.split()]
-    got = [w for w in got if w]
-    row = list(range(len(got) + 1))
-    for i, options in enumerate(want, 1):
+    want = [{plain(w) for w in token.split("|")} for token in words_of(line)]
+    want = [options for options in want if options != {""}]
+    got = [w for w in map(plain, words_of(heard)) if w]
+    return distance([[word not in options for word in got] for options in want], len(got))
+
+
+def distance(differs, heard, smallest=min):
+    """Edit distance. differs[i][j] is 1 if word i of the line is not word j that was heard. Proved in prove.py."""
+    row = list(range(heard + 1))
+    for i, line_word in enumerate(differs, 1):
         last, row[0] = row[0], i
-        for j, word in enumerate(got, 1):
-            last, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, last + (word not in options))
+        for j, wrong in enumerate(line_word, 1):
+            last, row[j] = row[j], smallest(row[j] + 1, row[j - 1] + 1, last + wrong)
     return row[-1]
 
 

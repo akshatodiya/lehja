@@ -1,0 +1,71 @@
+"""The blind test cannot give the answer away on screen.
+
+We run every listening script many times with a fake player and keyboard. Each run plays
+the hidden answers in another order. If the screen ever showed a hint, two runs would
+look different. The pair test names the feeling to look for, so there we swap the two
+clips and the screen must stay the same.
+"""
+import builtins
+import contextlib
+import importlib
+import io
+import os
+import pathlib
+import random
+import shutil
+import subprocess
+import sys
+
+import pytest
+
+ROOT = pathlib.Path(__file__).parents[1]
+sys.path.insert(0, str(ROOT))
+TYPED = ["1", "r", "21", "2 a note", "0", "x", "5"]  # answers, a replay and slips
+
+
+def run(script, args, folder, monkeypatch, seed=0):
+    """Return what the listener sees and the clips in the order they were played."""
+    screen, played, typed = io.StringIO(), [], iter(TYPED * 200)
+    shutil.copytree(ROOT / "data", folder / "data")
+    for old in (folder / "data").glob("answers*.csv"):
+        if script != "listen_normal":  # this one picks its clips from the earlier answers
+            old.unlink()
+    (folder / "data/answers_normal.csv").unlink(missing_ok=True)
+    monkeypatch.chdir(folder)
+    monkeypatch.setattr(sys, "argv", [script, *args])
+    monkeypatch.setattr(builtins, "input", lambda prompt="": (screen.write(prompt + "\n"), next(typed))[1])
+    exists = os.path.exists  # the clips are not in the repo
+    monkeypatch.setattr(os.path, "exists", lambda path: str(path).startswith("clips/") or exists(path))
+    monkeypatch.setattr(subprocess, "run", lambda command, check: played.append(command[1]))
+    random.seed(seed)
+    with contextlib.redirect_stdout(screen):
+        importlib.import_module(script).main()
+    return screen.getvalue(), tuple(played)
+
+
+@pytest.mark.parametrize("script, args", [
+    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []),
+    ("listen_scenes", ["scenes"]), ("listen_scenes", ["pieces"]), ("listen_scenes", ["fixes"]), ("listen_scenes", ["voices"]),
+])
+def test_other_answers_same_screen(script, args, tmp_path, monkeypatch):
+    runs = [run(script, [f"P{n}", *args], tmp_path / str(n), monkeypatch, n) for n in range(20)]
+    assert len({played for _, played in runs}) == 20, "the hidden order never changed, so this proves nothing"
+    assert len({screen for screen, _ in runs}) == 1
+
+
+def test_pair_screen_does_not_say_which_clip(tmp_path, monkeypatch):
+    import listen_pairs
+
+    real = listen_pairs.pairs
+    before = run("listen_pairs", ["P"], tmp_path / "a", monkeypatch)
+    monkeypatch.setattr(listen_pairs, "pairs", lambda who: [(f, other, b, a) for f, other, a, b in real(who)])
+    after = run("listen_pairs", ["P"], tmp_path / "b", monkeypatch)
+    assert before[0] == after[0] and before[1] != after[1]
+
+
+def test_a_missing_clip_does_not_print_its_name():
+    import listen
+
+    with pytest.raises(SystemExit) as stopped:
+        listen.ask("1/1", ["clips/by_voice/ashok_04_angry_1_gone.wav"], listen.CHOICES)
+    assert "angry" not in str(stopped.value)

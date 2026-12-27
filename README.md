@@ -18,8 +18,7 @@ uv run check.py kavya_hi_conversational
 
 In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, and then:
 
-- **Words:** Sarvam speech to text writes each clip back, and we count the words that differ.
-- **Extra sound:** a breath or laugh after the last word that nobody asked for.
+- **Rules for a voice agent:** the voice never gets stuck, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). A broken rule comes with its worst clip to play.
 - **In short:** one plain sentence for each feeling, at the top.
 - **Compare:** two AI judges hear two clips of the same line and pick the one with the feeling.
 - **Listen:** add `--listen your_name` and a person hears single clips, blind (this part needs a Mac).
@@ -36,6 +35,19 @@ Add `en-IN` after the voice for English. Our results come from the latest TTS mo
 
 One person did our listening, so read it as a pilot. The bugs we found are in [BUGS.md](BUGS.md). We wrote our rules and guesses in [PLAN.md](PLAN.md) before most of the tests, and two guesses were wrong.
 
+## Can you trust the harness itself?
+
+A scoring bug can make any report wrong. [It has happened to a famous benchmark](https://huggingface.co/blog/open-llm-leaderboard-drop). So we check the checker:
+
+- **A wrong word cannot be hidden: proved.** `prove.py` gives our real word counter to the Z3 solver with unknown words, and asks for any case where a mistake is missed. There is none for any line up to 9 words, our longest. It also tries 175,986 one-letter changes to our own lines, and all are caught. This covers our counting, not what speech to text hears.
+- **The blind test cannot give the answer away on screen: tested.** `tests/test_blind.py` runs every listening script again and again with the hidden answers in another order. The screen must stay the same.
+
+You cannot prove an AI voice, so for the voice we only write "held in N of M".
+
+```
+uv run prove.py
+```
+
 ## Check our numbers
 
 Every answer, measurement and judge result is in [data/](data). This recounts every number on the page from them:
@@ -50,6 +62,7 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Step | Files |
 |---|---|
 | One voice, everything | `check.py` |
+| Check the harness | `prove.py`, `tests/` |
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |
 | AI judges | `judges.py`, `judge_scenes.py`, `listener_judge.py` UTMOST, `judge_pairs.py` comparing, `human.py` real actors, `same_voice.py` same person |

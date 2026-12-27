@@ -1,4 +1,5 @@
 """Run with: uv run --with pytest --with numpy --with praat-parselmouth pytest"""
+import csv
 import pathlib
 import sys
 
@@ -62,3 +63,18 @@ def test_normal_voice_round():
     for normal, clip in trials[24:]:
         a, b = (c.split("/")[1].split("_") for c in (normal, clip))
         assert a[0] == b[0] and a[1] != b[1] and a[2] == "neutral"
+
+
+def test_numbers_that_look_alike_are_different():
+    assert word_errors("2.5 lakh", "25 lakh") == word_errors("10:30", "1030") == word_errors("-5 degrees", "5 degrees") == 1
+    assert word_errors("५ बजे", "5 बजे") == word_errors("It is 5.", "It is 5") == 0
+
+
+def test_hyphens_and_loose_full_stops():
+    assert word_errors("एक-दो बार ।", "एक दो बार") == 0
+
+
+def test_a_round_with_no_clips_left_is_empty():
+    with open("data/scenes.csv") as f:
+        everything = {r["clip"] for r in csv.DictReader(f)}
+    assert listen_scenes.pick("L1", everything, "scenes") == []

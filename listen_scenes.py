@@ -51,7 +51,8 @@ def pick(listener, done, kind):
     for r in rows:
         cases.setdefault(case(r, kind), []).append(r["clip"])
     rounds = min(sum(c in done for c in clips) for clips in cases.values())
-    todo = [next(c for c in clips if c not in done) for clips in cases.values() if sum(c in done for c in clips) == rounds]
+    behind = [clips for clips in cases.values() if sum(c in done for c in clips) == rounds]
+    todo = [new[0] for new in ([c for c in clips if c not in done] for clips in behind) if new]
     order.shuffle(todo)
     return todo
 

@@ -11,8 +11,7 @@
 
 It says five plain lines in four feelings, two takes each, and writes reports/<voice>.md:
 
-- Words: does speech to text hear the right words?
-- Extra sound: is there a breath or laugh after the last word?
+- Rules: three things a voice agent needs from every clip, each with its worst clip if it breaks.
 - Compare: next to a neutral clip of the same line, do two AI judges pick the right one?
 - Name: how many single clips does each judge name? Shown only so you can see them disagree.
 - Listen: a person hears 16 single clips, blind. Only this tells you if users will feel it.
@@ -25,6 +24,7 @@ import pathlib
 import random
 import sys
 import time
+import wave
 from concurrent.futures import ThreadPoolExecutor
 
 LINES = [2, 4, 6, 7, 9]
@@ -45,8 +45,10 @@ def make(row):
         note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings}, ensure_ascii=False))
         time.sleep(max(0, 9.5 - (time.time() - started)))  # three at a time, under 20 requests a minute
     found = json.loads(note.read_text())
-    return {**row, "word_errors": word_errors(row["line_options"], found["heard"]), "warning": bool(found["warnings"]),
-            "extra_sound": measure(wav.read_bytes(), found["words"])["sound_after"] > 0.2}
+    with wave.open(str(wav)) as w:
+        seconds = w.getnframes() / w.getframerate()
+    return {**row, "word_errors": word_errors(row["line_options"], found["heard"]), "warning": bool(found["warnings"]), "seconds": seconds,
+            "extra_sound": measure(wav.read_bytes(), found["words"])["sound_after"]}
 
 
 def rows_for(voice, language):
@@ -84,6 +86,16 @@ def judge(rows):
     return clips
 
 
+def rules(clips):
+    """What a voice agent needs from every clip: (rule, harm, how bad each clip is, the limit)."""
+    normal = clips[clips["asked"] == "neutral"].groupby("line")["seconds"].mean()
+    return [
+        ("Never gets stuck: at most twice as long as neutral", "the caller waits, or thinks the line is dead", clips["seconds"] / clips["line"].map(normal), 2),
+        ("Stops with the words: no sound over 0.2 s after the last one", "the turn ends late, or a laugh is cut off", clips["extra_sound"], 0.2),
+        ("The feeling never changes the words", "the caller gets wrong information", clips["word_errors"], 0),
+    ]
+
+
 def verdict(clips, feeling):
     """One plain sentence. Clear means at least 17 of 20 pairs right, our rule of thumb."""
     right, pairs = zip(*(compare(clips, mark, feeling, "neutral") for mark in ("e_", "u_")))
@@ -100,6 +112,13 @@ def report(clips, voice, language):
     lines = [f"# {voice}, {language}", "", f"{len(clips)} clips: {len(LINES)} plain lines, {len(FEELINGS)} feelings, 2 takes.", "",
              "## In short", "",
              *(f"- **{f.capitalize()}:** {verdict(clips, f)}" for f in ("angry", "happy", "sad")), "",
+             "## Rules for a voice agent", "", "Every clip must keep every rule. A broken rule comes with its worst clip, so you can play it.", "",
+             "| Rule | If it breaks | Held in | Worst clip |", "|---|---|---|---|"]
+    for rule, harm, badness, limit in rules(clips):
+        broken = int((badness > limit).sum())
+        worst = f"`{clips.loc[badness.idxmax(), 'clip'].split('/')[-1]}` ({badness.max():.1f})" if broken else "none"
+        lines.append(f"| {rule} | {harm} | {len(clips) - broken} of {len(clips)} | {worst} |")
+    lines += ["", "This is a test, not a proof. Even a rule that held in 40 of 40 clips could still break in about 7 of 100.", "",
              "## Does the voice change with the feeling?", "",
              "Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.", "",
              "| Feeling | Against | emotion2vec | UTMOST |", "|---|---|---|---|"]
@@ -111,11 +130,7 @@ def report(clips, voice, language):
         part = clips[clips["asked"] == feeling]
         named = [int((part[[m + f for f in FEELINGS]].idxmax(axis=1) == m + feeling).sum()) for m in ("e_", "u_")]
         lines.append(f"| {feeling} | {named[0]} of {len(part)} | {named[1]} of {len(part)} |")
-    extra = clips[clips["extra_sound"]]["clip"].str.split("/").str[-1].tolist()
-    lines += ["", "## Words and sounds", "",
-              f"- Clips with a wrong, missing or added word: {int((clips['word_errors'] > 0).sum())} of {len(clips)}",
-              f"- Clips with a sound after the last word: {len(extra)} of {len(clips)}" + (f" ({', '.join(extra)})" if extra else ""),
-              f"- Clips with a quality warning: {int(clips['warning'].sum())} of {len(clips)}", "", "## Can a person name it in one clip?", ""]
+    lines += ["", f"The API gave a quality warning on {int(clips['warning'].sum())} of {len(clips)} clips.", "", "## Can a person name it in one clip?", ""]
     answers = pathlib.Path("data/answers_check.csv")
     heard = [r for r in csv.DictReader(answers.open())] if answers.exists() else []
     asked = dict(zip(clips["clip"], clips["asked"]))
