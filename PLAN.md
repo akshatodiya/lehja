@@ -59,6 +59,8 @@ Added on 27 December after an outside review and before the listener heard any o
 - **Part 2: our guess was wrong.** The asked emotion was heard in 3 of 20 clips from the wide-gap voice (`kavya_hi_conversational`) and 5 of 20 from the small-gap one (`ashok_hi_character`). 31 of 40 sounded neutral.
 - **Part 3:** on 28 December.
 - **Part 4:** right 21 of 24 times, 7 of 8 for each kind, exact two-sided p = 0.0003. We guessed right for angry against neutral, and wrong for angry against happy, which was far better than half. One answer was "second" when typed, and the listener called it "not sure" before seeing any result. We count it as wrong. Our reading of it, "too weak to name", was itself wrong: the change is large when measured. Part 5 follows from that.
+- **Part 5:** the asked feeling was heard in 4 of 18 clips alone and 9 of 18 after the normal voice, as we guessed. Anger went from 2 of 6 to 5 of 6. In five voice and feeling pairs only the second half was right, in none only the first: exact p = 0.06, so this is a strong hint and not proof. All 12 neutral clips were called neutral. One clip was typed as happy with the note "little sad". We left it as typed.
+- **Part 6:** our listener named anger in 8 of 10 real angry clips, which passes the rule we set (7 or more). Over all 25 clips, 20 matched. So the 2 of 20 in part 2 is not just a strict listener.
 
 ## Changes after this was written
 

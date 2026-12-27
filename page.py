@@ -82,6 +82,13 @@ def main():
     versus = pd.read_csv("judge_pairs.csv")
     versus = versus[versus["feeling"] == "angry"].assign(new=versus["voice"] != VOICE).groupby(["new", "judge", "against"])["pair_right"].sum()
     versus_of = pd.read_csv("judge_pairs.csv").query("judge == 'utmost' and feeling == 'angry' and against == 'happy'")
+    real = pd.read_csv("answers_people.csv").merge(people, on="clip")
+    real_angry = real[real["asked"] == "angry"]
+    normal = pd.read_csv("answers_normal.csv").merge(pd.read_csv("judges_voices.csv"), on="clip")
+    calm = normal[normal["asked"] == "neutral"]
+    normal = normal[normal["asked"] != "neutral"]
+    helped, said_it = normal["normal"].notna(), normal["heard"] == normal["asked"]
+    was_angry = normal["asked"] == "angry"
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     numbers = {
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
@@ -91,6 +98,10 @@ def main():
         "tts_angry_happy": int((tts_angry["utmost"] == "happy").sum()),
         "actors": len(actors), "actors_first": share(actors["people"], actors["emotion2vec"]), "actors_listener": share(actors["people"], actors["utmost"]),
         "actors_flat": len(actors_flat), "flat_first": int((actors_flat["emotion2vec"] == actors_flat["asked"]).sum()), "flat_listener": int((actors_flat["utmost"] == actors_flat["asked"]).sum()),
+        "real": len(real), "real_right": int((real["heard"] == real["asked"]).sum()), "real_angry": len(real_angry), "real_angry_heard": int((real_angry["heard"] == "angry").sum()),
+        "alone": int((~helped).sum()), "alone_right": int((said_it & ~helped).sum()), "after": int(helped.sum()), "after_right": int((said_it & helped).sum()),
+        "alone_angry": int((said_it & ~helped & was_angry).sum()), "after_angry": int((said_it & helped & was_angry).sum()), "after_angry_of": int((helped & was_angry).sum()),
+        "calm": len(calm), "calm_right": int((calm["heard"] == "neutral").sum()),
         "versus": int(versus_of[versus_of["voice"] == VOICE]["pairs"].sum()), "versus_new": int(versus_of[versus_of["voice"] != VOICE]["pairs"].sum()),
         **{f"versus_{judge}_{against}{'_new' if new else ''}": int(n) for (new, judge, against), n in versus.items()},
         "pairs": len(two), "pairs_right": int(two["right"].sum()), "pairs_kind": len(two) // len(kinds),

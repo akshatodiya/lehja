@@ -1,0 +1,49 @@
+listener,normal,clip,heard,note
+L1,,by_voice/sanchita_09_happy_1,neutral,
+L1,,by_voice/shubh_04_angry_2,neutral,
+L1,,by_voice/simran_07_happy_2,happy,little slow
+L1,,by_voice/kabir_09_happy_1,neutral,
+L1,,by_voice/roopa_02_sad_2,neutral,
+L1,,by_voice/kabir_02_angry_1,neutral,
+L1,,by_voice/simran_06_neutral_1,neutral,
+L1,,by_voice/shubh_06_sad_1,fear,
+L1,,by_voice/shubh_06_happy_2,neutral,laugh didnt made a difference
+L1,,by_voice/sanchita_02_neutral_1,neutral,
+L1,,by_voice/rahul_09_neutral_1,neutral,
+L1,,by_voice/kabir_06_neutral_2,neutral,
+L1,,by_voice/roopa_09_neutral_1,neutral,
+L1,,by_voice/rahul_09_angry_2,neutral,
+L1,,by_voice/simran_09_sad_1,neutral,confused sounding
+L1,,by_voice/simran_04_angry_2,angry,
+L1,,by_voice/shubh_09_neutral_2,neutral,
+L1,,by_voice/rahul_09_sad_1,neutral,
+L1,,by_voice/roopa_04_happy_1,happy,saans i didnt like it
+L1,,by_voice/sanchita_09_angry_1,neutral,
+L1,,by_voice/rahul_02_happy_1,neutral,
+L1,,by_voice/kabir_04_sad_1,neutral,
+L1,,by_voice/sanchita_07_sad_2,neutral,little fear
+L1,,by_voice/roopa_07_angry_1,angry,
+L1,by_voice/simran_02_neutral_2,by_voice/simran_07_neutral_1,neutral,
+L1,by_voice/sanchita_06_neutral_1,by_voice/sanchita_04_happy_2,happy,
+L1,by_voice/sanchita_04_neutral_1,by_voice/sanchita_07_neutral_1,neutral,
+L1,by_voice/roopa_06_neutral_1,by_voice/roopa_02_neutral_2,neutral,
+L1,by_voice/sanchita_07_neutral_2,by_voice/sanchita_04_sad_1,happy,lttle sad
+L1,by_voice/kabir_09_neutral_2,by_voice/kabir_07_angry_2,angry,
+L1,by_voice/simran_04_neutral_1,by_voice/simran_06_sad_1,fear,
+L1,by_voice/simran_04_neutral_2,by_voice/simran_02_angry_1,angry,
+L1,by_voice/rahul_02_neutral_1,by_voice/rahul_04_sad_2,fear,
+L1,by_voice/kabir_09_neutral_2,by_voice/kabir_07_happy_2,neutral,
+L1,by_voice/sanchita_06_neutral_1,by_voice/sanchita_02_angry_2,angry,lttle ansgry
+L1,by_voice/kabir_02_neutral_2,by_voice/kabir_09_sad_1,neutral,little fear
+L1,by_voice/rahul_02_neutral_2,by_voice/rahul_06_neutral_2,neutral,
+L1,by_voice/rahul_07_neutral_2,by_voice/rahul_06_angry_1,neutral,loud too
+L1,by_voice/shubh_07_neutral_1,by_voice/shubh_09_angry_1,angry,
+L1,by_voice/shubh_04_neutral_2,by_voice/shubh_07_sad_2,fear,
+L1,by_voice/rahul_06_neutral_1,by_voice/rahul_09_happy_1,neutral,
+L1,by_voice/roopa_09_neutral_2,by_voice/roopa_04_happy_2,happy,
+L1,by_voice/shubh_06_neutral_1,by_voice/shubh_09_neutral_1,neutral,little fear
+L1,by_voice/simran_02_neutral_2,by_voice/simran_04_happy_1,happy,
+L1,by_voice/roopa_07_neutral_1,by_voice/roopa_09_angry_2,angry,
+L1,by_voice/roopa_04_neutral_1,by_voice/roopa_02_sad_1,neutral,little sad
+L1,by_voice/shubh_02_neutral_1,by_voice/shubh_07_happy_2,happy,
+L1,by_voice/kabir_02_neutral_1,by_voice/kabir_04_neutral_1,neutral,
