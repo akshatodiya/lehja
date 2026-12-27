@@ -1,0 +1,30 @@
+# Rules we wrote before looking
+
+Written on 27 December 2026, while the clips were still being made. Nobody had measured, judged or heard them. Any later change is listed at the end.
+
+## 1. Do angry and happy come apart in some voices?
+
+The idea came from two voices, so those two do not count as proof. The test uses eight new voice settings in `voices.py`: five neutral lines, two takes each, so 10 angry and 10 happy clips per voice.
+
+- **Measures:** pitch and sharpness against the same voice's neutral, from `sharpness.py`. No others.
+- **Gap:** the distance between the angry and happy averages, each measure divided by its spread inside the two emotions.
+- **Test:** swap the angry and happy labels inside each line in all 7,776 ways and count how often the gap is as large. Holm's correction for eight voices.
+- **Result:** a voice keeps them apart if the corrected p is below 0.05. If not, we say "we could not tell", not "they are the same".
+
+## 2. Does that gap reach the ear?
+
+- **Clips:** the voice with the widest gap and the voice with the smallest. All 10 angry and 10 happy clips from each, 40 in all, in random order.
+- **Blind:** the listener is not told the voice, the emotion or which voice had the wider gap. The usual six answers.
+- **Guess, made now:** the asked emotion is heard more often in the voice with the wide gap.
+- **Result:** we give the counts for both voices, whichever way it goes. One listener and two voices cannot prove a rule.
+
+## 3. Does our listener agree with themselves?
+
+- **When:** 28 December, at least a day after most of the first answers.
+- **Clips:** 25 of the 74 whole clips heard blind before, five for each asked emotion, picked at random with a fixed seed.
+- **Result:** the share with the same answer, and Cohen's kappa. In CREMA-D, raters repeated their own answer about 70% of the time.
+- **If it is low,** we say so next to every listening number.
+
+## Changes after this was written
+
+None.
