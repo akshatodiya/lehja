@@ -1,0 +1,15 @@
+text,expected,guesses,matches
+मेरा office तीसरे floor पर है।,neutral,neutral neutral neutral neutral neutral,5
+Meeting पाँच बजे शुरू होगी।,neutral,neutral neutral neutral neutral neutral,5
+वो कल सुबह की train से आ रहा है।,neutral,neutral neutral neutral neutral neutral,5
+तुम्हारा phone table पर रखा है।,neutral,neutral neutral neutral neutral neutral,5
+मैंने laptop बंद कर दिया है।,neutral,neutral neutral neutral neutral neutral,5
+उसने मुझे एक message भेजा है।,neutral,neutral neutral neutral neutral neutral,5
+गाड़ी घर के बाहर खड़ी है।,neutral,neutral neutral neutral neutral neutral,5
+आज class में सब लोग आए थे।,neutral,neutral neutral neutral neutral neutral,5
+Driver नीचे wait कर रहा है।,neutral,neutral neutral neutral neutral neutral,5
+Shop के बगल में एक नया bank खुला है।,neutral,neutral neutral neutral neutral neutral,5
+"मुझे job मिल गई, आज party मेरी तरफ से!",happy,happy happy happy happy happy,5
+"दादी अब नहीं रहीं, घर बहुत खाली लगता है।",sad,sad sad sad sad sad,5
+"तुमने फिर झूठ बोला, निकल जाओ यहाँ से!",angry,angry angry angry angry angry,5
+"कोई दरवाज़ा तोड़ रहा है, please जल्दी police को बुलाओ!",fear,fear fear fear fear fear,5

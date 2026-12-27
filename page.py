@@ -4,6 +4,7 @@
 # ///
 """Build the data and sounds for the page in docs/. Every number on the page comes from here.
 
+    uv run page.py --numbers     # only recount the numbers, works without the clips
     uv run page.py
     python3 -m http.server -d docs 8000
 
@@ -12,6 +13,7 @@ Only clips a person has already judged blind go into the game. Needs a Mac (afco
 import json
 import pathlib
 import subprocess
+import sys
 import wave
 
 import numpy as np
@@ -45,10 +47,6 @@ def main():
     heard = pd.concat([first, second], ignore_index=True)
     assert heard["clip"].is_unique
 
-    order = heard.sample(frac=1, random_state=7).reset_index(drop=True)
-    game = [{**sound(r.clip, f"g{n:02}"), "asked": r.asked, "judge": r.emotion2vec, "listener": r.heard,
-             "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(order.itertuples(), 1)]
-
     people = pd.read_csv("judges_human.csv")
     people = people[people["set"] == "crema"]
     flat = people[(people["people"] == "neutral") & (people["asked"] != "neutral")]
@@ -76,6 +74,14 @@ def main():
         "clash_words": int((clash["heard"] == clash["words"]).sum()), "clash_neutral": int((clash["heard"] == "neutral").sum()),
     }
 
+    print(json.dumps(numbers, indent=1))
+    if "--numbers" in sys.argv:
+        return
+
+    order = heard.sample(frac=1, random_state=7).reset_index(drop=True)
+    game = [{**sound(r.clip, f"g{n:02}"), "asked": r.asked, "judge": r.emotion2vec, "listener": r.heard,
+             "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(order.itertuples(), 1)]
+
     # examples: chosen to show each finding, and the page says so
     fooled = people[(people["asked"] == people["emotion2vec"]) & (people["people"] == "neutral") & (people["asked"] != "neutral")]
     fooled = fooled.sort_values(["agreement", "voters"], ascending=False).drop_duplicates("asked").head(2)
@@ -87,7 +93,6 @@ def main():
     examples["same"] = [{**sound(c, f"s{n}"), "text": HINDI[5], "meaning": f"{ENGLISH[5]} ({e})"} for n, (c, e) in enumerate((("06_neutral_1", "neutral"), ("06_angry_1", "angry")), 1)]
 
     (DOCS / "data.js").write_text("const DATA = " + json.dumps({"game": game, "numbers": numbers, "examples": examples}, ensure_ascii=False) + ";\n")
-    print(json.dumps(numbers, indent=1))
 
 
 if __name__ == "__main__":

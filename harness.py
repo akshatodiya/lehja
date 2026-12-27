@@ -115,7 +115,7 @@ def main():
                 audio, note = make(line, name, emotion)
                 rows.append({"clip": name, "line": n, "emotion": emotion, "take": take,
                              "word_errors": word_errors(line, note["heard"]), **measure(audio, note["words"]),
-                             "warnings": note["warnings"] or "", "heard": note["heard"], "request_id": note["request_id"]})
+                             "warnings": note["warnings"] or "", "heard": note["heard"]})
                 print(name, note["heard"], flush=True)
 
     for row in rows:

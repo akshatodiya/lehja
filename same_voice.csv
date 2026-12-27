@@ -1,0 +1,201 @@
+clip,line,emotion,same_voice
+01_neutral_1,1,neutral,0.534
+01_neutral_2,1,neutral,0.567
+01_neutral_3,1,neutral,0.579
+01_happy_1,1,happy,0.441
+01_happy_2,1,happy,0.532
+01_happy_3,1,happy,0.547
+01_sad_1,1,sad,0.53
+01_sad_2,1,sad,0.55
+01_sad_3,1,sad,0.572
+01_angry_1,1,angry,0.53
+01_angry_2,1,angry,0.419
+01_angry_3,1,angry,0.492
+01_fear_1,1,fear,0.517
+01_fear_2,1,fear,0.468
+01_fear_3,1,fear,0.422
+02_neutral_1,2,neutral,0.494
+02_neutral_2,2,neutral,0.557
+02_neutral_3,2,neutral,0.458
+02_happy_1,2,happy,0.502
+02_happy_2,2,happy,0.577
+02_happy_3,2,happy,0.522
+02_sad_1,2,sad,0.542
+02_sad_2,2,sad,0.512
+02_sad_3,2,sad,0.532
+02_angry_1,2,angry,0.467
+02_angry_2,2,angry,0.448
+02_angry_3,2,angry,0.455
+02_fear_1,2,fear,0.45
+02_fear_2,2,fear,0.521
+02_fear_3,2,fear,0.355
+03_neutral_1,3,neutral,0.606
+03_neutral_2,3,neutral,0.609
+03_neutral_3,3,neutral,0.578
+03_happy_1,3,happy,0.494
+03_happy_2,3,happy,0.565
+03_happy_3,3,happy,0.534
+03_sad_1,3,sad,0.508
+03_sad_2,3,sad,0.519
+03_sad_3,3,sad,0.623
+03_angry_1,3,angry,0.552
+03_angry_2,3,angry,0.585
+03_angry_3,3,angry,0.589
+03_fear_1,3,fear,0.541
+03_fear_2,3,fear,0.552
+03_fear_3,3,fear,0.423
+04_neutral_1,4,neutral,0.585
+04_neutral_2,4,neutral,0.535
+04_neutral_3,4,neutral,0.552
+04_happy_1,4,happy,0.514
+04_happy_2,4,happy,0.444
+04_happy_3,4,happy,0.567
+04_sad_1,4,sad,0.583
+04_sad_2,4,sad,0.572
+04_sad_3,4,sad,0.56
+04_angry_1,4,angry,0.524
+04_angry_2,4,angry,0.535
+04_angry_3,4,angry,0.505
+04_fear_1,4,fear,0.511
+04_fear_2,4,fear,0.586
+04_fear_3,4,fear,0.55
+05_neutral_1,5,neutral,0.569
+05_neutral_2,5,neutral,0.556
+05_neutral_3,5,neutral,0.528
+05_happy_1,5,happy,0.459
+05_happy_2,5,happy,0.59
+05_happy_3,5,happy,0.544
+05_sad_1,5,sad,0.584
+05_sad_2,5,sad,0.595
+05_sad_3,5,sad,0.535
+05_angry_1,5,angry,0.493
+05_angry_2,5,angry,0.593
+05_angry_3,5,angry,0.545
+05_fear_1,5,fear,0.637
+05_fear_2,5,fear,0.565
+05_fear_3,5,fear,0.571
+06_neutral_1,6,neutral,0.405
+06_neutral_2,6,neutral,0.5
+06_neutral_3,6,neutral,0.403
+06_happy_1,6,happy,0.468
+06_happy_2,6,happy,0.433
+06_happy_3,6,happy,0.378
+06_sad_1,6,sad,0.334
+06_sad_2,6,sad,0.498
+06_sad_3,6,sad,0.481
+06_angry_1,6,angry,0.448
+06_angry_2,6,angry,0.471
+06_angry_3,6,angry,0.454
+06_fear_1,6,fear,0.487
+06_fear_2,6,fear,0.444
+06_fear_3,6,fear,0.377
+07_neutral_1,7,neutral,0.535
+07_neutral_2,7,neutral,0.571
+07_neutral_3,7,neutral,0.574
+07_happy_1,7,happy,0.494
+07_happy_2,7,happy,0.439
+07_happy_3,7,happy,0.485
+07_sad_1,7,sad,0.587
+07_sad_2,7,sad,0.545
+07_sad_3,7,sad,0.578
+07_angry_1,7,angry,0.469
+07_angry_2,7,angry,0.479
+07_angry_3,7,angry,0.495
+07_fear_1,7,fear,0.533
+07_fear_2,7,fear,0.41
+07_fear_3,7,fear,0.479
+08_neutral_1,8,neutral,0.561
+08_neutral_2,8,neutral,0.592
+08_neutral_3,8,neutral,0.605
+08_happy_1,8,happy,0.54
+08_happy_2,8,happy,0.56
+08_happy_3,8,happy,0.572
+08_sad_1,8,sad,0.545
+08_sad_2,8,sad,0.584
+08_sad_3,8,sad,0.526
+08_angry_1,8,angry,0.532
+08_angry_2,8,angry,0.477
+08_angry_3,8,angry,0.506
+08_fear_1,8,fear,0.491
+08_fear_2,8,fear,0.541
+08_fear_3,8,fear,0.541
+09_neutral_1,9,neutral,0.582
+09_neutral_2,9,neutral,0.502
+09_neutral_3,9,neutral,0.569
+09_happy_1,9,happy,0.547
+09_happy_2,9,happy,0.391
+09_happy_3,9,happy,0.522
+09_sad_1,9,sad,0.57
+09_sad_2,9,sad,0.528
+09_sad_3,9,sad,0.542
+09_angry_1,9,angry,0.515
+09_angry_2,9,angry,0.472
+09_angry_3,9,angry,0.432
+09_fear_1,9,fear,0.414
+09_fear_2,9,fear,0.527
+09_fear_3,9,fear,0.53
+10_neutral_1,10,neutral,0.567
+10_neutral_2,10,neutral,0.586
+10_neutral_3,10,neutral,0.595
+10_happy_1,10,happy,0.561
+10_happy_2,10,happy,0.564
+10_happy_3,10,happy,0.582
+10_sad_1,10,sad,0.596
+10_sad_2,10,sad,0.579
+10_sad_3,10,sad,0.58
+10_angry_1,10,angry,0.521
+10_angry_2,10,angry,0.51
+10_angry_3,10,angry,0.518
+10_fear_1,10,fear,0.516
+10_fear_2,10,fear,0.564
+10_fear_3,10,fear,0.503
+simran_hi_conversation_01,1,other: simran,0.253
+roopa_hi_conversational_01,1,other: roopa,0.089
+kavya_hi_conversational_01,1,other: kavya,0.206
+kabir_hi_conversational_01,1,other: kabir,0.035
+rahul_hi_conversational_01,1,other: rahul,0.018
+simran_hi_conversation_02,2,other: simran,0.227
+roopa_hi_conversational_02,2,other: roopa,0.173
+kavya_hi_conversational_02,2,other: kavya,0.183
+kabir_hi_conversational_02,2,other: kabir,0.161
+rahul_hi_conversational_02,2,other: rahul,0.036
+simran_hi_conversation_03,3,other: simran,0.311
+roopa_hi_conversational_03,3,other: roopa,0.169
+kavya_hi_conversational_03,3,other: kavya,0.257
+kabir_hi_conversational_03,3,other: kabir,0.149
+rahul_hi_conversational_03,3,other: rahul,0.078
+simran_hi_conversation_04,4,other: simran,0.389
+roopa_hi_conversational_04,4,other: roopa,0.212
+kavya_hi_conversational_04,4,other: kavya,0.172
+kabir_hi_conversational_04,4,other: kabir,0.23
+rahul_hi_conversational_04,4,other: rahul,0.078
+simran_hi_conversation_05,5,other: simran,0.301
+roopa_hi_conversational_05,5,other: roopa,0.228
+kavya_hi_conversational_05,5,other: kavya,0.254
+kabir_hi_conversational_05,5,other: kabir,0.222
+rahul_hi_conversational_05,5,other: rahul,0.122
+simran_hi_conversation_06,6,other: simran,0.255
+roopa_hi_conversational_06,6,other: roopa,0.153
+kavya_hi_conversational_06,6,other: kavya,0.174
+kabir_hi_conversational_06,6,other: kabir,0.107
+rahul_hi_conversational_06,6,other: rahul,0.098
+simran_hi_conversation_07,7,other: simran,0.243
+roopa_hi_conversational_07,7,other: roopa,0.161
+kavya_hi_conversational_07,7,other: kavya,0.22
+kabir_hi_conversational_07,7,other: kabir,0.185
+rahul_hi_conversational_07,7,other: rahul,0.133
+simran_hi_conversation_08,8,other: simran,0.194
+roopa_hi_conversational_08,8,other: roopa,0.272
+kavya_hi_conversational_08,8,other: kavya,0.189
+kabir_hi_conversational_08,8,other: kabir,0.225
+rahul_hi_conversational_08,8,other: rahul,0.135
+simran_hi_conversation_09,9,other: simran,0.327
+roopa_hi_conversational_09,9,other: roopa,0.213
+kavya_hi_conversational_09,9,other: kavya,0.238
+kabir_hi_conversational_09,9,other: kabir,0.189
+rahul_hi_conversational_09,9,other: rahul,0.079
+simran_hi_conversation_10,10,other: simran,0.365
+roopa_hi_conversational_10,10,other: roopa,0.149
+kavya_hi_conversational_10,10,other: kavya,0.291
+kabir_hi_conversational_10,10,other: kabir,0.15
+rahul_hi_conversational_10,10,other: rahul,0.093

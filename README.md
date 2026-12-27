@@ -65,6 +65,10 @@ python3 listen_scenes.py your_name scenes   # or pieces, or fixes
 
 `uv run page.py` builds the page in `docs/` from these results.
 
+## Check our numbers
+
+All answers, measurements and judge results are in the CSV files here. `uv run page.py --numbers` recounts every number on the page from them. The bugs we found are in [BUGS.md](BUGS.md).
+
 ## Status
 
 Day 3. The page is live. First finding: on 200 clips of real actors, the AI judge names the asked emotion 91% of the time, people only 44%, and the two agree on 48%. The judge may have seen these clips in training. Our own listening is one person so far, so read it as a pilot.

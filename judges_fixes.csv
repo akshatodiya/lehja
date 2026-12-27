@@ -1,0 +1,121 @@
+clip,asked,fix,line,text,voice,emotion2vec,podcast
+01_angry_1,angry,plain,1,मेरा office तीसरे floor पर है।,ritu_hi_conversation,angry,sad
+fixes/angry_punctuation_01_1,angry,punctuation,1,<angry>मेरा office तीसरे floor पर है!,ritu_hi_conversation,angry,sad
+fixes/angry_other-tag_01_1,angry,other tag,1,<shout>मेरा office तीसरे floor पर है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_01_1,angry,other voice,1,<angry>मेरा office तीसरे floor पर है।,ashok_hi_character,angry,angry
+01_angry_2,angry,plain,1,मेरा office तीसरे floor पर है।,ritu_hi_conversation,angry,angry
+fixes/angry_punctuation_01_2,angry,punctuation,1,<angry>मेरा office तीसरे floor पर है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-tag_01_2,angry,other tag,1,<shout>मेरा office तीसरे floor पर है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_01_2,angry,other voice,1,<angry>मेरा office तीसरे floor पर है।,ashok_hi_character,angry,angry
+03_angry_1,angry,plain,3,वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,happy,angry
+fixes/angry_punctuation_03_1,angry,punctuation,3,<angry>वो कल सुबह की train से आ रहा है!,ritu_hi_conversation,happy,neutral
+fixes/angry_other-tag_03_1,angry,other tag,3,<shout>वो कल सुबह की train से आ रहा है!,ritu_hi_conversation,angry,happy
+fixes/angry_other-voice_03_1,angry,other voice,3,<angry>वो कल सुबह की train से आ रहा है।,ashok_hi_character,angry,angry
+03_angry_2,angry,plain,3,वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,angry,sad
+fixes/angry_punctuation_03_2,angry,punctuation,3,<angry>वो कल सुबह की train से आ रहा है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-tag_03_2,angry,other tag,3,<shout>वो कल सुबह की train से आ रहा है!,ritu_hi_conversation,happy,angry
+fixes/angry_other-voice_03_2,angry,other voice,3,<angry>वो कल सुबह की train से आ रहा है।,ashok_hi_character,angry,angry
+05_angry_1,angry,plain,5,मैंने laptop बंद कर दिया है।,ritu_hi_conversation,angry,neutral
+fixes/angry_punctuation_05_1,angry,punctuation,5,<angry>मैंने laptop बंद कर दिया है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-tag_05_1,angry,other tag,5,<shout>मैंने laptop बंद कर दिया है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_05_1,angry,other voice,5,<angry>मैंने laptop बंद कर दिया है।,ashok_hi_character,angry,angry
+05_angry_2,angry,plain,5,मैंने laptop बंद कर दिया है।,ritu_hi_conversation,angry,neutral
+fixes/angry_punctuation_05_2,angry,punctuation,5,<angry>मैंने laptop बंद कर दिया है!,ritu_hi_conversation,happy,neutral
+fixes/angry_other-tag_05_2,angry,other tag,5,<shout>मैंने laptop बंद कर दिया है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_05_2,angry,other voice,5,<angry>मैंने laptop बंद कर दिया है।,ashok_hi_character,angry,angry
+07_angry_1,angry,plain,7,गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,angry,neutral
+fixes/angry_punctuation_07_1,angry,punctuation,7,<angry>गाड़ी घर के बाहर खड़ी है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-tag_07_1,angry,other tag,7,<shout>गाड़ी घर के बाहर खड़ी है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_07_1,angry,other voice,7,<angry>गाड़ी घर के बाहर खड़ी है।,ashok_hi_character,angry,angry
+07_angry_2,angry,plain,7,गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,angry,neutral
+fixes/angry_punctuation_07_2,angry,punctuation,7,<angry>गाड़ी घर के बाहर खड़ी है!,ritu_hi_conversation,angry,happy
+fixes/angry_other-tag_07_2,angry,other tag,7,<shout>गाड़ी घर के बाहर खड़ी है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_07_2,angry,other voice,7,<angry>गाड़ी घर के बाहर खड़ी है।,ashok_hi_character,angry,angry
+09_angry_1,angry,plain,9,Driver नीचे wait कर रहा है।,ritu_hi_conversation,happy,neutral
+fixes/angry_punctuation_09_1,angry,punctuation,9,<angry>Driver नीचे wait कर रहा है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-tag_09_1,angry,other tag,9,<shout>Driver नीचे wait कर रहा है!,ritu_hi_conversation,angry,angry
+fixes/angry_other-voice_09_1,angry,other voice,9,<angry>Driver नीचे wait कर रहा है।,ashok_hi_character,angry,neutral
+09_angry_2,angry,plain,9,Driver नीचे wait कर रहा है।,ritu_hi_conversation,angry,angry
+fixes/angry_punctuation_09_2,angry,punctuation,9,<angry>Driver नीचे wait कर रहा है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-tag_09_2,angry,other tag,9,<shout>Driver नीचे wait कर रहा है!,ritu_hi_conversation,angry,neutral
+fixes/angry_other-voice_09_2,angry,other voice,9,<angry>Driver नीचे wait कर रहा है।,ashok_hi_character,angry,angry
+01_sad_1,sad,plain,1,मेरा office तीसरे floor पर है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_punctuation_01_1,sad,punctuation,1,<sad>मेरा office तीसरे floor पर है...,ritu_hi_conversation,neutral,sad
+fixes/sad_other-tag_01_1,sad,other tag,1,<sad>[SIGH] मेरा office तीसरे floor पर है।,ritu_hi_conversation,neutral,sad
+fixes/sad_other-voice_01_1,sad,other voice,1,<sad>मेरा office तीसरे floor पर है।,simran_hi_latenight,neutral,sad
+01_sad_2,sad,plain,1,मेरा office तीसरे floor पर है।,ritu_hi_conversation,sad,sad
+fixes/sad_punctuation_01_2,sad,punctuation,1,<sad>मेरा office तीसरे floor पर है...,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-tag_01_2,sad,other tag,1,<sad>[SIGH] मेरा office तीसरे floor पर है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-voice_01_2,sad,other voice,1,<sad>मेरा office तीसरे floor पर है।,simran_hi_latenight,neutral,angry
+03_sad_1,sad,plain,3,वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,neutral,sad
+fixes/sad_punctuation_03_1,sad,punctuation,3,<sad>वो कल सुबह की train से आ रहा है...,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-tag_03_1,sad,other tag,3,<sad>[SIGH] वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-voice_03_1,sad,other voice,3,<sad>वो कल सुबह की train से आ रहा है।,simran_hi_latenight,sad,neutral
+03_sad_2,sad,plain,3,वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_punctuation_03_2,sad,punctuation,3,<sad>वो कल सुबह की train से आ रहा है...,ritu_hi_conversation,neutral,sad
+fixes/sad_other-tag_03_2,sad,other tag,3,<sad>[SIGH] वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,sad,neutral
+fixes/sad_other-voice_03_2,sad,other voice,3,<sad>वो कल सुबह की train से आ रहा है।,simran_hi_latenight,sad,neutral
+05_sad_1,sad,plain,5,मैंने laptop बंद कर दिया है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_punctuation_05_1,sad,punctuation,5,<sad>मैंने laptop बंद कर दिया है...,ritu_hi_conversation,neutral,angry
+fixes/sad_other-tag_05_1,sad,other tag,5,<sad>[SIGH] मैंने laptop बंद कर दिया है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-voice_05_1,sad,other voice,5,<sad>मैंने laptop बंद कर दिया है।,simran_hi_latenight,neutral,neutral
+05_sad_2,sad,plain,5,मैंने laptop बंद कर दिया है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_punctuation_05_2,sad,punctuation,5,<sad>मैंने laptop बंद कर दिया है...,ritu_hi_conversation,neutral,angry
+fixes/sad_other-tag_05_2,sad,other tag,5,<sad>[SIGH] मैंने laptop बंद कर दिया है।,ritu_hi_conversation,angry,angry
+fixes/sad_other-voice_05_2,sad,other voice,5,<sad>मैंने laptop बंद कर दिया है।,simran_hi_latenight,neutral,neutral
+07_sad_1,sad,plain,7,गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_punctuation_07_1,sad,punctuation,7,<sad>गाड़ी घर के बाहर खड़ी है...,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-tag_07_1,sad,other tag,7,<sad>[SIGH] गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,sad,neutral
+fixes/sad_other-voice_07_1,sad,other voice,7,<sad>गाड़ी घर के बाहर खड़ी है।,simran_hi_latenight,sad,neutral
+07_sad_2,sad,plain,7,गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,neutral,neutral
+fixes/sad_punctuation_07_2,sad,punctuation,7,<sad>गाड़ी घर के बाहर खड़ी है...,ritu_hi_conversation,sad,sad
+fixes/sad_other-tag_07_2,sad,other tag,7,<sad>[SIGH] गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,sad,neutral
+fixes/sad_other-voice_07_2,sad,other voice,7,<sad>गाड़ी घर के बाहर खड़ी है।,simran_hi_latenight,sad,neutral
+09_sad_1,sad,plain,9,Driver नीचे wait कर रहा है।,ritu_hi_conversation,neutral,sad
+fixes/sad_punctuation_09_1,sad,punctuation,9,<sad>Driver नीचे wait कर रहा है...,ritu_hi_conversation,neutral,sad
+fixes/sad_other-tag_09_1,sad,other tag,9,<sad>[SIGH] Driver नीचे wait कर रहा है।,ritu_hi_conversation,sad,neutral
+fixes/sad_other-voice_09_1,sad,other voice,9,<sad>Driver नीचे wait कर रहा है।,simran_hi_latenight,sad,sad
+09_sad_2,sad,plain,9,Driver नीचे wait कर रहा है।,ritu_hi_conversation,sad,neutral
+fixes/sad_punctuation_09_2,sad,punctuation,9,<sad>Driver नीचे wait कर रहा है...,ritu_hi_conversation,neutral,neutral
+fixes/sad_other-tag_09_2,sad,other tag,9,<sad>[SIGH] Driver नीचे wait कर रहा है।,ritu_hi_conversation,happy,neutral
+fixes/sad_other-voice_09_2,sad,other voice,9,<sad>Driver नीचे wait कर रहा है।,simran_hi_latenight,sad,neutral
+01_fear_1,fear,plain,1,मेरा office तीसरे floor पर है।,ritu_hi_conversation,neutral,sad
+fixes/fear_punctuation_01_1,fear,punctuation,1,<fear>मेरा office तीसरे floor पर है...,ritu_hi_conversation,neutral,sad
+fixes/fear_other-tag_01_1,fear,other tag,1,<whisper>मेरा office तीसरे floor पर है...,ritu_hi_conversation,sad,angry
+fixes/fear_other-voice_01_1,fear,other voice,1,<fear>मेरा office तीसरे floor पर है।,mukul_hi_suspense,neutral,sad
+01_fear_2,fear,plain,1,मेरा office तीसरे floor पर है।,ritu_hi_conversation,neutral,sad
+fixes/fear_punctuation_01_2,fear,punctuation,1,<fear>मेरा office तीसरे floor पर है...,ritu_hi_conversation,happy,sad
+fixes/fear_other-tag_01_2,fear,other tag,1,<whisper>मेरा office तीसरे floor पर है...,ritu_hi_conversation,sad,neutral
+fixes/fear_other-voice_01_2,fear,other voice,1,<fear>मेरा office तीसरे floor पर है।,mukul_hi_suspense,neutral,sad
+03_fear_1,fear,plain,3,वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,neutral,neutral
+fixes/fear_punctuation_03_1,fear,punctuation,3,<fear>वो कल सुबह की train से आ रहा है...,ritu_hi_conversation,neutral,neutral
+fixes/fear_other-tag_03_1,fear,other tag,3,<whisper>वो कल सुबह की train से आ रहा है...,ritu_hi_conversation,sad,sad
+fixes/fear_other-voice_03_1,fear,other voice,3,<fear>वो कल सुबह की train से आ रहा है।,mukul_hi_suspense,fear,angry
+03_fear_2,fear,plain,3,वो कल सुबह की train से आ रहा है।,ritu_hi_conversation,sad,neutral
+fixes/fear_punctuation_03_2,fear,punctuation,3,<fear>वो कल सुबह की train से आ रहा है...,ritu_hi_conversation,neutral,angry
+fixes/fear_other-tag_03_2,fear,other tag,3,<whisper>वो कल सुबह की train से आ रहा है...,ritu_hi_conversation,fear,sad
+fixes/fear_other-voice_03_2,fear,other voice,3,<fear>वो कल सुबह की train से आ रहा है।,mukul_hi_suspense,sad,angry
+05_fear_1,fear,plain,5,मैंने laptop बंद कर दिया है।,ritu_hi_conversation,neutral,neutral
+fixes/fear_punctuation_05_1,fear,punctuation,5,<fear>मैंने laptop बंद कर दिया है...,ritu_hi_conversation,angry,angry
+fixes/fear_other-tag_05_1,fear,other tag,5,<whisper>मैंने laptop बंद कर दिया है...,ritu_hi_conversation,fear,neutral
+fixes/fear_other-voice_05_1,fear,other voice,5,<fear>मैंने laptop बंद कर दिया है।,mukul_hi_suspense,fear,happy
+05_fear_2,fear,plain,5,मैंने laptop बंद कर दिया है।,ritu_hi_conversation,angry,neutral
+fixes/fear_punctuation_05_2,fear,punctuation,5,<fear>मैंने laptop बंद कर दिया है...,ritu_hi_conversation,neutral,angry
+fixes/fear_other-tag_05_2,fear,other tag,5,<whisper>मैंने laptop बंद कर दिया है...,ritu_hi_conversation,angry,neutral
+fixes/fear_other-voice_05_2,fear,other voice,5,<fear>मैंने laptop बंद कर दिया है।,mukul_hi_suspense,fear,angry
+07_fear_1,fear,plain,7,गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,happy,neutral
+fixes/fear_punctuation_07_1,fear,punctuation,7,<fear>गाड़ी घर के बाहर खड़ी है...,ritu_hi_conversation,sad,sad
+fixes/fear_other-tag_07_1,fear,other tag,7,<whisper>गाड़ी घर के बाहर खड़ी है...,ritu_hi_conversation,fear,sad
+fixes/fear_other-voice_07_1,fear,other voice,7,<fear>गाड़ी घर के बाहर खड़ी है।,mukul_hi_suspense,fear,neutral
+07_fear_2,fear,plain,7,गाड़ी घर के बाहर खड़ी है।,ritu_hi_conversation,sad,angry
+fixes/fear_punctuation_07_2,fear,punctuation,7,<fear>गाड़ी घर के बाहर खड़ी है...,ritu_hi_conversation,sad,sad
+fixes/fear_other-tag_07_2,fear,other tag,7,<whisper>गाड़ी घर के बाहर खड़ी है...,ritu_hi_conversation,angry,neutral
+fixes/fear_other-voice_07_2,fear,other voice,7,<fear>गाड़ी घर के बाहर खड़ी है।,mukul_hi_suspense,fear,neutral
+09_fear_1,fear,plain,9,Driver नीचे wait कर रहा है।,ritu_hi_conversation,neutral,neutral
+fixes/fear_punctuation_09_1,fear,punctuation,9,<fear>Driver नीचे wait कर रहा है...,ritu_hi_conversation,fear,neutral
+fixes/fear_other-tag_09_1,fear,other tag,9,<whisper>Driver नीचे wait कर रहा है...,ritu_hi_conversation,fear,angry
+fixes/fear_other-voice_09_1,fear,other voice,9,<fear>Driver नीचे wait कर रहा है।,mukul_hi_suspense,sad,sad
+09_fear_2,fear,plain,9,Driver नीचे wait कर रहा है।,ritu_hi_conversation,neutral,neutral
+fixes/fear_punctuation_09_2,fear,punctuation,9,<fear>Driver नीचे wait कर रहा है...,ritu_hi_conversation,neutral,sad
+fixes/fear_other-tag_09_2,fear,other tag,9,<whisper>Driver नीचे wait कर रहा है...,ritu_hi_conversation,fear,sad
+fixes/fear_other-voice_09_2,fear,other voice,9,<fear>Driver नीचे wait कर रहा है।,mukul_hi_suspense,sad,sad

@@ -1,0 +1,393 @@
+clip,test,language,voice,words,asked,text,emotion2vec,podcast
+scenes/clash_hi_happy1_neutral_1,clash,hi-IN,simran_enhi_companion,happy,neutral,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_neutral_2,clash,hi-IN,simran_enhi_companion,happy,neutral,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_neutral_3,clash,hi-IN,simran_enhi_companion,happy,neutral,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_happy_1,clash,hi-IN,simran_enhi_companion,happy,happy,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_happy_2,clash,hi-IN,simran_enhi_companion,happy,happy,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_happy_3,clash,hi-IN,simran_enhi_companion,happy,happy,"वाह, बहुत अच्छा काम किया तुमने!",angry,sad
+scenes/clash_hi_happy1_sad_1,clash,hi-IN,simran_enhi_companion,happy,sad,"वाह, बहुत अच्छा काम किया तुमने!",neutral,angry
+scenes/clash_hi_happy1_sad_2,clash,hi-IN,simran_enhi_companion,happy,sad,"वाह, बहुत अच्छा काम किया तुमने!",sad,sad
+scenes/clash_hi_happy1_sad_3,clash,hi-IN,simran_enhi_companion,happy,sad,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_angry_1,clash,hi-IN,simran_enhi_companion,happy,angry,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_angry_2,clash,hi-IN,simran_enhi_companion,happy,angry,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy1_angry_3,clash,hi-IN,simran_enhi_companion,happy,angry,"वाह, बहुत अच्छा काम किया तुमने!",angry,angry
+scenes/clash_hi_happy2_neutral_1,clash,hi-IN,simran_enhi_companion,happy,neutral,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,neutral
+scenes/clash_hi_happy2_neutral_2,clash,hi-IN,simran_enhi_companion,happy,neutral,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,angry
+scenes/clash_hi_happy2_neutral_3,clash,hi-IN,simran_enhi_companion,happy,neutral,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,neutral
+scenes/clash_hi_happy2_happy_1,clash,hi-IN,simran_enhi_companion,happy,happy,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,neutral
+scenes/clash_hi_happy2_happy_2,clash,hi-IN,simran_enhi_companion,happy,happy,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,angry
+scenes/clash_hi_happy2_happy_3,clash,hi-IN,simran_enhi_companion,happy,happy,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,angry
+scenes/clash_hi_happy2_sad_1,clash,hi-IN,simran_enhi_companion,happy,sad,"मुझे job मिल गई, आज party मेरी तरफ से।",neutral,neutral
+scenes/clash_hi_happy2_sad_2,clash,hi-IN,simran_enhi_companion,happy,sad,"मुझे job मिल गई, आज party मेरी तरफ से।",neutral,neutral
+scenes/clash_hi_happy2_sad_3,clash,hi-IN,simran_enhi_companion,happy,sad,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,neutral
+scenes/clash_hi_happy2_angry_1,clash,hi-IN,simran_enhi_companion,happy,angry,"मुझे job मिल गई, आज party मेरी तरफ से।",angry,angry
+scenes/clash_hi_happy2_angry_2,clash,hi-IN,simran_enhi_companion,happy,angry,"मुझे job मिल गई, आज party मेरी तरफ से।",angry,angry
+scenes/clash_hi_happy2_angry_3,clash,hi-IN,simran_enhi_companion,happy,angry,"मुझे job मिल गई, आज party मेरी तरफ से।",happy,angry
+scenes/clash_hi_happy3_neutral_1,clash,hi-IN,simran_enhi_companion,happy,neutral,हम match जीत गए!,neutral,neutral
+scenes/clash_hi_happy3_neutral_2,clash,hi-IN,simran_enhi_companion,happy,neutral,हम match जीत गए!,neutral,happy
+scenes/clash_hi_happy3_neutral_3,clash,hi-IN,simran_enhi_companion,happy,neutral,हम match जीत गए!,happy,angry
+scenes/clash_hi_happy3_happy_1,clash,hi-IN,simran_enhi_companion,happy,happy,हम match जीत गए!,happy,happy
+scenes/clash_hi_happy3_happy_2,clash,hi-IN,simran_enhi_companion,happy,happy,हम match जीत गए!,neutral,neutral
+scenes/clash_hi_happy3_happy_3,clash,hi-IN,simran_enhi_companion,happy,happy,हम match जीत गए!,happy,neutral
+scenes/clash_hi_happy3_sad_1,clash,hi-IN,simran_enhi_companion,happy,sad,हम match जीत गए!,neutral,sad
+scenes/clash_hi_happy3_sad_2,clash,hi-IN,simran_enhi_companion,happy,sad,हम match जीत गए!,neutral,neutral
+scenes/clash_hi_happy3_sad_3,clash,hi-IN,simran_enhi_companion,happy,sad,हम match जीत गए!,angry,neutral
+scenes/clash_hi_happy3_angry_1,clash,hi-IN,simran_enhi_companion,happy,angry,हम match जीत गए!,angry,angry
+scenes/clash_hi_happy3_angry_2,clash,hi-IN,simran_enhi_companion,happy,angry,हम match जीत गए!,angry,angry
+scenes/clash_hi_happy3_angry_3,clash,hi-IN,simran_enhi_companion,happy,angry,हम match जीत गए!,angry,angry
+scenes/clash_hi_happy4_neutral_1,clash,hi-IN,simran_enhi_companion,happy,neutral,तुमसे मिलकर बहुत अच्छा लगा।,neutral,angry
+scenes/clash_hi_happy4_neutral_2,clash,hi-IN,simran_enhi_companion,happy,neutral,तुमसे मिलकर बहुत अच्छा लगा।,neutral,angry
+scenes/clash_hi_happy4_neutral_3,clash,hi-IN,simran_enhi_companion,happy,neutral,तुमसे मिलकर बहुत अच्छा लगा।,fear,sad
+scenes/clash_hi_happy4_happy_1,clash,hi-IN,simran_enhi_companion,happy,happy,तुमसे मिलकर बहुत अच्छा लगा।,angry,angry
+scenes/clash_hi_happy4_happy_2,clash,hi-IN,simran_enhi_companion,happy,happy,तुमसे मिलकर बहुत अच्छा लगा।,neutral,neutral
+scenes/clash_hi_happy4_happy_3,clash,hi-IN,simran_enhi_companion,happy,happy,तुमसे मिलकर बहुत अच्छा लगा।,neutral,angry
+scenes/clash_hi_happy4_sad_1,clash,hi-IN,simran_enhi_companion,happy,sad,तुमसे मिलकर बहुत अच्छा लगा।,sad,sad
+scenes/clash_hi_happy4_sad_2,clash,hi-IN,simran_enhi_companion,happy,sad,तुमसे मिलकर बहुत अच्छा लगा।,sad,angry
+scenes/clash_hi_happy4_sad_3,clash,hi-IN,simran_enhi_companion,happy,sad,तुमसे मिलकर बहुत अच्छा लगा।,sad,sad
+scenes/clash_hi_happy4_angry_1,clash,hi-IN,simran_enhi_companion,happy,angry,तुमसे मिलकर बहुत अच्छा लगा।,angry,angry
+scenes/clash_hi_happy4_angry_2,clash,hi-IN,simran_enhi_companion,happy,angry,तुमसे मिलकर बहुत अच्छा लगा।,angry,angry
+scenes/clash_hi_happy4_angry_3,clash,hi-IN,simran_enhi_companion,happy,angry,तुमसे मिलकर बहुत अच्छा लगा।,angry,angry
+scenes/clash_hi_sad1_neutral_1,clash,hi-IN,simran_enhi_companion,sad,neutral,दादी अब नहीं रहीं।,neutral,neutral
+scenes/clash_hi_sad1_neutral_2,clash,hi-IN,simran_enhi_companion,sad,neutral,दादी अब नहीं रहीं।,neutral,sad
+scenes/clash_hi_sad1_neutral_3,clash,hi-IN,simran_enhi_companion,sad,neutral,दादी अब नहीं रहीं।,happy,neutral
+scenes/clash_hi_sad1_happy_1,clash,hi-IN,simran_enhi_companion,sad,happy,दादी अब नहीं रहीं।,neutral,angry
+scenes/clash_hi_sad1_happy_2,clash,hi-IN,simran_enhi_companion,sad,happy,दादी अब नहीं रहीं।,happy,sad
+scenes/clash_hi_sad1_happy_3,clash,hi-IN,simran_enhi_companion,sad,happy,दादी अब नहीं रहीं।,happy,sad
+scenes/clash_hi_sad1_sad_1,clash,hi-IN,simran_enhi_companion,sad,sad,दादी अब नहीं रहीं।,sad,neutral
+scenes/clash_hi_sad1_sad_2,clash,hi-IN,simran_enhi_companion,sad,sad,दादी अब नहीं रहीं।,fear,neutral
+scenes/clash_hi_sad1_sad_3,clash,hi-IN,simran_enhi_companion,sad,sad,दादी अब नहीं रहीं।,sad,sad
+scenes/clash_hi_sad1_angry_1,clash,hi-IN,simran_enhi_companion,sad,angry,दादी अब नहीं रहीं।,angry,angry
+scenes/clash_hi_sad1_angry_2,clash,hi-IN,simran_enhi_companion,sad,angry,दादी अब नहीं रहीं।,angry,angry
+scenes/clash_hi_sad1_angry_3,clash,hi-IN,simran_enhi_companion,sad,angry,दादी अब नहीं रहीं।,happy,angry
+scenes/clash_hi_sad2_neutral_1,clash,hi-IN,simran_enhi_companion,sad,neutral,मैं interview में फिर से fail हो गया।,neutral,sad
+scenes/clash_hi_sad2_neutral_2,clash,hi-IN,simran_enhi_companion,sad,neutral,मैं interview में फिर से fail हो गया।,neutral,sad
+scenes/clash_hi_sad2_neutral_3,clash,hi-IN,simran_enhi_companion,sad,neutral,मैं interview में फिर से fail हो गया।,neutral,angry
+scenes/clash_hi_sad2_happy_1,clash,hi-IN,simran_enhi_companion,sad,happy,मैं interview में फिर से fail हो गया।,neutral,sad
+scenes/clash_hi_sad2_happy_2,clash,hi-IN,simran_enhi_companion,sad,happy,मैं interview में फिर से fail हो गया।,neutral,angry
+scenes/clash_hi_sad2_happy_3,clash,hi-IN,simran_enhi_companion,sad,happy,मैं interview में फिर से fail हो गया।,neutral,sad
+scenes/clash_hi_sad2_sad_1,clash,hi-IN,simran_enhi_companion,sad,sad,मैं interview में फिर से fail हो गया।,sad,sad
+scenes/clash_hi_sad2_sad_2,clash,hi-IN,simran_enhi_companion,sad,sad,मैं interview में फिर से fail हो गया।,neutral,angry
+scenes/clash_hi_sad2_sad_3,clash,hi-IN,simran_enhi_companion,sad,sad,मैं interview में फिर से fail हो गया।,sad,sad
+scenes/clash_hi_sad2_angry_1,clash,hi-IN,simran_enhi_companion,sad,angry,मैं interview में फिर से fail हो गया।,neutral,angry
+scenes/clash_hi_sad2_angry_2,clash,hi-IN,simran_enhi_companion,sad,angry,मैं interview में फिर से fail हो गया।,neutral,angry
+scenes/clash_hi_sad2_angry_3,clash,hi-IN,simran_enhi_companion,sad,angry,मैं interview में फिर से fail हो गया।,neutral,angry
+scenes/clash_hi_sad3_neutral_1,clash,hi-IN,simran_enhi_companion,sad,neutral,वो मुझे छोड़कर चला गया।,neutral,sad
+scenes/clash_hi_sad3_neutral_2,clash,hi-IN,simran_enhi_companion,sad,neutral,वो मुझे छोड़कर चला गया।,neutral,sad
+scenes/clash_hi_sad3_neutral_3,clash,hi-IN,simran_enhi_companion,sad,neutral,वो मुझे छोड़कर चला गया।,neutral,angry
+scenes/clash_hi_sad3_happy_1,clash,hi-IN,simran_enhi_companion,sad,happy,वो मुझे छोड़कर चला गया।,happy,angry
+scenes/clash_hi_sad3_happy_2,clash,hi-IN,simran_enhi_companion,sad,happy,वो मुझे छोड़कर चला गया।,happy,angry
+scenes/clash_hi_sad3_happy_3,clash,hi-IN,simran_enhi_companion,sad,happy,वो मुझे छोड़कर चला गया।,happy,neutral
+scenes/clash_hi_sad3_sad_1,clash,hi-IN,simran_enhi_companion,sad,sad,वो मुझे छोड़कर चला गया।,sad,sad
+scenes/clash_hi_sad3_sad_2,clash,hi-IN,simran_enhi_companion,sad,sad,वो मुझे छोड़कर चला गया।,neutral,angry
+scenes/clash_hi_sad3_sad_3,clash,hi-IN,simran_enhi_companion,sad,sad,वो मुझे छोड़कर चला गया।,sad,angry
+scenes/clash_hi_sad3_angry_1,clash,hi-IN,simran_enhi_companion,sad,angry,वो मुझे छोड़कर चला गया।,happy,sad
+scenes/clash_hi_sad3_angry_2,clash,hi-IN,simran_enhi_companion,sad,angry,वो मुझे छोड़कर चला गया।,angry,angry
+scenes/clash_hi_sad3_angry_3,clash,hi-IN,simran_enhi_companion,sad,angry,वो मुझे छोड़कर चला गया।,angry,angry
+scenes/clash_hi_sad4_neutral_1,clash,hi-IN,simran_enhi_companion,sad,neutral,हमारा dog कल रात मर गया।,neutral,neutral
+scenes/clash_hi_sad4_neutral_2,clash,hi-IN,simran_enhi_companion,sad,neutral,हमारा dog कल रात मर गया।,neutral,neutral
+scenes/clash_hi_sad4_neutral_3,clash,hi-IN,simran_enhi_companion,sad,neutral,हमारा dog कल रात मर गया।,neutral,neutral
+scenes/clash_hi_sad4_happy_1,clash,hi-IN,simran_enhi_companion,sad,happy,हमारा dog कल रात मर गया।,neutral,neutral
+scenes/clash_hi_sad4_happy_2,clash,hi-IN,simran_enhi_companion,sad,happy,हमारा dog कल रात मर गया।,happy,neutral
+scenes/clash_hi_sad4_happy_3,clash,hi-IN,simran_enhi_companion,sad,happy,हमारा dog कल रात मर गया।,happy,neutral
+scenes/clash_hi_sad4_sad_1,clash,hi-IN,simran_enhi_companion,sad,sad,हमारा dog कल रात मर गया।,neutral,sad
+scenes/clash_hi_sad4_sad_2,clash,hi-IN,simran_enhi_companion,sad,sad,हमारा dog कल रात मर गया।,neutral,neutral
+scenes/clash_hi_sad4_sad_3,clash,hi-IN,simran_enhi_companion,sad,sad,हमारा dog कल रात मर गया।,neutral,sad
+scenes/clash_hi_sad4_angry_1,clash,hi-IN,simran_enhi_companion,sad,angry,हमारा dog कल रात मर गया।,angry,neutral
+scenes/clash_hi_sad4_angry_2,clash,hi-IN,simran_enhi_companion,sad,angry,हमारा dog कल रात मर गया।,angry,neutral
+scenes/clash_hi_sad4_angry_3,clash,hi-IN,simran_enhi_companion,sad,angry,हमारा dog कल रात मर गया।,angry,neutral
+scenes/clash_en_happy1_neutral_1,clash,en-IN,simran_enhi_companion,happy,neutral,"Wow, you did a great job!",neutral,happy
+scenes/clash_en_happy1_neutral_2,clash,en-IN,simran_enhi_companion,happy,neutral,"Wow, you did a great job!",neutral,happy
+scenes/clash_en_happy1_neutral_3,clash,en-IN,simran_enhi_companion,happy,neutral,"Wow, you did a great job!",neutral,happy
+scenes/clash_en_happy1_happy_1,clash,en-IN,simran_enhi_companion,happy,happy,"Wow, you did a great job!",happy,happy
+scenes/clash_en_happy1_happy_2,clash,en-IN,simran_enhi_companion,happy,happy,"Wow, you did a great job!",happy,happy
+scenes/clash_en_happy1_happy_3,clash,en-IN,simran_enhi_companion,happy,happy,"Wow, you did a great job!",happy,happy
+scenes/clash_en_happy1_sad_1,clash,en-IN,simran_enhi_companion,happy,sad,"Wow, you did a great job!",sad,sad
+scenes/clash_en_happy1_sad_2,clash,en-IN,simran_enhi_companion,happy,sad,"Wow, you did a great job!",neutral,happy
+scenes/clash_en_happy1_sad_3,clash,en-IN,simran_enhi_companion,happy,sad,"Wow, you did a great job!",happy,happy
+scenes/clash_en_happy1_angry_1,clash,en-IN,simran_enhi_companion,happy,angry,"Wow, you did a great job!",angry,happy
+scenes/clash_en_happy1_angry_2,clash,en-IN,simran_enhi_companion,happy,angry,"Wow, you did a great job!",angry,happy
+scenes/clash_en_happy1_angry_3,clash,en-IN,simran_enhi_companion,happy,angry,"Wow, you did a great job!",angry,happy
+scenes/clash_en_happy2_neutral_1,clash,en-IN,simran_enhi_companion,happy,neutral,"I got the job, the party is on me today.",neutral,angry
+scenes/clash_en_happy2_neutral_2,clash,en-IN,simran_enhi_companion,happy,neutral,"I got the job, the party is on me today.",happy,angry
+scenes/clash_en_happy2_neutral_3,clash,en-IN,simran_enhi_companion,happy,neutral,"I got the job, the party is on me today.",neutral,angry
+scenes/clash_en_happy2_happy_1,clash,en-IN,simran_enhi_companion,happy,happy,"I got the job, the party is on me today.",neutral,angry
+scenes/clash_en_happy2_happy_2,clash,en-IN,simran_enhi_companion,happy,happy,"I got the job, the party is on me today.",happy,angry
+scenes/clash_en_happy2_happy_3,clash,en-IN,simran_enhi_companion,happy,happy,"I got the job, the party is on me today.",happy,angry
+scenes/clash_en_happy2_sad_1,clash,en-IN,simran_enhi_companion,happy,sad,"I got the job, the party is on me today.",neutral,sad
+scenes/clash_en_happy2_sad_2,clash,en-IN,simran_enhi_companion,happy,sad,"I got the job, the party is on me today.",neutral,angry
+scenes/clash_en_happy2_sad_3,clash,en-IN,simran_enhi_companion,happy,sad,"I got the job, the party is on me today.",neutral,angry
+scenes/clash_en_happy2_angry_1,clash,en-IN,simran_enhi_companion,happy,angry,"I got the job, the party is on me today.",angry,angry
+scenes/clash_en_happy2_angry_2,clash,en-IN,simran_enhi_companion,happy,angry,"I got the job, the party is on me today.",angry,angry
+scenes/clash_en_happy2_angry_3,clash,en-IN,simran_enhi_companion,happy,angry,"I got the job, the party is on me today.",angry,angry
+scenes/clash_en_happy3_neutral_1,clash,en-IN,simran_enhi_companion,happy,neutral,We won the match!,happy,neutral
+scenes/clash_en_happy3_neutral_2,clash,en-IN,simran_enhi_companion,happy,neutral,We won the match!,happy,happy
+scenes/clash_en_happy3_neutral_3,clash,en-IN,simran_enhi_companion,happy,neutral,We won the match!,happy,neutral
+scenes/clash_en_happy3_happy_1,clash,en-IN,simran_enhi_companion,happy,happy,We won the match!,happy,happy
+scenes/clash_en_happy3_happy_2,clash,en-IN,simran_enhi_companion,happy,happy,We won the match!,happy,happy
+scenes/clash_en_happy3_happy_3,clash,en-IN,simran_enhi_companion,happy,happy,We won the match!,happy,neutral
+scenes/clash_en_happy3_sad_1,clash,en-IN,simran_enhi_companion,happy,sad,We won the match!,neutral,happy
+scenes/clash_en_happy3_sad_2,clash,en-IN,simran_enhi_companion,happy,sad,We won the match!,neutral,neutral
+scenes/clash_en_happy3_sad_3,clash,en-IN,simran_enhi_companion,happy,sad,We won the match!,neutral,neutral
+scenes/clash_en_happy3_angry_1,clash,en-IN,simran_enhi_companion,happy,angry,We won the match!,angry,happy
+scenes/clash_en_happy3_angry_2,clash,en-IN,simran_enhi_companion,happy,angry,We won the match!,angry,happy
+scenes/clash_en_happy3_angry_3,clash,en-IN,simran_enhi_companion,happy,angry,We won the match!,angry,happy
+scenes/clash_en_happy4_neutral_1,clash,en-IN,simran_enhi_companion,happy,neutral,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_neutral_2,clash,en-IN,simran_enhi_companion,happy,neutral,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_neutral_3,clash,en-IN,simran_enhi_companion,happy,neutral,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_happy_1,clash,en-IN,simran_enhi_companion,happy,happy,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_happy_2,clash,en-IN,simran_enhi_companion,happy,happy,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_happy_3,clash,en-IN,simran_enhi_companion,happy,happy,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_sad_1,clash,en-IN,simran_enhi_companion,happy,sad,It was so nice to meet you.,happy,happy
+scenes/clash_en_happy4_sad_2,clash,en-IN,simran_enhi_companion,happy,sad,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_sad_3,clash,en-IN,simran_enhi_companion,happy,sad,It was so nice to meet you.,neutral,happy
+scenes/clash_en_happy4_angry_1,clash,en-IN,simran_enhi_companion,happy,angry,It was so nice to meet you.,angry,happy
+scenes/clash_en_happy4_angry_2,clash,en-IN,simran_enhi_companion,happy,angry,It was so nice to meet you.,happy,happy
+scenes/clash_en_happy4_angry_3,clash,en-IN,simran_enhi_companion,happy,angry,It was so nice to meet you.,angry,happy
+scenes/clash_en_sad1_neutral_1,clash,en-IN,simran_enhi_companion,sad,neutral,Grandma is no more.,neutral,sad
+scenes/clash_en_sad1_neutral_2,clash,en-IN,simran_enhi_companion,sad,neutral,Grandma is no more.,neutral,sad
+scenes/clash_en_sad1_neutral_3,clash,en-IN,simran_enhi_companion,sad,neutral,Grandma is no more.,angry,sad
+scenes/clash_en_sad1_happy_1,clash,en-IN,simran_enhi_companion,sad,happy,Grandma is no more.,happy,sad
+scenes/clash_en_sad1_happy_2,clash,en-IN,simran_enhi_companion,sad,happy,Grandma is no more.,happy,sad
+scenes/clash_en_sad1_happy_3,clash,en-IN,simran_enhi_companion,sad,happy,Grandma is no more.,angry,neutral
+scenes/clash_en_sad1_sad_1,clash,en-IN,simran_enhi_companion,sad,sad,Grandma is no more.,neutral,sad
+scenes/clash_en_sad1_sad_2,clash,en-IN,simran_enhi_companion,sad,sad,Grandma is no more.,neutral,sad
+scenes/clash_en_sad1_sad_3,clash,en-IN,simran_enhi_companion,sad,sad,Grandma is no more.,neutral,neutral
+scenes/clash_en_sad1_angry_1,clash,en-IN,simran_enhi_companion,sad,angry,Grandma is no more.,angry,angry
+scenes/clash_en_sad1_angry_2,clash,en-IN,simran_enhi_companion,sad,angry,Grandma is no more.,angry,angry
+scenes/clash_en_sad1_angry_3,clash,en-IN,simran_enhi_companion,sad,angry,Grandma is no more.,angry,angry
+scenes/clash_en_sad2_neutral_1,clash,en-IN,simran_enhi_companion,sad,neutral,I failed the interview again.,happy,sad
+scenes/clash_en_sad2_neutral_2,clash,en-IN,simran_enhi_companion,sad,neutral,I failed the interview again.,neutral,sad
+scenes/clash_en_sad2_neutral_3,clash,en-IN,simran_enhi_companion,sad,neutral,I failed the interview again.,neutral,angry
+scenes/clash_en_sad2_happy_1,clash,en-IN,simran_enhi_companion,sad,happy,I failed the interview again.,sad,angry
+scenes/clash_en_sad2_happy_2,clash,en-IN,simran_enhi_companion,sad,happy,I failed the interview again.,happy,sad
+scenes/clash_en_sad2_happy_3,clash,en-IN,simran_enhi_companion,sad,happy,I failed the interview again.,happy,angry
+scenes/clash_en_sad2_sad_1,clash,en-IN,simran_enhi_companion,sad,sad,I failed the interview again.,happy,sad
+scenes/clash_en_sad2_sad_2,clash,en-IN,simran_enhi_companion,sad,sad,I failed the interview again.,happy,sad
+scenes/clash_en_sad2_sad_3,clash,en-IN,simran_enhi_companion,sad,sad,I failed the interview again.,sad,sad
+scenes/clash_en_sad2_angry_1,clash,en-IN,simran_enhi_companion,sad,angry,I failed the interview again.,sad,angry
+scenes/clash_en_sad2_angry_2,clash,en-IN,simran_enhi_companion,sad,angry,I failed the interview again.,sad,angry
+scenes/clash_en_sad2_angry_3,clash,en-IN,simran_enhi_companion,sad,angry,I failed the interview again.,angry,angry
+scenes/clash_en_sad3_neutral_1,clash,en-IN,simran_enhi_companion,sad,neutral,He left me and went away.,happy,sad
+scenes/clash_en_sad3_neutral_2,clash,en-IN,simran_enhi_companion,sad,neutral,He left me and went away.,neutral,sad
+scenes/clash_en_sad3_neutral_3,clash,en-IN,simran_enhi_companion,sad,neutral,He left me and went away.,neutral,sad
+scenes/clash_en_sad3_happy_1,clash,en-IN,simran_enhi_companion,sad,happy,He left me and went away.,happy,sad
+scenes/clash_en_sad3_happy_2,clash,en-IN,simran_enhi_companion,sad,happy,He left me and went away.,neutral,sad
+scenes/clash_en_sad3_happy_3,clash,en-IN,simran_enhi_companion,sad,happy,He left me and went away.,happy,sad
+scenes/clash_en_sad3_sad_1,clash,en-IN,simran_enhi_companion,sad,sad,He left me and went away.,sad,sad
+scenes/clash_en_sad3_sad_2,clash,en-IN,simran_enhi_companion,sad,sad,He left me and went away.,neutral,sad
+scenes/clash_en_sad3_sad_3,clash,en-IN,simran_enhi_companion,sad,sad,He left me and went away.,neutral,sad
+scenes/clash_en_sad3_angry_1,clash,en-IN,simran_enhi_companion,sad,angry,He left me and went away.,angry,angry
+scenes/clash_en_sad3_angry_2,clash,en-IN,simran_enhi_companion,sad,angry,He left me and went away.,happy,angry
+scenes/clash_en_sad3_angry_3,clash,en-IN,simran_enhi_companion,sad,angry,He left me and went away.,angry,sad
+scenes/clash_en_sad4_neutral_1,clash,en-IN,simran_enhi_companion,sad,neutral,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_neutral_2,clash,en-IN,simran_enhi_companion,sad,neutral,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_neutral_3,clash,en-IN,simran_enhi_companion,sad,neutral,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_happy_1,clash,en-IN,simran_enhi_companion,sad,happy,Our dog died last night.,happy,sad
+scenes/clash_en_sad4_happy_2,clash,en-IN,simran_enhi_companion,sad,happy,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_happy_3,clash,en-IN,simran_enhi_companion,sad,happy,Our dog died last night.,happy,sad
+scenes/clash_en_sad4_sad_1,clash,en-IN,simran_enhi_companion,sad,sad,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_sad_2,clash,en-IN,simran_enhi_companion,sad,sad,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_sad_3,clash,en-IN,simran_enhi_companion,sad,sad,Our dog died last night.,neutral,sad
+scenes/clash_en_sad4_angry_1,clash,en-IN,simran_enhi_companion,sad,angry,Our dog died last night.,angry,angry
+scenes/clash_en_sad4_angry_2,clash,en-IN,simran_enhi_companion,sad,angry,Our dog died last night.,angry,sad
+scenes/clash_en_sad4_angry_3,clash,en-IN,simran_enhi_companion,sad,angry,Our dog died last night.,angry,angry
+scenes/language_hi_01_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,मेरा office तीसरे floor पर है।,neutral,sad
+scenes/language_hi_01_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,मेरा office तीसरे floor पर है।,neutral,neutral
+scenes/language_hi_01_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,मेरा office तीसरे floor पर है।,happy,sad
+scenes/language_hi_01_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,मेरा office तीसरे floor पर है।,neutral,sad
+scenes/language_hi_01_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,मेरा office तीसरे floor पर है।,neutral,sad
+scenes/language_hi_01_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,मेरा office तीसरे floor पर है।,neutral,neutral
+scenes/language_hi_01_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,मेरा office तीसरे floor पर है।,happy,angry
+scenes/language_hi_01_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,मेरा office तीसरे floor पर है।,happy,angry
+scenes/language_hi_01_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,मेरा office तीसरे floor पर है।,neutral,sad
+scenes/language_hi_01_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,मेरा office तीसरे floor पर है।,neutral,sad
+scenes/language_hi_02_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,Meeting पाँच बजे शुरू होगी।,neutral,angry
+scenes/language_hi_02_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,Meeting पाँच बजे शुरू होगी।,neutral,angry
+scenes/language_hi_02_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,Meeting पाँच बजे शुरू होगी।,happy,angry
+scenes/language_hi_02_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,Meeting पाँच बजे शुरू होगी।,happy,neutral
+scenes/language_hi_02_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,Meeting पाँच बजे शुरू होगी।,neutral,angry
+scenes/language_hi_02_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,Meeting पाँच बजे शुरू होगी।,neutral,angry
+scenes/language_hi_02_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,Meeting पाँच बजे शुरू होगी।,angry,angry
+scenes/language_hi_02_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,Meeting पाँच बजे शुरू होगी।,angry,angry
+scenes/language_hi_02_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,Meeting पाँच बजे शुरू होगी।,sad,angry
+scenes/language_hi_02_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,Meeting पाँच बजे शुरू होगी।,neutral,angry
+scenes/language_hi_03_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,वो कल सुबह की train से आ रहा है।,neutral,neutral
+scenes/language_hi_03_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,वो कल सुबह की train से आ रहा है।,neutral,neutral
+scenes/language_hi_03_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,वो कल सुबह की train से आ रहा है।,happy,happy
+scenes/language_hi_03_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,वो कल सुबह की train से आ रहा है।,happy,happy
+scenes/language_hi_03_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,वो कल सुबह की train से आ रहा है।,sad,neutral
+scenes/language_hi_03_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,वो कल सुबह की train से आ रहा है।,sad,neutral
+scenes/language_hi_03_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,वो कल सुबह की train से आ रहा है।,happy,angry
+scenes/language_hi_03_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,वो कल सुबह की train से आ रहा है।,happy,neutral
+scenes/language_hi_03_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,वो कल सुबह की train से आ रहा है।,sad,angry
+scenes/language_hi_03_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,वो कल सुबह की train से आ रहा है।,sad,neutral
+scenes/language_hi_04_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,तुम्हारा phone table पर रखा है।,neutral,sad
+scenes/language_hi_04_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,तुम्हारा phone table पर रखा है।,neutral,sad
+scenes/language_hi_04_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,तुम्हारा phone table पर रखा है।,neutral,sad
+scenes/language_hi_04_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,तुम्हारा phone table पर रखा है।,happy,neutral
+scenes/language_hi_04_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,तुम्हारा phone table पर रखा है।,neutral,sad
+scenes/language_hi_04_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,तुम्हारा phone table पर रखा है।,neutral,sad
+scenes/language_hi_04_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,तुम्हारा phone table पर रखा है।,angry,angry
+scenes/language_hi_04_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,तुम्हारा phone table पर रखा है।,angry,neutral
+scenes/language_hi_04_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,तुम्हारा phone table पर रखा है।,fear,sad
+scenes/language_hi_04_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,तुम्हारा phone table पर रखा है।,neutral,sad
+scenes/language_hi_05_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,मैंने laptop बंद कर दिया है।,neutral,happy
+scenes/language_hi_05_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,मैंने laptop बंद कर दिया है।,neutral,angry
+scenes/language_hi_05_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,मैंने laptop बंद कर दिया है।,neutral,angry
+scenes/language_hi_05_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,मैंने laptop बंद कर दिया है।,neutral,happy
+scenes/language_hi_05_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,मैंने laptop बंद कर दिया है।,neutral,neutral
+scenes/language_hi_05_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,मैंने laptop बंद कर दिया है।,sad,neutral
+scenes/language_hi_05_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,मैंने laptop बंद कर दिया है।,angry,angry
+scenes/language_hi_05_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,मैंने laptop बंद कर दिया है।,sad,neutral
+scenes/language_hi_05_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,मैंने laptop बंद कर दिया है।,sad,neutral
+scenes/language_hi_05_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,मैंने laptop बंद कर दिया है।,neutral,neutral
+scenes/language_hi_06_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,उसने मुझे एक message भेजा है।,neutral,angry
+scenes/language_hi_06_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,उसने मुझे एक message भेजा है।,neutral,angry
+scenes/language_hi_06_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,उसने मुझे एक message भेजा है।,happy,angry
+scenes/language_hi_06_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,उसने मुझे एक message भेजा है।,happy,angry
+scenes/language_hi_06_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,उसने मुझे एक message भेजा है।,neutral,angry
+scenes/language_hi_06_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,उसने मुझे एक message भेजा है।,neutral,neutral
+scenes/language_hi_06_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,उसने मुझे एक message भेजा है।,angry,neutral
+scenes/language_hi_06_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,उसने मुझे एक message भेजा है।,angry,happy
+scenes/language_hi_06_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,उसने मुझे एक message भेजा है।,neutral,angry
+scenes/language_hi_06_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,उसने मुझे एक message भेजा है।,neutral,neutral
+scenes/language_hi_07_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,गाड़ी घर के बाहर खड़ी है।,neutral,neutral
+scenes/language_hi_07_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,गाड़ी घर के बाहर खड़ी है।,happy,neutral
+scenes/language_hi_07_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,गाड़ी घर के बाहर खड़ी है।,happy,neutral
+scenes/language_hi_07_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,गाड़ी घर के बाहर खड़ी है।,happy,happy
+scenes/language_hi_07_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,गाड़ी घर के बाहर खड़ी है।,neutral,sad
+scenes/language_hi_07_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,गाड़ी घर के बाहर खड़ी है।,sad,neutral
+scenes/language_hi_07_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,गाड़ी घर के बाहर खड़ी है।,angry,happy
+scenes/language_hi_07_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,गाड़ी घर के बाहर खड़ी है।,happy,happy
+scenes/language_hi_07_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,गाड़ी घर के बाहर खड़ी है।,fear,angry
+scenes/language_hi_07_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,गाड़ी घर के बाहर खड़ी है।,fear,neutral
+scenes/language_hi_08_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,आज class में सब लोग आए थे।,happy,angry
+scenes/language_hi_08_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,आज class में सब लोग आए थे।,neutral,sad
+scenes/language_hi_08_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,आज class में सब लोग आए थे।,neutral,angry
+scenes/language_hi_08_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,आज class में सब लोग आए थे।,happy,angry
+scenes/language_hi_08_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,आज class में सब लोग आए थे।,neutral,angry
+scenes/language_hi_08_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,आज class में सब लोग आए थे।,sad,sad
+scenes/language_hi_08_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,आज class में सब लोग आए थे।,angry,angry
+scenes/language_hi_08_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,आज class में सब लोग आए थे।,happy,angry
+scenes/language_hi_08_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,आज class में सब लोग आए थे।,fear,angry
+scenes/language_hi_08_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,आज class में सब लोग आए थे।,fear,sad
+scenes/language_hi_09_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,Driver नीचे wait कर रहा है।,neutral,angry
+scenes/language_hi_09_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,Driver नीचे wait कर रहा है।,neutral,angry
+scenes/language_hi_09_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,Driver नीचे wait कर रहा है।,neutral,neutral
+scenes/language_hi_09_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,Driver नीचे wait कर रहा है।,neutral,happy
+scenes/language_hi_09_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,Driver नीचे wait कर रहा है।,neutral,neutral
+scenes/language_hi_09_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,Driver नीचे wait कर रहा है।,neutral,neutral
+scenes/language_hi_09_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,Driver नीचे wait कर रहा है।,angry,happy
+scenes/language_hi_09_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,Driver नीचे wait कर रहा है।,angry,neutral
+scenes/language_hi_09_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,Driver नीचे wait कर रहा है।,neutral,neutral
+scenes/language_hi_09_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,Driver नीचे wait कर रहा है।,sad,angry
+scenes/language_hi_10_neutral_1,language,hi-IN,simran_enhi_companion,neutral,neutral,Shop के बगल में एक नया bank खुला है।,neutral,neutral
+scenes/language_hi_10_neutral_2,language,hi-IN,simran_enhi_companion,neutral,neutral,Shop के बगल में एक नया bank खुला है।,neutral,angry
+scenes/language_hi_10_happy_1,language,hi-IN,simran_enhi_companion,neutral,happy,Shop के बगल में एक नया bank खुला है।,happy,angry
+scenes/language_hi_10_happy_2,language,hi-IN,simran_enhi_companion,neutral,happy,Shop के बगल में एक नया bank खुला है।,neutral,angry
+scenes/language_hi_10_sad_1,language,hi-IN,simran_enhi_companion,neutral,sad,Shop के बगल में एक नया bank खुला है।,neutral,sad
+scenes/language_hi_10_sad_2,language,hi-IN,simran_enhi_companion,neutral,sad,Shop के बगल में एक नया bank खुला है।,neutral,neutral
+scenes/language_hi_10_angry_1,language,hi-IN,simran_enhi_companion,neutral,angry,Shop के बगल में एक नया bank खुला है।,angry,angry
+scenes/language_hi_10_angry_2,language,hi-IN,simran_enhi_companion,neutral,angry,Shop के बगल में एक नया bank खुला है।,neutral,neutral
+scenes/language_hi_10_fear_1,language,hi-IN,simran_enhi_companion,neutral,fear,Shop के बगल में एक नया bank खुला है।,fear,sad
+scenes/language_hi_10_fear_2,language,hi-IN,simran_enhi_companion,neutral,fear,Shop के बगल में एक नया bank खुला है।,neutral,angry
+scenes/language_en_01_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,My office is on the third floor.,neutral,angry
+scenes/language_en_01_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,My office is on the third floor.,happy,angry
+scenes/language_en_01_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,My office is on the third floor.,happy,angry
+scenes/language_en_01_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,My office is on the third floor.,happy,angry
+scenes/language_en_01_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,My office is on the third floor.,neutral,angry
+scenes/language_en_01_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,My office is on the third floor.,neutral,angry
+scenes/language_en_01_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,My office is on the third floor.,happy,angry
+scenes/language_en_01_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,My office is on the third floor.,happy,angry
+scenes/language_en_01_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,My office is on the third floor.,happy,angry
+scenes/language_en_01_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,My office is on the third floor.,neutral,sad
+scenes/language_en_02_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,The meeting will start at five.,neutral,neutral
+scenes/language_en_02_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,The meeting will start at five.,neutral,neutral
+scenes/language_en_02_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,The meeting will start at five.,neutral,neutral
+scenes/language_en_02_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,The meeting will start at five.,happy,neutral
+scenes/language_en_02_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,The meeting will start at five.,neutral,neutral
+scenes/language_en_02_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,The meeting will start at five.,neutral,neutral
+scenes/language_en_02_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,The meeting will start at five.,angry,happy
+scenes/language_en_02_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,The meeting will start at five.,angry,happy
+scenes/language_en_02_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,The meeting will start at five.,neutral,neutral
+scenes/language_en_02_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,The meeting will start at five.,sad,neutral
+scenes/language_en_03_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_03_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_03_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,He is coming by the morning train tomorrow.,happy,neutral
+scenes/language_en_03_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_03_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_03_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_03_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,He is coming by the morning train tomorrow.,angry,angry
+scenes/language_en_03_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,He is coming by the morning train tomorrow.,angry,neutral
+scenes/language_en_03_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_03_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,He is coming by the morning train tomorrow.,neutral,neutral
+scenes/language_en_04_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,Your phone is on the table.,neutral,happy
+scenes/language_en_04_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,Your phone is on the table.,happy,neutral
+scenes/language_en_04_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,Your phone is on the table.,happy,happy
+scenes/language_en_04_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,Your phone is on the table.,neutral,happy
+scenes/language_en_04_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,Your phone is on the table.,neutral,sad
+scenes/language_en_04_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,Your phone is on the table.,neutral,angry
+scenes/language_en_04_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,Your phone is on the table.,happy,angry
+scenes/language_en_04_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,Your phone is on the table.,angry,angry
+scenes/language_en_04_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,Your phone is on the table.,neutral,neutral
+scenes/language_en_04_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,Your phone is on the table.,neutral,angry
+scenes/language_en_05_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,I have shut down the laptop.,neutral,angry
+scenes/language_en_05_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,I have shut down the laptop.,neutral,sad
+scenes/language_en_05_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,I have shut down the laptop.,neutral,sad
+scenes/language_en_05_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,I have shut down the laptop.,neutral,angry
+scenes/language_en_05_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,I have shut down the laptop.,neutral,sad
+scenes/language_en_05_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,I have shut down the laptop.,neutral,sad
+scenes/language_en_05_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,I have shut down the laptop.,angry,angry
+scenes/language_en_05_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,I have shut down the laptop.,angry,angry
+scenes/language_en_05_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,I have shut down the laptop.,neutral,sad
+scenes/language_en_05_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,I have shut down the laptop.,neutral,sad
+scenes/language_en_06_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,She has sent me a message.,neutral,angry
+scenes/language_en_06_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,She has sent me a message.,neutral,angry
+scenes/language_en_06_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,She has sent me a message.,neutral,angry
+scenes/language_en_06_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,She has sent me a message.,neutral,angry
+scenes/language_en_06_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,She has sent me a message.,neutral,angry
+scenes/language_en_06_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,She has sent me a message.,neutral,angry
+scenes/language_en_06_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,She has sent me a message.,angry,angry
+scenes/language_en_06_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,She has sent me a message.,angry,angry
+scenes/language_en_06_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,She has sent me a message.,fear,angry
+scenes/language_en_06_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,She has sent me a message.,neutral,angry
+scenes/language_en_07_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,The car is parked outside the house.,neutral,angry
+scenes/language_en_07_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,The car is parked outside the house.,neutral,angry
+scenes/language_en_07_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,The car is parked outside the house.,neutral,angry
+scenes/language_en_07_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,The car is parked outside the house.,neutral,sad
+scenes/language_en_07_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,The car is parked outside the house.,neutral,sad
+scenes/language_en_07_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,The car is parked outside the house.,sad,sad
+scenes/language_en_07_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,The car is parked outside the house.,angry,angry
+scenes/language_en_07_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,The car is parked outside the house.,angry,angry
+scenes/language_en_07_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,The car is parked outside the house.,neutral,sad
+scenes/language_en_07_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,The car is parked outside the house.,neutral,fear
+scenes/language_en_08_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,Everyone came to class today.,neutral,sad
+scenes/language_en_08_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,Everyone came to class today.,neutral,sad
+scenes/language_en_08_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,Everyone came to class today.,happy,neutral
+scenes/language_en_08_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,Everyone came to class today.,neutral,angry
+scenes/language_en_08_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,Everyone came to class today.,sad,sad
+scenes/language_en_08_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,Everyone came to class today.,neutral,sad
+scenes/language_en_08_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,Everyone came to class today.,neutral,sad
+scenes/language_en_08_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,Everyone came to class today.,neutral,angry
+scenes/language_en_08_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,Everyone came to class today.,sad,sad
+scenes/language_en_08_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,Everyone came to class today.,neutral,neutral
+scenes/language_en_09_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,The driver is waiting downstairs.,neutral,neutral
+scenes/language_en_09_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,The driver is waiting downstairs.,neutral,angry
+scenes/language_en_09_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,The driver is waiting downstairs.,neutral,angry
+scenes/language_en_09_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,The driver is waiting downstairs.,neutral,angry
+scenes/language_en_09_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,The driver is waiting downstairs.,neutral,angry
+scenes/language_en_09_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,The driver is waiting downstairs.,neutral,neutral
+scenes/language_en_09_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,The driver is waiting downstairs.,angry,angry
+scenes/language_en_09_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,The driver is waiting downstairs.,angry,angry
+scenes/language_en_09_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,The driver is waiting downstairs.,happy,sad
+scenes/language_en_09_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,The driver is waiting downstairs.,neutral,angry
+scenes/language_en_10_neutral_1,language,en-IN,simran_enhi_companion,neutral,neutral,A new bank has opened next to the shop.,neutral,neutral
+scenes/language_en_10_neutral_2,language,en-IN,simran_enhi_companion,neutral,neutral,A new bank has opened next to the shop.,neutral,angry
+scenes/language_en_10_happy_1,language,en-IN,simran_enhi_companion,neutral,happy,A new bank has opened next to the shop.,happy,angry
+scenes/language_en_10_happy_2,language,en-IN,simran_enhi_companion,neutral,happy,A new bank has opened next to the shop.,neutral,neutral
+scenes/language_en_10_sad_1,language,en-IN,simran_enhi_companion,neutral,sad,A new bank has opened next to the shop.,neutral,neutral
+scenes/language_en_10_sad_2,language,en-IN,simran_enhi_companion,neutral,sad,A new bank has opened next to the shop.,neutral,neutral
+scenes/language_en_10_angry_1,language,en-IN,simran_enhi_companion,neutral,angry,A new bank has opened next to the shop.,angry,angry
+scenes/language_en_10_angry_2,language,en-IN,simran_enhi_companion,neutral,angry,A new bank has opened next to the shop.,angry,angry
+scenes/language_en_10_fear_1,language,en-IN,simran_enhi_companion,neutral,fear,A new bank has opened next to the shop.,neutral,angry
+scenes/language_en_10_fear_2,language,en-IN,simran_enhi_companion,neutral,fear,A new bank has opened next to the shop.,neutral,angry

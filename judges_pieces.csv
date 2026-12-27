@@ -1,0 +1,169 @@
+clip,test,place,first,asked,text,seconds,emotion2vec,podcast
+pieces/switch_happy_sad_1_1_1,switch,1,happy,happy,गाड़ी घर के बाहर खड़ी है।,1.63,happy,angry
+pieces/switch_happy_sad_1_1_2,switch,2,happy,sad,मैंने laptop बंद कर दिया है।,1.75,angry,neutral
+pieces/switch_happy_sad_1_2_1,switch,1,happy,happy,गाड़ी घर के बाहर खड़ी है।,1.65,happy,neutral
+pieces/switch_happy_sad_1_2_2,switch,2,happy,sad,मैंने laptop बंद कर दिया है।,2.05,neutral,neutral
+pieces/switch_happy_sad_2_1_1,switch,1,happy,happy,तुम्हारा phone table पर रखा है।,3.0,angry,angry
+pieces/switch_happy_sad_2_1_2,switch,2,happy,sad,Driver नीचे wait कर रहा है।,2.06,neutral,neutral
+pieces/switch_happy_sad_2_2_1,switch,1,happy,happy,तुम्हारा phone table पर रखा है।,2.38,neutral,angry
+pieces/switch_happy_sad_2_2_2,switch,2,happy,sad,Driver नीचे wait कर रहा है।,2.37,neutral,neutral
+pieces/switch_happy_angry_1_1_1,switch,1,happy,happy,गाड़ी घर के बाहर खड़ी है।,2.09,happy,neutral
+pieces/switch_happy_angry_1_1_2,switch,2,happy,angry,मैंने laptop बंद कर दिया है।,2.01,angry,neutral
+pieces/switch_happy_angry_1_2_1,switch,1,happy,happy,गाड़ी घर के बाहर खड़ी है।,2.46,happy,neutral
+pieces/switch_happy_angry_1_2_2,switch,2,happy,angry,मैंने laptop बंद कर दिया है।,3.24,angry,neutral
+pieces/switch_happy_angry_2_1_1,switch,1,happy,happy,तुम्हारा phone table पर रखा है।,2.79,happy,sad
+pieces/switch_happy_angry_2_1_2,switch,2,happy,angry,Driver नीचे wait कर रहा है।,2.51,angry,neutral
+pieces/switch_happy_angry_2_2_1,switch,1,happy,happy,तुम्हारा phone table पर रखा है।,2.17,happy,neutral
+pieces/switch_happy_angry_2_2_2,switch,2,happy,angry,Driver नीचे wait कर रहा है।,1.93,happy,neutral
+pieces/switch_sad_happy_1_1_1,switch,1,sad,sad,गाड़ी घर के बाहर खड़ी है।,1.77,sad,sad
+pieces/switch_sad_happy_1_1_2,switch,2,sad,happy,मैंने laptop बंद कर दिया है।,3.13,happy,neutral
+pieces/switch_sad_happy_1_2_1,switch,1,sad,sad,गाड़ी घर के बाहर खड़ी है।,2.14,neutral,neutral
+pieces/switch_sad_happy_1_2_2,switch,2,sad,happy,मैंने laptop बंद कर दिया है।,2.92,happy,neutral
+pieces/switch_sad_happy_2_1_1,switch,1,sad,sad,तुम्हारा phone table पर रखा है।,2.07,neutral,sad
+pieces/switch_sad_happy_2_1_2,switch,2,sad,happy,Driver नीचे wait कर रहा है।,1.87,happy,neutral
+pieces/switch_sad_happy_2_2_1,switch,1,sad,sad,तुम्हारा phone table पर रखा है।,2.1,neutral,sad
+pieces/switch_sad_happy_2_2_2,switch,2,sad,happy,Driver नीचे wait कर रहा है।,1.68,happy,neutral
+pieces/switch_sad_angry_1_1_1,switch,1,sad,sad,गाड़ी घर के बाहर खड़ी है।,2.15,sad,neutral
+pieces/switch_sad_angry_1_1_2,switch,2,sad,angry,मैंने laptop बंद कर दिया है।,2.75,angry,neutral
+pieces/switch_sad_angry_1_2_1,switch,1,sad,sad,गाड़ी घर के बाहर खड़ी है।,1.79,happy,neutral
+pieces/switch_sad_angry_1_2_2,switch,2,sad,angry,मैंने laptop बंद कर दिया है।,1.99,angry,neutral
+pieces/switch_sad_angry_2_1_1,switch,1,sad,sad,तुम्हारा phone table पर रखा है।,2.22,neutral,sad
+pieces/switch_sad_angry_2_1_2,switch,2,sad,angry,Driver नीचे wait कर रहा है।,1.96,happy,angry
+pieces/switch_sad_angry_2_2_1,switch,1,sad,sad,तुम्हारा phone table पर रखा है।,1.86,neutral,sad
+pieces/switch_sad_angry_2_2_2,switch,2,sad,angry,Driver नीचे wait कर रहा है।,1.92,happy,neutral
+pieces/switch_angry_happy_1_1_1,switch,1,angry,angry,गाड़ी घर के बाहर खड़ी है।,1.78,angry,angry
+pieces/switch_angry_happy_1_1_2,switch,2,angry,happy,मैंने laptop बंद कर दिया है।,2.56,happy,neutral
+pieces/switch_angry_happy_1_2_1,switch,1,angry,angry,गाड़ी घर के बाहर खड़ी है।,2.07,angry,sad
+pieces/switch_angry_happy_1_2_2,switch,2,angry,happy,मैंने laptop बंद कर दिया है।,2.43,happy,neutral
+pieces/switch_angry_happy_2_1_1,switch,1,angry,angry,तुम्हारा phone table पर रखा है।,2.41,angry,angry
+pieces/switch_angry_happy_2_1_2,switch,2,angry,happy,Driver नीचे wait कर रहा है।,2.25,happy,neutral
+pieces/switch_angry_happy_2_2_1,switch,1,angry,angry,तुम्हारा phone table पर रखा है।,2.62,angry,angry
+pieces/switch_angry_happy_2_2_2,switch,2,angry,happy,Driver नीचे wait कर रहा है।,1.64,happy,neutral
+pieces/switch_angry_sad_1_1_1,switch,1,angry,angry,गाड़ी घर के बाहर खड़ी है।,1.9,angry,sad
+pieces/switch_angry_sad_1_1_2,switch,2,angry,sad,मैंने laptop बंद कर दिया है।,2.2,neutral,neutral
+pieces/switch_angry_sad_1_2_1,switch,1,angry,angry,गाड़ी घर के बाहर खड़ी है।,2.15,angry,neutral
+pieces/switch_angry_sad_1_2_2,switch,2,angry,sad,मैंने laptop बंद कर दिया है।,2.91,neutral,sad
+pieces/switch_angry_sad_2_1_1,switch,1,angry,angry,तुम्हारा phone table पर रखा है।,2.58,angry,sad
+pieces/switch_angry_sad_2_1_2,switch,2,angry,sad,Driver नीचे wait कर रहा है।,2.08,sad,neutral
+pieces/switch_angry_sad_2_2_1,switch,1,angry,angry,तुम्हारा phone table पर रखा है।,2.44,angry,angry
+pieces/switch_angry_sad_2_2_2,switch,2,angry,sad,Driver नीचे wait कर रहा है।,1.82,neutral,neutral
+pieces/fade_neutral_1_1_1,fade,1,neutral,neutral,Meeting पाँच बजे शुरू होगी।,2.26,neutral,angry
+pieces/fade_neutral_1_1_2,fade,2,neutral,neutral,वो कल सुबह की train से आ रहा है।,2.17,happy,neutral
+pieces/fade_neutral_1_1_3,fade,3,neutral,neutral,तुम्हारा phone table पर रखा है।,2.15,neutral,sad
+pieces/fade_neutral_1_1_4,fade,4,neutral,neutral,मैंने laptop बंद कर दिया है।,2.13,neutral,neutral
+pieces/fade_neutral_1_1_5,fade,5,neutral,neutral,उसने मुझे एक message भेजा है।,1.99,neutral,sad
+pieces/fade_neutral_1_1_6,fade,6,neutral,neutral,गाड़ी घर के बाहर खड़ी है।,2.17,neutral,neutral
+pieces/fade_neutral_1_2_1,fade,1,neutral,neutral,Meeting पाँच बजे शुरू होगी।,2.27,neutral,angry
+pieces/fade_neutral_1_2_2,fade,2,neutral,neutral,वो कल सुबह की train से आ रहा है।,2.52,happy,neutral
+pieces/fade_neutral_1_2_3,fade,3,neutral,neutral,तुम्हारा phone table पर रखा है।,2.21,neutral,sad
+pieces/fade_neutral_1_2_4,fade,4,neutral,neutral,मैंने laptop बंद कर दिया है।,2.19,happy,neutral
+pieces/fade_neutral_1_2_5,fade,5,neutral,neutral,उसने मुझे एक message भेजा है।,2.15,neutral,angry
+pieces/fade_neutral_1_2_6,fade,6,neutral,neutral,गाड़ी घर के बाहर खड़ी है।,1.94,neutral,sad
+pieces/fade_neutral_2_1_1,fade,1,neutral,neutral,Shop के बगल में एक नया bank खुला है।,2.4,neutral,sad
+pieces/fade_neutral_2_1_2,fade,2,neutral,neutral,Driver नीचे wait कर रहा है।,1.86,happy,neutral
+pieces/fade_neutral_2_1_3,fade,3,neutral,neutral,आज class में सब लोग आए थे।,2.02,happy,angry
+pieces/fade_neutral_2_1_4,fade,4,neutral,neutral,गाड़ी घर के बाहर खड़ी है।,1.84,neutral,neutral
+pieces/fade_neutral_2_1_5,fade,5,neutral,neutral,उसने मुझे एक message भेजा है।,1.89,neutral,neutral
+pieces/fade_neutral_2_1_6,fade,6,neutral,neutral,मैंने laptop बंद कर दिया है।,2.16,neutral,neutral
+pieces/fade_neutral_2_2_1,fade,1,neutral,neutral,Shop के बगल में एक नया bank खुला है।,2.82,neutral,sad
+pieces/fade_neutral_2_2_2,fade,2,neutral,neutral,Driver नीचे wait कर रहा है।,1.93,neutral,neutral
+pieces/fade_neutral_2_2_3,fade,3,neutral,neutral,आज class में सब लोग आए थे।,2.25,angry,angry
+pieces/fade_neutral_2_2_4,fade,4,neutral,neutral,गाड़ी घर के बाहर खड़ी है।,2.14,neutral,neutral
+pieces/fade_neutral_2_2_5,fade,5,neutral,neutral,उसने मुझे एक message भेजा है।,2.11,angry,angry
+pieces/fade_neutral_2_2_6,fade,6,neutral,neutral,मैंने laptop बंद कर दिया है।,1.86,neutral,neutral
+pieces/fade_happy_1_1_1,fade,1,happy,happy,Meeting पाँच बजे शुरू होगी।,1.88,neutral,sad
+pieces/fade_happy_1_1_2,fade,2,happy,happy,वो कल सुबह की train से आ रहा है।,2.19,neutral,neutral
+pieces/fade_happy_1_1_3,fade,3,happy,happy,तुम्हारा phone table पर रखा है।,1.94,neutral,sad
+pieces/fade_happy_1_1_4,fade,4,happy,happy,मैंने laptop बंद कर दिया है।,1.73,angry,angry
+pieces/fade_happy_1_1_5,fade,5,happy,happy,उसने मुझे एक message भेजा है।,1.95,happy,happy
+pieces/fade_happy_1_1_6,fade,6,happy,happy,गाड़ी घर के बाहर खड़ी है।,1.91,neutral,sad
+pieces/fade_happy_1_2_1,fade,1,happy,happy,Meeting पाँच बजे शुरू होगी।,1.94,angry,sad
+pieces/fade_happy_1_2_2,fade,2,happy,happy,वो कल सुबह की train से आ रहा है।,2.2,happy,neutral
+pieces/fade_happy_1_2_3,fade,3,happy,happy,तुम्हारा phone table पर रखा है।,2.21,happy,neutral
+pieces/fade_happy_1_2_4,fade,4,happy,happy,मैंने laptop बंद कर दिया है।,2.15,neutral,angry
+pieces/fade_happy_1_2_5,fade,5,happy,happy,उसने मुझे एक message भेजा है।,2.12,happy,neutral
+pieces/fade_happy_1_2_6,fade,6,happy,happy,गाड़ी घर के बाहर खड़ी है।,1.77,neutral,neutral
+pieces/fade_happy_2_1_1,fade,1,happy,happy,Shop के बगल में एक नया bank खुला है।,2.1,angry,sad
+pieces/fade_happy_2_1_2,fade,2,happy,happy,Driver नीचे wait कर रहा है।,1.54,happy,sad
+pieces/fade_happy_2_1_3,fade,3,happy,happy,आज class में सब लोग आए थे।,1.96,happy,angry
+pieces/fade_happy_2_1_4,fade,4,happy,happy,गाड़ी घर के बाहर खड़ी है।,1.95,happy,neutral
+pieces/fade_happy_2_1_5,fade,5,happy,happy,उसने मुझे एक message भेजा है।,1.94,happy,angry
+pieces/fade_happy_2_1_6,fade,6,happy,happy,मैंने laptop बंद कर दिया है।,2.1,neutral,neutral
+pieces/fade_happy_2_2_1,fade,1,happy,happy,Shop के बगल में एक नया bank खुला है।,2.49,neutral,sad
+pieces/fade_happy_2_2_2,fade,2,happy,happy,Driver नीचे wait कर रहा है।,1.73,neutral,angry
+pieces/fade_happy_2_2_3,fade,3,happy,happy,आज class में सब लोग आए थे।,1.94,angry,angry
+pieces/fade_happy_2_2_4,fade,4,happy,happy,गाड़ी घर के बाहर खड़ी है।,1.79,happy,neutral
+pieces/fade_happy_2_2_5,fade,5,happy,happy,उसने मुझे एक message भेजा है।,1.89,happy,neutral
+pieces/fade_happy_2_2_6,fade,6,happy,happy,मैंने laptop बंद कर दिया है।,1.75,happy,neutral
+pieces/fade_sad_1_1_1,fade,1,sad,sad,Meeting पाँच बजे शुरू होगी।,3.02,neutral,angry
+pieces/fade_sad_1_1_2,fade,2,sad,sad,वो कल सुबह की train से आ रहा है।,2.2,neutral,neutral
+pieces/fade_sad_1_1_3,fade,3,sad,sad,तुम्हारा phone table पर रखा है।,2.18,neutral,sad
+pieces/fade_sad_1_1_4,fade,4,sad,sad,मैंने laptop बंद कर दिया है।,1.94,neutral,neutral
+pieces/fade_sad_1_1_5,fade,5,sad,sad,उसने मुझे एक message भेजा है।,1.98,neutral,angry
+pieces/fade_sad_1_1_6,fade,6,sad,sad,गाड़ी घर के बाहर खड़ी है।,2.11,neutral,neutral
+pieces/fade_sad_1_2_1,fade,1,sad,sad,Meeting पाँच बजे शुरू होगी।,3.16,neutral,neutral
+pieces/fade_sad_1_2_2,fade,2,sad,sad,वो कल सुबह की train से आ रहा है।,2.41,neutral,neutral
+pieces/fade_sad_1_2_3,fade,3,sad,sad,तुम्हारा phone table पर रखा है।,2.4,neutral,sad
+pieces/fade_sad_1_2_4,fade,4,sad,sad,मैंने laptop बंद कर दिया है।,2.27,neutral,neutral
+pieces/fade_sad_1_2_5,fade,5,sad,sad,उसने मुझे एक message भेजा है।,2.18,neutral,angry
+pieces/fade_sad_1_2_6,fade,6,sad,sad,गाड़ी घर के बाहर खड़ी है।,1.99,neutral,sad
+pieces/fade_sad_2_1_1,fade,1,sad,sad,Shop के बगल में एक नया bank खुला है।,2.91,neutral,angry
+pieces/fade_sad_2_1_2,fade,2,sad,sad,Driver नीचे wait कर रहा है।,2.02,neutral,neutral
+pieces/fade_sad_2_1_3,fade,3,sad,sad,आज class में सब लोग आए थे।,2.42,neutral,neutral
+pieces/fade_sad_2_1_4,fade,4,sad,sad,गाड़ी घर के बाहर खड़ी है।,1.97,neutral,sad
+pieces/fade_sad_2_1_5,fade,5,sad,sad,उसने मुझे एक message भेजा है।,2.15,neutral,angry
+pieces/fade_sad_2_1_6,fade,6,sad,sad,मैंने laptop बंद कर दिया है।,1.89,neutral,angry
+pieces/fade_sad_2_2_1,fade,1,sad,sad,Shop के बगल में एक नया bank खुला है।,3.12,neutral,sad
+pieces/fade_sad_2_2_2,fade,2,sad,sad,Driver नीचे wait कर रहा है।,2.12,neutral,neutral
+pieces/fade_sad_2_2_3,fade,3,sad,sad,आज class में सब लोग आए थे।,2.44,happy,neutral
+pieces/fade_sad_2_2_4,fade,4,sad,sad,गाड़ी घर के बाहर खड़ी है।,2.18,neutral,sad
+pieces/fade_sad_2_2_5,fade,5,sad,sad,उसने मुझे एक message भेजा है।,2.12,neutral,angry
+pieces/fade_sad_2_2_6,fade,6,sad,sad,मैंने laptop बंद कर दिया है।,1.95,neutral,neutral
+pieces/fade_angry_1_1_1,fade,1,angry,angry,Meeting पाँच बजे शुरू होगी।,1.85,angry,angry
+pieces/fade_angry_1_1_2,fade,2,angry,angry,वो कल सुबह की train से आ रहा है।,2.28,angry,neutral
+pieces/fade_angry_1_1_3,fade,3,angry,angry,तुम्हारा phone table पर रखा है।,2.03,angry,sad
+pieces/fade_angry_1_1_4,fade,4,angry,angry,मैंने laptop बंद कर दिया है।,1.87,happy,neutral
+pieces/fade_angry_1_1_5,fade,5,angry,angry,उसने मुझे एक message भेजा है।,1.81,neutral,angry
+pieces/fade_angry_1_1_6,fade,6,angry,angry,गाड़ी घर के बाहर खड़ी है।,1.67,happy,neutral
+pieces/fade_angry_1_2_1,fade,1,angry,angry,Meeting पाँच बजे शुरू होगी।,1.78,angry,angry
+pieces/fade_angry_1_2_2,fade,2,angry,angry,वो कल सुबह की train से आ रहा है।,1.94,angry,neutral
+pieces/fade_angry_1_2_3,fade,3,angry,angry,तुम्हारा phone table पर रखा है।,2.17,angry,sad
+pieces/fade_angry_1_2_4,fade,4,angry,angry,मैंने laptop बंद कर दिया है।,1.74,angry,neutral
+pieces/fade_angry_1_2_5,fade,5,angry,angry,उसने मुझे एक message भेजा है।,1.88,angry,angry
+pieces/fade_angry_1_2_6,fade,6,angry,angry,गाड़ी घर के बाहर खड़ी है।,1.85,happy,neutral
+pieces/fade_angry_2_1_1,fade,1,angry,angry,Shop के बगल में एक नया bank खुला है।,2.31,angry,angry
+pieces/fade_angry_2_1_2,fade,2,angry,angry,Driver नीचे wait कर रहा है।,1.77,happy,neutral
+pieces/fade_angry_2_1_3,fade,3,angry,angry,आज class में सब लोग आए थे।,1.98,angry,angry
+pieces/fade_angry_2_1_4,fade,4,angry,angry,गाड़ी घर के बाहर खड़ी है।,1.56,happy,neutral
+pieces/fade_angry_2_1_5,fade,5,angry,angry,उसने मुझे एक message भेजा है।,1.27,neutral,neutral
+pieces/fade_angry_2_1_6,fade,6,angry,angry,मैंने laptop बंद कर दिया है।,1.66,angry,neutral
+pieces/fade_angry_2_2_1,fade,1,angry,angry,Shop के बगल में एक नया bank खुला है।,2.44,angry,sad
+pieces/fade_angry_2_2_2,fade,2,angry,angry,Driver नीचे wait कर रहा है।,1.73,happy,neutral
+pieces/fade_angry_2_2_3,fade,3,angry,angry,आज class में सब लोग आए थे।,1.79,happy,angry
+pieces/fade_angry_2_2_4,fade,4,angry,angry,गाड़ी घर के बाहर खड़ी है।,1.8,happy,neutral
+pieces/fade_angry_2_2_5,fade,5,angry,angry,उसने मुझे एक message भेजा है।,1.95,angry,angry
+pieces/fade_angry_2_2_6,fade,6,angry,angry,मैंने laptop बंद कर दिया है।,1.64,angry,angry
+pieces/fade_fear_1_1_1,fade,1,fear,fear,Meeting पाँच बजे शुरू होगी।,1.79,neutral,angry
+pieces/fade_fear_1_1_2,fade,2,fear,fear,वो कल सुबह की train से आ रहा है।,1.9,neutral,neutral
+pieces/fade_fear_1_1_3,fade,3,fear,fear,तुम्हारा phone table पर रखा है।,1.92,neutral,sad
+pieces/fade_fear_1_1_4,fade,4,fear,fear,मैंने laptop बंद कर दिया है।,1.96,neutral,angry
+pieces/fade_fear_1_1_5,fade,5,fear,fear,उसने मुझे एक message भेजा है।,1.75,neutral,angry
+pieces/fade_fear_1_1_6,fade,6,fear,fear,गाड़ी घर के बाहर खड़ी है।,1.88,neutral,neutral
+pieces/fade_fear_1_2_1,fade,1,fear,fear,Meeting पाँच बजे शुरू होगी।,2.02,neutral,angry
+pieces/fade_fear_1_2_2,fade,2,fear,fear,वो कल सुबह की train से आ रहा है।,2.24,neutral,neutral
+pieces/fade_fear_1_2_3,fade,3,fear,fear,तुम्हारा phone table पर रखा है।,2.22,neutral,neutral
+pieces/fade_fear_1_2_4,fade,4,fear,fear,मैंने laptop बंद कर दिया है।,2.24,neutral,neutral
+pieces/fade_fear_1_2_5,fade,5,fear,fear,उसने मुझे एक message भेजा है।,2.13,neutral,sad
+pieces/fade_fear_1_2_6,fade,6,fear,fear,गाड़ी घर के बाहर खड़ी है।,1.86,neutral,neutral
+pieces/fade_fear_2_1_1,fade,1,fear,fear,Shop के बगल में एक नया bank खुला है।,2.7,neutral,sad
+pieces/fade_fear_2_1_2,fade,2,fear,fear,Driver नीचे wait कर रहा है।,2.17,happy,sad
+pieces/fade_fear_2_1_3,fade,3,fear,fear,आज class में सब लोग आए थे।,2.4,neutral,angry
+pieces/fade_fear_2_1_4,fade,4,fear,fear,गाड़ी घर के बाहर खड़ी है।,2.08,angry,neutral
+pieces/fade_fear_2_1_5,fade,5,fear,fear,उसने मुझे एक message भेजा है।,2.28,neutral,sad
+pieces/fade_fear_2_1_6,fade,6,fear,fear,मैंने laptop बंद कर दिया है।,1.81,neutral,neutral
+pieces/fade_fear_2_2_1,fade,1,fear,fear,Shop के बगल में एक नया bank खुला है।,2.4,neutral,angry
+pieces/fade_fear_2_2_2,fade,2,fear,fear,Driver नीचे wait कर रहा है।,2.12,neutral,neutral
+pieces/fade_fear_2_2_3,fade,3,fear,fear,आज class में सब लोग आए थे।,2.09,happy,angry
+pieces/fade_fear_2_2_4,fade,4,fear,fear,गाड़ी घर के बाहर खड़ी है।,2.03,happy,neutral
+pieces/fade_fear_2_2_5,fade,5,fear,fear,उसने मुझे एक message भेजा है।,1.81,neutral,neutral
+pieces/fade_fear_2_2_6,fade,6,fear,fear,मैंने laptop बंद कर दिया है।,1.63,neutral,neutral
