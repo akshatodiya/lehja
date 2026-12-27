@@ -87,9 +87,10 @@ checks the word counting and the listening rounds.
 Day 3. The page is live. What we have so far:
 
 1. **The AI judge hears anger that a person does not.** On 20 angry clips from two voices, emotion2vec heard anger in 18, our listener in 2.
-2. **Change the judge and the verdict flips.** On the same 30 angry clips, emotion2vec says angry on 27 and [UTMOST](https://arxiv.org/abs/2612.00824), which learned from listeners, on 2.
-3. **Real actors show the same gap.** On 200 actor clips, emotion2vec names the acted emotion 91% of the time, a crowd 44.5%. The judge may have seen these clips in training.
-4. **A difference you can measure is not always one you can hear.** We wrote our guess in [PLAN.md](PLAN.md) first, and it was wrong.
+2. **The feeling is there, only too faint to name.** Side by side, our listener picked the angrier or sadder clip 21 of 24 times.
+3. **Change the judge and the verdict flips.** On the same 30 angry clips, emotion2vec says angry on 27 and [UTMOST](https://arxiv.org/abs/2612.00824), which learned from listeners, on 2.
+4. **Real actors show the same gap.** On 200 actor clips, emotion2vec names the acted emotion 91% of the time, a crowd 44.5%. The judge may have seen these clips in training.
+5. **A wider gap on paper did not help the ear.** We wrote our guesses in [PLAN.md](PLAN.md) first, and two of them were wrong.
 
 One person did our listening, so read it as a pilot.
 

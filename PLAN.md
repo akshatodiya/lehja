@@ -39,6 +39,7 @@ Added on 27 December after parts 1 and 2, before anyone heard a pair. Naming a f
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
 - **Part 2: our guess was wrong.** The asked emotion was heard in 3 of 20 clips from the wide-gap voice (`kavya_hi_conversational`) and 5 of 20 from the small-gap one (`ashok_hi_character`). 31 of 40 sounded neutral.
 - **Part 3:** on 28 December.
+- **Part 4:** right 21 of 24 times, 7 of 8 for each kind, exact two-sided p = 0.0003. We guessed right for angry against neutral, and wrong for angry against happy, which was far better than half. One answer was "second" when typed, and the listener called it "not sure" before seeing any result. We count it as wrong.
 
 ## Changes after this was written
 

@@ -78,8 +78,25 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   <p class="soft">AI judges are a quick way to score an AI voice. Before trusting one, we checked it against people.</p>
 
   <section class="card">
+    <h3>The AI judge hears anger that our listener doesn't</h3>
+    <p>We asked two Hindi voices to sound angry on plain lines. Then the AI judge and our listener each named the feeling, one clip at a time:</p>
+    <div id="angry"></div>
+    <p class="soft small" id="angry-note"></p>
+    <p>The judge called both of these angry. Our listener heard no feeling in them.</p>
+    <div id="ex-angry"></div>
+  </section>
+
+  <section class="card">
+    <h3>The feeling is there. It is just too faint to name.</h3>
+    <p id="pair-text"></p>
+    <div id="pairs"></div>
+    <p id="pair-more"></p>
+    <div id="ex-pair"></div>
+  </section>
+
+  <section class="card">
     <h3>The AI judge names a feeling even where people hear none</h3>
-    <p>We first tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
+    <p>Is this only about AI voices? We tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
     <div id="human"></div>
     <p class="soft small" id="human-note"></p>
     <div id="ex-human"></div>
@@ -94,16 +111,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
-    <h3>The AI judge hears anger that our listener doesn't</h3>
-    <p>The same gap shows up on the AI voice. We asked two new Hindi voices to sound angry on plain lines:</p>
-    <div id="angry"></div>
-    <p class="soft small" id="angry-note"></p>
-    <p>The judge called both of these angry. Our listener heard no feeling in them.</p>
-    <div id="ex-angry"></div>
-  </section>
-
-  <section class="card">
-    <h3>A difference you can measure is not always one you can hear</h3>
+    <h3>A wider gap on paper did not help the ear</h3>
     <p>Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
     <div class="plots" id="plots"></div>
     <p class="soft small">Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral.</p>
@@ -285,8 +293,13 @@ $("clash").textContent = `We gave happy words a sad or angry voice, and sad word
 $("short").append(...[
   [`${N.ear_angry_first} vs ${N.ear_angry_person}`, `Of ${N.ear_angry} angry clips, the AI judge heard anger in ${N.ear_angry_first}. Our listener, in ${N.ear_angry_person}.`],
   [`${N.tts_angry_first} vs ${N.tts_angry_listener}`, `Same ${N.tts_angry} angry clips, two AI judges, opposite verdicts.`],
-  [`${N.human_judge}% vs ${N.human_crowd}%`, "Real actors: how often the AI judge and a crowd named the acted emotion."],
+  [`${N.pairs_right} of ${N.pairs}`, "Played side by side, our listener could tell which clip had the feeling."],
 ].map(([big, text]) => el("li", {}, el("b", {textContent: big}), text)));
+$("pair-text").textContent = `Alone, our listener heard anger in ${N.ear_angry_person} of ${N.ear_angry} clips. So we played two clips together, same line and same voice, and asked which one sounds more angry, or more sad. Now the answer was right ${N.pairs_right} times out of ${N.pairs}. Guessing gives 12.`;
+meters("pairs", [["Angry against happy", N.pairs_happy, N.pairs_kind, "you"], ["Angry against neutral", N.pairs_neutral, N.pairs_kind, "you"], ["Sad against neutral", N.pairs_sad, N.pairs_kind, "you"]]);
+$("pair-more").textContent = `So the model does change its voice. The change was too small for our listener to name in a single clip, which is how people hear a voice in real life. An AI judge can pick up a change that small, so its high score does not mean people will feel it. Which of these two sounds more angry?`;
+examples("ex-pair", DATA.examples.pair, said);
+$("ex-pair").append(el("details", {className: "small soft"}, el("summary", {textContent: "Show the answer"}), `The ${DATA.examples.pair[0].asked === "angry" ? "first" : "second"} one was asked for angry, the other for happy.`));
 $("gaps").append(...DATA.gaps.flatMap(([voice, gap, apart]) => {
   const bar = el("i", {className: apart ? "" : "no"}); bar.style.width = 100 * gap / 4 + "%";
   return [el("span", {textContent: voice.split("_")[0]}), bar, el("span", {className: "soft", textContent: apart ? "apart" : "can't tell"})];

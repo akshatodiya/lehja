@@ -75,6 +75,9 @@ def main():
     wide = ear["voice"] == gaps.loc[gaps["gap"].idxmax(), "voice"]
     ear_angry, ear_right = ear[ear["asked"] == "angry"], ear["heard"] == ear["asked"]
     actors_flat = actors[(actors["people"] == "neutral") & (actors["asked"] != "neutral")]
+    two = pd.read_csv("answers_pairs.csv")
+    two["right"] = [f"_{r.feeling}_" in {"first": r.first, "second": r.second}.get(r.heard, "") for r in two.itertuples()]
+    kinds = two.groupby(["feeling", "against"])["right"].sum()
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     numbers = {
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
@@ -84,6 +87,8 @@ def main():
         "tts_angry_happy": int((tts_angry["utmost"] == "happy").sum()),
         "actors": len(actors), "actors_first": share(actors["people"], actors["emotion2vec"]), "actors_listener": share(actors["people"], actors["utmost"]),
         "actors_flat": len(actors_flat), "flat_first": int((actors_flat["emotion2vec"] == actors_flat["asked"]).sum()), "flat_listener": int((actors_flat["utmost"] == actors_flat["asked"]).sum()),
+        "pairs": len(two), "pairs_right": int(two["right"].sum()), "pairs_kind": len(two) // len(kinds),
+        "pairs_happy": int(kinds["angry", "happy"]), "pairs_neutral": int(kinds["angry", "neutral"]), "pairs_sad": int(kinds["sad", "neutral"]),
         "voices": len(gaps), "voices_apart": int(gaps["apart"].sum()), "ear": len(ear), "ear_neutral": int((ear["heard"] == "neutral").sum()),
         "ear_wide": int(ear_right[wide].sum()), "ear_wide_of": int(wide.sum()), "ear_small": int(ear_right[~wide].sum()), "ear_small_of": int((~wide).sum()),
         "ear_angry": len(ear_angry), "ear_angry_person": int((ear_angry["heard"] == "angry").sum()), "ear_angry_first": int((ear_angry["emotion2vec"] == "angry").sum()), "ear_angry_listener": int((ear_angry["utmost"] == "angry").sum()),
@@ -118,6 +123,9 @@ def main():
                           for n, r in enumerate(fooled.itertuples(), 1)]}
     quiet = angry[(angry["emotion2vec"] == "angry") & (angry["heard"] == "neutral")].head(2)
     examples["angry"] = [{**sound(r.clip, f"a{n}"), "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(quiet.itertuples(), 1)]
+    pair = two[two["right"] & (two["feeling"] == "angry") & (two["against"] == "happy")].iloc[0]
+    examples["pair"] = [{**sound(c, f"p{n}"), "text": HINDI[int(c.split("_")[2]) - 1], "meaning": ENGLISH[int(c.split("_")[2]) - 1], "asked": c.split("_")[3]}
+                        for n, c in enumerate((pair["first"], pair["second"]), 1)]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]
     fight = clash[clash["heard"] == "neutral"].drop_duplicates("words").head(2)
     examples["clash"] = [{**sound(r.clip, f"c{n}"), "text": r.text, "meaning": MEANING.get(r.text, ""), "asked": r.asked} for n, r in enumerate(fight.itertuples(), 1)]
