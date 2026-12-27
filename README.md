@@ -64,6 +64,7 @@ python3 voices.py          # eight Hindi voices
 uv run sharpness.py        # pitch and sharpness against neutral
 uv run voice_gap.py        # do angry and happy come apart?
 uv run listener_judge.py   # ask a judge that learned from 262 listeners
+uv run judge_pairs.py      # let the judges compare two clips
 python3 listen_same.py your_name
 python3 listen_pairs.py your_name
 python3 fixes.py           # ways to make a weak emotion stronger
@@ -89,8 +90,9 @@ Day 3. The page is live. What we have so far:
 1. **The AI judge hears anger that a person does not.** On 20 angry clips from two voices, emotion2vec heard anger in 18, our listener in 2.
 2. **The feeling is there, only too faint to name.** Side by side, our listener picked the angrier or sadder clip 21 of 24 times.
 3. **Change the judge and the verdict flips.** On the same 30 angry clips, emotion2vec says angry on 27 and [UTMOST](https://arxiv.org/abs/2612.00824), which learned from listeners, on 2.
-4. **Real actors show the same gap.** On 200 actor clips, emotion2vec names the acted emotion 91% of the time, a crowd 44.5%. The judge may have seen these clips in training.
-5. **A wider gap on paper did not help the ear.** We wrote our guesses in [PLAN.md](PLAN.md) first, and two of them were wrong.
+4. **Ask a judge to compare, not to name, and they agree.** Given an angry and a happy clip of the same line and voice, emotion2vec picked the angry one in 83 of 90 pairs and UTMOST in 82.
+5. **Real actors show the same gap.** On 200 actor clips, emotion2vec names the acted emotion 91% of the time, a crowd 44.5%. The judge may have seen these clips in training.
+6. **A wider gap on paper did not help the ear.** We wrote our guesses in [PLAN.md](PLAN.md) first, and two of them were wrong.
 
 One person did our listening, so read it as a pilot.
 

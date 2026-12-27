@@ -19,6 +19,7 @@ import wave
 import numpy as np
 import pandas as pd
 
+from say import VOICE
 from scenes import CLASH, ENGLISH, HINDI
 
 DOCS = pathlib.Path("docs")
@@ -78,6 +79,9 @@ def main():
     two = pd.read_csv("answers_pairs.csv")
     two["right"] = [f"_{r.feeling}_" in {"first": r.first, "second": r.second}.get(r.heard, "") for r in two.itertuples()]
     kinds = two.groupby(["feeling", "against"])["right"].sum()
+    versus = pd.read_csv("judge_pairs.csv")
+    versus = versus[versus["feeling"] == "angry"].assign(new=versus["voice"] != VOICE).groupby(["new", "judge", "against"])["pair_right"].sum()
+    versus_of = pd.read_csv("judge_pairs.csv").query("judge == 'utmost' and feeling == 'angry' and against == 'happy'")
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     numbers = {
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
@@ -87,6 +91,8 @@ def main():
         "tts_angry_happy": int((tts_angry["utmost"] == "happy").sum()),
         "actors": len(actors), "actors_first": share(actors["people"], actors["emotion2vec"]), "actors_listener": share(actors["people"], actors["utmost"]),
         "actors_flat": len(actors_flat), "flat_first": int((actors_flat["emotion2vec"] == actors_flat["asked"]).sum()), "flat_listener": int((actors_flat["utmost"] == actors_flat["asked"]).sum()),
+        "versus": int(versus_of[versus_of["voice"] == VOICE]["pairs"].sum()), "versus_new": int(versus_of[versus_of["voice"] != VOICE]["pairs"].sum()),
+        **{f"versus_{judge}_{against}{'_new' if new else ''}": int(n) for (new, judge, against), n in versus.items()},
         "pairs": len(two), "pairs_right": int(two["right"].sum()), "pairs_kind": len(two) // len(kinds),
         "pairs_happy": int(kinds["angry", "happy"]), "pairs_neutral": int(kinds["angry", "neutral"]), "pairs_sad": int(kinds["sad", "neutral"]),
         "voices": len(gaps), "voices_apart": int(gaps["apart"].sum()), "ear": len(ear), "ear_neutral": int((ear["heard"] == "neutral").sum()),

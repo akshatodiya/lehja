@@ -111,6 +111,14 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
+    <h3>Ask a judge to compare, not to name, and they agree</h3>
+    <p>We gave the same two judges the same angry clips again, this time next to a happy clip with the same line and voice. Which of the two is angrier?</p>
+    <div id="versus"></div>
+    <p id="versus-text"></p>
+    <p class="soft small" id="versus-note"></p>
+  </section>
+
+  <section class="card">
     <h3>A wider gap on paper did not help the ear</h3>
     <p>Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
     <div class="plots" id="plots"></div>
@@ -251,9 +259,10 @@ function range(k, n) {
 }
 function meters(id, rows) {
   $(id).append(...rows.map(([label, k, n, colour, percent]) => {
+    const likely = id === "versus" ? "" : range(k, n) + "  ";
     const share = 100 * k / n;
     const fill = el("div", {className: "fill"}); fill.style.cssText = `width:${share}%;background:var(--${colour})`;
-    return el("div", {className: "meter"}, el("div", {className: "row"}, el("span", {textContent: label}), el("span", {}, el("span", {className: "soft small", textContent: range(k, n) + "  "}), el("b", {textContent: percent ? percent + "%" : `${k} of ${n}`}))), el("div", {className: "track"}, fill));
+    return el("div", {className: "meter"}, el("div", {className: "row"}, el("span", {textContent: label}), el("span", {}, el("span", {className: "soft small", textContent: likely}), el("b", {textContent: percent ? percent + "%" : `${k} of ${n}`}))), el("div", {className: "track"}, fill));
   }));
 }
 function examples(id, list, line) {
@@ -284,6 +293,9 @@ examples("ex-human", DATA.examples.human, c => `Actor was asked for ${c.asked}. 
 meters("flip", [["emotion2vec, the AI judge above", N.tts_angry_first, N.tts_angry, "ai"], ["UTMOST, taught by listeners", N.tts_angry_listener, N.tts_angry, "second"]]);
 $("flip-text").textContent = `A report using only the first judge would say angry works. A report using only the second would say it fails. The second judge called ${N.tts_angry_happy} of the ${N.tts_angry} angry clips happy.`;
 $("flip-note").textContent = `Which one is closer to people? On ${N.actors} actor clips, UTMOST gave the crowd's answer on ${N.actors_listener}% and emotion2vec on ${N.actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on ${N.flat_first} of ${N.actors_flat}, UTMOST on ${N.flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.`;
+meters("versus", [["emotion2vec picked the angry one", N.versus_emotion2vec_happy, N.versus, "ai"], ["UTMOST picked the angry one", N.versus_utmost_happy, N.versus, "second"]]);
+$("versus-text").textContent = "The judges that gave opposite verdicts now say almost the same thing, and so does our listener. So if you test a voice with an AI judge, give it two clips to compare. Then ask a person if the feeling can be heard in one clip, because comparing cannot tell you that.";
+$("versus-note").textContent = `A judge picks the clip it gives the higher angry score. We used every possible pair, so clips repeat and we give no range. In eight new voices: emotion2vec ${N.versus_emotion2vec_happy_new} and UTMOST ${N.versus_utmost_happy_new} of ${N.versus_new}. Guessing gives half.`;
 meters("angry", [["AI judge heard anger", N.ear_angry_first, N.ear_angry, "ai"], ["Our listener heard anger", N.ear_angry_person, N.ear_angry, "you"]]);
 $("angry-note").textContent = `In our first round, with other voices: AI judge ${N.angry_judge} of ${N.angry}, listener ${N.angry_person} of ${N.angry}. UTMOST heard anger in ${N.ear_angry_listener} of the ${N.ear_angry} clips above.`;
 examples("ex-angry", DATA.examples.angry, said);
@@ -292,7 +304,7 @@ examples("ex-happy", DATA.examples.happy, said);
 $("clash").textContent = `We gave happy words a sad or angry voice, and sad words a happy or angry one. In ${N.clash} clips heard so far, ${N.clash_neutral} sounded neutral, the voice won ${N.clash_voice} times and the words won ${N.clash_words === 1 ? "once" : N.clash_words + " times"}. This is an early sign, not a result.`;
 $("short").append(...[
   [`${N.ear_angry_first} vs ${N.ear_angry_person}`, `Of ${N.ear_angry} angry clips, the AI judge heard anger in ${N.ear_angry_first}. Our listener, in ${N.ear_angry_person}.`],
-  [`${N.tts_angry_first} vs ${N.tts_angry_listener}`, `Same ${N.tts_angry} angry clips, two AI judges, opposite verdicts.`],
+  [`${N.tts_angry_first} vs ${N.tts_angry_listener}`, `Same ${N.tts_angry} angry clips, two AI judges, opposite verdicts. They agree once they compare two clips.`],
   [`${N.pairs_right} of ${N.pairs}`, "Played side by side, our listener could tell which clip had the feeling."],
 ].map(([big, text]) => el("li", {}, el("b", {textContent: big}), text)));
 $("pair-text").textContent = `Alone, our listener heard anger in ${N.ear_angry_person} of ${N.ear_angry} clips. So we played two clips together, same line and same voice, and asked which one sounds more angry, or more sad. Now the answer was right ${N.pairs_right} times out of ${N.pairs}. Guessing gives 12.`;
