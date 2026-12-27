@@ -135,6 +135,13 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
+    <h3>A perfect word score can hide a stuck voice</h3>
+    <p>We asked for a sad line of about 3 seconds and got 10.8. After the first word the voice stays on one note, "like a mosquito", as our listener put it. Speech to text still wrote every word correctly, so a test that only checks words calls this clip perfect.</p>
+    <div id="ex-stuck"></div>
+    <p class="soft small">It happened once in 1,219 clips, and not again when we asked 12 more times. That sounds rare, until an agent takes thousands of calls. Our harness now looks for any note held over 1 second. Real actors never passed 0.64 seconds in 200 clips.</p>
+  </section>
+
+  <section class="card">
     <h3>Happy can add a laugh nobody asked for</h3>
     <p id="happy"></p>
     <div id="ex-happy"></div>
@@ -172,6 +179,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
 
   <h2>How we tested</h2>
   <p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said. The AI judge in the game is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen.</p>
+  <p><strong>We checked the checker too.</strong> A solver (Z3) proved that our word counter cannot hide a wrong word, for any line as long as ours. Another test runs every blind round with the answers shuffled and makes sure the screen never changes. That covers our code. An AI voice cannot be proved, only tested. <a href="https://github.com/akshatodiya/lehja/blob/main/prove.py">See the proof</a>.</p>
   <p>We are not the first to test these judges. <a href="https://arxiv.org/abs/2603.16483">Earlier work</a> found that emotion models struggle with AI voices and often miss feeling that people hear, and <a href="https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf">another study</a> found that the same family of judge can still rank whole systems well. So our warning is about single clips. We did not find another test like this on Hinglish.</p>
   <p><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding. "Likely" ranges are 95% intervals for more clips like these, not for other listeners. Many clips share the same lines, so the true ranges are somewhat wider. We wrote the <a href="https://github.com/akshatodiya/lehja/blob/main/PLAN.md">rules for the voice test</a> before looking at it.</p>
 </main>
@@ -319,6 +327,7 @@ $("angry-note").textContent = `In our first round, with other voices: AI judge $
 examples("ex-angry", DATA.examples.angry, said);
 $("happy").textContent = `${N.extra_happy} of ${N.happy} happy clips had an extra breath or laugh after the last word. None of the other ${N.rest} clips passed the same 0.2 second cutoff. On another happy clip, our listener said the laugh felt cut off from the line.`;
 examples("ex-happy", DATA.examples.happy, said);
+examples("ex-stuck", DATA.examples.stuck, said);
 $("clash").textContent = `We gave happy words a sad or angry voice, and sad words a happy or angry one. In ${N.clash} clips heard so far, ${N.clash_neutral} sounded neutral, the voice won ${N.clash_voice} times and the words won ${N.clash_words === 1 ? "once" : N.clash_words + " times"}. This is an early sign, not a result.`;
 $("short").append(...[
   [`${N.ear_angry_first} vs ${N.ear_angry_person}`, `Test 1, ${N.ear_angry} angry clips: an AI judge heard anger in ${N.ear_angry_first}, our listener in ${N.ear_angry_person}.`],

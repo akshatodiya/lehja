@@ -18,7 +18,7 @@ uv run check.py kavya_hi_conversational
 
 In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, and then:
 
-- **Rules for a voice agent:** the voice never gets stuck, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). A broken rule comes with its worst clip to play.
+- **Rules for a voice agent:** the voice never gets stuck on one note, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). A broken rule comes with its worst clip to play.
 - **In short:** one plain sentence for each feeling, at the top.
 - **Compare:** two AI judges hear two clips of the same line and pick the one with the feeling.
 - **Listen:** add `--listen your_name` and a person hears single clips, blind (this part needs a Mac).

@@ -5,10 +5,13 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1]))
 
+import numpy as np
+import parselmouth
+
 import listen_normal
 import listen_pairs
 import listen_scenes
-from harness import plain, word_errors
+from harness import longest_hold, plain, word_errors
 
 
 def test_both_spellings_are_correct():
@@ -78,3 +81,13 @@ def test_a_round_with_no_clips_left_is_empty():
     with open("data/scenes.csv") as f:
         everything = {r["clip"] for r in csv.DictReader(f)}
     assert listen_scenes.pick("L1", everything, "scenes") == []
+
+
+def test_a_stuck_note_is_found(tmp_path):
+    rate = 16000
+    t = np.arange(3 * rate) / rate
+    stuck = np.sin(2 * np.pi * 220 * t)
+    gliding = np.sin(2 * np.pi * np.cumsum(180 + 60 * t) / rate)
+    for name, wave, low, high in (("stuck", stuck, 2.5, 3), ("gliding", gliding, 0, 0.9)):
+        parselmouth.Sound(wave, rate).save(str(tmp_path / f"{name}.wav"), "WAV")
+        assert low <= longest_hold(tmp_path / f"{name}.wav") <= high

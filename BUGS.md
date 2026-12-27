@@ -2,7 +2,16 @@
 
 Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`.
 
-## 1. Emotions often sound neutral
+## 1. The voice can get stuck, and a perfect word score hides it
+
+- **Asked:** `<sad>Meeting पाँच बजे शुरू होगी।`, voice `ashok_hi_character`.
+- **Got:** a clip of 10.8 s instead of about 3. After "Meeting" the voice stays on one note for 4.8 s. Our listener: "didn't sound sad, it sounded more like a stuck voice, like a mosquito."
+- **Hidden:** speech to text wrote every word correctly, and the reply carried no warning. A test that only counts words calls this clip perfect.
+- **How often:** once in 1,219 clips. The next longest hold was 1.1 s. The same request 12 more times did not get stuck again. Real actors never held a note over 0.64 s in 200 clips.
+- **Clip:** `02_sad_2` in [this report](reports/ashok_hi_character_hi.md), playable on [the page](https://akshatodiya.github.io/lehja/).
+- **Idea:** check each clip for a long held note before sending it, and try again. `longest_hold()` in `harness.py` does it in a few lines.
+
+## 2. Emotions often sound neutral
 
 - **Asked:** a plain line with one emotion tag, such as `<angry>Meeting पाँच बजे शुरू होगी।`
 - **Expected:** a listener hears that emotion.
@@ -10,7 +19,7 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 - **How the clips were picked:** in the first round, 24 of 58 were clips our script had flagged. The second round used every clip of its two voices.
 - **Files:** `answers.csv`, `answers_scenes.csv`.
 
-## 2. The feeling is clear only next to another clip
+## 3. The feeling is clear only next to another clip
 
 - **Measured:** in 7 of 8 Hindi voices angry is clearly higher and sharper than happy. In `ashok_hi_character`, and in our first voice `ritu_hi_conversation`, the two are close.
 - **Heard:** the measured gap did not help. Anger was heard in 2 of 10 clips from the voice with the widest gap (`kavya_hi_conversational`) and 0 of 10 from the one with the smallest.
@@ -20,7 +29,7 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 - **Idea:** check each emotion with people who hear one clip and do not know the voice. A higher, sharper voice may not be enough to say anger.
 - **Files:** `answers_pairs.csv`, `voice_gap.csv`, `sharpness.csv`, `judges_voices.csv`.
 
-## 3. Happy adds a breath or laugh nobody asked for
+## 4. Happy adds a breath or laugh nobody asked for
 
 - **Asked:** `<happy>` with no sound tag.
 - **Got:** 6 of 30 happy clips have 0.29 to 0.53 s of extra sound after the last word. No clip in the other emotions (0 of 120) passed our 0.2 s cutoff. Heard and confirmed, with the listener knowing these clips were flagged. It can feel cut off from the line.
@@ -28,7 +37,7 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 - **Another voice too:** `kavya_hi_conversational` did it in 4 of 10 happy clips and 0 of 30 others. In English, `simran_enhi_companion` did it in 2 of 10 happy clips and 0 of 30 others. `ashok_hi_character` did it in 3 of 10 happy and 2 of 10 sad. Found by the script, not yet heard by a person. See [the reports](reports).
 - **Idea:** add the sound only when a sound tag asks for it, or say in the docs that happy may add one.
 
-## 4. One harmless line always brings a quality warning
+## 5. One harmless line always brings a quality warning
 
 - **Asked:** `मेरा office तीसरे floor पर है।` in five emotions, three takes each.
 - **Got:** 15 of 15 replies warn that some audio could not be quality-checked. 0 of 135 for the other nine lines. Speech to text still matched every word.

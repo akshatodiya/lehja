@@ -24,7 +24,6 @@ import pathlib
 import random
 import sys
 import time
-import wave
 from concurrent.futures import ThreadPoolExecutor
 
 LINES = [2, 4, 6, 7, 9]
@@ -32,22 +31,20 @@ FEELINGS = ["neutral", "happy", "sad", "angry"]
 
 
 def make(row):
-    from harness import measure, transcribe, word_errors
+    from harness import longest_hold, measure, transcribe, word_errors
     from say import say
 
     wav = pathlib.Path(f"clips/{row['clip']}.wav")
     note = wav.with_suffix(".json")
     if not note.exists():
         started = time.time()
-        audio, _, warnings = say(row["text"], row["asked"], row["voice"], row["language"])
+        audio, request_id, warnings = say(row["text"], row["asked"], row["voice"], row["language"])
         heard = transcribe(audio, row["language"])
         wav.write_bytes(audio)
-        note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings}, ensure_ascii=False))
+        note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings, "request_id": request_id}, ensure_ascii=False))
         time.sleep(max(0, 9.5 - (time.time() - started)))  # three at a time, under 20 requests a minute
     found = json.loads(note.read_text())
-    with wave.open(str(wav)) as w:
-        seconds = w.getnframes() / w.getframerate()
-    return {**row, "word_errors": word_errors(row["line_options"], found["heard"]), "warning": bool(found["warnings"]), "seconds": seconds,
+    return {**row, "word_errors": word_errors(row["line_options"], found["heard"]), "warning": bool(found["warnings"]), "hold": longest_hold(wav),
             "extra_sound": measure(wav.read_bytes(), found["words"])["sound_after"]}
 
 
@@ -88,9 +85,8 @@ def judge(rows):
 
 def rules(clips):
     """What a voice agent needs from every clip: (rule, harm, how bad each clip is, the limit)."""
-    normal = clips[clips["asked"] == "neutral"].groupby("line")["seconds"].mean()
     return [
-        ("Never gets stuck: at most twice as long as neutral", "the caller waits, or thinks the line is dead", clips["seconds"] / clips["line"].map(normal), 2),
+        ("Never gets stuck: no note held for over 1 s", "the caller hears a buzz, or thinks the line is dead", clips["hold"], 1),
         ("Stops with the words: no sound over 0.2 s after the last one", "the turn ends late, or a laugh is cut off", clips["extra_sound"], 0.2),
         ("The feeling never changes the words", "the caller gets wrong information", clips["word_errors"], 0),
     ]

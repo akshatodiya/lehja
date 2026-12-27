@@ -99,6 +99,23 @@ def measure(audio, words):
     }
 
 
+def longest_hold(path):
+    """Longest time, in seconds, that the voice stays on one note (within a semitone).
+
+    In 200 clips of real actors it never passed 0.64. A stuck voice holds for seconds.
+    """
+    hertz = parselmouth.Sound(str(path)).to_pitch(0.01, 75, 600).selected_array["frequency"]
+    longest = start = 0
+    for end in range(len(hertz)):
+        if hertz[end] == 0:
+            start = end + 1
+            continue
+        while hertz[start:end + 1].max() / hertz[start:end + 1].min() > 2 ** (1 / 12):
+            start += 1
+        longest = max(longest, end + 1 - start)
+    return longest / 100
+
+
 def make(line, name, emotion):
     """Generate and transcribe one clip, or load it if this line was already done."""
     wav, note = CLIPS / f"{name}.wav", CLIPS / f"{name}.json"

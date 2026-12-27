@@ -14,7 +14,7 @@ Every clip must keep every rule. A broken rule comes with its worst clip, so you
 
 | Rule | If it breaks | Held in | Worst clip |
 |---|---|---|---|
-| Never gets stuck: at most twice as long as neutral | the caller waits, or thinks the line is dead | 38 of 40 | `06_angry_1` (2.3) |
+| Never gets stuck: no note held for over 1 s | the caller hears a buzz, or thinks the line is dead | 40 of 40 | none |
 | Stops with the words: no sound over 0.2 s after the last one | the turn ends late, or a laugh is cut off | 38 of 40 | `06_happy_2` (0.3) |
 | The feeling never changes the words | the caller gets wrong information | 40 of 40 | none |
 

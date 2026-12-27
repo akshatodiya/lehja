@@ -145,6 +145,7 @@ def main():
     pair = two[two["right"] & (two["feeling"] == "angry") & (two["against"] == "happy")].iloc[0]
     examples["pair"] = [{**sound(c, f"p{n}"), "text": HINDI[int(c.split("_")[2]) - 1], "meaning": ENGLISH[int(c.split("_")[2]) - 1], "asked": c.split("_")[3]}
                         for n, c in enumerate((pair["first"], pair["second"]), 1)]
+    examples["stuck"] = [{**sound("check/ashok_hi_character_hi/02_sad_2", "k1"), "text": HINDI[1], "meaning": ENGLISH[1]}]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]
     fight = clash[clash["heard"] == "neutral"].drop_duplicates("words").head(2)
     examples["clash"] = [{**sound(r.clip, f"c{n}"), "text": r.text, "meaning": MEANING.get(r.text, ""), "asked": r.asked} for n, r in enumerate(fight.itertuples(), 1)]
