@@ -21,6 +21,10 @@ sigh, laugh: how sure the AudioSet sound model (AST) is that it hears one, 0 to 
 
 The models download on the first run and then run on your own computer.
 """
+import contextlib
+import io
+import logging
+
 import librosa
 import numpy as np
 import opensmile
@@ -49,7 +53,9 @@ def egemaps(clips):
 
 def emotion2vec_scores(clips):
     """One row for each clip, one column for each of our five emotions."""
-    model = AutoModel(model="emotion2vec/emotion2vec_plus_base", hub="hf", disable_update=True, log_level="ERROR")
+    with contextlib.redirect_stdout(io.StringIO()):  # it prints every layer it loads
+        logging.disable(logging.WARNING)
+        model = AutoModel(model="emotion2vec/emotion2vec_plus_base", hub="hf", disable_update=True, log_level="ERROR")
     names = {"neutral": "neutral", "happy": "happy", "sad": "sad", "angry": "angry", "fearful": "fear"}
     rows = []
     for c in clips["clip"]:

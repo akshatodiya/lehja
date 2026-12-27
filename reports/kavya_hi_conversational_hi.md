@@ -38,4 +38,11 @@ Do not use this as a score. The two judges often disagree here.
 
 ## Can a person name it in one clip?
 
-Nobody has listened yet. Only a person can answer this: `uv run check.py kavya_hi_conversational hi-IN --listen your_name`
+Blind, one clip at a time. Listeners: 1.
+
+| Feeling | Heard | Heard as neutral |
+|---|---|---|
+| neutral | 4 of 4 | 4 of 4 |
+| happy | 3 of 4 | 1 of 4 |
+| sad | 0 of 4 | 4 of 4 |
+| angry | 2 of 4 | 2 of 4 |

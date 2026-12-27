@@ -74,6 +74,7 @@ def judge(rows):
 
     from judges import emotion2vec_scores
 
+    print("Two AI judges are listening. This takes about a minute.", flush=True)
     clips = pd.DataFrame(rows)
     clips = clips.join(emotion2vec_scores(clips)[FEELINGS].add_prefix("e_"))
     torch.set_num_threads(4)
