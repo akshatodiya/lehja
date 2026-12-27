@@ -20,6 +20,7 @@ In about four minutes you get a report like [this one](reports/kavya_hi_conversa
 
 - **Words:** Sarvam speech to text writes each clip back, and we count the words that differ.
 - **Extra sound:** a breath or laugh after the last word that nobody asked for.
+- **In short:** one plain sentence for each feeling, at the top.
 - **Compare:** two AI judges hear two clips of the same line and pick the one with the feeling.
 - **Listen:** add `--listen your_name` and a person hears single clips, blind (this part needs a Mac).
 

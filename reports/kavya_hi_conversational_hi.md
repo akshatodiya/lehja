@@ -2,6 +2,12 @@
 
 40 clips: 5 plain lines, 4 feelings, 2 takes.
 
+## In short
+
+- **Angry:** The voice changes, and both judges can tell. A person still has to say if it is heard.
+- **Happy:** The voice changes, and both judges can tell. A person still has to say if it is heard.
+- **Sad:** The judges do not agree. Let people listen before you use it.
+
 ## Does the voice change with the feeling?
 
 Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.

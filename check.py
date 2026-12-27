@@ -83,9 +83,22 @@ def judge(rows):
     return clips
 
 
+def verdict(clips, feeling):
+    """One plain sentence. Clear means at least 17 of 20 pairs right, our rule of thumb."""
+    right, pairs = zip(*(compare(clips, mark, feeling, "neutral") for mark in ("e_", "u_")))
+    clear = [r / n >= 0.85 for r, n in zip(right, pairs)]
+    if all(clear):
+        return "The voice changes, and both judges can tell. A person still has to say if it is heard."
+    if any(clear):
+        return "The judges do not agree. Let people listen before you use it."
+    return "No clear change from neutral."
+
+
 def report(clips, voice, language):
     of = lambda pair: f"{pair[0]} of {pair[1]}"
     lines = [f"# {voice}, {language}", "", f"{len(clips)} clips: {len(LINES)} plain lines, {len(FEELINGS)} feelings, 2 takes.", "",
+             "## In short", "",
+             *(f"- **{f.capitalize()}:** {verdict(clips, f)}" for f in ("angry", "happy", "sad")), "",
              "## Does the voice change with the feeling?", "",
              "Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.", "",
              "| Feeling | Against | emotion2vec | UTMOST |", "|---|---|---|---|"]
