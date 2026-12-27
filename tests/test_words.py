@@ -4,6 +4,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parents[1]))
 
+import listen_normal
 import listen_pairs
 import listen_scenes
 from harness import plain, word_errors
@@ -50,3 +51,14 @@ def test_pairs_share_line_and_voice():
     for feeling, other, first, second in pairs:
         a, b = (c.split("/")[1].split("_") for c in (first, second))
         assert a[:2] == b[:2] and {a[2], b[2]} == {feeling, other}
+
+
+def test_normal_voice_round():
+    trials = listen_normal.trials("L1")
+    clips, normals = [c for _, c in trials], [n for n, _ in trials if n]
+    assert len(clips) == len(set(clips)) == 48 and len(normals) == 24
+    assert not set(clips) & set(normals)
+    assert all(n == "" for n, _ in trials[:24])
+    for normal, clip in trials[24:]:
+        a, b = (c.split("/")[1].split("_") for c in (normal, clip))
+        assert a[0] == b[0] and a[1] != b[1] and a[2] == "neutral"

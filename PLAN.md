@@ -34,12 +34,22 @@ Added on 27 December after parts 1 and 2, before anyone heard a pair. Naming a f
 - **Guess, made now:** more than half right for angry against neutral, about half for angry against happy.
 - **Result:** counts for each kind, and an exact binomial test on all 24. If pairs are easy and single clips are not, the feeling is there but too weak to name.
 
+## 5. Does knowing the normal voice help?
+
+Added on 27 December after part 4, before anyone heard these clips. Angry is up to 8 semitones higher than neutral, so "too weak" does not explain part 2. Maybe the listener cannot tell an angry person from a person with a high voice.
+
+- **Clips:** 48 from the six voices not yet heard alone: angry, happy, sad and neutral. None was in part 4.
+- **First half:** 24 clips, each alone. **Second half:** 24 other clips, each after a neutral clip of the same voice saying a different line. The halves are not mixed, because a neutral clip would give the voice away.
+- **Question:** the usual six answers, for the last clip only.
+- **Guess, made now:** the asked feeling is heard more often in the second half.
+- **Result:** counts out of 18 emotional clips in each half, compared voice by voice and feeling by feeling with an exact McNemar test, and how often neutral is called emotional. The order is fixed, so practice or tiredness could also play a part.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
 - **Part 2: our guess was wrong.** The asked emotion was heard in 3 of 20 clips from the wide-gap voice (`kavya_hi_conversational`) and 5 of 20 from the small-gap one (`ashok_hi_character`). 31 of 40 sounded neutral.
 - **Part 3:** on 28 December.
-- **Part 4:** right 21 of 24 times, 7 of 8 for each kind, exact two-sided p = 0.0003. We guessed right for angry against neutral, and wrong for angry against happy, which was far better than half. One answer was "second" when typed, and the listener called it "not sure" before seeing any result. We count it as wrong.
+- **Part 4:** right 21 of 24 times, 7 of 8 for each kind, exact two-sided p = 0.0003. We guessed right for angry against neutral, and wrong for angry against happy, which was far better than half. One answer was "second" when typed, and the listener called it "not sure" before seeing any result. We count it as wrong. Our reading of it, "too weak to name", was itself wrong: the change is large when measured. Part 5 follows from that.
 
 ## Changes after this was written
 

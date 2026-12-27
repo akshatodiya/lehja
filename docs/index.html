@@ -87,7 +87,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
-    <h3>The feeling is there. It is just too faint to name.</h3>
+    <h3>The feeling is hard to name alone, and easy to hear side by side</h3>
     <p id="pair-text"></p>
     <div id="pairs"></div>
     <p id="pair-more"></p>
@@ -309,7 +309,7 @@ $("short").append(...[
 ].map(([big, text]) => el("li", {}, el("b", {textContent: big}), text)));
 $("pair-text").textContent = `Alone, our listener heard anger in ${N.ear_angry_person} of ${N.ear_angry} clips. So we played two clips together, same line and same voice, and asked which one sounds more angry, or more sad. Now the answer was right ${N.pairs_right} times out of ${N.pairs}. Guessing gives 12.`;
 meters("pairs", [["Angry against happy", N.pairs_happy, N.pairs_kind, "you"], ["Angry against neutral", N.pairs_neutral, N.pairs_kind, "you"], ["Sad against neutral", N.pairs_sad, N.pairs_kind, "you"]]);
-$("pair-more").textContent = `So the model does change its voice. The change was too small for our listener to name in a single clip, which is how people hear a voice in real life. An AI judge can pick up a change that small, so its high score does not mean people will feel it. Which of these two sounds more angry?`;
+$("pair-more").textContent = `So the model does change its voice, and not by a little: angry is 2 to 8 semitones higher than neutral, depending on the voice. But alone, that can pass for a person who simply has a high, sharp voice. We think our listener needed something to compare it with, and we are testing that next. Which of these two sounds more angry?`;
 examples("ex-pair", DATA.examples.pair, said);
 $("ex-pair").append(el("details", {className: "small soft"}, el("summary", {textContent: "Show the answer"}), `The ${DATA.examples.pair[0].asked === "angry" ? "first" : "second"} one was asked for angry, the other for happy.`));
 $("gaps").append(...DATA.gaps.flatMap(([voice, gap, apart]) => {

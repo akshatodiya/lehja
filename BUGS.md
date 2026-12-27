@@ -10,13 +10,13 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 - **How the clips were picked:** in the first round, 24 of 58 were clips our script had flagged. The second round used every clip of its two voices.
 - **Files:** `answers.csv`, `answers_scenes.csv`.
 
-## 2. The feeling is there, but too faint to name
+## 2. The feeling is clear only next to another clip
 
 - **Measured:** in 7 of 8 Hindi voices angry is clearly higher and sharper than happy. In `ashok_hi_character`, and in our first voice `ritu_hi_conversation`, the two are close.
 - **Heard:** the measured gap did not help. Anger was heard in 2 of 10 clips from the voice with the widest gap (`kavya_hi_conversational`) and 0 of 10 from the one with the smallest.
-- **Side by side:** with two clips of the same line and voice, our listener picked the angrier or sadder one 21 of 24 times. So the model does change its voice. The change is only too small to name in one clip.
+- **Side by side:** with two clips of the same line and voice, our listener picked the angrier or sadder one 21 of 24 times. So the model does change its voice, and angry is 2 to 8 semitones higher than neutral. Alone, that may pass for a person with a high, sharp voice.
 - **Watch out:** the emotion2vec judge called 18 of these 20 clips angry. A test that uses only that judge would miss this. UTMOST, another judge, said angry on only 2 of 30 clips in our first voice. Given two clips to compare, both judges agree with our listener.
-- **Idea:** make the emotion tags stronger, or let people set how strong they should be.
+- **Idea:** check each emotion with people who hear one clip and do not know the voice. A higher, sharper voice may not be enough to say anger.
 - **Files:** `answers_pairs.csv`, `voice_gap.csv`, `sharpness.csv`, `judges_voices.csv`.
 
 ## 3. Happy adds a breath or laugh nobody asked for
