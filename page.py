@@ -51,6 +51,7 @@ def main():
 
     people = pd.read_csv("judges_human.csv")
     people = people[people["set"] == "crema"]
+    flat = people[(people["people"] == "neutral") & (people["asked"] != "neutral")]
     same = pd.read_csv("same_voice.csv")
     pairs = pd.read_csv("answers_same.csv").merge(same, on="clip")
     emotional = pairs[pairs["emotion"].isin(["happy", "sad", "angry", "fear"])]
@@ -63,6 +64,7 @@ def main():
     numbers = {
         "human_clips": len(people), "human_judge": share(people["asked"], people["emotion2vec"]),
         "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
+        "flat": len(flat), "flat_judge": int((flat["emotion2vec"] == flat["asked"]).sum()),
         "heard": len(heard), "heard_right": int((heard["asked"] == heard["heard"]).sum()),
         "judge_right": int((heard["asked"] == heard["emotion2vec"]).sum()), "agree": int((heard["heard"] == heard["emotion2vec"]).sum()),
         "angry": len(angry), "angry_judge": int((angry["emotion2vec"] == "angry").sum()), "angry_person": int((angry["heard"] == "angry").sum()),

@@ -63,7 +63,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   <p class="soft">AI judges are a quick way to score an AI voice. Before trusting one, we checked it against people.</p>
 
   <section class="card">
-    <h3>The AI judge hears the instruction. People hear the voice.</h3>
+    <h3>The AI judge names a feeling even where people hear none</h3>
     <p>We first tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
     <div id="human"></div>
     <p class="soft small" id="human-note"></p>
@@ -97,6 +97,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
 
   <h2>How we tested</h2>
   <p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said. The AI judge is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen.</p>
+  <p>We are not the first to test these judges. <a href="https://arxiv.org/abs/2603.16483">Earlier work</a> found that emotion models struggle with AI voices and often miss feeling that people hear, and <a href="https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf">another study</a> found that the same family of judge can still rank whole systems well. So our warning is about single clips. We did not find another test like this on Hinglish.</p>
   <p><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding.</p>
 </main>
 <footer class="small soft">
@@ -197,7 +198,7 @@ function examples(id, list, line) {
 }
 const said = c => `${c.text}  ${c.meaning}`;
 meters("human", [["AI judge", N.human_judge, N.human_judge + "%", "ai"], ["People, from sound alone", N.human_crowd, N.human_crowd + "%", "you"]]);
-$("human-note").textContent = `${N.human_clips} random CREMA-D clips, each with votes from at least 7 people. The judge and the crowd gave the same answer on only ${N.human_agree}%. People could also pick disgust. The judge may have met these clips in training, which would lift its score.`;
+$("human-note").textContent = `${N.human_clips} random CREMA-D clips, each with votes from at least 7 people. On ${N.flat} emotional clips most people heard neutral, and the judge still named the actor's emotion on ${N.flat_judge} of them. The judge and the crowd gave the same answer on only ${N.human_agree}%. People could also pick disgust. The judge may have met these clips in training, which would lift its score.`;
 examples("ex-human", DATA.examples.human, c => `Actor was asked for ${c.asked}. The AI judge said ${c.judge}. ${c.votes} of ${c.voters} people heard neutral.`);
 meters("angry", [["AI judge heard anger", 100 * N.angry_judge / N.angry, `${N.angry_judge} of ${N.angry}`, "ai"], ["Our listener heard anger", 100 * N.angry_person / N.angry, `${N.angry_person} of ${N.angry}`, "you"]]);
 examples("ex-angry", DATA.examples.angry, said);

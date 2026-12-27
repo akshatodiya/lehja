@@ -1,8 +1,8 @@
 # /// script
 # requires-python = ">=3.11,<3.13"
-# dependencies = ["numpy", "pandas", "opensmile", "torch", "torchaudio", "funasr", "huggingface_hub", "transformers", "librosa"]
+# dependencies = ["numpy", "pandas", "opensmile", "torch", "torchaudio", "funasr", "huggingface_hub", "transformers", "librosa", "safetensors"]
 # ///
-"""Try the emotion judge on real people first. Writes judges_human.csv.
+"""Try the emotion judges on real people first. Writes judges_human.csv.
 
     uv run human.py
 
@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import pandas as pd
 
-from judges import emotion2vec
+from judges import emotion2vec, podcast
 
 FOLDER = pathlib.Path("clips/human")
 CREMA = "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/master/AudioWAV/"
@@ -71,13 +71,15 @@ def main():
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(fetch, first + second))
     clips = pd.concat([a, b], ignore_index=True)
-    clips["emotion2vec"] = emotion2vec(clips)
+    clips["emotion2vec"], clips["podcast"] = emotion2vec(clips), podcast(clips)
     clips.to_csv("judges_human.csv", index=False)
-    for name, group in clips.groupby("set"):
-        print(f"\n{name}: matches the actor's emotion on {(group['asked'] == group['emotion2vec']).mean():.0%}\n{pd.crosstab(group['asked'], group['emotion2vec'])}")
+    for judge in ("emotion2vec", "podcast"):
+        for name, group in clips.groupby("set"):
+            print(f"\n{judge}, {name}: matches the actor on {(group['asked'] == group[judge]).mean():.0%}\n{pd.crosstab(group['asked'], group[judge])}")
     crowd = clips[clips["set"] == "crema"]
-    print(f"\ncrowd matches the actor on {(crowd['asked'] == crowd['people']).mean():.0%}, judge matches the crowd on {(crowd['people'] == crowd['emotion2vec']).mean():.0%}")
-    print(pd.crosstab(crowd["asked"], crowd["people"]))
+    for judge in ("emotion2vec", "podcast"):
+        print(f"\n{judge} matches the crowd on {(crowd['people'] == crowd[judge]).mean():.0%}")
+    print(f"crowd matches the actor on {(crowd['asked'] == crowd['people']).mean():.0%}\n{pd.crosstab(crowd['asked'], crowd['people'])}")
 
 
 if __name__ == "__main__":

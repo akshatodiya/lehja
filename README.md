@@ -59,7 +59,8 @@ python3 scenes.py          # words against voice, Hindi against English, switch,
 uv run judge_scenes.py
 uv run cut.py              # cut switch and fade clips into single lines
 python3 listen_same.py your_name
-python3 listen_scenes.py your_name
+python3 fixes.py           # ways to make a weak emotion stronger
+python3 listen_scenes.py your_name scenes   # or pieces, or fixes
 ```
 
 `uv run page.py` builds the page in `docs/` from these results.
@@ -72,5 +73,6 @@ Day 3. The page is live. First finding: on 200 clips of real actors, the AI judg
 
 - [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D), actor clips and crowd votes, Open Database License.
 - [Rasa](https://arxiv.org/html/2407.14056v2) by AI4Bharat, Hindi actor clips, CC BY 4.0, through [this copy](https://huggingface.co/datasets/sumedhu/hindi-emotion-voice-references).
-- [emotion2vec](https://github.com/ddlBoJack/emotion2vec), [openSMILE](https://github.com/audeering/opensmile), [AST](https://github.com/YuanGongND/ast) and [ECAPA](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb), the automatic judges.
+- [emotion2vec](https://github.com/ddlBoJack/emotion2vec), [openSMILE](https://github.com/audeering/opensmile), [AST](https://github.com/YuanGongND/ast) and [ECAPA](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb), the automatic judges. A second emotion judge, [Vox-Profile WavLM](https://huggingface.co/tiantiaf/wavlm-large-categorical-emotion), is still being checked.
+- Earlier work on emotion judges and AI voices: [2603.16483](https://arxiv.org/abs/2603.16483), [Dr.EMO](https://arxiv.org/abs/2612.01849), [Cooper et al. 2026](https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf).
 - [Matlab Kya Tha](https://github.com/kazani-351/sarvam-year-end-2026) tested voice against words before us.

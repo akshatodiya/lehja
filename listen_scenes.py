@@ -1,6 +1,8 @@
-"""Blind listening test for the harder clips: words against voice, and Hindi against English.
+"""Blind listening test for the harder clips.
 
-    python3 listen_scenes.py your_name
+    python3 listen_scenes.py your_name scenes   words against voice, Hindi against English
+    python3 listen_scenes.py your_name pieces   single lines cut from the switch and fade clips
+    python3 listen_scenes.py your_name fixes    ways to make a weak emotion stronger
 
 Answer for the voice, not the words. The clips are picked evenly from every case, at
 random, without looking at what the judge said. Answers go to answers_scenes.csv.
@@ -14,15 +16,26 @@ import sys
 from listen import CHOICES, ask
 
 
-def pick(listener, done):
-    """One new clip from every case: test, language, words, emotion asked."""
-    with open("scenes.csv") as f:
-        rows = [r for r in csv.DictReader(f) if r["test"] in ("clash", "language")]
+def case(row, kind):
+    """What makes two clips the same case, or None to leave the clip out."""
+    if kind == "scenes":
+        return (row["test"], row["language"], row["words"], row["asked"]) if row["test"] in ("clash", "language") else None
+    if kind == "fixes":
+        return row["asked"], row["fix"]
+    if row["test"] == "fade" and (row["asked"] not in ("happy", "sad", "angry") or row["place"] not in "136"):
+        return None
+    return row["test"], row["first"], row["asked"], row["place"]
+
+
+def pick(listener, done, kind):
+    """One new clip from every case."""
+    with open(f"{kind}.csv") as f:
+        rows = [r for r in csv.DictReader(f) if case(r, kind)]
     order = random.Random(listener)
     order.shuffle(rows)
     cases = {}
     for r in rows:
-        cases.setdefault((r["test"], r["language"], r["words"], r["asked"]), []).append(r["clip"])
+        cases.setdefault(case(r, kind), []).append(r["clip"])
     rounds = min(sum(c in done for c in clips) for clips in cases.values())
     todo = [clips[rounds] for clips in cases.values() if clips[rounds] not in done]
     order.shuffle(todo)
@@ -30,11 +43,11 @@ def pick(listener, done):
 
 
 def main():
-    listener, done = sys.argv[1], set()
+    listener, kind, done = sys.argv[1], sys.argv[2], set()
     if os.path.exists("answers_scenes.csv"):
         with open("answers_scenes.csv") as f:
             done = {r["clip"] for r in csv.DictReader(f) if r["listener"] == listener}
-    todo = pick(listener, done)
+    todo = pick(listener, done, kind)
     print("What do you feel in the VOICE, not the words?  " + "  ".join(f"{k} {v}" for k, v in CHOICES.items()) + "  r replay")
     print("You can add a note after the number, like: 4 sounds like a taunt\n")
     for n, clip in enumerate(todo, 1):
