@@ -100,7 +100,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
-    <h3>Two AI judges give opposite verdicts, until they compare</h3>
+    <h3>Two AI judges give opposite verdicts on anger, until they compare</h3>
     <p>We gave 30 angry clips from our first voice to two AI judges. UTMOST, the second one, learned from 262 people rating emotional AI voices. How many did each one call angry?</p>
     <div id="flip"></div>
     <p id="flip-text"></p>
@@ -109,12 +109,14 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
     <div id="versus"></div>
     <p id="versus-text"></p>
     <p class="soft small" id="versus-note"></p>
+    <p>Comparing does not settle everything. For happy in <a href="https://github.com/akshatodiya/lehja/blob/main/reports/simran_enhi_companion_en.md">an English voice</a>, one judge was right in 20 of 20 pairs and the other in only 12. When they still disagree, a person has to listen.</p>
+    <p id="both"></p>
   </section>
 
   <section class="card">
     <h3>If you test an AI voice, do this</h3>
     <p><strong>1. Do not trust one AI judge that names the feeling.</strong> Another judge may say the opposite.</p>
-    <p><strong>2. Ask the judge to compare two clips</strong> of the same line and voice. Our two judges then agreed with each other and with our listener.</p>
+    <p><strong>2. Ask the judge to compare two clips</strong> of the same line and voice. For angry, our two judges then agreed with each other and with our listener.</p>
     <p><strong>3. Then play one clip to a person who does not know the voice.</strong> That is how users will hear it, and only a person can tell you if the feeling comes through.</p>
   </section>
 
@@ -303,6 +305,7 @@ meters("flip", [["emotion2vec, the judge used so far", N.tts_angry_first, N.tts_
 $("flip-text").textContent = `A report using only the first judge would say angry works. A report using only the second would say it fails. The second judge called ${N.tts_angry_happy} of the ${N.tts_angry} angry clips happy.`;
 $("flip-note").textContent = `Which one is closer to people? On ${N.actors} actor clips, UTMOST gave the crowd's answer on ${N.actors_listener}% and emotion2vec on ${N.actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on ${N.flat_first} of ${N.actors_flat}, UTMOST on ${N.flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.`;
 meters("versus", [["emotion2vec picked the angry one", N.versus_emotion2vec_happy, N.versus, "ai"], ["UTMOST picked the angry one", N.versus_utmost_happy, N.versus, "second"]]);
+$("both").textContent = `And even two judges that agree are not enough. Of the ${N.ear_angry} clips in test 1, both called ${N.ear_both} angry. Our listener heard anger in ${N.ear_both_heard || "none"} of those ${N.ear_both}.`;
 $("versus-text").textContent = "The judges that gave opposite verdicts now say almost the same thing, and so does our listener. So if you test a voice with an AI judge, give it two clips to compare. Then ask a person if the feeling can be heard in one clip, because comparing cannot tell you that.";
 $("versus-note").textContent = `A judge picks the clip it gives the higher angry score. We used every possible pair, so clips repeat and we give no range. In eight new voices: emotion2vec ${N.versus_emotion2vec_happy_new} and UTMOST ${N.versus_utmost_happy_new} of ${N.versus_new}. Guessing gives half.`;
 meters("angry", [["AI judge heard anger", N.ear_angry_first, N.ear_angry, "ai"], ["Our listener heard anger", N.ear_angry_person, N.ear_angry, "you"]]);

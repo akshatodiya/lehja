@@ -25,7 +25,7 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 - **Asked:** `<happy>` with no sound tag.
 - **Got:** 6 of 30 happy clips have 0.29 to 0.53 s of extra sound after the last word. No clip in the other emotions (0 of 120) passed our 0.2 s cutoff. Heard and confirmed, with the listener knowing these clips were flagged. It can feel cut off from the line.
 - **Clips:** 01_happy_3, 04_happy_2, 04_happy_3, 05_happy_1, 05_happy_2, 07_happy_3 in `results.csv`.
-- **Another voice too:** `kavya_hi_conversational` did it in 4 of 10 happy clips and 0 of 30 others. Found by the script, not yet heard by a person. See [the report](reports/kavya_hi_conversational_hi.md).
+- **Another voice too:** `kavya_hi_conversational` did it in 4 of 10 happy clips and 0 of 30 others. In English, `simran_enhi_companion` did it in 2 of 10 happy clips and 0 of 30 others. `ashok_hi_character` did it in 3 of 10 happy and 2 of 10 sad. Found by the script, not yet heard by a person. See [the reports](reports).
 - **Idea:** add the sound only when a sound tag asks for it, or say in the docs that happy may add one.
 
 ## 4. One harmless line always brings a quality warning

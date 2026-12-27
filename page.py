@@ -75,6 +75,7 @@ def main():
     gaps = pd.read_csv("data/voice_gap.csv")
     wide = ear["voice"] == gaps.loc[gaps["gap"].idxmax(), "voice"]
     ear_angry, ear_right = ear[ear["asked"] == "angry"], ear["heard"] == ear["asked"]
+    ear_both = (ear_angry["emotion2vec"] == "angry") & (ear_angry["utmost"] == "angry")
     actors_flat = actors[(actors["people"] == "neutral") & (actors["asked"] != "neutral")]
     two = pd.read_csv("data/answers_pairs.csv")
     two["right"] = [f"_{r.feeling}_" in {"first": r.first, "second": r.second}.get(r.heard, "") for r in two.itertuples()]
@@ -109,6 +110,7 @@ def main():
         "voices": len(gaps), "voices_apart": int(gaps["apart"].sum()), "ear": len(ear), "ear_neutral": int((ear["heard"] == "neutral").sum()),
         "ear_wide": int(ear_right[wide].sum()), "ear_wide_of": int(wide.sum()), "ear_small": int(ear_right[~wide].sum()), "ear_small_of": int((~wide).sum()),
         "ear_angry": len(ear_angry), "ear_angry_person": int((ear_angry["heard"] == "angry").sum()), "ear_angry_first": int((ear_angry["emotion2vec"] == "angry").sum()), "ear_angry_listener": int((ear_angry["utmost"] == "angry").sum()),
+        "ear_both": int(ear_both.sum()), "ear_both_heard": int((ear_both & (ear_angry["heard"] == "angry")).sum()),
         "plain": len(plain), "plain_right": int((plain["asked"] == plain["heard"]).sum()),
         "judge_right": int((plain["asked"] == plain["emotion2vec"]).sum()), "agree": int((plain["heard"] == plain["emotion2vec"]).sum()),
         "angry": len(angry), "angry_judge": int((angry["emotion2vec"] == "angry").sum()), "angry_person": int((angry["heard"] == "angry").sum()),
