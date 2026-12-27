@@ -7,7 +7,7 @@
     uv run listener_judge.py
 
 UTMOST learned from 262 people rating emotional AI voices, so it is asked our real
-question: what would a listener hear? It speaks English only by training, and it has
+question: what would a listener hear? It was trained on English and has
 no fear, so clips where we asked for fear get no match score.
 
 emos: how well the clip matches the emotion we asked for, 1 to 5.

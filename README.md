@@ -58,6 +58,7 @@ uv run same_voice.py       # is it still the same person in every emotion?
 python3 scenes.py          # words against voice, Hindi against English, switch, fade
 uv run judge_scenes.py
 uv run cut.py              # cut switch and fade clips into single lines
+uv run listener_judge.py   # ask a judge that learned from 262 listeners
 python3 listen_same.py your_name
 python3 fixes.py           # ways to make a weak emotion stronger
 python3 listen_scenes.py your_name scenes   # or pieces, or fixes
@@ -71,12 +72,17 @@ All answers, measurements and judge results are in the CSV files here. `uv run p
 
 ## Status
 
-Day 3. The page is live. First finding: on 200 clips of real actors, the AI judge names the asked emotion 91% of the time, people only 44%, and the two agree on 48%. The judge may have seen these clips in training. Our own listening is one person so far, so read it as a pilot.
+Day 3. The page is live. First finding: on 200 clips of real actors, the AI judge names the asked emotion 91% of the time, people only 44%, and the two agree on 48%. The judge may have seen these clips in training. 
+
+Second finding: change the judge and the verdict flips. On the same 30 angry clips, emotion2vec says angry on 27 and [UTMOST](https://arxiv.org/abs/2612.00824), which learned from listeners, on 2.
+
+Our own listening is one person so far, so read it as a pilot.
 
 ## Credits
 
 - [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D), actor clips and crowd votes, Open Database License.
 - [Rasa](https://arxiv.org/html/2407.14056v2) by AI4Bharat, Hindi actor clips, CC BY 4.0, through [this copy](https://huggingface.co/datasets/sumedhu/hindi-emotion-voice-references).
-- [emotion2vec](https://github.com/ddlBoJack/emotion2vec), [openSMILE](https://github.com/audeering/opensmile), [AST](https://github.com/YuanGongND/ast) and [ECAPA](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb), the automatic judges. A second emotion judge, [Vox-Profile WavLM](https://huggingface.co/tiantiaf/wavlm-large-categorical-emotion), is still being checked.
+- [emotion2vec](https://github.com/ddlBoJack/emotion2vec), [openSMILE](https://github.com/audeering/opensmile), [AST](https://github.com/YuanGongND/ast) and [ECAPA](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb), the automatic judges. A second emotion judge, [Vox-Profile WavLM](https://huggingface.co/tiantiaf/wavlm-large-categorical-emotion), is still being checked, so the page does not use it.
+- [UTMOST](https://github.com/sarulab-speech/UTMOST), the judge that learned from listeners, CC BY-NC 4.0.
 - Earlier work on emotion judges and AI voices: [2603.16483](https://arxiv.org/abs/2603.16483), [Dr.EMO](https://arxiv.org/abs/2612.01849), [Cooper et al. 2026](https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf).
 - [Matlab Kya Tha](https://github.com/kazani-351/sarvam-year-end-2026) tested voice against words before us.

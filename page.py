@@ -58,11 +58,20 @@ def main():
     extra = results["sound_after"] > 0.2
     angry = heard[heard["asked"] == "angry"]
     clash = second[(second["test"] == "clash") & (second["asked"] != "neutral") & (second["asked"] != second["words"])]
+    listener = pd.read_csv("judges_utmost.csv")[["clip", "utmost"]]
+    tts = pd.read_csv("judges.csv").merge(listener, on="clip")
+    tts_angry = tts[tts["emotion"] == "angry"]
+    actors = people[people["asked"] != "fear"].merge(listener, on="clip")  # UTMOST has no fear
+    actors_flat = actors[(actors["people"] == "neutral") & (actors["asked"] != "neutral")]
     share = lambda a, b: round(100 * float((a == b).mean()))
     numbers = {
         "human_clips": len(people), "human_judge": share(people["asked"], people["emotion2vec"]),
         "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
         "flat": len(flat), "flat_judge": int((flat["emotion2vec"] == flat["asked"]).sum()),
+        "tts_angry": len(tts_angry), "tts_angry_first": int((tts_angry["emotion2vec"] == "angry").sum()), "tts_angry_listener": int((tts_angry["utmost"] == "angry").sum()),
+        "tts_angry_happy": int((tts_angry["utmost"] == "happy").sum()),
+        "actors": len(actors), "actors_first": share(actors["people"], actors["emotion2vec"]), "actors_listener": share(actors["people"], actors["utmost"]),
+        "actors_flat": len(actors_flat), "flat_first": int((actors_flat["emotion2vec"] == actors_flat["asked"]).sum()), "flat_listener": int((actors_flat["utmost"] == actors_flat["asked"]).sum()),
         "heard": len(heard), "heard_right": int((heard["asked"] == heard["heard"]).sum()),
         "judge_right": int((heard["asked"] == heard["emotion2vec"]).sum()), "agree": int((heard["heard"] == heard["emotion2vec"]).sum()),
         "angry": len(angry), "angry_judge": int((angry["emotion2vec"] == "angry").sum()), "angry_person": int((angry["heard"] == "angry").sum()),
