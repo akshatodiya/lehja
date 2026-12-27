@@ -44,6 +44,15 @@ Added on 27 December after part 4, before anyone heard these clips. Angry is up 
 - **Guess, made now:** the asked feeling is heard more often in the second half.
 - **Result:** counts out of 18 emotional clips in each half, compared voice by voice and feeling by feeling with an exact McNemar test, and how often neutral is called emotional. The order is fixed, so practice or tiredness could also play a part.
 
+## 6. Is our listener too strict?
+
+Added on 27 December after an outside review and before the listener heard any of these clips. Maybe our listener calls almost everything neutral, whoever is speaking.
+
+- **Clips:** 25 actor clips from CREMA-D where at least 60% of the crowd heard the asked feeling: 10 angry, 8 neutral, 4 happy, 3 sad. Random order. The main question is anger. We had few happy and sad clips that a crowd agreed on.
+- **Question:** the same six answers, one clip at a time.
+- **Rule, set now:** if our listener names anger in 7 or more of the 10, the 2 of 20 in part 2 is not just a strict listener. With 4 or fewer, it probably is, and the page will say so. In between, we cannot tell.
+- **Limits:** these are American actors speaking English, so language and acting style differ too.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.

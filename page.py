@@ -127,7 +127,7 @@ def main():
     fooled = fooled.sort_values(["agreement", "voters"], ascending=False).drop_duplicates("asked").head(2)
     examples = {"human": [{**sound(r.clip, f"h{n}"), "asked": r.asked, "judge": r.emotion2vec, "votes": round(r.agreement * r.voters), "voters": int(r.voters)}
                           for n, r in enumerate(fooled.itertuples(), 1)]}
-    quiet = angry[(angry["emotion2vec"] == "angry") & (angry["heard"] == "neutral")].head(2)
+    quiet = ear_angry[(ear_angry["emotion2vec"] == "angry") & (ear_angry["heard"] == "neutral")].drop_duplicates("voice").head(2)
     examples["angry"] = [{**sound(r.clip, f"a{n}"), "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(quiet.itertuples(), 1)]
     pair = two[two["right"] & (two["feeling"] == "angry") & (two["against"] == "happy")].iloc[0]
     examples["pair"] = [{**sound(c, f"p{n}"), "text": HINDI[int(c.split("_")[2]) - 1], "meaning": ENGLISH[int(c.split("_")[2]) - 1], "asked": c.split("_")[3]}

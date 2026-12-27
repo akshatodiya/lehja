@@ -68,6 +68,7 @@ uv run judge_pairs.py      # let the judges compare two clips
 python3 listen_same.py your_name
 python3 listen_pairs.py your_name
 python3 listen_normal.py your_name
+python3 listen_people.py your_name
 python3 fixes.py           # ways to make a weak emotion stronger
 python3 listen_scenes.py your_name scenes   # or pieces, fixes, voices
 ```
