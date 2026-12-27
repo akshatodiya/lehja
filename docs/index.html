@@ -54,6 +54,11 @@ dt{color:var(--soft)}dd{margin:0;font-weight:600}
 .plots .name{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}
 .grid{stroke:var(--line)}
 .angry{fill:var(--angry)}.happy{fill:var(--happy)}.sad{fill:var(--sad)}.fear{fill:var(--fear)}
+.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 24px;margin:22px 0 6px;padding:0;list-style:none}
+.short li{border-top:2px solid var(--ink);padding-top:10px;font-size:16px;line-height:1.4}
+.short b{display:block;font-size:32px;font-weight:800;line-height:1.15}
+.gaps{display:grid;grid-template-columns:auto 1fr auto;gap:6px 14px;align-items:center;margin:14px 0;font-size:16px}
+.gaps i{height:12px;border-radius:0 4px 4px 0;background:var(--angry)}.gaps i.no{background:var(--soft)}
 .example{margin-top:12px}.example p{margin-top:8px}
 footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padding-top:22px}
 </style>
@@ -63,10 +68,11 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   <div class="word" lang="hi">लहजा</div>
   <h1>Lehja: The Art of Tone</h1>
   <p>Lehja means tone of voice. Not what you say, but how you say it. We asked Sarvam's latest TTS model to speak with feeling, then asked two kinds of judges what they heard: a person and an AI. They often disagree. Which one are you closer to?</p>
+  <ul class="short" id="short"></ul>
+  <p class="small soft">A pilot with one listener. <a href="#found">All findings</a></p>
 </header>
 <main>
   <section class="card" id="game" aria-live="polite"></section>
-  <p class="small soft" style="margin-top:12px">Short on time? <a href="#found">Go straight to what we found.</a></p>
 
   <h2 id="found">What we found</h2>
   <p class="soft">AI judges are a quick way to score an AI voice. Before trusting one, we checked it against people.</p>
@@ -89,17 +95,21 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
 
   <section class="card">
     <h3>The AI judge hears anger that our listener doesn't</h3>
-    <p>The same gap shows up on the AI voice. When we asked it to sound angry:</p>
+    <p>The same gap shows up on the AI voice. We asked two new Hindi voices to sound angry on plain lines:</p>
     <div id="angry"></div>
+    <p class="soft small" id="angry-note"></p>
     <p>The judge called both of these angry. Our listener heard no feeling in them.</p>
     <div id="ex-angry"></div>
   </section>
 
   <section class="card">
-    <h3>In one voice, angry and happy are nearly the same sound</h3>
+    <h3>A difference you can measure is not always one you can hear</h3>
     <p>Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
     <div class="plots" id="plots"></div>
-    <p class="soft small">Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral. We are now testing eight more voices.</p>
+    <p class="soft small">Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral.</p>
+    <p>So we tried eight more voices. The bar is the gap between angry and happy.</p>
+    <div class="gaps" id="gaps"></div>
+    <p id="gap-text"></p>
   </section>
 
   <section class="card">
@@ -130,7 +140,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   <h2>How we tested</h2>
   <p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said. The AI judge in the game is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen.</p>
   <p>We are not the first to test these judges. <a href="https://arxiv.org/abs/2603.16483">Earlier work</a> found that emotion models struggle with AI voices and often miss feeling that people hear, and <a href="https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf">another study</a> found that the same family of judge can still rank whole systems well. So our warning is about single clips. We did not find another test like this on Hinglish.</p>
-  <p><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding. "Likely" ranges are 95% intervals for more clips like these, not for other listeners.</p>
+  <p><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding. "Likely" ranges are 95% intervals for more clips like these, not for other listeners. Many clips share the same lines, so the true ranges are somewhat wider. We wrote the <a href="https://github.com/akshatodiya/lehja/blob/main/PLAN.md">rules for the voice test</a> before looking at it.</p>
 </main>
 <footer class="small soft">
   <p>Code and method: <a href="https://github.com/akshatodiya/lehja">github.com/akshatodiya/lehja</a>. Built for the Sarvam Year-End Hackathon, Beta Testers track.</p>
@@ -265,12 +275,23 @@ $("human-note").textContent = `${N.human_clips} random CREMA-D clips, each with 
 examples("ex-human", DATA.examples.human, c => `Actor was asked for ${c.asked}. The AI judge said ${c.judge}. ${c.votes} of ${c.voters} people heard neutral.`);
 meters("flip", [["emotion2vec, the AI judge above", N.tts_angry_first, N.tts_angry, "ai"], ["UTMOST, taught by listeners", N.tts_angry_listener, N.tts_angry, "second"]]);
 $("flip-text").textContent = `A report using only the first judge would say angry works. A report using only the second would say it fails. The second judge called ${N.tts_angry_happy} of the ${N.tts_angry} angry clips happy.`;
-$("flip-note").textContent = `Which one is closer to people? On ${N.actors} actor clips, UTMOST gave the crowd's answer on ${N.actors_listener}% and emotion2vec on ${N.actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on ${N.flat_first} of ${N.actors_flat}, UTMOST on ${N.flat_listener}. UTMOST learned from English and does not know fear, so fear clips are left out here. On our own listener's clips, neither judge was clearly closer.`;
-meters("angry", [["AI judge heard anger", N.angry_judge, N.angry, "ai"], ["Our listener heard anger", N.angry_person, N.angry, "you"]]);
+$("flip-note").textContent = `Which one is closer to people? On ${N.actors} actor clips, UTMOST gave the crowd's answer on ${N.actors_listener}% and emotion2vec on ${N.actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on ${N.flat_first} of ${N.actors_flat}, UTMOST on ${N.flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.`;
+meters("angry", [["AI judge heard anger", N.ear_angry_first, N.ear_angry, "ai"], ["Our listener heard anger", N.ear_angry_person, N.ear_angry, "you"]]);
+$("angry-note").textContent = `In our first round, with other voices: AI judge ${N.angry_judge} of ${N.angry}, listener ${N.angry_person} of ${N.angry}. UTMOST heard anger in ${N.ear_angry_listener} of the ${N.ear_angry} clips above.`;
 examples("ex-angry", DATA.examples.angry, said);
-$("happy").textContent = `${N.extra_happy} of ${N.happy} happy clips had an extra breath or laugh after the last word. It never happened in the other ${N.rest} clips. On another happy clip, our listener said the laugh felt cut off from the line.`;
+$("happy").textContent = `${N.extra_happy} of ${N.happy} happy clips had an extra breath or laugh after the last word. None of the other ${N.rest} clips passed the same 0.2 second cutoff. On another happy clip, our listener said the laugh felt cut off from the line.`;
 examples("ex-happy", DATA.examples.happy, said);
 $("clash").textContent = `We gave happy words a sad or angry voice, and sad words a happy or angry one. In ${N.clash} clips heard so far, ${N.clash_neutral} sounded neutral, the voice won ${N.clash_voice} times and the words won ${N.clash_words === 1 ? "once" : N.clash_words + " times"}. This is an early sign, not a result.`;
+$("short").append(...[
+  [`${N.ear_angry_first} vs ${N.ear_angry_person}`, `Of ${N.ear_angry} angry clips, the AI judge heard anger in ${N.ear_angry_first}. Our listener, in ${N.ear_angry_person}.`],
+  [`${N.tts_angry_first} vs ${N.tts_angry_listener}`, `Same ${N.tts_angry} angry clips, two AI judges, opposite verdicts.`],
+  [`${N.human_judge}% vs ${N.human_crowd}%`, "Real actors: how often the AI judge and a crowd named the acted emotion."],
+].map(([big, text]) => el("li", {}, el("b", {textContent: big}), text)));
+$("gaps").append(...DATA.gaps.flatMap(([voice, gap, apart]) => {
+  const bar = el("i", {className: apart ? "" : "no"}); bar.style.width = 100 * gap / 4 + "%";
+  return [el("span", {textContent: voice.split("_")[0]}), bar, el("span", {className: "soft", textContent: apart ? "apart" : "can't tell"})];
+}));
+$("gap-text").textContent = `In ${N.voices_apart} of ${N.voices} voices, angry and happy come apart in the measurements. Then our listener heard ${N.ear} clips, blind, from the voice with the widest gap and the one with the smallest. We guessed the wide gap would win. We were wrong: the asked emotion was heard in ${N.ear_wide} of ${N.ear_wide_of} clips from the wide one and ${N.ear_small} of ${N.ear_small_of} from the small one. ${N.ear_neutral} of ${N.ear} sounded neutral.`;
 examples("ex-clash", DATA.examples.clash, c => `${said(c)} Asked for ${c.asked}. Our listener heard neutral.`);
 $("more-fade").textContent = `Long text: we put one emotion tag before six plain lines, then played single lines. All ${N.fade_neutral} of ${N.fade} sounded neutral, even the first line.`;
 $("more-turn").textContent = `Changing emotion inside a clip: a change to happy was heard ${N.turn_happy} of ${N.turn_happy_of} times, a change to angry or sad ${N.turn_rest} of ${N.turn_rest_of}.`;

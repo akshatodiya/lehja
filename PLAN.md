@@ -25,6 +25,15 @@ The idea came from two voices, so those two do not count as proof. The test uses
 - **Result:** the share with the same answer, and Cohen's kappa. In CREMA-D, raters repeated their own answer about 70% of the time.
 - **If it is low,** we say so next to every listening number.
 
+## What came out
+
+- **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
+- **Part 2: our guess was wrong.** The asked emotion was heard in 3 of 20 clips from the wide-gap voice (`kavya_hi_conversational`) and 5 of 20 from the small-gap one (`ashok_hi_character`). 31 of 40 sounded neutral.
+- **Part 3:** on 28 December.
+
 ## Changes after this was written
 
-None.
+27 December, after parts 1 and 2 and before part 3, following an outside review:
+
+- Part 3 uses the 58 plain clips, not all 74. The other 16 have emotional words, which are easy to remember.
+- The seed is 28. "Low" means a kappa under 0.4.

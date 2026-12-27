@@ -60,10 +60,13 @@ uv run same_voice.py       # is it still the same person in every emotion?
 python3 scenes.py          # words against voice, Hindi against English, switch, fade
 uv run judge_scenes.py
 uv run cut.py              # cut switch and fade clips into single lines
+python3 voices.py          # eight Hindi voices
+uv run sharpness.py        # pitch and sharpness against neutral
+uv run voice_gap.py        # do angry and happy come apart?
 uv run listener_judge.py   # ask a judge that learned from 262 listeners
 python3 listen_same.py your_name
 python3 fixes.py           # ways to make a weak emotion stronger
-python3 listen_scenes.py your_name scenes   # or pieces, or fixes
+python3 listen_scenes.py your_name scenes   # or pieces, fixes, voices
 ```
 
 `uv run page.py` builds the page in `docs/` from these results.
@@ -80,11 +83,14 @@ checks the word counting and the listening rounds.
 
 ## Status
 
-Day 3. The page is live. First finding: on 200 clips of real actors, the AI judge names the asked emotion 91% of the time, people only 44%, and the two agree on 48%. The judge may have seen these clips in training. 
+Day 3. The page is live. What we have so far:
 
-Second finding: change the judge and the verdict flips. On the same 30 angry clips, emotion2vec says angry on 27 and [UTMOST](https://arxiv.org/abs/2612.00824), which learned from listeners, on 2.
+1. **The AI judge hears anger that a person does not.** On 20 angry clips from two voices, emotion2vec heard anger in 18, our listener in 2.
+2. **Change the judge and the verdict flips.** On the same 30 angry clips, emotion2vec says angry on 27 and [UTMOST](https://arxiv.org/abs/2612.00824), which learned from listeners, on 2.
+3. **Real actors show the same gap.** On 200 actor clips, emotion2vec names the acted emotion 91% of the time, a crowd 44.5%. The judge may have seen these clips in training.
+4. **A difference you can measure is not always one you can hear.** We wrote our guess in [PLAN.md](PLAN.md) first, and it was wrong.
 
-Our own listening is one person so far, so read it as a pilot.
+One person did our listening, so read it as a pilot.
 
 ## Credits
 

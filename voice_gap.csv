@@ -1,0 +1,9 @@
+voice,gap,p,angry_pitch,angry_sharp,happy_pitch,happy_sharp,p_holm,apart
+kavya_hi_conversational,3.68,0.0003,5.7,8.5,2.0,3.2,0.0021,True
+sanchita_hi_romantic,3.09,0.0003,4.4,6.5,2.4,2.9,0.0021,True
+rahul_hi_conversational,2.87,0.0005,7.9,5.4,3.2,2.7,0.0021,True
+kabir_hi_conversational,2.73,0.0003,8.2,6.1,3.6,2.2,0.0021,True
+roopa_hi_conversational,2.57,0.0003,6.0,7.1,2.7,4.8,0.0021,True
+simran_hi_conversation,2.3,0.0013,7.9,10.7,4.7,8.9,0.0039,True
+shubh_hi_stories_mixed,1.71,0.0041,7.3,5.4,3.2,3.3,0.0082,True
+ashok_hi_character,0.37,0.6057,3.2,6.8,4.4,6.9,0.6057,False

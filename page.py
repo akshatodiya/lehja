@@ -47,6 +47,7 @@ def main():
     second = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_scenes.csv"), on="clip")
     heard = pd.concat([first, second], ignore_index=True)
     assert heard["clip"].is_unique
+    plain = heard[~heard["clip"].str.contains("clash")]  # the words of the clash clips carry a feeling of their own
 
     people = pd.read_csv("judges_human.csv")
     people = people[people["set"] == "crema"]
@@ -57,7 +58,7 @@ def main():
     others = pairs[pairs["emotion"].str.startswith("other")]
     results = pd.read_csv("results.csv")
     extra = results["sound_after"] > 0.2
-    angry = heard[heard["asked"] == "angry"]
+    angry = plain[plain["asked"] == "angry"]
     shape = pd.read_csv("sharpness.csv")
     shape = {voice: g[["asked", "pitch", "sharp"]].values.tolist() for voice, g in shape.groupby("voice")}
     pieces = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_pieces.csv"), on="clip")
@@ -68,9 +69,13 @@ def main():
     listener = pd.read_csv("judges_utmost.csv")[["clip", "utmost"]]
     tts = pd.read_csv("judges.csv").merge(listener, on="clip")
     tts_angry = tts[tts["emotion"] == "angry"]
-    actors = people[people["asked"] != "fear"].merge(listener, on="clip")  # UTMOST has no fear
+    actors = people[(people["asked"] != "fear") & (people["people"] != "fear")].merge(listener, on="clip")  # UTMOST has no fear
+    ear = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_voices.csv"), on="clip").merge(listener, on="clip")
+    gaps = pd.read_csv("voice_gap.csv")
+    wide = ear["voice"] == gaps.loc[gaps["gap"].idxmax(), "voice"]
+    ear_angry, ear_right = ear[ear["asked"] == "angry"], ear["heard"] == ear["asked"]
     actors_flat = actors[(actors["people"] == "neutral") & (actors["asked"] != "neutral")]
-    share = lambda a, b: round(100 * float((a == b).mean()))
+    share = lambda a, b: round(100 * float((a == b).mean()), 1)
     numbers = {
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
         "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
@@ -79,8 +84,11 @@ def main():
         "tts_angry_happy": int((tts_angry["utmost"] == "happy").sum()),
         "actors": len(actors), "actors_first": share(actors["people"], actors["emotion2vec"]), "actors_listener": share(actors["people"], actors["utmost"]),
         "actors_flat": len(actors_flat), "flat_first": int((actors_flat["emotion2vec"] == actors_flat["asked"]).sum()), "flat_listener": int((actors_flat["utmost"] == actors_flat["asked"]).sum()),
-        "heard": len(heard), "heard_right": int((heard["asked"] == heard["heard"]).sum()),
-        "judge_right": int((heard["asked"] == heard["emotion2vec"]).sum()), "agree": int((heard["heard"] == heard["emotion2vec"]).sum()),
+        "voices": len(gaps), "voices_apart": int(gaps["apart"].sum()), "ear": len(ear), "ear_neutral": int((ear["heard"] == "neutral").sum()),
+        "ear_wide": int(ear_right[wide].sum()), "ear_wide_of": int(wide.sum()), "ear_small": int(ear_right[~wide].sum()), "ear_small_of": int((~wide).sum()),
+        "ear_angry": len(ear_angry), "ear_angry_person": int((ear_angry["heard"] == "angry").sum()), "ear_angry_first": int((ear_angry["emotion2vec"] == "angry").sum()), "ear_angry_listener": int((ear_angry["utmost"] == "angry").sum()),
+        "plain": len(plain), "plain_right": int((plain["asked"] == plain["heard"]).sum()),
+        "judge_right": int((plain["asked"] == plain["emotion2vec"]).sum()), "agree": int((plain["heard"] == plain["emotion2vec"]).sum()),
         "angry": len(angry), "angry_judge": int((angry["emotion2vec"] == "angry").sum()), "angry_person": int((angry["heard"] == "angry").sum()),
         "fade": len(fade), "fade_neutral": int((fade["heard"] == "neutral").sum()),
         "turn_happy": int(((turn["asked"] == "happy") & (turn["heard"] == "happy")).sum()), "turn_happy_of": int((turn["asked"] == "happy").sum()),
@@ -115,7 +123,7 @@ def main():
     examples["clash"] = [{**sound(r.clip, f"c{n}"), "text": r.text, "meaning": MEANING.get(r.text, ""), "asked": r.asked} for n, r in enumerate(fight.itertuples(), 1)]
     examples["same"] = [{**sound(c, f"s{n}"), "text": HINDI[5], "meaning": f"{ENGLISH[5]} ({e})"} for n, (c, e) in enumerate((("06_neutral_1", "neutral"), ("06_angry_1", "angry")), 1)]
 
-    (DOCS / "data.js").write_text("const DATA = " + json.dumps({"game": game, "numbers": numbers, "examples": examples, "shape": shape}, ensure_ascii=False) + ";\n")
+    (DOCS / "data.js").write_text("const DATA = " + json.dumps({"game": game, "numbers": numbers, "examples": examples, "shape": shape, "gaps": gaps[["voice", "gap", "apart"]].values.tolist()}, ensure_ascii=False) + ";\n")
 
 
 if __name__ == "__main__":

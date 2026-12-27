@@ -3,6 +3,7 @@
     python3 listen_scenes.py your_name scenes   words against voice, Hindi against English
     python3 listen_scenes.py your_name pieces   single lines cut from the switch and fade clips
     python3 listen_scenes.py your_name fixes    ways to make a weak emotion stronger
+    python3 listen_scenes.py your_name voices   the 40 clips from PLAN.md, part 2
 
 Answer for the voice, not the words. The clips are picked evenly from every case, at
 random, without looking at what the judge said. Answers go to answers_scenes.csv.
@@ -27,8 +28,21 @@ def case(row, kind):
     return row["test"], row["first"], row["asked"], row["place"]
 
 
+def two_voices(listener, done):
+    """Every angry and happy clip from the voices with the widest and the smallest gap."""
+    with open("voice_gap.csv") as f:
+        gaps = {r["voice"]: float(r["gap"]) for r in csv.DictReader(f)}
+    chosen = max(gaps, key=gaps.get), min(gaps, key=gaps.get)
+    with open("voices.csv") as f:
+        clips = [r["clip"] for r in csv.DictReader(f) if r["voice"] in chosen and r["asked"] in ("angry", "happy")]
+    random.Random(listener).shuffle(clips)
+    return [c for c in clips if c not in done]
+
+
 def pick(listener, done, kind):
     """One new clip from every case."""
+    if kind == "voices":
+        return two_voices(listener, done)
     with open(f"{kind}.csv") as f:
         rows = [r for r in csv.DictReader(f) if case(r, kind)]
     order = random.Random(listener)

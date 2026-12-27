@@ -27,7 +27,7 @@ KNOWN = ["neutral", "happy", "sad", "angry"]
 
 def clips():
     main = pd.read_csv("judges.csv").rename(columns={"emotion": "asked"})
-    parts = {"main": main, **{k: pd.read_csv(f"judges_{k}.csv") for k in ("human", "scenes", "pieces", "fixes")}}
+    parts = {"main": main, **{k: pd.read_csv(f"judges_{k}.csv") for k in ("human", "scenes", "pieces", "fixes", "voices")}}
     out = pd.concat([d[["clip", "asked"]].assign(set=k) for k, d in parts.items()])
     return out.drop_duplicates("clip").reset_index(drop=True)  # the plain fixes are main clips
 

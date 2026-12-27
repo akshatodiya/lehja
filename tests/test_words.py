@@ -34,3 +34,10 @@ def test_a_round_has_one_new_clip_per_case():
 def test_a_stopped_round_carries_on():
     first = listen_scenes.pick("L1", set(), "scenes")
     assert set(listen_scenes.pick("L1", set(first[:10]), "scenes")) == set(first[10:])
+
+
+def test_the_two_voice_round_is_balanced():
+    clips = listen_scenes.pick("L1", set(), "voices")
+    assert len(clips) == len(set(clips)) == 40
+    assert sum("_angry_" in c for c in clips) == 20
+    assert len({c.split("/")[1].split("_")[0] for c in clips}) == 2

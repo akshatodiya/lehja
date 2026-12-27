@@ -1,0 +1,401 @@
+clip,asked,voice,line,text
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_fear_1,fear,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_fear_1,fear,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_fear_1,fear,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_fear_1,fear,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_fear_1,fear,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_fear_1,fear,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_fear_1,fear,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_fear_1,fear,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_fear_1,fear,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_fear_1,fear,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_fear_1,fear,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_fear_1,fear,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_fear_1,fear,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_fear_1,fear,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_fear_1,fear,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_fear_1,fear,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_fear_1,fear,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_fear_1,fear,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_fear_1,fear,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_fear_1,fear,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_fear_1,fear,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_fear_1,fear,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_fear_1,fear,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_fear_1,fear,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_fear_1,fear,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_fear_1,fear,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_fear_1,fear,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_fear_1,fear,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_fear_1,fear,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_fear_1,fear,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_fear_1,fear,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_fear_1,fear,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_fear_1,fear,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_fear_1,fear,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_fear_1,fear,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_fear_1,fear,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_fear_1,fear,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_fear_1,fear,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_fear_1,fear,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_fear_1,fear,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/simran_02_neutral_2,neutral,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_happy_2,happy,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_sad_2,sad,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_angry_2,angry,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_02_fear_2,fear,simran_hi_conversation,2,Meeting पाँच बजे शुरू होगी।
+by_voice/simran_04_neutral_2,neutral,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_happy_2,happy,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_sad_2,sad,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_angry_2,angry,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_04_fear_2,fear,simran_hi_conversation,4,तुम्हारा phone table पर रखा है।
+by_voice/simran_06_neutral_2,neutral,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_happy_2,happy,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_sad_2,sad,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_angry_2,angry,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_06_fear_2,fear,simran_hi_conversation,6,उसने मुझे एक message भेजा है।
+by_voice/simran_07_neutral_2,neutral,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_happy_2,happy,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_sad_2,sad,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_angry_2,angry,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_07_fear_2,fear,simran_hi_conversation,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/simran_09_neutral_2,neutral,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_happy_2,happy,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_sad_2,sad,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_angry_2,angry,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/simran_09_fear_2,fear,simran_hi_conversation,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_02_neutral_2,neutral,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_happy_2,happy,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_sad_2,sad,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_angry_2,angry,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_02_fear_2,fear,kavya_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kavya_04_neutral_2,neutral,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_happy_2,happy,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_sad_2,sad,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_angry_2,angry,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_04_fear_2,fear,kavya_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kavya_06_neutral_2,neutral,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_happy_2,happy,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_sad_2,sad,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_angry_2,angry,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_06_fear_2,fear,kavya_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kavya_07_neutral_2,neutral,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_happy_2,happy,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_sad_2,sad,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_angry_2,angry,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_07_fear_2,fear,kavya_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kavya_09_neutral_2,neutral,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_happy_2,happy,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_sad_2,sad,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_angry_2,angry,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kavya_09_fear_2,fear,kavya_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_02_neutral_2,neutral,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_happy_2,happy,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_sad_2,sad,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_angry_2,angry,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_02_fear_2,fear,roopa_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/roopa_04_neutral_2,neutral,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_happy_2,happy,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_sad_2,sad,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_angry_2,angry,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_04_fear_2,fear,roopa_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/roopa_06_neutral_2,neutral,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_happy_2,happy,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_sad_2,sad,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_angry_2,angry,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_06_fear_2,fear,roopa_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/roopa_07_neutral_2,neutral,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_happy_2,happy,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_sad_2,sad,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_angry_2,angry,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_07_fear_2,fear,roopa_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/roopa_09_neutral_2,neutral,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_happy_2,happy,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_sad_2,sad,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_angry_2,angry,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/roopa_09_fear_2,fear,roopa_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_02_neutral_2,neutral,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_happy_2,happy,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_sad_2,sad,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_angry_2,angry,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_02_fear_2,fear,sanchita_hi_romantic,2,Meeting पाँच बजे शुरू होगी।
+by_voice/sanchita_04_neutral_2,neutral,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_happy_2,happy,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_sad_2,sad,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_angry_2,angry,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_04_fear_2,fear,sanchita_hi_romantic,4,तुम्हारा phone table पर रखा है।
+by_voice/sanchita_06_neutral_2,neutral,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_happy_2,happy,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_sad_2,sad,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_angry_2,angry,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_06_fear_2,fear,sanchita_hi_romantic,6,उसने मुझे एक message भेजा है।
+by_voice/sanchita_07_neutral_2,neutral,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_happy_2,happy,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_sad_2,sad,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_angry_2,angry,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_07_fear_2,fear,sanchita_hi_romantic,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/sanchita_09_neutral_2,neutral,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_happy_2,happy,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_sad_2,sad,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_angry_2,angry,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/sanchita_09_fear_2,fear,sanchita_hi_romantic,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_02_neutral_2,neutral,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_happy_2,happy,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_sad_2,sad,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_angry_2,angry,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_02_fear_2,fear,kabir_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/kabir_04_neutral_2,neutral,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_happy_2,happy,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_sad_2,sad,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_angry_2,angry,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_04_fear_2,fear,kabir_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/kabir_06_neutral_2,neutral,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_happy_2,happy,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_sad_2,sad,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_angry_2,angry,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_06_fear_2,fear,kabir_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/kabir_07_neutral_2,neutral,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_happy_2,happy,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_sad_2,sad,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_angry_2,angry,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_07_fear_2,fear,kabir_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/kabir_09_neutral_2,neutral,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_happy_2,happy,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_sad_2,sad,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_angry_2,angry,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/kabir_09_fear_2,fear,kabir_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_02_neutral_2,neutral,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_happy_2,happy,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_sad_2,sad,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_angry_2,angry,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_02_fear_2,fear,rahul_hi_conversational,2,Meeting पाँच बजे शुरू होगी।
+by_voice/rahul_04_neutral_2,neutral,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_happy_2,happy,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_sad_2,sad,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_angry_2,angry,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_04_fear_2,fear,rahul_hi_conversational,4,तुम्हारा phone table पर रखा है।
+by_voice/rahul_06_neutral_2,neutral,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_happy_2,happy,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_sad_2,sad,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_angry_2,angry,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_06_fear_2,fear,rahul_hi_conversational,6,उसने मुझे एक message भेजा है।
+by_voice/rahul_07_neutral_2,neutral,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_happy_2,happy,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_sad_2,sad,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_angry_2,angry,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_07_fear_2,fear,rahul_hi_conversational,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/rahul_09_neutral_2,neutral,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_happy_2,happy,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_sad_2,sad,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_angry_2,angry,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/rahul_09_fear_2,fear,rahul_hi_conversational,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_02_neutral_2,neutral,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_happy_2,happy,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_sad_2,sad,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_angry_2,angry,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_02_fear_2,fear,ashok_hi_character,2,Meeting पाँच बजे शुरू होगी।
+by_voice/ashok_04_neutral_2,neutral,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_happy_2,happy,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_sad_2,sad,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_angry_2,angry,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_04_fear_2,fear,ashok_hi_character,4,तुम्हारा phone table पर रखा है।
+by_voice/ashok_06_neutral_2,neutral,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_happy_2,happy,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_sad_2,sad,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_angry_2,angry,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_06_fear_2,fear,ashok_hi_character,6,उसने मुझे एक message भेजा है।
+by_voice/ashok_07_neutral_2,neutral,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_happy_2,happy,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_sad_2,sad,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_angry_2,angry,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_07_fear_2,fear,ashok_hi_character,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/ashok_09_neutral_2,neutral,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_happy_2,happy,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_sad_2,sad,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_angry_2,angry,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/ashok_09_fear_2,fear,ashok_hi_character,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_02_neutral_2,neutral,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_happy_2,happy,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_sad_2,sad,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_angry_2,angry,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_02_fear_2,fear,shubh_hi_stories_mixed,2,Meeting पाँच बजे शुरू होगी।
+by_voice/shubh_04_neutral_2,neutral,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_happy_2,happy,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_sad_2,sad,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_angry_2,angry,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_04_fear_2,fear,shubh_hi_stories_mixed,4,तुम्हारा phone table पर रखा है।
+by_voice/shubh_06_neutral_2,neutral,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_happy_2,happy,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_sad_2,sad,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_angry_2,angry,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_06_fear_2,fear,shubh_hi_stories_mixed,6,उसने मुझे एक message भेजा है।
+by_voice/shubh_07_neutral_2,neutral,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_happy_2,happy,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_sad_2,sad,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_angry_2,angry,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_07_fear_2,fear,shubh_hi_stories_mixed,7,गाड़ी घर के बाहर खड़ी है।
+by_voice/shubh_09_neutral_2,neutral,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_happy_2,happy,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_sad_2,sad,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_angry_2,angry,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
+by_voice/shubh_09_fear_2,fear,shubh_hi_stories_mixed,9,Driver नीचे wait कर रहा है।
