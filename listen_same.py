@@ -19,7 +19,7 @@ CHOICES = {"1": "same", "2": "different", "0": "not sure"}
 
 def pairs(listener):
     """The same pairs in the same order every time for one listener."""
-    with open("same_voice.csv") as f:
+    with open("data/same_voice.csv") as f:
         rows = sorted(csv.DictReader(f), key=lambda r: float(r["same_voice"]))
     pick = random.Random(listener)
     neutral = [r for r in rows if r["emotion"] == "neutral"]
@@ -38,15 +38,15 @@ def path(row):
 def main():
     listener = sys.argv[1]
     done = set()
-    if os.path.exists("answers_same.csv"):
-        with open("answers_same.csv") as f:
+    if os.path.exists("data/answers_same.csv"):
+        with open("data/answers_same.csv") as f:
             done = {r["clip"] for r in csv.DictReader(f) if r["listener"] == listener}
     todo = [p for p in pairs(listener) if p[1]["clip"] not in done]
     print("Same person in both clips?  1 same   2 different   0 not sure   r replay\n")
     for n, (first, second) in enumerate(todo, 1):
         answer = ask(f"{n}/{len(todo)}", [path(first), path(second)], CHOICES)
-        new = not os.path.exists("answers_same.csv")
-        with open("answers_same.csv", "a", newline="") as f:
+        new = not os.path.exists("data/answers_same.csv")
+        with open("data/answers_same.csv", "a", newline="") as f:
             out = csv.writer(f)
             if new:
                 out.writerow(["listener", "first", "clip", "heard", "note"])

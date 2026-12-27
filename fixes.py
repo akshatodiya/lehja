@@ -46,7 +46,7 @@ def main():
     FOLDER.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(3) as pool:
         rows = list(pool.map(make, fixes()))
-    with open("fixes.csv", "w", newline="") as f:
+    with open("data/fixes.csv", "w", newline="") as f:
         out = csv.DictWriter(f, rows[0].keys())
         out.writeheader()
         out.writerows(rows)

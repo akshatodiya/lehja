@@ -72,7 +72,7 @@ def main():
         list(pool.map(fetch, first + second))
     clips = pd.concat([a, b], ignore_index=True)
     clips["emotion2vec"], clips["podcast"] = emotion2vec(clips), podcast(clips)
-    clips.to_csv("judges_human.csv", index=False)
+    clips.to_csv("data/judges_human.csv", index=False)
     for judge in ("emotion2vec", "podcast"):
         for name, group in clips.groupby("set"):
             print(f"\n{judge}, {name}: matches the actor on {(group['asked'] == group[judge]).mean():.0%}\n{pd.crosstab(group['asked'], group[judge])}")

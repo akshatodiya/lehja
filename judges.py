@@ -47,15 +47,20 @@ def egemaps(clips):
     return answers
 
 
-def emotion2vec(clips):
+def emotion2vec_scores(clips):
+    """One row for each clip, one column for each of our five emotions."""
     model = AutoModel(model="emotion2vec/emotion2vec_plus_base", hub="hf", disable_update=True, log_level="ERROR")
     names = {"neutral": "neutral", "happy": "happy", "sad": "sad", "angry": "angry", "fearful": "fear"}
-    answers = []
+    rows = []
     for c in clips["clip"]:
         reply = model.generate(f"clips/{c}.wav", granularity="utterance", extract_embedding=False, disable_pbar=True)[0]
         scores = {label.split("/")[-1]: score for label, score in zip(reply["labels"], reply["scores"])}
-        answers.append(names[max(names, key=scores.get)])
-    return answers
+        rows.append({ours: scores[theirs] for theirs, ours in names.items()})
+    return pd.DataFrame(rows, index=clips.index)
+
+
+def emotion2vec(clips):
+    return emotion2vec_scores(clips).idxmax(axis=1).tolist()
 
 
 class Podcast(torch.nn.Module):
@@ -106,13 +111,13 @@ def sounds(clips):
 
 
 def main():
-    clips = pd.read_csv("results.csv")
+    clips = pd.read_csv("data/results.csv")
     out = clips[["clip", "line", "emotion"]].copy()
     out["egemaps"] = egemaps(clips)
     out["emotion2vec"] = emotion2vec(clips)
     out["podcast"] = podcast(clips)
     out["sigh"], out["laugh"] = sounds(clips)
-    out.to_csv("judges.csv", index=False)
+    out.to_csv("data/judges.csv", index=False)
     for judge in ("egemaps", "emotion2vec", "podcast"):
         print(f"\n{pd.crosstab(out['emotion'], out[judge])}")
         print(f"{judge} matches the tag on {(out['emotion'] == out[judge]).mean():.0%} of clips. Guessing gives 20%.")

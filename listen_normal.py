@@ -17,11 +17,11 @@ FEELINGS = ("angry", "happy", "sad", "neutral")
 
 def trials(listener):
     """Return (normal voice or empty, clip) for both halves, the same every time for one listener."""
-    with open("voices.csv") as f:
+    with open("data/voices.csv") as f:
         rows = list(csv.DictReader(f))
-    with open("answers_pairs.csv") as f:
+    with open("data/answers_pairs.csv") as f:
         used = {c for r in csv.DictReader(f) for c in (r["first"], r["second"])}
-    with open("answers_scenes.csv") as f:
+    with open("data/answers_scenes.csv") as f:
         heard_alone = {r["clip"] for r in csv.DictReader(f)}
     known = {r["voice"] for r in rows if r["clip"] in heard_alone}
     order, alone, after = random.Random(listener), [], []
@@ -40,8 +40,8 @@ def trials(listener):
 
 def main():
     listener, done = sys.argv[1], set()
-    if os.path.exists("answers_normal.csv"):
-        with open("answers_normal.csv") as f:
+    if os.path.exists("data/answers_normal.csv"):
+        with open("data/answers_normal.csv") as f:
             done = {r["clip"] for r in csv.DictReader(f) if r["listener"] == listener}
     todo = [t for t in trials(listener) if t[1] not in done]
     print("What do you feel in the voice?  " + "  ".join(f"{k} {v}" for k, v in CHOICES.items()) + "  r replay\n")
@@ -51,8 +51,8 @@ def main():
             input("\nSecond half. You now hear two clips. The first is the person's NORMAL voice. Answer for the SECOND one only. Press Enter.\n")
             told = True
         answer = ask(f"{n}/{len(todo)}", [f"clips/{c}.wav" for c in (normal, clip) if c], CHOICES)
-        new = not os.path.exists("answers_normal.csv")
-        with open("answers_normal.csv", "a", newline="") as f:
+        new = not os.path.exists("data/answers_normal.csv")
+        with open("data/answers_normal.csv", "a", newline="") as f:
             out = csv.writer(f)
             if new:
                 out.writerow(["listener", "normal", "clip", "heard", "note"])

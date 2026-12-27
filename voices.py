@@ -36,7 +36,7 @@ def main():
             for take in (1, 2) for voice in VOICES for n in LINES for emotion in EMOTIONS]
     with ThreadPoolExecutor(3) as pool:
         rows = list(pool.map(make, rows))
-    with open("voices.csv", "w", newline="") as f:
+    with open("data/voices.csv", "w", newline="") as f:
         out = csv.DictWriter(f, rows[0].keys())
         out.writeheader()
         out.writerows(rows)

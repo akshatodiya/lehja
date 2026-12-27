@@ -53,11 +53,11 @@ def cut(row):
 
 def main():
     FOLDER.mkdir(parents=True, exist_ok=True)
-    with open("scenes.csv") as f:
+    with open("data/scenes.csv") as f:
         rows = [r for r in csv.DictReader(f) if r["test"] in ("switch", "fade")]
     with ThreadPoolExecutor(4) as pool:
         pieces = [p for group in pool.map(cut, rows) for p in group]
-    with open("pieces.csv", "w", newline="") as f:
+    with open("data/pieces.csv", "w", newline="") as f:
         out = csv.DictWriter(f, pieces[0].keys())
         out.writeheader()
         out.writerows(pieces)

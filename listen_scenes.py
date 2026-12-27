@@ -30,10 +30,10 @@ def case(row, kind):
 
 def two_voices(listener, done):
     """Every angry and happy clip from the voices with the widest and the smallest gap."""
-    with open("voice_gap.csv") as f:
+    with open("data/voice_gap.csv") as f:
         gaps = {r["voice"]: float(r["gap"]) for r in csv.DictReader(f)}
     chosen = max(gaps, key=gaps.get), min(gaps, key=gaps.get)
-    with open("voices.csv") as f:
+    with open("data/voices.csv") as f:
         clips = [r["clip"] for r in csv.DictReader(f) if r["voice"] in chosen and r["asked"] in ("angry", "happy")]
     random.Random(listener).shuffle(clips)
     return [c for c in clips if c not in done]
@@ -43,7 +43,7 @@ def pick(listener, done, kind):
     """One new clip from every case."""
     if kind == "voices":
         return two_voices(listener, done)
-    with open(f"{kind}.csv") as f:
+    with open(f"data/{kind}.csv") as f:
         rows = [r for r in csv.DictReader(f) if case(r, kind)]
     order = random.Random(listener)
     order.shuffle(rows)
@@ -58,16 +58,16 @@ def pick(listener, done, kind):
 
 def main():
     listener, kind, done = sys.argv[1], sys.argv[2], set()
-    if os.path.exists("answers_scenes.csv"):
-        with open("answers_scenes.csv") as f:
+    if os.path.exists("data/answers_scenes.csv"):
+        with open("data/answers_scenes.csv") as f:
             done = {r["clip"] for r in csv.DictReader(f) if r["listener"] == listener}
     todo = pick(listener, done, kind)
     print("What do you feel in the VOICE, not the words?  " + "  ".join(f"{k} {v}" for k, v in CHOICES.items()) + "  r replay")
     print("You can add a note after the number, like: 4 sounds like a taunt\n")
     for n, clip in enumerate(todo, 1):
         answer = ask(f"{n}/{len(todo)}", [f"clips/{clip}.wav"], CHOICES)
-        new = not os.path.exists("answers_scenes.csv")
-        with open("answers_scenes.csv", "a", newline="") as f:
+        new = not os.path.exists("data/answers_scenes.csv")
+        with open("data/answers_scenes.csv", "a", newline="") as f:
             out = csv.writer(f)
             if new:
                 out.writerow(["listener", "clip", "heard", "note"])

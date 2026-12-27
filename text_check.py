@@ -39,7 +39,7 @@ def main():
     rows += CONTROLS.items()
     with ThreadPoolExecutor(4) as pool:
         guesses = list(pool.map(guess, [text for _, text in rows for _ in range(ASKS)]))
-    with open("text_check.csv", "w", newline="") as f:
+    with open("data/text_check.csv", "w", newline="") as f:
         out = csv.writer(f)
         out.writerow(["text", "expected", "guesses", "matches"])
         for i, (expected, text) in enumerate(rows):

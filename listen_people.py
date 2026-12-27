@@ -18,7 +18,7 @@ WANTED, AGREE = {"angry": 10, "neutral": 8, "happy": 4, "sad": 3}, 0.6  # few ha
 
 def clips(listener):
     """Clips where at least 60% of the crowd chose what the actor was asked for."""
-    with open("judges_human.csv") as f:
+    with open("data/judges_human.csv") as f:
         rows = [r for r in csv.DictReader(f) if r["set"] == "crema" and r["asked"] == r["people"] and float(r["agreement"]) >= AGREE]
     order, out = random.Random(listener), []
     for feeling, count in WANTED.items():
@@ -29,15 +29,15 @@ def clips(listener):
 
 def main():
     listener, done = sys.argv[1], set()
-    if os.path.exists("answers_people.csv"):
-        with open("answers_people.csv") as f:
+    if os.path.exists("data/answers_people.csv"):
+        with open("data/answers_people.csv") as f:
             done = {r["clip"] for r in csv.DictReader(f) if r["listener"] == listener}
     todo = [c for c in clips(listener) if c not in done]
     print("Real people this time. What do you feel in the voice?  " + "  ".join(f"{k} {v}" for k, v in CHOICES.items()) + "  r replay\n")
     for n, clip in enumerate(todo, 1):
         answer = ask(f"{n}/{len(todo)}", [f"clips/{clip}.wav"], CHOICES)
-        new = not os.path.exists("answers_people.csv")
-        with open("answers_people.csv", "a", newline="") as f:
+        new = not os.path.exists("data/answers_people.csv")
+        with open("data/answers_people.csv", "a", newline="") as f:
             out = csv.writer(f)
             if new:
                 out.writerow(["listener", "clip", "heard", "note"])

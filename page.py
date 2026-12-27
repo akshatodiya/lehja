@@ -42,49 +42,49 @@ def sound(clip, number):
 
 
 def main():
-    first = pd.read_csv("answers.csv").merge(pd.read_csv("judges.csv"), on="clip")
+    first = pd.read_csv("data/answers.csv").merge(pd.read_csv("data/judges.csv"), on="clip")
     first["text"] = first["line"].map(lambda n: HINDI[n - 1])
     first["asked"], first["words"] = first["emotion"], "neutral"
-    second = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_scenes.csv"), on="clip")
+    second = pd.read_csv("data/answers_scenes.csv").merge(pd.read_csv("data/judges_scenes.csv"), on="clip")
     heard = pd.concat([first, second], ignore_index=True)
     assert heard["clip"].is_unique
     plain = heard[~heard["clip"].str.contains("clash")]  # the words of the clash clips carry a feeling of their own
 
-    people = pd.read_csv("judges_human.csv")
+    people = pd.read_csv("data/judges_human.csv")
     people = people[people["set"] == "crema"]
     flat = people[(people["people"] == "neutral") & (people["asked"] != "neutral")]
-    same = pd.read_csv("same_voice.csv")
-    pairs = pd.read_csv("answers_same.csv").merge(same, on="clip")
+    same = pd.read_csv("data/same_voice.csv")
+    pairs = pd.read_csv("data/answers_same.csv").merge(same, on="clip")
     emotional = pairs[pairs["emotion"].isin(["happy", "sad", "angry", "fear"])]
     others = pairs[pairs["emotion"].str.startswith("other")]
-    results = pd.read_csv("results.csv")
+    results = pd.read_csv("data/results.csv")
     extra = results["sound_after"] > 0.2
     angry = plain[plain["asked"] == "angry"]
-    shape = pd.read_csv("sharpness.csv")
+    shape = pd.read_csv("data/sharpness.csv")
     shape = {voice: g[["asked", "pitch", "sharp"]].values.tolist() for voice, g in shape.groupby("voice")}
-    pieces = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_pieces.csv"), on="clip")
+    pieces = pd.read_csv("data/answers_scenes.csv").merge(pd.read_csv("data/judges_pieces.csv"), on="clip")
     fade, turn = pieces[pieces["test"] == "fade"], pieces[(pieces["test"] == "switch") & (pieces["place"] == 2)]
-    fixes = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("fixes.csv"), on="clip")
+    fixes = pd.read_csv("data/answers_scenes.csv").merge(pd.read_csv("data/fixes.csv"), on="clip")
     fixes = fixes[fixes["fix"] != "plain"]
     clash = second[(second["test"] == "clash") & (second["asked"] != "neutral") & (second["asked"] != second["words"])]
-    listener = pd.read_csv("judges_utmost.csv")[["clip", "utmost"]]
-    tts = pd.read_csv("judges.csv").merge(listener, on="clip")
+    listener = pd.read_csv("data/judges_utmost.csv")[["clip", "utmost"]]
+    tts = pd.read_csv("data/judges.csv").merge(listener, on="clip")
     tts_angry = tts[tts["emotion"] == "angry"]
     actors = people[(people["asked"] != "fear") & (people["people"] != "fear")].merge(listener, on="clip")  # UTMOST has no fear
-    ear = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_voices.csv"), on="clip").merge(listener, on="clip")
-    gaps = pd.read_csv("voice_gap.csv")
+    ear = pd.read_csv("data/answers_scenes.csv").merge(pd.read_csv("data/judges_voices.csv"), on="clip").merge(listener, on="clip")
+    gaps = pd.read_csv("data/voice_gap.csv")
     wide = ear["voice"] == gaps.loc[gaps["gap"].idxmax(), "voice"]
     ear_angry, ear_right = ear[ear["asked"] == "angry"], ear["heard"] == ear["asked"]
     actors_flat = actors[(actors["people"] == "neutral") & (actors["asked"] != "neutral")]
-    two = pd.read_csv("answers_pairs.csv")
+    two = pd.read_csv("data/answers_pairs.csv")
     two["right"] = [f"_{r.feeling}_" in {"first": r.first, "second": r.second}.get(r.heard, "") for r in two.itertuples()]
     kinds = two.groupby(["feeling", "against"])["right"].sum()
-    versus = pd.read_csv("judge_pairs.csv")
+    versus = pd.read_csv("data/judge_pairs.csv")
     versus = versus[versus["feeling"] == "angry"].assign(new=versus["voice"] != VOICE).groupby(["new", "judge", "against"])["pair_right"].sum()
-    versus_of = pd.read_csv("judge_pairs.csv").query("judge == 'utmost' and feeling == 'angry' and against == 'happy'")
-    real = pd.read_csv("answers_people.csv").merge(people, on="clip")
+    versus_of = pd.read_csv("data/judge_pairs.csv").query("judge == 'utmost' and feeling == 'angry' and against == 'happy'")
+    real = pd.read_csv("data/answers_people.csv").merge(people, on="clip")
     real_angry = real[real["asked"] == "angry"]
-    normal = pd.read_csv("answers_normal.csv").merge(pd.read_csv("judges_voices.csv"), on="clip")
+    normal = pd.read_csv("data/answers_normal.csv").merge(pd.read_csv("data/judges_voices.csv"), on="clip")
     calm = normal[normal["asked"] == "neutral"]
     normal = normal[normal["asked"] != "neutral"]
     helped, said_it = normal["normal"].notna(), normal["heard"] == normal["asked"]

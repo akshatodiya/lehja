@@ -26,8 +26,8 @@ KNOWN = ["neutral", "happy", "sad", "angry"]
 
 
 def clips():
-    main = pd.read_csv("judges.csv").rename(columns={"emotion": "asked"})
-    parts = {"main": main, **{k: pd.read_csv(f"judges_{k}.csv") for k in ("human", "scenes", "pieces", "fixes", "voices")}}
+    main = pd.read_csv("data/judges.csv").rename(columns={"emotion": "asked"})
+    parts = {"main": main, **{k: pd.read_csv(f"data/judges_{k}.csv") for k in ("human", "scenes", "pieces", "fixes", "voices")}}
     out = pd.concat([d[["clip", "asked"]].assign(set=k) for k, d in parts.items()])
     return out.drop_duplicates("clip").reset_index(drop=True)  # the plain fixes are main clips
 
@@ -47,7 +47,7 @@ def main():
     todo["quality"] = [round(r["qmos"], 2) for r in replies]
     for e in KNOWN:
         todo[f"p_{e}"] = [round(r["category"][e.capitalize()], 3) for r in replies]
-    todo.to_csv("judges_utmost.csv" if parts == 1 else f"judges_utmost_{part}.csv", index=False)
+    todo.to_csv("data/judges_utmost.csv" if parts == 1 else f"data/judges_utmost_{part}.csv", index=False)
     print(len(todo), "clips judged")
 
 

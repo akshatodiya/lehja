@@ -34,9 +34,9 @@ def plain(word):
     return "".join(c for c in word if c.isalnum() or (unicodedata.category(c) in ("Mn", "Mc") and c != "\u093c"))
 
 
-def transcribe(audio):
+def transcribe(audio, language="hi-IN"):
     edge = uuid.uuid4().hex
-    fields = {"model": "saaras:v4", "language_code": "hi-IN", "mode": "verbatim", "timestamp_granularity": "word"}
+    fields = {"model": "saaras:v4", "language_code": language, "mode": "verbatim", "timestamp_granularity": "word"}
     body = "".join(f'--{edge}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k, v in fields.items())
     body += f'--{edge}\r\nContent-Disposition: form-data; name="file"; filename="clip.wav"\r\nContent-Type: audio/wav\r\n\r\n'
     return call("speech-to-text", body.encode() + audio + f"\r\n--{edge}--\r\n".encode(), f"multipart/form-data; boundary={edge}")
@@ -132,7 +132,7 @@ def main():
             flags.append("close to neutral")
         row["flags"] = ", ".join(flags)
 
-    with open("results.csv", "w", newline="") as f:
+    with open("data/results.csv", "w", newline="") as f:
         out = csv.DictWriter(f, rows[0].keys())
         out.writeheader()
         out.writerows({k: round(float(v), 2) if isinstance(v, (float, np.floating)) else v for k, v in row.items()} for row in rows)

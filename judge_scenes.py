@@ -16,18 +16,18 @@ from judges import emotion2vec, podcast
 
 
 def main():
-    scenes = pd.read_csv("scenes.csv")
+    scenes = pd.read_csv("data/scenes.csv")
     sets = {
         "scenes": (scenes[scenes["test"].isin(["clash", "language"])].copy(), ["test", "language", "words"]),  # the others change inside the clip
-        "pieces": (pd.read_csv("pieces.csv"), ["test", "first", "place"]),
-        "fixes": (pd.read_csv("fixes.csv"), ["fix"]),
-        "voices": (pd.read_csv("voices.csv"), ["voice"]),
+        "pieces": (pd.read_csv("data/pieces.csv"), ["test", "first", "place"]),
+        "fixes": (pd.read_csv("data/fixes.csv"), ["fix"]),
+        "voices": (pd.read_csv("data/voices.csv"), ["voice"]),
     }
     if len(sys.argv) > 1:  # only the sets you name
         sets = {name: sets[name] for name in sys.argv[1:]}
     for name, (clips, groups) in sets.items():
         clips["emotion2vec"], clips["podcast"] = emotion2vec(clips), podcast(clips)
-        clips.to_csv(f"judges_{name}.csv", index=False)
+        clips.to_csv(f"data/judges_{name}.csv", index=False)
         for judge in ("emotion2vec", "podcast"):
             for key, group in clips.groupby(groups):
                 print(f"\n{judge}, {name}: {', '.join(map(str, key))}\n{pd.crosstab(group['asked'], group[judge])}")

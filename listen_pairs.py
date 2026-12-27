@@ -19,7 +19,7 @@ CHOICES = {"1": "first", "2": "second", "0": "not sure"}
 
 def pairs(listener):
     """One pair of every kind from each voice, the same every time for one listener."""
-    with open("voices.csv") as f:
+    with open("data/voices.csv") as f:
         rows = list(csv.DictReader(f))
     order, out = random.Random(listener), []
     for voice in sorted({r["voice"] for r in rows}):
@@ -35,15 +35,15 @@ def pairs(listener):
 
 def main():
     listener, done = sys.argv[1], set()
-    if os.path.exists("answers_pairs.csv"):
-        with open("answers_pairs.csv") as f:
+    if os.path.exists("data/answers_pairs.csv"):
+        with open("data/answers_pairs.csv") as f:
             done = {(r["first"], r["second"]) for r in csv.DictReader(f) if r["listener"] == listener}
     todo = [p for p in pairs(listener) if p[2:] not in done]
     print("Two clips, same line, same voice.   1 first   2 second   0 not sure   r replay\n")
     for n, (feeling, other, first, second) in enumerate(todo, 1):
         answer = ask(f"{n}/{len(todo)} Which sounds more {feeling.upper()}?", [f"clips/{first}.wav", f"clips/{second}.wav"], CHOICES)
-        new = not os.path.exists("answers_pairs.csv")
-        with open("answers_pairs.csv", "a", newline="") as f:
+        new = not os.path.exists("data/answers_pairs.csv")
+        with open("data/answers_pairs.csv", "a", newline="") as f:
             out = csv.writer(f)
             if new:
                 out.writerow(["listener", "feeling", "against", "first", "second", "heard", "note"])

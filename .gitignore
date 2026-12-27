@@ -4,4 +4,4 @@ __pycache__/
 .DS_Store
 feedback.md
 /clips/
-judges_utmost_*.csv
+data/judges_utmost_*.csv

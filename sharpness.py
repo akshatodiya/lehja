@@ -21,11 +21,11 @@ FEATURES = {"F0semitoneFrom27.5Hz_sma3nz_percentile50.0": "pitch", "alphaRatioV_
 
 
 def main():
-    first = pd.read_csv("results.csv").assign(voice=VOICE).rename(columns={"emotion": "asked"})
-    second = pd.read_csv("scenes.csv").query("test == 'language' and language == 'hi-IN'")
+    first = pd.read_csv("data/results.csv").assign(voice=VOICE).rename(columns={"emotion": "asked"})
+    second = pd.read_csv("data/scenes.csv").query("test == 'language' and language == 'hi-IN'")
     parts = [first, second.assign(line=second["clip"].str.extract(r"_(\d\d)_")[0].astype(int))]
-    if pathlib.Path("voices.csv").exists():
-        parts.append(pd.read_csv("voices.csv"))
+    if pathlib.Path("data/voices.csv").exists():
+        parts.append(pd.read_csv("data/voices.csv"))
     out = pd.concat([p[["clip", "asked", "voice", "line"]] for p in parts], ignore_index=True)
 
     smile = opensmile.Smile(opensmile.FeatureSet.eGeMAPSv02, opensmile.FeatureLevel.Functionals)
@@ -35,7 +35,7 @@ def main():
     neutral = out[out["asked"] == "neutral"].groupby(["voice", "line"])[["pitch", "sharp"]].mean()
     for name in ("pitch", "sharp"):
         out[name] = (out[name] - [neutral.loc[(v, n), name] for v, n in zip(out["voice"], out["line"])]).round(2)
-    out.to_csv("sharpness.csv", index=False)
+    out.to_csv("data/sharpness.csv", index=False)
     print(out.groupby(["voice", "asked"])[["pitch", "sharp"]].mean().round(1).unstack())
 
 

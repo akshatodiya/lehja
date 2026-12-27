@@ -36,7 +36,7 @@ def p_value(x, angry, lines):
 
 
 def main():
-    clips = pd.read_csv("sharpness.csv")
+    clips = pd.read_csv("data/sharpness.csv")
     clips = clips[clips["clip"].str.startswith("by_voice/") & clips["asked"].isin(["angry", "happy"])]
     rows = []
     for voice, group in clips.groupby("voice"):
@@ -49,7 +49,7 @@ def main():
     out["p"] = out["p"].round(4)
     out["apart"] = out["p_holm"] < 0.05
     out = out.sort_values("gap", ascending=False)
-    out.to_csv("voice_gap.csv", index=False)
+    out.to_csv("data/voice_gap.csv", index=False)
     print(out.to_string(index=False))
 
 

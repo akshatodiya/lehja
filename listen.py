@@ -28,11 +28,11 @@ def ask(label, paths, choices):
 
 def main():
     listener, count = sys.argv[1], int(sys.argv[2])
-    with open("results.csv") as f:
+    with open("data/results.csv") as f:
         clips = list(csv.DictReader(f))
     done = set()
-    if os.path.exists("answers.csv"):
-        with open("answers.csv") as f:
+    if os.path.exists("data/answers.csv"):
+        with open("data/answers.csv") as f:
             done = {row["clip"] for row in csv.DictReader(f) if row["listener"] == listener}
     clips = [c for c in clips if c["clip"] not in done]
     random.shuffle(clips)
@@ -45,8 +45,8 @@ def main():
     print("You can add a note after the number, like: 2 fake laugh\n")
     for n, clip in enumerate(todo, 1):
         answer = ask(f"{n}/{len(todo)}", [f"clips/{clip['clip']}.wav"], CHOICES)
-        new = not os.path.exists("answers.csv")
-        with open("answers.csv", "a", newline="") as f:
+        new = not os.path.exists("data/answers.csv")
+        with open("data/answers.csv", "a", newline="") as f:
             out = csv.writer(f)
             if new:
                 out.writerow(["listener", "clip", "heard", "note"])

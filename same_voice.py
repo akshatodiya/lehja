@@ -27,7 +27,7 @@ FOLDER = pathlib.Path("clips/voices")
 
 def main():
     FOLDER.mkdir(parents=True, exist_ok=True)
-    clips = pd.read_csv("results.csv")[["clip", "line", "emotion"]]
+    clips = pd.read_csv("data/results.csv")[["clip", "line", "emotion"]]
     clips["path"] = "clips/" + clips["clip"] + ".wav"
     others = []
     for n, line in enumerate(pathlib.Path("lines.txt").read_text().splitlines(), 1):
@@ -48,7 +48,7 @@ def main():
 
     lines, neutral = clips["line"].values, (clips["emotion"] == "neutral").values
     clips["same_voice"] = [match[i][neutral & (lines != lines[i])].mean().round(3) for i in range(len(clips))]
-    clips.drop(columns="path").to_csv("same_voice.csv", index=False)
+    clips.drop(columns="path").to_csv("data/same_voice.csv", index=False)
     print(clips.groupby("emotion")["same_voice"].describe()[["count", "mean", "min", "max"]].round(2).sort_values("mean", ascending=False))
 
 
