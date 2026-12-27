@@ -34,9 +34,10 @@ def sound(clip, number):
     if not out.exists():
         subprocess.run(["afconvert", "-f", "m4af", "-d", "aac@22050", "-b", "64000", f"clips/{clip}.wav", str(out)], check=True)
     with wave.open(f"clips/{clip}.wav") as w:
+        rate = w.getframerate()
         x = np.abs(np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float))
     bars = np.array([part.max() for part in np.array_split(x, 56)])
-    return {"file": f"clips/{number}.m4a", "bars": (bars / bars.max()).round(2).tolist()}
+    return {"file": f"clips/{number}.m4a", "seconds": round(len(x) / rate, 1), "bars": (bars / bars.max()).round(2).tolist()}
 
 
 def main():
@@ -57,6 +58,12 @@ def main():
     results = pd.read_csv("results.csv")
     extra = results["sound_after"] > 0.2
     angry = heard[heard["asked"] == "angry"]
+    shape = pd.read_csv("sharpness.csv")
+    shape = {voice: g[["asked", "pitch", "sharp"]].values.tolist() for voice, g in shape.groupby("voice")}
+    pieces = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_pieces.csv"), on="clip")
+    fade, turn = pieces[pieces["test"] == "fade"], pieces[(pieces["test"] == "switch") & (pieces["place"] == 2)]
+    fixes = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("fixes.csv"), on="clip")
+    fixes = fixes[fixes["fix"] != "plain"]
     clash = second[(second["test"] == "clash") & (second["asked"] != "neutral") & (second["asked"] != second["words"])]
     listener = pd.read_csv("judges_utmost.csv")[["clip", "utmost"]]
     tts = pd.read_csv("judges.csv").merge(listener, on="clip")
@@ -75,6 +82,11 @@ def main():
         "heard": len(heard), "heard_right": int((heard["asked"] == heard["heard"]).sum()),
         "judge_right": int((heard["asked"] == heard["emotion2vec"]).sum()), "agree": int((heard["heard"] == heard["emotion2vec"]).sum()),
         "angry": len(angry), "angry_judge": int((angry["emotion2vec"] == "angry").sum()), "angry_person": int((angry["heard"] == "angry").sum()),
+        "fade": len(fade), "fade_neutral": int((fade["heard"] == "neutral").sum()),
+        "turn_happy": int(((turn["asked"] == "happy") & (turn["heard"] == "happy")).sum()), "turn_happy_of": int((turn["asked"] == "happy").sum()),
+        "turn_rest": int(((turn["asked"] != "happy") & (turn["heard"] == turn["asked"])).sum()), "turn_rest_of": int((turn["asked"] != "happy").sum()),
+        "fixes": len(fixes), "fixes_heard": int((fixes["heard"] == fixes["asked"]).sum()),
+        "same_neutral": int((pairs[pairs["emotion"] == "neutral"]["heard"] == "same").sum()),
         "same": int((emotional["heard"] == "same").sum()), "same_of": len(emotional),
         "other": int((others["heard"] == "different").sum()), "other_of": len(others),
         "extra_happy": int((extra & (results["emotion"] == "happy")).sum()), "happy": int((results["emotion"] == "happy").sum()),
@@ -99,9 +111,11 @@ def main():
     quiet = angry[(angry["emotion2vec"] == "angry") & (angry["heard"] == "neutral")].head(2)
     examples["angry"] = [{**sound(r.clip, f"a{n}"), "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(quiet.itertuples(), 1)]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]
+    fight = clash[clash["heard"] == "neutral"].drop_duplicates("words").head(2)
+    examples["clash"] = [{**sound(r.clip, f"c{n}"), "text": r.text, "meaning": MEANING.get(r.text, ""), "asked": r.asked} for n, r in enumerate(fight.itertuples(), 1)]
     examples["same"] = [{**sound(c, f"s{n}"), "text": HINDI[5], "meaning": f"{ENGLISH[5]} ({e})"} for n, (c, e) in enumerate((("06_neutral_1", "neutral"), ("06_angry_1", "angry")), 1)]
 
-    (DOCS / "data.js").write_text("const DATA = " + json.dumps({"game": game, "numbers": numbers, "examples": examples}, ensure_ascii=False) + ";\n")
+    (DOCS / "data.js").write_text("const DATA = " + json.dumps({"game": game, "numbers": numbers, "examples": examples, "shape": shape}, ensure_ascii=False) + ";\n")
 
 
 if __name__ == "__main__":

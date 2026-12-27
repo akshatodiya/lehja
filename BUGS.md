@@ -9,11 +9,13 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 - **Got:** in blind listening the asked emotion was heard in 11 of 20 happy clips, 7 of 19 angry, 5 of 11 fear and 3 of 13 sad. Most of the rest sounded neutral.
 - **Files:** `answers.csv`, `answers_scenes.csv`. Two Hindi voices, Hindi and English.
 
-## 2. Angry and happy change the voice in almost the same way
+## 2. In one voice, angry and happy sound almost the same
 
-- **Got:** compared with neutral, angry is 2.4 semitones higher and happy 2.1. Both sound sharper, by 3.1 and 2.8 on the alpha ratio. Neither is louder. Our listener often noted angry clips as "loud" but not angry.
-- **Files:** `results.csv`, 30 clips of each, one voice.
-- **Idea:** give angry its own sound, not only a higher and sharper voice.
+- **Voice:** `ritu_hi_conversation`.
+- **Got:** compared with neutral, angry is 1.8 semitones higher and happy 1.5. Both sound sharper, by 3.1 and 2.8 dB on the alpha ratio. Neither is louder. Our listener often noted angry clips as "loud" but not angry.
+- **Not every voice:** in `simran_enhi_companion` angry is clearly apart from happy: 4.1 against 2.3 semitones, 4.4 against 1.8 dB.
+- **Files:** `sharpness.csv`, 30 clips of each in the first voice, 10 in the second.
+- **Idea:** say in the docs which voices do angry well.
 
 ## 3. Happy adds a breath or laugh nobody asked for
 

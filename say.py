@@ -31,7 +31,7 @@ def call(path, body, content_type="application/json"):
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code not in (429, 503, 504) or wait is None:
-                sys.exit(f"{path} failed: {error.code} {error.read().decode()}")
+                raise RuntimeError(f"{path} failed: {error.code} {error.read().decode()}") from error
             time.sleep(wait)
 
 

@@ -18,6 +18,8 @@ set -a; . ./.env; set +a
 uv run harness.py --lines 3 --takes 3
 ```
 
+Our results come from the latest TTS model given to Beta Testers. Set `TTS_MODEL` in `.env` to choose the model. Without it the scripts use the public one, so your results will differ.
+
 It says each line in `lines.txt` in five emotions, three times each, and writes `results.csv`. For every clip it checks:
 
 - **Words:** Sarvam speech to text writes the clip back as text, and we count the words that differ.

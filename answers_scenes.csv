@@ -43,3 +43,27 @@ L1,pieces/fade_happy_1_2_3,neutral,i think she is smiling while saying this
 L1,pieces/switch_happy_sad_1_2_2,neutral,
 L1,pieces/fade_sad_1_1_3,neutral,
 L1,pieces/fade_angry_2_2_3,neutral,loud too
+L1,fixes/angry_other-tag_09_1,angry,
+L1,fixes/sad_other-tag_03_2,sad,
+L1,03_fear_2,fear,
+L1,09_sad_1,neutral,little happy
+L1,fixes/fear_other-tag_07_2,neutral,"whispering nice, but netural tone"
+L1,fixes/fear_other-voice_07_2,fear,
+L1,fixes/fear_punctuation_01_1,neutral,
+L1,fixes/angry_punctuation_05_2,neutral,
+L1,fixes/sad_punctuation_01_1,neutral,
+L1,fixes/sad_other-voice_05_1,neutral,
+L1,fixes/angry_other-voice_01_1,neutral,
+L1,05_angry_2,neutral,
+L1,fixes/angry_other-tag_09_2,neutral,sounded like she is saying to someone little away
+L1,fixes/sad_other-tag_05_1,neutral,
+L1,05_fear_2,neutral,
+L1,01_sad_1,neutral,
+L1,fixes/fear_other-tag_09_1,neutral,
+L1,fixes/fear_other-voice_05_1,neutral,
+L1,fixes/fear_punctuation_07_2,neutral,
+L1,fixes/angry_punctuation_01_1,neutral,
+L1,fixes/sad_punctuation_01_2,neutral,
+L1,fixes/sad_other-voice_01_1,neutral,
+L1,fixes/angry_other-voice_09_2,neutral,
+L1,09_angry_2,neutral,
