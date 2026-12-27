@@ -14,6 +14,18 @@ import sys
 CHOICES = {"1": "neutral", "2": "happy", "3": "sad", "4": "angry", "5": "fear", "0": "not sure"}
 
 
+def ask(label, paths, choices):
+    """Play the clips and return what was typed: a choice, then maybe a note. r plays them again."""
+    answer = "r"
+    while answer == "r":
+        for path in paths:
+            subprocess.run(["afplay", path], check=True)
+        answer = input(f"{label}: ").strip()
+        while answer != "r" and answer.split(" ")[0] not in choices:
+            answer = input(f"Type {', '.join(choices)} or r: ").strip()
+    return answer
+
+
 def main():
     listener, count = sys.argv[1], int(sys.argv[2])
     with open("results.csv") as f:
@@ -32,12 +44,7 @@ def main():
     print("What do you feel in the voice?  " + "  ".join(f"{k} {v}" for k, v in CHOICES.items()) + "  r replay")
     print("You can add a note after the number, like: 2 fake laugh\n")
     for n, clip in enumerate(todo, 1):
-        answer = "r"
-        while answer == "r":
-            subprocess.run(["afplay", f"clips/{clip['clip']}.wav"], check=True)
-            answer = input(f"{n}/{len(todo)}: ").strip()
-            while answer != "r" and answer[:1] not in CHOICES:
-                answer = input("Type 0 to 5, or r: ").strip()
+        answer = ask(f"{n}/{len(todo)}", [f"clips/{clip['clip']}.wav"], CHOICES)
         new = not os.path.exists("answers.csv")
         with open("answers.csv", "a", newline="") as f:
             out = csv.writer(f)

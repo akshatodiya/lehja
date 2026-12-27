@@ -35,13 +35,13 @@ def call(path, body, content_type="application/json"):
             time.sleep(wait)
 
 
-def say(text, emotion, voice=VOICE):
+def say(text, emotion, voice=VOICE, language="hi-IN"):
     """Return (wav bytes, request id, warnings)."""
     if emotion != "neutral":
         text = f"<{emotion}>{text}"
     reply = call("text-to-speech", {
         "text": text,
-        "language_code": "hi-IN",
+        "language_code": language,
         "model": os.environ.get("TTS_MODEL", "bulbul:v4-flash"),
         "speaker": voice,
     })

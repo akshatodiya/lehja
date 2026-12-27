@@ -8,3 +8,10 @@ results.csv
 answers.csv
 judges.csv
 text_check.csv
+scenes.csv
+same_voice.csv
+answers_same.csv
+judges_scenes.csv
+judges_human.csv
+answers_scenes.csv
+pieces.csv

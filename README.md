@@ -1,6 +1,6 @@
-# Lehja
+# Lehja: The Art of Tone
 
-Lehja means tone of voice: not what you say, but how you say it. This project checks if an AI voice can get that right.
+Lehja (लहजा, say "leh-ja") is the Hindi and Urdu word for tone of voice: not what you say, but how you say it. This project checks if an AI voice can get that right, and if AI judges can hear it.
 
 We take Sarvam's latest TTS model, give it everyday Hinglish lines, and check how well it carries emotion. Scripts do the first check, people have the final say, and we share what works and what doesn't.
 
