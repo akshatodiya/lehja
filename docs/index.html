@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lehja: The Art of Tone</title>
+<meta name="description" content="Can an AI voice carry emotion, and can AI judges hear it? Listen, guess, and compare your ear with a machine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;800&display=swap">
+<style>
+:root{--bg:#eef2f1;--card:#fff;--ink:#14211f;--soft:#50625e;--line:#cfdad7;--you:#a8325e;--ai:#17697a;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1716;--card:#182321;--ink:#e8f0ee;--soft:#9db0ab;--line:#2d3d3a;--you:#f08bb0;--ai:#6cc5d8;--on:#0f1716}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Anek Devanagari",system-ui,sans-serif}
+main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:40px}
+.word{font-size:clamp(84px,22vw,176px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0 0 4px -4px}
+h1{font-size:26px;font-weight:600;line-height:1.25;margin:0 0 12px}
+h2{font-size:28px;font-weight:600;line-height:1.25;margin:72px 0 8px;text-wrap:balance}
+h3{font-size:21px;font-weight:600;line-height:1.3;margin:0 0 6px;text-wrap:balance}
+p{margin:0 0 14px;max-width:62ch}
+.soft{color:var(--soft)}
+.small{font-size:15.5px}
+a{color:inherit;text-underline-offset:3px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:20px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;padding:12px 14px 8px;min-height:46px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
+button.main{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.player{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 16px}
+.player .icon{flex:none;width:0;height:0;border-left:15px solid;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:3px}
+.player.on .icon{width:14px;height:16px;border:solid;border-width:0 5px;margin:0 2px}
+.bars{flex:1;display:flex;align-items:center;gap:2px;height:46px;min-width:0}
+.bars i{flex:1;background:var(--soft);opacity:.55;border-radius:2px;min-height:3px}
+.bars i.past{background:var(--ink);opacity:1}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.choices button.mine{background:var(--you);border-color:var(--you);color:var(--on);font-weight:600}
+@media (max-width:430px){.choices{grid-template-columns:repeat(2,1fr)}}
+.reveal{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.reveal dl,.score{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0 0 14px}
+dt{color:var(--soft)}dd{margin:0;font-weight:600}
+.you{color:var(--you)}.ai{color:var(--ai)}
+.meter{margin:14px 0}
+.meter div.track{height:14px;background:var(--bg);border-radius:4px;margin-top:4px}
+.meter div.fill{height:100%;border-radius:0 4px 4px 0}
+.meter b{font-size:20px}
+.example{margin-top:12px}.example p{margin-top:8px}
+footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padding-top:22px}
+</style>
+</head>
+<body>
+<header>
+  <div class="word" lang="hi">लहजा</div>
+  <h1>Lehja: The Art of Tone</h1>
+  <p>Lehja means tone of voice. Not what you say, but how you say it. We asked Sarvam's latest TTS model to speak with feeling, then asked two kinds of judges what they heard: a person and an AI. They often disagree. Which one are you closer to?</p>
+</header>
+<main>
+  <section class="card" id="game" aria-live="polite"></section>
+
+  <h2>What we found</h2>
+  <p class="soft">AI judges are a quick way to score an AI voice. Before trusting one, we checked it against people.</p>
+
+  <section class="card">
+    <h3>The AI judge hears the instruction. People hear the voice.</h3>
+    <p>We first tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
+    <div id="human"></div>
+    <p class="soft small" id="human-note"></p>
+    <div id="ex-human"></div>
+  </section>
+
+  <section class="card">
+    <h3>The AI judge hears anger that our listener doesn't</h3>
+    <p>The same gap shows up on the AI voice. When we asked it to sound angry:</p>
+    <div id="angry"></div>
+    <p>The judge called both of these angry. Our listener heard no feeling in them.</p>
+    <div id="ex-angry"></div>
+  </section>
+
+  <section class="card">
+    <h3>Happy can add a laugh nobody asked for</h3>
+    <p id="happy"></p>
+    <div id="ex-happy"></div>
+  </section>
+
+  <section class="card">
+    <h3>When words and voice fight, the feeling often disappears</h3>
+    <p id="clash"></p>
+  </section>
+
+  <section class="card">
+    <h3>What works: it stays the same person</h3>
+    <p id="same"></p>
+    <div id="ex-same"></div>
+  </section>
+
+  <h2>How we tested</h2>
+  <p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said. The AI judge is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen.</p>
+  <p><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding.</p>
+</main>
+<footer class="small soft">
+  <p>Code and method: <a href="https://github.com/akshatodiya/lehja">github.com/akshatodiya/lehja</a>. Built for the Sarvam Year-End Hackathon, Beta Testers track.</p>
+  <p>Actor clips and votes: <a href="https://github.com/CheyneyComputerScience/CREMA-D">CREMA-D</a> (Cao et al., 2014), Open Database License. Your guesses stay in this tab.</p>
+</footer>
+<script src="data.js"></script>
+<script>
+const $ = id => document.getElementById(id), N = DATA.numbers;
+const FEELINGS = ["neutral", "happy", "sad", "angry", "fear", "not sure"];
+const audio = new Audio();
+let active = null;
+
+function el(tag, props = {}, ...kids) {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids);
+  return e;
+}
+function stop() {
+  if (!active) return;
+  active.classList.remove("on");
+  active.querySelectorAll("i").forEach(b => b.classList.remove("past"));
+  active = null;
+}
+function player(clip, name) {
+  const bars = el("span", {className: "bars", ariaHidden: "true"}, ...clip.bars.map(h => { const b = el("i"); b.style.height = 100 * h + "%"; return b; }));
+  const button = el("button", {className: "player", ariaLabel: "Play " + name}, el("span", {className: "icon"}), bars);
+  button.onclick = () => {
+    const again = active === button && !audio.paused;
+    audio.pause(); stop();
+    if (again) return;
+    active = button; button.classList.add("on");
+    audio.src = clip.file; audio.play().catch(stop);
+  };
+  return button;
+}
+audio.onended = stop;
+(function draw() {
+  if (active && audio.duration) {
+    const bars = active.querySelectorAll("i"), at = audio.currentTime / audio.duration * bars.length;
+    bars.forEach((b, i) => b.classList.toggle("past", i < at));
+  }
+  requestAnimationFrame(draw);
+})();
+
+let round, at, tally;
+const shuffle = list => list.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+function start() {
+  round = shuffle(FEELINGS.slice(0, 5).flatMap(f => shuffle(DATA.game.filter(c => c.asked === f)).slice(0, 2)));
+  at = 0; tally = {you: 0, ai: 0, sameAi: 0, sameUs: 0};
+  show();
+}
+function show() {
+  audio.pause(); stop();
+  const clip = round[at], reveal = el("div");
+  const choices = el("div", {className: "choices"}, ...FEELINGS.map((f, i) => el("button", {textContent: f, onclick: e => answer(f, e.currentTarget)})));
+  function answer(f, button) {
+    choices.querySelectorAll("button").forEach(b => b.disabled = true);
+    button.classList.add("mine");
+    tally.you += f === clip.asked; tally.ai += clip.judge === clip.asked; tally.sameAi += f === clip.judge; tally.sameUs += f === clip.listener;
+    const next = el("button", {className: "main", textContent: at + 1 < round.length ? "Next clip" : "See your score", onclick: () => ++at < round.length ? show() : finish()});
+    reveal.className = "reveal";
+    reveal.append(
+      el("dl", {}, el("dt", {textContent: "We asked for"}), el("dd", {textContent: clip.asked}),
+        el("dt", {textContent: "You heard"}), el("dd", {className: "you", textContent: f}),
+        el("dt", {textContent: "AI judge heard"}), el("dd", {className: "ai", textContent: clip.judge}),
+        el("dt", {textContent: "Our listener heard"}), el("dd", {textContent: clip.listener})),
+      el("p", {}, el("span", {lang: clip.meaning ? "hi" : "en", textContent: clip.text}), clip.meaning ? el("span", {className: "soft", textContent: "  " + clip.meaning}) : ""), next);
+    next.focus({preventScroll: true});
+  }
+  $("game").replaceChildren(
+    el("div", {className: "row"}, el("h3", {textContent: "What do you feel in the voice?"}), el("span", {className: "soft small", textContent: `Clip ${at + 1} of ${round.length}`})),
+    el("p", {className: "soft small", textContent: "Headphones help. Judge the voice, not the words. You don't need to know Hindi."}),
+    player(clip, "the clip"), choices, reveal);
+}
+function finish() {
+  audio.pause(); stop();
+  const n = round.length;
+  $("game").replaceChildren(
+    el("h3", {textContent: tally.sameAi > tally.sameUs ? "You hear more like the AI judge" : tally.sameAi < tally.sameUs ? "You hear more like our human listener" : "You sit right between the person and the machine"}),
+    el("dl", {className: "score"},
+      el("dt", {textContent: "You named the asked emotion"}), el("dd", {className: "you", textContent: `${tally.you} of ${n}`}),
+      el("dt", {textContent: "The AI judge named it"}), el("dd", {className: "ai", textContent: `${tally.ai} of ${n}`}),
+      el("dt", {textContent: "You agreed with the AI judge"}), el("dd", {textContent: `${tally.sameAi} of ${n}`}),
+      el("dt", {textContent: "You agreed with our listener"}), el("dd", {textContent: `${tally.sameUs} of ${n}`})),
+    el("p", {className: "soft small", textContent: "A low score is not a bad ear. It can mean the feeling was never in the voice."}),
+    el("button", {className: "main", textContent: "Play 10 more", onclick: start}));
+}
+
+function meters(id, rows) {
+  $(id).append(...rows.map(([label, share, text, colour]) => {
+    const fill = el("div", {className: "fill"}); fill.style.cssText = `width:${share}%;background:var(--${colour})`;
+    return el("div", {className: "meter"}, el("div", {className: "row"}, el("span", {textContent: label}), el("b", {textContent: text})), el("div", {className: "track"}, fill));
+  }));
+}
+function examples(id, list, line) {
+  $(id).append(...list.map((c, i) => el("div", {className: "example"}, player(c, "example " + (i + 1)), el("p", {className: "soft small", textContent: line(c)}))));
+}
+const said = c => `${c.text}  ${c.meaning}`;
+meters("human", [["AI judge", N.human_judge, N.human_judge + "%", "ai"], ["People, from sound alone", N.human_crowd, N.human_crowd + "%", "you"]]);
+$("human-note").textContent = `${N.human_clips} random CREMA-D clips, each with votes from at least 7 people. The judge and the crowd gave the same answer on only ${N.human_agree}%. People could also pick disgust. The judge may have met these clips in training, which would lift its score.`;
+examples("ex-human", DATA.examples.human, c => `Actor was asked for ${c.asked}. The AI judge said ${c.judge}. ${c.votes} of ${c.voters} people heard neutral.`);
+meters("angry", [["AI judge heard anger", 100 * N.angry_judge / N.angry, `${N.angry_judge} of ${N.angry}`, "ai"], ["Our listener heard anger", 100 * N.angry_person / N.angry, `${N.angry_person} of ${N.angry}`, "you"]]);
+examples("ex-angry", DATA.examples.angry, said);
+$("happy").textContent = `${N.extra_happy} of ${N.happy} happy clips had an extra breath or laugh after the last word. It never happened in the other ${N.rest} clips. On another happy clip, our listener said the laugh felt cut off from the line.`;
+examples("ex-happy", DATA.examples.happy, said);
+$("clash").textContent = `We gave happy words a sad or angry voice, and sad words a happy or angry one. In ${N.clash} clips heard so far, ${N.clash_neutral} sounded neutral, the voice won ${N.clash_voice} times and the words won ${N.clash_words === 1 ? "once" : N.clash_words + " times"}. This is an early sign, not a result.`;
+$("same").textContent = `A speaker model compared the emotional clips with neutral ones and with five other voices. Our listener then checked 18 pairs: ${N.same} of ${N.same_of} emotional clips sounded like the same person, and all ${N.other} different voices were caught. The voice is the same person in both of these.`;
+examples("ex-same", DATA.examples.same, said);
+start();
+</script>
+</body>
+</html>

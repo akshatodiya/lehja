@@ -4,6 +4,8 @@ Lehja (लहजा, say "leh-ja") is the Hindi and Urdu word for tone of voice:
 
 We take Sarvam's latest TTS model, give it everyday Hinglish lines, and check how well it carries emotion. Scripts do the first check, people have the final say, and we share what works and what doesn't.
 
+**Listen and guess: https://akshatodiya.github.io/lehja/**
+
 Built for the Sarvam Year-End Hackathon, Beta Testers track.
 
 ## Run it
@@ -48,6 +50,27 @@ uv run judges.py
 
 Tools that guess the emotion from the sound alone. We compare them with people to see which ones can be trusted.
 
+## Harder tests
+
+```
+uv run human.py            # try the emotion judge on real actors with crowd votes
+uv run same_voice.py       # is it still the same person in every emotion?
+python3 scenes.py          # words against voice, Hindi against English, switch, fade
+uv run judge_scenes.py
+uv run cut.py              # cut switch and fade clips into single lines
+python3 listen_same.py your_name
+python3 listen_scenes.py your_name
+```
+
+`uv run page.py` builds the page in `docs/` from these results.
+
 ## Status
 
-Day 2. 150 clips made and checked, the lines are checked, and the first listening test is done. Next: more listeners, more judges, and a page where anyone can listen and guess.
+Day 3. The page is live. First finding: on 200 clips of real actors, the AI judge names the asked emotion 91% of the time, people only 44%, and the two agree on 48%. The judge may have seen these clips in training. Our own listening is one person so far, so read it as a pilot.
+
+## Credits
+
+- [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D), actor clips and crowd votes, Open Database License.
+- [Rasa](https://arxiv.org/html/2407.14056v2) by AI4Bharat, Hindi actor clips, CC BY 4.0, through [this copy](https://huggingface.co/datasets/sumedhu/hindi-emotion-voice-references).
+- [emotion2vec](https://github.com/ddlBoJack/emotion2vec), [openSMILE](https://github.com/audeering/opensmile), [AST](https://github.com/YuanGongND/ast) and [ECAPA](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb), the automatic judges.
+- [Matlab Kya Tha](https://github.com/kazani-351/sarvam-year-end-2026) tested voice against words before us.

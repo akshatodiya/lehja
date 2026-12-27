@@ -1,0 +1,92 @@
+# /// script
+# requires-python = ">=3.11,<3.14"
+# dependencies = ["numpy", "pandas"]
+# ///
+"""Build the data and sounds for the page in docs/. Every number on the page comes from here.
+
+    uv run page.py
+    python3 -m http.server -d docs 8000
+
+Only clips a person has already judged blind go into the game. Needs a Mac (afconvert).
+"""
+import json
+import pathlib
+import subprocess
+import wave
+
+import numpy as np
+import pandas as pd
+
+from scenes import CLASH, ENGLISH, HINDI
+
+DOCS = pathlib.Path("docs")
+MEANING = dict(zip(HINDI, ENGLISH))
+for words in ("happy", "sad"):
+    MEANING.update(zip(CLASH["hi-IN"][words], CLASH["en-IN"][words]))
+
+
+def sound(clip, number):
+    """Save a small copy with a name that gives nothing away. Return its shape for drawing."""
+    out = DOCS / "clips" / f"{number}.m4a"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if not out.exists():
+        subprocess.run(["afconvert", "-f", "m4af", "-d", "aac@22050", "-b", "64000", f"clips/{clip}.wav", str(out)], check=True)
+    with wave.open(f"clips/{clip}.wav") as w:
+        x = np.abs(np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float))
+    bars = np.array([part.max() for part in np.array_split(x, 56)])
+    return {"file": f"clips/{number}.m4a", "bars": (bars / bars.max()).round(2).tolist()}
+
+
+def main():
+    first = pd.read_csv("answers.csv").merge(pd.read_csv("judges.csv"), on="clip")
+    first["text"] = first["line"].map(lambda n: HINDI[n - 1])
+    first["asked"], first["words"] = first["emotion"], "neutral"
+    second = pd.read_csv("answers_scenes.csv").merge(pd.read_csv("judges_scenes.csv"), on="clip")
+    heard = pd.concat([first, second], ignore_index=True)
+    assert heard["clip"].is_unique
+
+    order = heard.sample(frac=1, random_state=7).reset_index(drop=True)
+    game = [{**sound(r.clip, f"g{n:02}"), "asked": r.asked, "judge": r.emotion2vec, "listener": r.heard,
+             "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(order.itertuples(), 1)]
+
+    people = pd.read_csv("judges_human.csv")
+    people = people[people["set"] == "crema"]
+    same = pd.read_csv("same_voice.csv")
+    pairs = pd.read_csv("answers_same.csv").merge(same, on="clip")
+    emotional = pairs[pairs["emotion"].isin(["happy", "sad", "angry", "fear"])]
+    others = pairs[pairs["emotion"].str.startswith("other")]
+    results = pd.read_csv("results.csv")
+    extra = results["sound_after"] > 0.2
+    angry = heard[heard["asked"] == "angry"]
+    clash = second[(second["test"] == "clash") & (second["asked"] != "neutral") & (second["asked"] != second["words"])]
+    share = lambda a, b: round(100 * float((a == b).mean()))
+    numbers = {
+        "human_clips": len(people), "human_judge": share(people["asked"], people["emotion2vec"]),
+        "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
+        "heard": len(heard), "heard_right": int((heard["asked"] == heard["heard"]).sum()),
+        "judge_right": int((heard["asked"] == heard["emotion2vec"]).sum()), "agree": int((heard["heard"] == heard["emotion2vec"]).sum()),
+        "angry": len(angry), "angry_judge": int((angry["emotion2vec"] == "angry").sum()), "angry_person": int((angry["heard"] == "angry").sum()),
+        "same": int((emotional["heard"] == "same").sum()), "same_of": len(emotional),
+        "other": int((others["heard"] == "different").sum()), "other_of": len(others),
+        "extra_happy": int((extra & (results["emotion"] == "happy")).sum()), "happy": int((results["emotion"] == "happy").sum()),
+        "extra_rest": int((extra & (results["emotion"] != "happy")).sum()), "rest": int((results["emotion"] != "happy").sum()),
+        "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
+        "clash_words": int((clash["heard"] == clash["words"]).sum()), "clash_neutral": int((clash["heard"] == "neutral").sum()),
+    }
+
+    # examples: chosen to show each finding, and the page says so
+    fooled = people[(people["asked"] == people["emotion2vec"]) & (people["people"] == "neutral") & (people["asked"] != "neutral")]
+    fooled = fooled.sort_values(["agreement", "voters"], ascending=False).drop_duplicates("asked").head(2)
+    examples = {"human": [{**sound(r.clip, f"h{n}"), "asked": r.asked, "judge": r.emotion2vec, "votes": round(r.agreement * r.voters), "voters": int(r.voters)}
+                          for n, r in enumerate(fooled.itertuples(), 1)]}
+    quiet = angry[(angry["emotion2vec"] == "angry") & (angry["heard"] == "neutral")].head(2)
+    examples["angry"] = [{**sound(r.clip, f"a{n}"), "text": r.text, "meaning": MEANING.get(r.text, "")} for n, r in enumerate(quiet.itertuples(), 1)]
+    examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]
+    examples["same"] = [{**sound(c, f"s{n}"), "text": HINDI[5], "meaning": f"{ENGLISH[5]} ({e})"} for n, (c, e) in enumerate((("06_neutral_1", "neutral"), ("06_angry_1", "angry")), 1)]
+
+    (DOCS / "data.js").write_text("const DATA = " + json.dumps({"game": game, "numbers": numbers, "examples": examples}, ensure_ascii=False) + ";\n")
+    print(json.dumps(numbers, indent=1))
+
+
+if __name__ == "__main__":
+    main()
