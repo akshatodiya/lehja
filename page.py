@@ -72,7 +72,7 @@ def main():
     actors_flat = actors[(actors["people"] == "neutral") & (actors["asked"] != "neutral")]
     share = lambda a, b: round(100 * float((a == b).mean()))
     numbers = {
-        "human_clips": len(people), "human_judge": share(people["asked"], people["emotion2vec"]),
+        "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
         "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
         "flat": len(flat), "flat_judge": int((flat["emotion2vec"] == flat["asked"]).sum()),
         "tts_angry": len(tts_angry), "tts_angry_first": int((tts_angry["emotion2vec"] == "angry").sum()), "tts_angry_listener": int((tts_angry["utmost"] == "angry").sum()),

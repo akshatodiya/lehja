@@ -72,6 +72,12 @@ python3 listen_scenes.py your_name scenes   # or pieces, or fixes
 
 All answers, measurements and judge results are in the CSV files here. `uv run page.py --numbers` recounts every number on the page from them. The bugs we found are in [BUGS.md](BUGS.md).
 
+```
+uv run --with pytest --with numpy --with praat-parselmouth pytest
+```
+
+checks the word counting and the listening rounds.
+
 ## Status
 
 Day 3. The page is live. First finding: on 200 clips of real actors, the AI judge names the asked emotion 91% of the time, people only 44%, and the two agree on 48%. The judge may have seen these clips in training. 

@@ -1,0 +1,36 @@
+"""Run with: uv run --with pytest --with numpy --with praat-parselmouth pytest"""
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).parents[1]))
+
+import listen_scenes
+from harness import plain, word_errors
+
+
+def test_both_spellings_are_correct():
+    assert word_errors("मेरा office|ऑफिस तीसरे", "मेरा ऑफिस तीसरे") == 0
+    assert word_errors("मेरा office|ऑफिस तीसरे", "मेरा Office तीसरे।") == 0
+
+
+def test_missing_added_and_wrong_words_each_count_once():
+    assert word_errors("गाड़ी घर के बाहर", "गाड़ी के बाहर") == 1
+    assert word_errors("गाड़ी घर के बाहर", "गाड़ी घर के बाहर है") == 1
+    assert word_errors("गाड़ी घर के बाहर", "गाड़ी घर के अंदर") == 1
+
+
+def test_spelling_marks_that_do_not_change_the_word():
+    assert plain("पाँच") == plain("पांच")
+    assert plain("बंद") != plain("बाद")
+
+
+def test_a_round_has_one_new_clip_per_case():
+    first = listen_scenes.pick("L1", set(), "scenes")
+    again = listen_scenes.pick("L1", set(first), "scenes")
+    assert len(first) == len(set(first)) == len(again) == 26
+    assert not set(first) & set(again)
+
+
+def test_a_stopped_round_carries_on():
+    first = listen_scenes.pick("L1", set(), "scenes")
+    assert set(listen_scenes.pick("L1", set(first[:10]), "scenes")) == set(first[10:])
