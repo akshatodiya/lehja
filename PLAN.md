@@ -123,6 +123,7 @@ Added on 28 December, before any of these clips was made. A voice agent often re
 - **Part 9:** passed. For the Mac voice the report says "no clear change" for all three feelings. emotion2vec never picked the asked clip, 0 of 80 pairs, and UTMOST did in 8 of 80, where the two clips are the same file and tiny rounding decides. Both judges called all 40 clips neutral. The voice kept every rule in 40 of 40 clips.
 - **Part 10, numbers:** both rules held everywhere. The number was right in 128 of 128 clips, in every feeling. The order number, the OTP and the phone number were read digit by digit in 48 of 48. Our guess about codes was wrong: we expected "seven lakh three thousand", which is what the Mac voice says. A rule that held in 128 of 128 clips can still break in about 2 of 100.
 - **Part 10, bad news:** the tone fit in 8 of 8 clips with no feeling asked, 7 of 8 with sad and 4 of 8 with happy. Happy felt wrong in 3 and one was "not sure". Our guesses were right here. With 8 clips each it is an early sign.
+- **Part 11, words and judges:** no tag was read aloud and every word was right in 60 of 60 clips. A customer who types `<angry>` takes over the voice for both judges: 24 of 24 pairs each. Sad (14 and 24 of 24) and happy (20 and 17) do not pass our rule. When the company asks for happy and the customer types angry, both judges still hear more anger than in the clean call, 23 and 24 of 24. The listener is next.
 
 ## Changes after this was written
 

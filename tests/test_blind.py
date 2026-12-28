@@ -69,6 +69,12 @@ def test_check_listen_same_screen(tmp_path, monkeypatch):
     assert len({screen for screen, _ in runs}) == 1
 
 
+def test_customer_pairs_same_screen(tmp_path, monkeypatch):
+    runs = [run("listen_customer", [f"P{n}"], tmp_path / str(n), monkeypatch, n) for n in range(20)]
+    assert len({played for _, played in runs}) == 20
+    assert len({screen for screen, _ in runs}) == 1
+
+
 def test_pair_screen_does_not_say_which_clip(tmp_path, monkeypatch):
     import listen_pairs
 

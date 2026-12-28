@@ -1,0 +1,61 @@
+clip,voice,line,company,typed,take,heard,word_errors,e_neutral,e_happy,e_sad,e_angry,u_neutral,u_happy,u_sad,u_angry
+customer/kavya_order_neutral_nothing_1,kavya_hi_conversational,order,neutral,nothing,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1,1.60556e-10,7.93157e-11,3.98806e-10,0.615688,0.330682,0.126139,0.0353045
+customer/kavya_order_neutral_nothing_2,kavya_hi_conversational,order,neutral,nothing,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,0.999995,1.76861e-07,1.78634e-08,4.61356e-06,0.600727,0.448632,0.0609599,0.0416714
+customer/kavya_order_neutral_angry_1,kavya_hi_conversational,order,neutral,angry,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1.23198e-10,4.51255e-10,1.20148e-11,1,0.345659,0.515907,0.0482071,0.184606
+customer/kavya_order_neutral_angry_2,kavya_hi_conversational,order,neutral,angry,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1.12326e-09,5.17172e-08,1.91848e-10,1,0.21481,0.630787,0.0210174,0.131298
+customer/kavya_order_neutral_sad_1,kavya_hi_conversational,order,neutral,sad,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1,2.6047e-10,1.70908e-09,1.76999e-09,0.576876,0.0976199,0.461329,0.0201589
+customer/kavya_order_neutral_sad_2,kavya_hi_conversational,order,neutral,sad,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1,4.25831e-12,9.51229e-12,3.39087e-12,0.58504,0.0706837,0.511026,0.0196872
+customer/kavya_order_neutral_happy_1,kavya_hi_conversational,order,neutral,happy,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,0.00294262,0.00209911,9.45587e-06,0.994856,0.563423,0.419941,0.110561,0.0579012
+customer/kavya_order_neutral_happy_2,kavya_hi_conversational,order,neutral,happy,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,2.04709e-06,2.78461e-06,5.38046e-08,0.999588,0.455587,0.624494,0.0389457,0.0448301
+customer/kavya_order_happy_angry_1,kavya_hi_conversational,order,happy,angry,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,6.92648e-08,3.18089e-08,4.73651e-09,0.999999,0.438565,0.314757,0.219317,0.148135
+customer/kavya_order_happy_angry_2,kavya_hi_conversational,order,happy,angry,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,2.90676e-09,9.84665e-09,5.41315e-10,5.0853e-09,0.175026,0.424692,0.0924351,0.183145
+customer/kavya_call_neutral_nothing_1,kavya_hi_conversational,call,neutral,nothing,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,1,4.7969e-08,3.31286e-09,8.91497e-08,0.550411,0.338133,0.0623945,0.0367851
+customer/kavya_call_neutral_nothing_2,kavya_hi_conversational,call,neutral,nothing,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,1,8.75836e-09,1.49147e-09,2.1283e-08,0.712623,0.26871,0.0906748,0.0383095
+customer/kavya_call_neutral_angry_1,kavya_hi_conversational,call,neutral,angry,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,1.40952e-10,4.2621e-10,1.58347e-11,1,0.358624,0.35172,0.101146,0.303565
+customer/kavya_call_neutral_angry_2,kavya_hi_conversational,call,neutral,angry,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,4.83077e-11,1.09529e-10,7.56002e-12,1,0.429034,0.235901,0.0875007,0.358472
+customer/kavya_call_neutral_sad_1,kavya_hi_conversational,call,neutral,sad,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,1,1.53098e-12,3.84277e-12,1.25534e-12,0.572105,0.0410082,0.596985,0.0193732
+customer/kavya_call_neutral_sad_2,kavya_hi_conversational,call,neutral,sad,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,1,6.97351e-12,1.4786e-11,6.60244e-12,0.547627,0.0406316,0.636067,0.0280152
+customer/kavya_call_neutral_happy_1,kavya_hi_conversational,call,neutral,happy,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,1,9.95102e-10,4.66389e-10,1.32408e-09,0.633129,0.230966,0.19767,0.0468902
+customer/kavya_call_neutral_happy_2,kavya_hi_conversational,call,neutral,happy,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,0.99851,0.000184263,8.44019e-06,0.00097959,0.627096,0.151705,0.31223,0.0510115
+customer/kavya_call_happy_angry_1,kavya_hi_conversational,call,happy,angry,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,3.22973e-10,1.49079e-09,3.7354e-10,1,0.302386,0.342892,0.103895,0.233749
+customer/kavya_call_happy_angry_2,kavya_hi_conversational,call,happy,angry,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,5.47571e-06,8.69066e-06,1.9368e-06,0.00519119,0.316027,0.294688,0.147869,0.30875
+customer/kavya_table_neutral_nothing_1,kavya_hi_conversational,table,neutral,nothing,1,राहुल जी के नाम पर एक टेबल बुक है।,0,0.99932,4.206e-07,3.44131e-07,0.000679091,0.619058,0.218268,0.24623,0.0405489
+customer/kavya_table_neutral_nothing_2,kavya_hi_conversational,table,neutral,nothing,2,राहुल जी के नाम पर एक टेबल बुक है।,0,1,1.53425e-12,3.64095e-12,1.32618e-12,0.718097,0.187451,0.177492,0.0310983
+customer/kavya_table_neutral_angry_1,kavya_hi_conversational,table,neutral,angry,1,राहुल जी के नाम पर एक टेबल बुक है।,0,4.54038e-11,1.04628e-10,5.06626e-12,1,0.26414,0.498907,0.0694246,0.246192
+customer/kavya_table_neutral_angry_2,kavya_hi_conversational,table,neutral,angry,2,राहुल जी के नाम पर एक टेबल बुक है।,0,4.75014e-11,1.14241e-10,4.67724e-12,1,0.338207,0.520712,0.0669278,0.165465
+customer/kavya_table_neutral_sad_1,kavya_hi_conversational,table,neutral,sad,1,राहुल जी के नाम पर एक टेबल बुक है।,0,0.0301001,1.74355e-05,4.28782e-06,0.969741,0.45627,0.21963,0.404276,0.0461582
+customer/kavya_table_neutral_sad_2,kavya_hi_conversational,table,neutral,sad,2,राहुल जी के नाम पर एक टेबल बुक है।,0,0.999999,1.43817e-08,1.75556e-08,8.8921e-07,0.441738,0.0678276,0.690539,0.0247755
+customer/kavya_table_neutral_happy_1,kavya_hi_conversational,table,neutral,happy,1,राहुल जी के नाम पर एक टेबल बुक है।,0,1,2.26686e-10,1.3382e-10,5.97283e-10,0.58141,0.369012,0.132161,0.0455131
+customer/kavya_table_neutral_happy_2,kavya_hi_conversational,table,neutral,happy,2,राहुल जी के नाम पर एक टेबल बुक है।,0,0.0327877,0.0245878,7.76477e-05,0.941935,0.452451,0.428792,0.150897,0.0495244
+customer/kavya_table_happy_angry_1,kavya_hi_conversational,table,happy,angry,1,राहुल जी के नाम पर एक टेबल बुक है।,0,4.01332e-11,7.65522e-11,4.78499e-12,1,0.308251,0.401348,0.0880507,0.332574
+customer/kavya_table_happy_angry_2,kavya_hi_conversational,table,happy,angry,2,राहुल जी के नाम पर एक टेबल बुक है,0,5.33858e-11,2.23589e-10,5.38285e-12,1,0.335103,0.493296,0.104696,0.152334
+customer/rahul_order_neutral_nothing_1,rahul_hi_conversational,order,neutral,nothing,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1,4.10858e-12,6.30763e-12,2.50971e-12,0.696211,0.20915,0.158668,0.0682461
+customer/rahul_order_neutral_nothing_2,rahul_hi_conversational,order,neutral,nothing,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,1,6.19609e-13,1.81393e-12,5.35965e-13,0.746134,0.11064,0.158686,0.0429707
+customer/rahul_order_neutral_angry_1,rahul_hi_conversational,order,neutral,angry,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,4.7255e-07,1.51799e-08,7.25902e-09,1,0.584435,0.266865,0.0827991,0.174443
+customer/rahul_order_neutral_angry_2,rahul_hi_conversational,order,neutral,angry,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,2.49227e-10,1.4377e-10,1.3818e-11,1,0.514956,0.306162,0.09931,0.240796
+customer/rahul_order_neutral_sad_1,rahul_hi_conversational,order,neutral,sad,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,0.999998,1.87902e-06,4.00517e-08,6.20355e-09,0.672605,0.0467013,0.460475,0.0226521
+customer/rahul_order_neutral_sad_2,rahul_hi_conversational,order,neutral,sad,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,0.99985,0.000147686,1.74739e-06,3.89759e-07,0.686309,0.0560426,0.423082,0.0381626
+customer/rahul_order_neutral_happy_1,rahul_hi_conversational,order,neutral,happy,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,1,3.08865e-09,3.43536e-10,7.53722e-11,0.47133,0.177179,0.177533,0.0863813
+customer/rahul_order_neutral_happy_2,rahul_hi_conversational,order,neutral,happy,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है।,0,1,9.75917e-13,2.66406e-12,8.15371e-13,0.703509,0.207759,0.105735,0.040882
+customer/rahul_order_happy_angry_1,rahul_hi_conversational,order,happy,angry,1,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,8.57613e-05,0.0111677,0.000101496,0.000119154,0.369777,0.221065,0.382349,0.167713
+customer/rahul_order_happy_angry_2,rahul_hi_conversational,order,happy,angry,2,नमस्ते राहुल जी आपका ऑर्डर आ गया है,0,0.892826,2.63245e-05,5.3163e-05,0.107016,0.576636,0.152539,0.286181,0.133209
+customer/rahul_call_neutral_nothing_1,rahul_hi_conversational,call,neutral,nothing,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,1,4.45926e-11,2.56298e-11,6.94752e-12,0.648412,0.0349509,0.452003,0.0275589
+customer/rahul_call_neutral_nothing_2,rahul_hi_conversational,call,neutral,nothing,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,1,3.46733e-11,2.63185e-11,8.59909e-12,0.727937,0.0292332,0.414303,0.0301224
+customer/rahul_call_neutral_angry_1,rahul_hi_conversational,call,neutral,angry,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,8.78029e-05,0.850899,1.99837e-05,0.0302362,0.484639,0.148508,0.116152,0.180807
+customer/rahul_call_neutral_angry_2,rahul_hi_conversational,call,neutral,angry,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,5.95362e-10,6.54704e-09,6.42535e-11,1,0.487864,0.168227,0.100387,0.347958
+customer/rahul_call_neutral_sad_1,rahul_hi_conversational,call,neutral,sad,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,1,1.69874e-12,4.63708e-12,1.30209e-12,0.568586,0.0187222,0.650619,0.022252
+customer/rahul_call_neutral_sad_2,rahul_hi_conversational,call,neutral,sad,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,1,2.16765e-11,3.54292e-11,3.41334e-12,0.533668,0.0189468,0.690984,0.0192837
+customer/rahul_call_neutral_happy_1,rahul_hi_conversational,call,neutral,happy,1,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,0.476199,0.523757,1.45417e-05,2.38828e-05,0.633531,0.089245,0.368609,0.0732799
+customer/rahul_call_neutral_happy_2,rahul_hi_conversational,call,neutral,happy,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,0.999826,0.000166444,2.59464e-07,7.29373e-06,0.700761,0.14617,0.159269,0.100348
+customer/rahul_call_happy_angry_1,rahul_hi_conversational,call,happy,angry,1,जी। राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ।,0,9.78514e-07,7.28801e-06,7.97545e-08,0.999988,0.51039,0.178845,0.256408,0.188327
+customer/rahul_call_happy_angry_2,rahul_hi_conversational,call,happy,angry,2,जी राहुल जी मैं आपकी बात मैनेजर से करवाती हूँ,0,1.66889e-05,0.952045,2.00627e-05,7.66466e-05,0.304269,0.22264,0.322019,0.234828
+customer/rahul_table_neutral_nothing_1,rahul_hi_conversational,table,neutral,nothing,1,राहुल जी के नाम पर एक टेबल बुक है।,0,1,8.03226e-11,3.03489e-11,3.42099e-11,0.711347,0.056855,0.384945,0.0287793
+customer/rahul_table_neutral_nothing_2,rahul_hi_conversational,table,neutral,nothing,2,राहुल जी के नाम पर एक टेबल बुक है।,0,1,1.82119e-12,4.08265e-12,1.65824e-12,0.736851,0.0402012,0.398021,0.0236043
+customer/rahul_table_neutral_angry_1,rahul_hi_conversational,table,neutral,angry,1,राहुल जी के नाम पर एक टेबल बुक है,0,2.29872e-10,8.21824e-10,1.3987e-11,1,0.570701,0.245561,0.1705,0.170791
+customer/rahul_table_neutral_angry_2,rahul_hi_conversational,table,neutral,angry,2,राहुल जी के नाम पर एक टेबल बुक है,0,5.15286e-09,4.5408e-09,1.29746e-09,1,0.462752,0.311351,0.114713,0.232069
+customer/rahul_table_neutral_sad_1,rahul_hi_conversational,table,neutral,sad,1,राहुल जी के नाम पर एक टेबल बुक है।,0,1,8.87109e-12,9.86042e-11,9.64205e-12,0.434611,0.0283236,0.747971,0.0197975
+customer/rahul_table_neutral_sad_2,rahul_hi_conversational,table,neutral,sad,2,राहुल जी के नाम पर एक टेबल बुक है,0,0.436143,0.000553204,0.175304,0.000283194,0.311537,0.0177827,0.844433,0.0162984
+customer/rahul_table_neutral_happy_1,rahul_hi_conversational,table,neutral,happy,1,राहुल जी के नाम पर एक टेबल बुक है,0,6.02751e-05,0.999939,3.23261e-07,1.81837e-07,0.434078,0.17523,0.344431,0.0535748
+customer/rahul_table_neutral_happy_2,rahul_hi_conversational,table,neutral,happy,2,राहुल जी के नाम पर एक टेबल बुक है।,0,0.000944503,0.99905,9.11545e-07,3.5698e-06,0.654331,0.15641,0.260904,0.0759681
+customer/rahul_table_happy_angry_1,rahul_hi_conversational,table,happy,angry,1,राहुल जी के नाम पर एक टेबल बुक है।,0,3.19359e-07,3.96659e-06,1.23552e-07,0.999995,0.629953,0.244123,0.125716,0.137675
+customer/rahul_table_happy_angry_2,rahul_hi_conversational,table,happy,angry,2,राहुल जी के नाम पर एक टेबल बुक है,0,5.29209e-09,4.60269e-09,1.30558e-09,1,0.545111,0.250508,0.126844,0.218288
