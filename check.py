@@ -9,6 +9,7 @@
     uv run check.py simran_enhi_companion en-IN
     uv run check.py kavya_hi_conversational --listen your_name
     uv run check.py any_name --voice examples/mac_voice.py    # any other voice, see that file
+    uv run check.py new_name --gate --against old_name        # before a release: exit code 1 if a rule got worse
 
 It says five plain lines in four feelings, two takes each, and writes reports/<voice>.md. The numbers for each clip go to data/check_<voice>.csv.
 
@@ -26,6 +27,7 @@ import json
 import os
 import pathlib
 import random
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -158,7 +160,7 @@ def report(clips, voice, language):
     answers = pathlib.Path("data/answers_check.csv")
     heard = [r for r in csv.DictReader(answers.open())] if answers.exists() else []
     asked = dict(zip(clips["clip"], clips["asked"]))
-    heard = [r for r in heard if r["clip"] in asked]
+    heard = [r for r in heard if r["clip"] in asked and r["sound"] == sound_id(r["clip"])]
     if heard:
         lines += [f"Blind, one clip at a time. Listeners: {len({r['listener'] for r in heard})}.", "", "| Feeling | Heard | Heard as neutral |", "|---|---|---|"]
         for feeling in FEELINGS:
@@ -172,16 +174,21 @@ def report(clips, voice, language):
     print("\n".join(lines), f"\nSaved {path}")
 
 
+def sound_id(clip):
+    """An answer belongs to this exact sound. New clips get the same names, but nobody has heard them."""
+    return hashlib.sha256(pathlib.Path(f"clips/{clip}.wav").read_bytes()).hexdigest()[:12]
+
+
 def listen(rows, listener):
     """Four clips of each feeling, one at a time."""
     from listen import CHOICES, ask
 
     answers = pathlib.Path("data/answers_check.csv")
-    done = {r["clip"] for r in csv.DictReader(answers.open()) if r["listener"] == listener} if answers.exists() else set()
+    done = {(r["clip"], r["sound"]) for r in csv.DictReader(answers.open()) if r["listener"] == listener} if answers.exists() else set()
     order = random.Random(listener + rows[0]["clip"])
     todo = [c for f in FEELINGS for c in order.sample([r["clip"] for r in rows if r["asked"] == f], 4)]
     order.shuffle(todo)
-    todo = [c for c in todo if c not in done]
+    todo = [c for c in todo if (c, sound_id(c)) not in done]
     print("What do you feel in the voice?  " + "  ".join(f"{k} {v}" for k, v in CHOICES.items()) + "  r replay\n")
     for n, clip in enumerate(todo, 1):
         answer = ask(f"{n}/{len(todo)}", [f"clips/{clip}.wav"], CHOICES)
@@ -189,8 +196,15 @@ def listen(rows, listener):
         with answers.open("a", newline="") as f:
             out = csv.writer(f)
             if new:
-                out.writerow(["listener", "clip", "heard", "note"])
-            out.writerow([listener, clip, CHOICES[answer[0]], answer[1:].strip()])
+                out.writerow(["listener", "clip", "heard", "note", "sound"])
+            out.writerow([listener, clip, CHOICES[answer[0]], answer[1:].strip(), sound_id(clip)])
+
+
+def gate(clips, old=None):
+    """Rules that break, or with an earlier check, rules that break more often than they did then."""
+    broken = lambda c: [int((badness > limit).sum()) for _, _, badness, limit in rules(c)]
+    before = [0, 0, 0] if old is None else broken(old)
+    return [f"{rule}: broken in {now} clips, before {then}" for (rule, *_), now, then in zip(rules(clips), broken(clips), before) if now > then]
 
 
 def main():
@@ -199,6 +213,8 @@ def main():
     args.add_argument("language", nargs="?", default="hi-IN", choices=["hi-IN", "en-IN"])
     args.add_argument("--voice", metavar="FILE", help="a Python file that speaks with another voice")
     args.add_argument("--listen", metavar="NAME", help="a person listens, blind")
+    args.add_argument("--gate", action="store_true", help="exit code 1 if a rule breaks. Only rules can fail a voice, the judges cannot")
+    args.add_argument("--against", metavar="NAME", help="with --gate: fail only if a rule breaks more often than in this earlier check")
     args = args.parse_args()
     rows, voice = rows_for(args.name, args.language), speaker(args.voice)
     with ThreadPoolExecutor(3) as pool:
@@ -208,6 +224,12 @@ def main():
     clips = judge(rows)
     clips.drop(columns=["line_options"]).to_csv(f"data/check_{args.name}_{args.language[:2]}.csv", index=False, float_format="%.6g")
     report(clips, args.name, args.language)
+    if args.gate:
+        import pandas as pd
+
+        worse = gate(clips, pd.read_csv(f"data/check_{args.against}_{args.language[:2]}.csv") if args.against else None)
+        print("\nGATE:", "do not ship. " + "; ".join(worse) if worse else "no rule got worse. A person should still listen.")
+        sys.exit(bool(worse))
 
 
 if __name__ == "__main__":

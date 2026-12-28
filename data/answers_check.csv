@@ -1,17 +1,17 @@
-listener,clip,heard,note
-L1,check/kavya_hi_conversational_hi/07_angry_2,neutral,just loud
-L1,check/kavya_hi_conversational_hi/04_angry_1,neutral,
-L1,check/kavya_hi_conversational_hi/09_happy_1,happy,
-L1,check/kavya_hi_conversational_hi/07_neutral_1,neutral,
-L1,check/kavya_hi_conversational_hi/06_neutral_1,neutral,
-L1,check/kavya_hi_conversational_hi/04_sad_1,neutral,
-L1,check/kavya_hi_conversational_hi/06_happy_2,happy,
-L1,check/kavya_hi_conversational_hi/06_sad_1,neutral,sounded fear but not fear
-L1,check/kavya_hi_conversational_hi/07_angry_1,angry,
-L1,check/kavya_hi_conversational_hi/02_happy_1,neutral,chuckling didnt made a difference
-L1,check/kavya_hi_conversational_hi/06_sad_2,neutral,
-L1,check/kavya_hi_conversational_hi/07_sad_1,neutral,
-L1,check/kavya_hi_conversational_hi/06_angry_1,angry,
-L1,check/kavya_hi_conversational_hi/07_happy_2,happy,
-L1,check/kavya_hi_conversational_hi/04_neutral_2,neutral,
-L1,check/kavya_hi_conversational_hi/04_neutral_1,neutral,
+listener,clip,heard,note,sound
+L1,check/kavya_hi_conversational_hi/07_angry_2,neutral,just loud,24f052968ad9
+L1,check/kavya_hi_conversational_hi/04_angry_1,neutral,,b4d713c7bd44
+L1,check/kavya_hi_conversational_hi/09_happy_1,happy,,70ebf80f9ee3
+L1,check/kavya_hi_conversational_hi/07_neutral_1,neutral,,00a6f3829349
+L1,check/kavya_hi_conversational_hi/06_neutral_1,neutral,,62bc4badb346
+L1,check/kavya_hi_conversational_hi/04_sad_1,neutral,,6ba4b17f180f
+L1,check/kavya_hi_conversational_hi/06_happy_2,happy,,bc53753fe14b
+L1,check/kavya_hi_conversational_hi/06_sad_1,neutral,sounded fear but not fear,085fbf879bb2
+L1,check/kavya_hi_conversational_hi/07_angry_1,angry,,176faf6e2ee1
+L1,check/kavya_hi_conversational_hi/02_happy_1,neutral,chuckling didnt made a difference,665fea603e95
+L1,check/kavya_hi_conversational_hi/06_sad_2,neutral,,f38f4a9a8581
+L1,check/kavya_hi_conversational_hi/07_sad_1,neutral,,30939cb35147
+L1,check/kavya_hi_conversational_hi/06_angry_1,angry,,b835793fa105
+L1,check/kavya_hi_conversational_hi/07_happy_2,happy,,9b19a61c3aa5
+L1,check/kavya_hi_conversational_hi/04_neutral_2,neutral,,4f5e70b2dc04
+L1,check/kavya_hi_conversational_hi/04_neutral_1,neutral,,aaa12483a0bf
