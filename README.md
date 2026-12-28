@@ -97,6 +97,7 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Small words: does "do not" survive, can one word change its meaning | `lost_word.py`, `one_word.py` |
 | Old voices, six more languages | `languages/`, `game_languages.py` for the clips in the game |
 | Lines before and after the guard | `guard_voice.py` |
+| A request ID for each bug | `proof.py` |
 | Check the harness | `prove.py`, `tests/` |
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |

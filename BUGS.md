@@ -1,6 +1,6 @@
 # What we found in the voice
 
-Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`.
+Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`. For Sarvam: `data/proof.csv` has two fresh request IDs for each bug that repeats, and `data/guard_voice.csv` has one for each of its 144 clips.
 
 | Bug | How bad | How often | Until it is fixed |
 |---|---|---|---|
