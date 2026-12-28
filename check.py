@@ -229,13 +229,14 @@ def main():
         rows = list(pool.map(lambda row: make(row, *voice), rows))
     if args.listen:
         listen(rows, args.listen)
+    import pandas as pd
+
+    old = pd.read_csv(f"data/check_{args.against}_{args.language[:2]}.csv") if args.against else None  # before a check with the same name replaces it
     clips = judge(rows)
     clips.drop(columns=["line_options"]).to_csv(f"data/check_{args.name}_{args.language[:2]}.csv", index=False, float_format="%.6g")
     report(clips, args.name, args.language)
     if args.gate:
-        import pandas as pd
-
-        worse = gate(clips, pd.read_csv(f"data/check_{args.against}_{args.language[:2]}.csv") if args.against else None)
+        worse = gate(clips, old)
         print("\nGATE:", "do not ship. " + "; ".join(worse) if worse else "nothing got worse. A person should still listen.")
         sys.exit(bool(worse))
 

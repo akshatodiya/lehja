@@ -44,6 +44,7 @@ def test_signs_that_mean_something_become_words():
     assert clean("Stage I <3 cm") == "Stage I less than 3 cm"
     assert clean("2 ✖ 500 mg, 10² mm and 1,000½") == "2 x 500 mg, 10 squared mm and 1000.5"
     assert clean("Phase I <3 days, <1-2 mg, <1:00 and $-5") == "Phase I less than 3 days, less than 1 to 2 mg, less than 1:00 and minus $5"
+    assert clean("Dose 1✓ 5 mg, <1/2") == "Dose 1 5 mg, less than 1/2"
     assert clean("He gave a (sad) smile.") == "He gave a sad smile."
     assert clean("Add ⅓ cup, 1⅔ spoons and 2 ½ ml.") == "Add 0.333 cup, 1.667 spoons and 2.5 ml."
     assert clean("It is (-5) degrees.") == "It is (minus 5) degrees."
@@ -61,14 +62,13 @@ def test_hidden_control_signs_do_not_open_a_tag():
     assert allow("&#0;shout&#1; Rahul", ["shout"]).count("<") == 0
 
 
-def test_no_digit_is_lost_or_moved():
-    """Every text of up to 5 pieces. The digits stay in order; only .5 gets its 0, and "I <3" is a heart."""
+def test_no_number_is_lost_or_changed():
+    """Every text of up to 5 pieces. Every number stays as it is and in order; only .5 gets its 0."""
     for size in range(1, 6):
-        for pieces in itertools.product(("1", "3", "0", ".", "-", "<", ":", " ", "₹", "mg", "I"), repeat=size):
+        for pieces in itertools.product(("1", "3", ".", "-", "<", ":", "/", " ", "₹", "mg", "✓"), repeat=size):
             text = "".join(pieces)
-            if "I <3" not in text:
-                digits = re.sub(r"\D", "", re.sub(r"(?<![\w.])\.(?=\d)", "0.", text))
-                assert re.sub(r"\D", "", clean(text)) == digits, text
+            numbers = lambda text: re.findall(r"\d+", re.sub(r"(?<![\w.])\.(?=\d)", "0.", text))
+            assert numbers(clean(text)) == numbers(text), text
 
 
 def test_an_allowed_tag_does_not_hide_another():
