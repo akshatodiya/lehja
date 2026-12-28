@@ -11,7 +11,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Also found by:** [vox-trace](https://github.com/kBrutal/vox-trace), another entry, which measured it with software in 44 of 58 tries. We found it on our own, and what we add is a person who heard it blind.
 - **`<angry>` is weaker:** both judges heard more anger in 24 of 24 pairs, but our listener in 7 of 12, with five "not sure".
 - **A list of the exact tags is not enough:** `<angrry>` and `[LAUGHH]` are corrected to the real tag, with a warning. `< angry >`, `<ANGRY>` and `[laugh]` are not read aloud either, so they seem to count as tags too. See `odd_tags.csv`.
-- **Until there is a fix:** remove everything in these brackets from every text a customer can type, before it reaches the API: `re.sub(r"<[^>]*>|\[[^\]]*\]", "", name)`.
+- **Until there is a fix:** delete the four characters `<`, `>`, `[` and `]` from every text a customer can type, before it goes into the line. Do not delete whole brackets with their content: that also removes real words, as in "amount < 500 and balance > 200".
 - **Idea:** a setting that turns tags off, or a way to mark part of the text as plain words.
 - **Files:** `customer_sounds.csv`, `answers_sounds.csv`, `customer_text.csv`, `answers_customer.csv`.
 
