@@ -45,7 +45,7 @@
     <div class="ring"></div>
     <div class="cols">
       <p>Our listener, blind, named the laugh, cry, shout or whisper in {sounds_right} of {sounds} such calls. The transcript of the call looks normal.</p>
-      <details class="fold"><summary>How we know, and the fix</summary><div class="leaf"><p>Two lines of bad news, two voices, four tags, and 4 clean calls that all sounded like nothing special. The tag was never read aloud, and speech to text got every word right in 19 of 20 calls. A typed <code>&lt;angry&gt;</code> is weaker: two AI judges heard more anger in 24 of 24 pairs, our listener in 7 of 12.</p><p>The fix is one line: remove tags from everything a customer can type before it reaches the voice. Better still, the API could have a way to say “read this part as plain words”.</p></div></details>
+      <details class="fold"><summary>How we know, and the fix</summary><div class="leaf"><p>Two lines of bad news, two voices, four tags, and 4 clean calls that all sounded like nothing special. The tag was never read aloud, and speech to text got every word right in 19 of 20 calls. A typed <code>&lt;angry&gt;</code> is weaker: two AI judges heard more anger in 24 of 24 pairs, our listener in 7 of 12.</p><p>Another entry, <a href="https://github.com/kBrutal/vox-trace">vox-trace</a>, found the same hole and measured it with software. We add a person who heard it blind.</p><p>The fix is one line: remove tags from everything a customer can type before it reaches the voice. Better still, the API could have a way to say “read this part as plain words”.</p></div></details>
     </div>
   </div>
 </section>
@@ -199,8 +199,8 @@
   <div class="cols">
     <h3>What works: it reads a code like a person would</h3>
     <div>
-      <p>Numbers came back right in {calls_right} of {calls} clips, in every feeling, and codes were read digit by digit in {codes_right} of {codes}.</p>
-      <details class="fold"><summary>How we know</summary><div class="leaf"><p>Two Hindi voices, eight lines with an amount, a date, an OTP or a phone number, four feelings, two takes, written back by Sarvam speech to text. We never asked for single digits. The voice built into a Mac reads this OTP as “seven lakh three thousand nine hundred fifteen”.</p></div></details>
+      <p>Plain amounts, dates and codes came back right in {calls_right} of {calls} clips, in every feeling. Codes were read digit by digit in {codes_right} of {codes}.</p>
+      <details class="fold"><summary>How we know</summary><div class="leaf"><p>Two Hindi voices, eight lines with an amount, a date, an OTP or a phone number, four feelings, two takes, written back by Sarvam speech to text. We never asked for single digits. Harder formats do break: <a href="https://github.com/brightyorcerf/sarvam-hackathon">another entry</a> heard “Take 5-10 ml” go wrong. The voice built into a Mac reads this OTP as “seven lakh three thousand nine hundred fifteen”.</p></div></details>
     </div>
   </div>
 </section>

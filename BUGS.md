@@ -8,6 +8,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Got:** the voice laughs while it rejects the loan. `[CRY]`, `<shout>` and `<whisper>` work the same way.
 - **How often:** two lines, two voices. Blind, our listener named the laugh in 4 of 4 clips, the cry in 4 of 4, the shout in 4 of 4 and the whisper in 3 of 4. All 4 clean calls had nothing special.
 - **Hidden:** the tag is never read aloud, and speech to text writes the normal sentence (one name was lost in 20 clips). A log of the call looks fine.
+- **Also found by:** [vox-trace](https://github.com/kBrutal/vox-trace), another entry, which measured it with software in 44 of 58 tries. We found it on our own, and what we add is a person who heard it blind.
 - **`<angry>` is weaker:** both judges heard more anger in 24 of 24 pairs, but our listener in 7 of 12, with five "not sure".
 - **A list of the exact tags is not enough:** `<angrry>` and `[LAUGHH]` are corrected to the real tag, with a warning. `< angry >`, `<ANGRY>` and `[laugh]` are not read aloud either, so they seem to count as tags too. See `odd_tags.csv`.
 - **Until there is a fix:** remove everything in these brackets from every text a customer can type, before it reaches the API: `re.sub(r"<[^>]*>|\[[^\]]*\]", "", name)`.
@@ -21,6 +22,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Hidden:** speech to text wrote every word correctly, and the reply carried no warning. A test that only counts words calls this clip perfect.
 - **How often:** once in 1,251 clips. The next longest hold was 1.1 s. The same request 12 more times did not get stuck again. Real actors never held a note over 0.64 s in 200 clips.
 - **Clip:** `02_sad_2` in [this report](reports/ashok_hi_character_hi.md), playable on [the page](https://akshatodiya.github.io/lehja/).
+- **Also seen by others:** vox-trace heard a long drone in 4 of 112 very short lines.
 - **Idea:** check each clip for a long held note before sending it, and try again. `longest_hold()` in `harness.py` does it in a few lines.
 
 ## 2. Emotions often sound neutral
@@ -81,4 +83,4 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Words:** speech to text matched all 150 lines in the main run.
 - **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 other voices were caught.
 - **Clean sound:** a script searched 1,251 clips for clicks, gaps, cut edges, too much volume and a voice that turns into another person. Our listener heard no fault in the 15 worst ones. `faults.py` and `faults.csv`.
-- **Numbers on calls:** amounts, dates, an OTP and phone numbers came back right in 128 of 128 clips, in all four feelings and two voices. Codes were read digit by digit in 48 of 48, without asking for it. A Mac's built-in Hindi voice reads the same OTP as "seven lakh three thousand". `agent_lines.csv`.
+- **Plain numbers on calls:** amounts like ₹2,450, dates, an OTP and phone numbers came back right in 128 of 128 clips, in all four feelings and two voices. Codes were read digit by digit in 48 of 48, without asking for it. A Mac's built-in Hindi voice reads the same OTP as "seven lakh three thousand". Harder formats do break: [another entry](https://github.com/brightyorcerf/sarvam-hackathon) heard "Take 5-10 ml" go wrong. `agent_lines.csv`.
