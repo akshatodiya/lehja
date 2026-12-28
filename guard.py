@@ -70,16 +70,16 @@ def spoken(text):
     words = re.findall(rf"[{HINDI}]+|[A-Za-z]+", text)
     hindi = bool(words) and 3 * sum(not w.isascii() for w in words) >= len(words)  # a Hindi name does not make an English line Hindi
     minus, to, until, do_not = ("माइनस", "से", " तक", "मना है:") if hindi else ("minus", "to", "", "Do not:")
-    text = re.sub(r"\bI <3(?= [A-Za-z]{3}|[.!?]|$)", "I love", text)  # but not "Stage I <3 cm"
+    text = re.sub(r"\bI <3(?= (?:you|u|my|your|this|it|the)\b|[.!?](?!\d)|$)", "I love", text, flags=re.I)  # but not "Stage I <3 cm"
     text = text.replace("≤", "<=").replace("≥", ">=")
     text = re.sub(rf"(?<![\w.{HINDI}])\.(?=\d)", "0.", text)
-    text = re.sub(rf"(?<![-=])([<>]=?)\s*((?:{MONEY})?[-−]?{NUMBER})|{PAIR}", lambda m: f" {COMPARE[m[1]][hindi].format(m[2])} " if m[1] else m[0], text)
-    text = re.sub(rf"\s*{PAIR}|(?<=[^\s<>=-])(?:\s*([<>]=)\s*|\s+([<>])\s+|(?<=\w)([<>])(?=\w))(?=[^\s<>])", lambda m: f" {COMPARE[sign][0].format('').strip()} " if (sign := m[1] or m[2] or m[3]) else m[0], text)
-    text = re.sub(rf"({MONEY}{NUMBER})\s?[-–]\s?((?:{MONEY})?{NUMBER})(?![\d-]|\s*=)", rf"\1 {to} \2", text)
-    text = re.sub(r"(?<![\w₹])[-−–]\s?₹\s?(?=\d)|₹\s?[-−–](?=\d)", f"{minus} ₹", text)
-    text = re.sub(r"(?<![^\s(])[-−–](?=\d)", f"{minus} ", text)
     text = re.sub(rf"(?<![\d:-])({CLOCK})\s?[-–]\s?({CLOCK})(?![\d:-])", rf"\1 {to} \2{until}", text)
     text = re.sub(rf"(?<![\d.,-])({NUMBER})\s?[-–]\s?({NUMBER})(?={UNITS})", rf"\1 {to} \2", text)
+    text = re.sub(rf"(?<![-=])([<>]=?)\s*((?:{MONEY})?[-−]?{NUMBER}(?::\d\d)?)|{PAIR}", lambda m: f" {COMPARE[m[1]][hindi].format(m[2])} " if m[1] else m[0], text)
+    text = re.sub(rf"\s*{PAIR}|(?<=[^\s<>=-])(?:\s*([<>]=)\s*|\s+([<>])\s+|(?<=\w)([<>])(?=\w))(?=[^\s<>])", lambda m: f" {COMPARE[sign][0].format('').strip()} " if (sign := m[1] or m[2] or m[3]) else m[0], text)
+    text = re.sub(rf"({MONEY}{NUMBER})\s?[-–]\s?((?:{MONEY})?{NUMBER})(?![\d-]|\s*=)", rf"\1 {to} \2", text)
+    text = re.sub(r"(?<![\w₹$€£])[-−–]\s?([₹$€£])\s?(?=\d)|([₹$€£])\s?[-−–](?=\d)", lambda m: f"{minus} {m[1] or m[2]}", text)
+    text = re.sub(r"(?<![^\s(])[-−–](?=\d)", f"{minus} ", text)
     text = re.sub(r"(?<=\d)\s?✖\s?(?=\d)", " x ", text)
     return re.sub(r"[❌✖✗✘🚫]\ufe0f?\s*", f"{do_not} ", re.sub(r"[✅✔✓]\ufe0f?\s*", "", text))
 

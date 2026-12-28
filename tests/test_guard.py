@@ -40,9 +40,10 @@ def test_signs_that_mean_something_become_words():
     assert clean("बैलेंस < ₹500 और > 200 है।") == "बैलेंस ₹500 से कम और 200 से ज़्यादा है।"
     assert clean("Dose < .5 mg, temp <= -5 C") == "Dose less than 0.5 mg, temp at most minus 5 C"
     assert clean("a < b, c > 200 and 0 < dose < 5 mg") == "a less than b, c more than 200 and 0 less than dose less than 5 mg"
-    assert clean("₹500 - ₹1,000") == "₹500 to ₹1,000" and clean("$100 - $20 = $80") == "$100 - $20 = $80"
+    assert clean("₹500 - ₹1,000") == "₹500 to ₹1,000" and clean("$100 - $20 = $80") == "$100 minus $20 = $80"
     assert clean("Stage I <3 cm") == "Stage I less than 3 cm"
     assert clean("2 ✖ 500 mg, 10² mm and 1,000½") == "2 x 500 mg, 10 squared mm and 1000.5"
+    assert clean("Phase I <3 days, <1-2 mg, <1:00 and $-5") == "Phase I less than 3 days, less than 1 to 2 mg, less than 1:00 and minus $5"
     assert clean("He gave a (sad) smile.") == "He gave a sad smile."
     assert clean("Add ⅓ cup, 1⅔ spoons and 2 ½ ml.") == "Add 0.333 cup, 1.667 spoons and 2.5 ml."
     assert clean("It is (-5) degrees.") == "It is (minus 5) degrees."
@@ -58,6 +59,16 @@ def test_hidden_control_signs_do_not_open_a_tag():
     """guard.py marks allowed tags with \\0 and \\1. A caller who sends these signs must not get a tag. Found by a review."""
     assert clean("Hello \x00laugh\x01 Rahul") == allow("Hello \x00laugh\x01 Rahul", ["sad"]) == "Hello laugh Rahul"
     assert allow("&#0;shout&#1; Rahul", ["shout"]).count("<") == 0
+
+
+def test_no_digit_is_lost_or_moved():
+    """Every text of up to 5 pieces. The digits stay in order; only .5 gets its 0, and "I <3" is a heart."""
+    for size in range(1, 6):
+        for pieces in itertools.product(("1", "3", "0", ".", "-", "<", ":", " ", "₹", "mg", "I"), repeat=size):
+            text = "".join(pieces)
+            if "I <3" not in text:
+                digits = re.sub(r"\D", "", re.sub(r"(?<![\w.])\.(?=\d)", "0.", text))
+                assert re.sub(r"\D", "", clean(text)) == digits, text
 
 
 def test_an_allowed_tag_does_not_hide_another():
