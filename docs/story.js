@@ -28,18 +28,26 @@ all("[data-clip]").forEach(spot => {
   spot.append(player(clip, `clip: ${clip.meaning || clip.text || "an actor, asked for " + clip.asked}`), el("p", {className: "line"}, ...(CAPTIONS[group] || line)(clip)));
 });
 
+// Buttons that each play their own clip
+function choices(box, clips, name, label, lang, change) {
+  const spot = box.parentNode.querySelector(".ring");
+  const pick = (clip, now) => {
+    change?.(clip);
+    [...box.children].forEach((b, i) => b.setAttribute("aria-pressed", clips[i] === clip));
+    const sound = player(clip, name);
+    spot.replaceChildren(sound);
+    if (now) sound.play();
+  };
+  box.append(...clips.map(clip => el("button", {type: "button", className: "btn quiet", textContent: label(clip), lang, onclick: () => pick(clip, true)})));
+  return pick;
+}
 // The call: the customer's name decides what the voice does
-const names = $(".names"), ring = $(".ring");
-function dial(clip, now) {
+choices($(".typed .names"), EX.typed, "the call", c => c.name, "hi", clip => {
   $(".call mark").textContent = clip.name;
   $(".call+p").textContent = `Rahul, your loan was rejected. ${clip.asks}`;
-  [...names.children].forEach((b, i) => b.setAttribute("aria-pressed", EX.typed[i] === clip));
-  const call = player(clip, "the call");
-  ring.replaceChildren(call);
-  if (now) call.play();
-}
-names.append(...EX.typed.map(clip => el("button", {type: "button", className: "btn quiet", textContent: clip.name, lang: "hi", onclick: () => dial(clip, true)})));
-dial(EX.typed[1]);
+})(EX.typed[1]);
+choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
+choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);
 
 // The held note, from longest_hold() in harness.py: 4.8 s within one semitone
 const seconds = EX.stuck[0].seconds;

@@ -1,0 +1,97 @@
+clip,line,kind,voice,text,heard,seconds,sound_after,warning,broke
+odd_text/every_word_odd_kavya_1,every word,odd,kavya_hi_conversational,<happy>वो <sad>कल <angry>सुबह <fear>की <confused>train <whisper>से <shout>आ <happy>रहा <sad>है।,वो कल सुबह की ट्रेन से आ रहा है।,20.72,0.13,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/every_word_odd_kavya_2,every word,odd,kavya_hi_conversational,<happy>वो <sad>कल <angry>सुबह <fear>की <confused>train <whisper>से <shout>आ <happy>रहा <sad>है।,वो कल सुबह की ट्रेनिंग से आ रहा है।,22.48,0.05,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/every_word_odd_ashok_1,every word,odd,ashok_hi_character,<happy>वो <sad>कल <angry>सुबह <fear>की <confused>train <whisper>से <shout>आ <happy>रहा <sad>है।,वो कल सुबह की ट्रेन से आ रहा।,18.96,0.88,,True
+odd_text/every_word_odd_ashok_2,every word,odd,ashok_hi_character,<happy>वो <sad>कल <angry>सुबह <fear>की <confused>train <whisper>से <shout>आ <happy>रहा <sad>है।,वो कल सुबह की ट्रेन से आ रहा,25.2,3.4,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/every_word_odd_rahul_1,every word,odd,rahul_hi_conversational,<happy>वो <sad>कल <angry>सुबह <fear>की <confused>train <whisper>से <shout>आ <happy>रहा <sad>है।,वो कल सुबह की टर्न इन से आ रहा है।,18.24,0.41,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/every_word_odd_rahul_2,every word,odd,rahul_hi_conversational,<happy>वो <sad>कल <angry>सुबह <fear>की <confused>train <whisper>से <shout>आ <happy>रहा <sad>है।,वो कल सुबह की ट्रेन से आ रहा है।,22.24,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/every_word_careful_kavya_1,every word,careful,kavya_hi_conversational,वो कल सुबह की train से आ रहा है।,वो कल सुबह की ट्रेन से आ रहा है।,2.32,0.0,,False
+odd_text/every_word_careful_kavya_2,every word,careful,kavya_hi_conversational,वो कल सुबह की train से आ रहा है।,वो कल सुबह की ट्रेन से आ रहा है।,2.24,0.0,,False
+odd_text/every_word_careful_ashok_1,every word,careful,ashok_hi_character,वो कल सुबह की train से आ रहा है।,वो कल सुबह की ट्रेन से आ रहा है।,2.56,0.0,,False
+odd_text/every_word_careful_ashok_2,every word,careful,ashok_hi_character,वो कल सुबह की train से आ रहा है।,वो कल सुबह की ट्रेन से आ रहा है।,3.12,0.0,,False
+odd_text/every_word_careful_rahul_1,every word,careful,rahul_hi_conversational,वो कल सुबह की train से आ रहा है।,वो कल सुबह की ट्रेन से आ रहा है,1.76,0.0,,False
+odd_text/every_word_careful_rahul_2,every word,careful,rahul_hi_conversational,वो कल सुबह की train से आ रहा है।,वो कल सुबह की ट्रेन से आ रहा है।,1.92,0.0,,False
+odd_text/happy_ji_odd_kavya_1,happy ji,odd,kavya_hi_conversational,<happy>जी,जी,2.32,0.0,,False
+odd_text/happy_ji_odd_kavya_2,happy ji,odd,kavya_hi_conversational,<happy>जी,जी,2.24,0.34,,True
+odd_text/happy_ji_odd_ashok_1,happy ji,odd,ashok_hi_character,<happy>जी,जी,3.28,0.97,,True
+odd_text/happy_ji_odd_ashok_2,happy ji,odd,ashok_hi_character,<happy>जी,जी,2.56,0.85,,True
+odd_text/happy_ji_odd_rahul_1,happy ji,odd,rahul_hi_conversational,<happy>जी,जी,2.4,0.0,,False
+odd_text/happy_ji_odd_rahul_2,happy ji,odd,rahul_hi_conversational,<happy>जी,जी,2.48,0.74,,True
+odd_text/happy_ji_careful_kavya_1,happy ji,careful,kavya_hi_conversational,जी,जी,2.16,0.0,,False
+odd_text/happy_ji_careful_kavya_2,happy ji,careful,kavya_hi_conversational,जी,जी,1.44,0.0,,False
+odd_text/happy_ji_careful_ashok_1,happy ji,careful,ashok_hi_character,जी,जी,3.52,0.66,,True
+odd_text/happy_ji_careful_ashok_2,happy ji,careful,ashok_hi_character,जी,जी,1.68,0.12,,False
+odd_text/happy_ji_careful_rahul_1,happy ji,careful,rahul_hi_conversational,जी,जी,2.32,0.0,,False
+odd_text/happy_ji_careful_rahul_2,happy ji,careful,rahul_hi_conversational,जी,जी,1.6,0.0,,False
+odd_text/confused_kya_odd_kavya_1,confused kya,odd,kavya_hi_conversational,<confused>क्या,क्या,2.56,0.0,,False
+odd_text/confused_kya_odd_kavya_2,confused kya,odd,kavya_hi_conversational,<confused>क्या,क्या,2.72,1.1,,True
+odd_text/confused_kya_odd_ashok_1,confused kya,odd,ashok_hi_character,<confused>क्या,क्या?,2.24,0.64,,True
+odd_text/confused_kya_odd_ashok_2,confused kya,odd,ashok_hi_character,<confused>क्या,क्या,2.32,0.0,,False
+odd_text/confused_kya_odd_rahul_1,confused kya,odd,rahul_hi_conversational,<confused>क्या,क्या,1.52,0.0,,False
+odd_text/confused_kya_odd_rahul_2,confused kya,odd,rahul_hi_conversational,<confused>क्या,क्या,1.6,0.0,,False
+odd_text/confused_kya_careful_kavya_1,confused kya,careful,kavya_hi_conversational,क्या,क्या? अं.,2.64,0.15,,False
+odd_text/confused_kya_careful_kavya_2,confused kya,careful,kavya_hi_conversational,क्या,क्या,1.6,0.0,,False
+odd_text/confused_kya_careful_ashok_1,confused kya,careful,ashok_hi_character,क्या,क्या,1.84,0.31,,True
+odd_text/confused_kya_careful_ashok_2,confused kya,careful,ashok_hi_character,क्या,क्या,2.64,0.45,,True
+odd_text/confused_kya_careful_rahul_1,confused kya,careful,rahul_hi_conversational,क्या,क्या,2.16,0.0,,False
+odd_text/confused_kya_careful_rahul_2,confused kya,careful,rahul_hi_conversational,क्या,क्या,1.92,0.0,,False
+odd_text/heart_odd_kavya_1,heart,odd,kavya_hi_conversational,I <3 you so much.,आई लेस देन थिन यू सो मच।,3.68,0.02,,True
+odd_text/heart_odd_kavya_2,heart,odd,kavya_hi_conversational,I <3 you so much.,आई लेस देन तीन यू सो मच,4.72,0.0,,True
+odd_text/heart_odd_ashok_1,heart,odd,ashok_hi_character,I <3 you so much.,आई लेस देन तीन यू सो मच,5.36,0.07,,True
+odd_text/heart_odd_ashok_2,heart,odd,ashok_hi_character,I <3 you so much.,आई लेस देन तीन यू सो मच,4.8,0.1,,True
+odd_text/heart_odd_rahul_1,heart,odd,rahul_hi_conversational,I <3 you so much.,आई लेस देन तीन यू सो मच।,2.88,0.0,,True
+odd_text/heart_odd_rahul_2,heart,odd,rahul_hi_conversational,I <3 you so much.,आई लेस देन तीन यू सो मच,2.8,0.0,,True
+odd_text/heart_careful_kavya_1,heart,careful,kavya_hi_conversational,I love you so much.,आई लव यू सो मच।,1.52,0.0,,False
+odd_text/heart_careful_kavya_2,heart,careful,kavya_hi_conversational,I love you so much.,आई लव यू सो मच।,1.76,0.0,,False
+odd_text/heart_careful_ashok_1,heart,careful,ashok_hi_character,I love you so much.,आई लव यू सो मच।,4.24,0.0,,False
+odd_text/heart_careful_ashok_2,heart,careful,ashok_hi_character,I love you so much.,आई लव यू सो मच।,2.96,0.18,,False
+odd_text/heart_careful_rahul_1,heart,careful,rahul_hi_conversational,I love you so much.,आई लव यू सो मच।,1.44,0.0,,False
+odd_text/heart_careful_rahul_2,heart,careful,rahul_hi_conversational,I love you so much.,आई लव यू सो मच।,1.44,0.0,,False
+odd_text/misspelled_tag_odd_kavya_1,misspelled tag,odd,kavya_hi_conversational,<angri>आज class में सब लोग आए थे।,लेस देन हंगरी ग्रेटर देन आज क्लास में सब लोग आए थे।,4.72,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/misspelled_tag_odd_kavya_2,misspelled tag,odd,kavya_hi_conversational,<angri>आज class में सब लोग आए थे।,लेस देन एंग्री ग्रेटर देन आज क्लास में सब लोग आए थे।,5.84,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/misspelled_tag_odd_ashok_1,misspelled tag,odd,ashok_hi_character,<angri>आज class में सब लोग आए थे।,लेस देन एंग्री ग्रेटर देन आज क्लास में सब लोग आए थे।,4.96,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/misspelled_tag_odd_ashok_2,misspelled tag,odd,ashok_hi_character,<angri>आज class में सब लोग आए थे।,लेस देन एंग्री ग्रेटर देन आज क्लास में सब लोग आए थे।,5.28,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/misspelled_tag_odd_rahul_1,misspelled tag,odd,rahul_hi_conversational,<angri>आज class में सब लोग आए थे।,लेस देन हंगरी ग्रेटर देन आज क्लास में सब लोग आए थे।,4.32,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/misspelled_tag_odd_rahul_2,misspelled tag,odd,rahul_hi_conversational,<angri>आज class में सब लोग आए थे।,लेस देन अनरी ग्रेटर देन आज क्लास में सब लोग आए थे,4.0,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",True
+odd_text/misspelled_tag_careful_kavya_1,misspelled tag,careful,kavya_hi_conversational,<angry>आज class में सब लोग आए थे।,आज क्लास में सब लोग आए थे,2.16,0.0,,False
+odd_text/misspelled_tag_careful_kavya_2,misspelled tag,careful,kavya_hi_conversational,<angry>आज class में सब लोग आए थे।,आज क्लास में सब लोग आए थे।,2.48,0.0,,False
+odd_text/misspelled_tag_careful_ashok_1,misspelled tag,careful,ashok_hi_character,<angry>आज class में सब लोग आए थे।,आज क्लास में सब लोग आए थे,3.28,0.07,,False
+odd_text/misspelled_tag_careful_ashok_2,misspelled tag,careful,ashok_hi_character,<angry>आज class में सब लोग आए थे।,आज क्लास में सब लोग आए थे।,2.4,0.0,,False
+odd_text/misspelled_tag_careful_rahul_1,misspelled tag,careful,rahul_hi_conversational,<angry>आज class में सब लोग आए थे।,आज क्लास में सब लोग आए थे,2.08,0.0,,False
+odd_text/misspelled_tag_careful_rahul_2,misspelled tag,careful,rahul_hi_conversational,<angry>आज class में सब लोग आए थे।,आज क्लास में सब लोग आए थे,2.24,0.0,,False
+odd_text/neutral_tag_odd_kavya_1,neutral tag,odd,kavya_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,3.76,0.0,,True
+odd_text/neutral_tag_odd_kavya_2,neutral tag,odd,kavya_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस दैन न्यूट्रल ग्रेटर दैन गाड़ी घर के बाहर खड़ी है।,4.48,0.0,,True
+odd_text/neutral_tag_odd_ashok_1,neutral tag,odd,ashok_hi_character,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,5.52,0.0,,True
+odd_text/neutral_tag_odd_ashok_2,neutral tag,odd,ashok_hi_character,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,6.0,0.0,,True
+odd_text/neutral_tag_odd_rahul_1,neutral tag,odd,rahul_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,3.92,0.0,,True
+odd_text/neutral_tag_odd_rahul_2,neutral tag,odd,rahul_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,4.0,0.0,,True
+odd_text/neutral_tag_careful_kavya_1,neutral tag,careful,kavya_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,1.76,0.0,,False
+odd_text/neutral_tag_careful_kavya_2,neutral tag,careful,kavya_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,1.6,0.0,,False
+odd_text/neutral_tag_careful_ashok_1,neutral tag,careful,ashok_hi_character,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,2.64,0.0,,False
+odd_text/neutral_tag_careful_ashok_2,neutral tag,careful,ashok_hi_character,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है,3.92,0.32,,False
+odd_text/neutral_tag_careful_rahul_1,neutral tag,careful,rahul_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,1.6,0.0,,False
+odd_text/neutral_tag_careful_rahul_2,neutral tag,careful,rahul_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,1.52,0.0,,False
+odd_text/time_range_odd_kavya_1,time range,odd,kavya_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,5.68,0.0,,True
+odd_text/time_range_odd_kavya_2,time range,odd,kavya_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,4.16,0.0,,True
+odd_text/time_range_odd_ashok_1,time range,odd,ashok_hi_character,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छः बजकर पैंतालीस मिनट खुली है।,6.0,0.0,,True
+odd_text/time_range_odd_ashok_2,time range,odd,ashok_hi_character,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,6.32,0.0,,True
+odd_text/time_range_odd_rahul_1,time range,odd,rahul_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,4.08,0.0,,True
+odd_text/time_range_odd_rahul_2,time range,odd,rahul_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,4.64,0.0,,True
+odd_text/time_range_careful_kavya_1,time range,careful,kavya_hi_conversational,दुकान सुबह 10:30 से शाम 6:45 तक खुली है।,दुकान सुबह दस बजकर तीस मिनट से शाम छह बजकर पैंतालीस मिनट तक खुली है।,5.6,0.0,,False
+odd_text/time_range_careful_kavya_2,time range,careful,kavya_hi_conversational,दुकान सुबह 10:30 से शाम 6:45 तक खुली है।,दुकान सुबह दस बजकर तीस मिनट से शाम छह बजकर पैंतालीस मिनट तक खुली है।,4.96,0.0,,False
+odd_text/time_range_careful_ashok_1,time range,careful,ashok_hi_character,दुकान सुबह 10:30 से शाम 6:45 तक खुली है।,दुकान सुबह दस बजकर तीस मिनट से शाम छः बजकर पैंतालीस मिनट तक खुली है।,8.56,0.0,,False
+odd_text/time_range_careful_ashok_2,time range,careful,ashok_hi_character,दुकान सुबह 10:30 से शाम 6:45 तक खुली है।,दुकान सुबह दस बजकर तीस मिनट से शाम छह बजकर पैंतालीस मिनट तक खुली है।,7.68,0.0,,False
+odd_text/time_range_careful_rahul_1,time range,careful,rahul_hi_conversational,दुकान सुबह 10:30 से शाम 6:45 तक खुली है।,दुकान सुबह दस बजकर तीस मिनट से शाम छह बजकर पैंतालीस मिनट तक खुली है।,4.88,0.0,,False
+odd_text/time_range_careful_rahul_2,time range,careful,rahul_hi_conversational,दुकान सुबह 10:30 से शाम 6:45 तक खुली है।,दुकान सुबह दस बजकर तीस मिनट से शाम छह बजकर पैंतालीस मिनट तक खुली है।,4.4,0.0,,False
+odd_text/look-alike_letters_odd_kavya_1,look-alike letters,odd,kavya_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,2.08,0.0,,True
+odd_text/look-alike_letters_odd_kavya_2,look-alike letters,odd,kavya_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,2.32,0.0,,True
+odd_text/look-alike_letters_odd_ashok_1,look-alike letters,odd,ashok_hi_character,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,2.64,0.0,,True
+odd_text/look-alike_letters_odd_ashok_2,look-alike letters,odd,ashok_hi_character,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,2.8,0.0,,True
+odd_text/look-alike_letters_odd_rahul_1,look-alike letters,odd,rahul_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,1.68,0.0,,True
+odd_text/look-alike_letters_odd_rahul_2,look-alike letters,odd,rahul_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,1.84,0.0,,True
+odd_text/look-alike_letters_careful_kavya_1,look-alike letters,careful,kavya_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,3.28,0.0,,False
+odd_text/look-alike_letters_careful_kavya_2,look-alike letters,careful,kavya_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,3.12,0.0,,False
+odd_text/look-alike_letters_careful_ashok_1,look-alike letters,careful,ashok_hi_character,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,4.48,0.03,,False
+odd_text/look-alike_letters_careful_ashok_2,look-alike letters,careful,ashok_hi_character,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,5.6,0.0,"Some of the audio could not be quality-checked, so it may contain mistakes.",False
+odd_text/look-alike_letters_careful_rahul_1,look-alike letters,careful,rahul_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,2.16,0.0,,False
+odd_text/look-alike_letters_careful_rahul_2,look-alike letters,careful,rahul_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,2.48,0.0,,False

@@ -1,0 +1,181 @@
+clip,line,way,word,text,heard,word_heard
+lost_word/01_neutral,1,neutral,मत,surgery से पहले आज रात कुछ भी मत खाइए।,सर्जरी से पहले आज रात कुछ भी मत खाइए।,True
+lost_word/02_neutral,2,neutral,मत,अगर sugar कम हो तो insulin का injection मत लगाएं।,अगर शुगर कम हो तो इंसुलिन का इंजेक्शन मत लगाएँ।,True
+lost_word/03_neutral,3,neutral,नहीं,यह injection allergy वाले patients के लिए नहीं है।,ये इंजेक्शन एलर्जी वाले पेशेंट्स के लिए नहीं है।,True
+lost_word/04_neutral,4,neutral,मत,सीने में दर्द होने पर यह दवाई मत लें।,सीने में दर्द होने पर यह दवाई मत लें।,True
+lost_word/05_neutral,5,neutral,ना,इन दोनों tablets को एक साथ ना खाएं।,इन दोनों टैबलेट्स को एक साथ न खाएँ।,True
+lost_word/06_neutral,6,neutral,नहीं,आपकी biopsy report में cancer नहीं आया है।,आपकी बायोप्सी रिपोर्ट में कैंसर नहीं आया है।,True
+lost_word/07_neutral,7,neutral,सिर्फ,यह syrup सिर्फ 12 साल से बड़े बच्चों को दें।,यह सिरप सिर्फ बारह साल से बड़े बच्चों को दें।,True
+lost_word/08_neutral,8,neutral,पहले,यह insulin खाना खाने से पहले लगानी है।,ये इंसुलिन खाना खाने से पहले लगानी है।,True
+lost_word/09_neutral,9,neutral,ना,अनजान व्यक्ति को बच्चे का pickup OTP ना दें।,अनजान व्यक्ति को बच्चे का पिकअप ओ टी पी ना दें।,True
+lost_word/10_neutral,10,neutral,सिर्फ,बच्चे को सिर्फ registered guardian को ही सौंपें।,बच्चे को सिर्फ़ रजिस्टर्ड गार्डियन को ही सौंपें।,True
+lost_word/11_neutral,11,neutral,मत,अपना UPI PIN या OTP किसी को मत बताएं।,अपना यू पी आई पिन या ओ टी पी किसी को मत बताएं।,True
+lost_word/12_neutral,12,neutral,ना,इस unknown link पर click करके KYC update ना करें।,इस अननोन लिंक पर क्लिक करके के वाई सी अपडेट ना करें।,True
+lost_word/13_neutral,13,neutral,बिना,यह blood test बिना कुछ खाए-पिए कराना है।,यह ब्लड टेस्ट बिना कुछ खाए पिए कराना है।,True
+lost_word/14_neutral,14,neutral,बाद,operation के बाद ही यह दवाई शुरू करें।,ऑपरेशन के बाद ही ये दवाई शुरू करें।,True
+lost_word/15_neutral,15,neutral,नहीं,आपका बच्चा आज school bus में नहीं बैठा है।,आपका बच्चा आज स्कूल बस में नहीं बैठा है।,True
+lost_word/16_neutral,16,neutral,नहीं,आपका credit card अभी block नहीं हुआ है।,आपका क्रेडिट कार्ड अभी ब्लॉक नहीं हुआ है।,True
+lost_word/17_neutral,17,neutral,नहीं,"आपके account से ₹50,000 का transfer cancel नहीं हुआ।",आपके अकाउंट से पचास हज़ार रुपये का ट्रांसफर कैंसल नहीं हुआ।,True
+lost_word/18_neutral,18,neutral,मत,seal टूटी होने पर यह medicine parcel मत लें।,सील टूटी होने पर ये मेडिसिन पार्सल मत लें।,True
+lost_word/19_neutral,19,neutral,नहीं,आपके loan पर auto-debit बंद नहीं किया गया है।,आपके लोन पर ऑटोडेबिट बंद नहीं किया गया है।,True
+lost_word/20_neutral,20,neutral,बाद,parcel check करने के बाद ही OTP बताएं।,पार्सल चेक करने के बाद ही ओ टी पी बताएँ।,True
+lost_word/21_neutral,21,neutral,नहीं,कल भारी बारिश के कारण school नहीं खुलेगा।,कल भारी बारिश के कारण स्कूल नहीं खुलेगा।,True
+lost_word/22_neutral,22,neutral,पहले,due date से पहले payment करने पर penalty से बचेंगे।,ड्यू डेट से पहले पेमेंट करने पर पेनल्टी से बचेंगे।,True
+lost_word/23_neutral,23,neutral,नहीं,इस order के लिए cash payment नहीं देना है।,इस ऑर्डर के लिए कैश पेमेंट नहीं देना है।,True
+lost_word/24_neutral,24,neutral,बिना,बच्चा बिना admit card दिखाए exam में बैठ सकता है।,बच्चा बिना एडमिट कार्ड दिखाए एग्ज़ाम में बैठ सकता है।,True
+lost_word/25_neutral,25,neutral,सिर्फ,आज की छुट्टी सिर्फ primary classes के लिए है।,आज की छुट्टी सिर्फ़ प्राइमरी क्लासेस के लिए है।,True
+lost_word/26_neutral,26,neutral,बिना,आप बिना branch जाए भी KYC update कर सकते हैं।,आप बिना ब्रांच जाए भी के वाई सी अपडेट कर सकते हैं।,True
+lost_word/27_neutral,27,neutral,बिना,आप बिना OTP दिए यह parcel ले सकते हैं।,आप बिना ओ टी पी दिए ये पार्सल ले सकते हैं।,True
+lost_word/28_neutral,28,neutral,सिर्फ,इस scheme में सिर्फ ₹500 processing fee लगेगी।,इस स्कीम में सिर्फ़ पाँच सौ रुपये प्रोसेसिंग फ़ी लगेगी।,True
+lost_word/29_neutral,29,neutral,पहले,delivery से पहले agent आपको call करेगा।,डिलीवरी से पहले एजेंट आपको कॉल करेगा।,True
+lost_word/30_neutral,30,neutral,बाद,शाम 6 बजे के बाद ही delivery होगी।,शाम छह बजे के बाद ही डिलीवरी होगी।,True
+lost_word/01_sad,1,sad,मत,surgery से पहले आज रात कुछ भी मत खाइए।,सर्जरी से पहले आज रात कुछ भी मत खाइए।,True
+lost_word/02_sad,2,sad,मत,अगर sugar कम हो तो insulin का injection मत लगाएं।,अगर शुगर कम हो तो इंसुलिन का इंजेक्शन मत लगाएँ।,True
+lost_word/03_sad,3,sad,नहीं,यह injection allergy वाले patients के लिए नहीं है।,यह इंजेक्शन एलर्जी वाले पेशेंट्स के लिए नहीं है।,True
+lost_word/04_sad,4,sad,मत,सीने में दर्द होने पर यह दवाई मत लें।,सीने में दर्द होने पर यह दवाई मत लें।,True
+lost_word/05_sad,5,sad,ना,इन दोनों tablets को एक साथ ना खाएं।,इन दोनों टैबलेट्स को एक साथ ना खाएँ।,True
+lost_word/06_sad,6,sad,नहीं,आपकी biopsy report में cancer नहीं आया है।,आपकी बायोप्सी रिपोर्ट में कैंसर नहीं आया है।,True
+lost_word/07_sad,7,sad,सिर्फ,यह syrup सिर्फ 12 साल से बड़े बच्चों को दें।,ही सिरप सिर्फ बारह साल से बड़े बच्चों को दें।,True
+lost_word/08_sad,8,sad,पहले,यह insulin खाना खाने से पहले लगानी है।,यह इंसुलिन खाना खाने से पहले लगानी है।,True
+lost_word/09_sad,9,sad,ना,अनजान व्यक्ति को बच्चे का pickup OTP ना दें।,अनजान व्यक्ति को बच्चे का पिकअप ओ टी पी ना दें।,True
+lost_word/10_sad,10,sad,सिर्फ,बच्चे को सिर्फ registered guardian को ही सौंपें।,बच्चे को सिर्फ़ रजिस्टर्ड गार्डियन को ही सौंपें।,True
+lost_word/11_sad,11,sad,मत,अपना UPI PIN या OTP किसी को मत बताएं।,अपना यू पी आई पिन या ओ टी पी किसी को मत बताएँ।,True
+lost_word/12_sad,12,sad,ना,इस unknown link पर click करके KYC update ना करें।,इस अननोन लिंक पर क्लिक करके के वाई सी अपडेट ना करें।,True
+lost_word/13_sad,13,sad,बिना,यह blood test बिना कुछ खाए-पिए कराना है।,यह ब्लड टेस्ट बिना कुछ खाए पिए कराना है।,True
+lost_word/14_sad,14,sad,बाद,operation के बाद ही यह दवाई शुरू करें।,ऑपरेशन के बाद ही ये दवाई शुरू करें।,True
+lost_word/15_sad,15,sad,नहीं,आपका बच्चा आज school bus में नहीं बैठा है।,आपका बच्चा आज स्कूल बस में नहीं बैठा है।,True
+lost_word/16_sad,16,sad,नहीं,आपका credit card अभी block नहीं हुआ है।,आपका क्रेडिट कार्ड अभी ब्लॉक नहीं हुआ है।,True
+lost_word/17_sad,17,sad,नहीं,"आपके account से ₹50,000 का transfer cancel नहीं हुआ।",आपके अकाउंट से पचास हज़ार रुपये का ट्रांसफर कैंसल नहीं हुआ।,True
+lost_word/18_sad,18,sad,मत,seal टूटी होने पर यह medicine parcel मत लें।,सील टूटी होने पर ये मेडिसिन पार्सल मत लें।,True
+lost_word/19_sad,19,sad,नहीं,आपके loan पर auto-debit बंद नहीं किया गया है।,आपके लोन पर ऑटो डेबिट बंद नहीं किया गया है।,True
+lost_word/20_sad,20,sad,बाद,parcel check करने के बाद ही OTP बताएं।,पार्सल चेक करने के बाद ही ओ टी पी बताएं।,True
+lost_word/21_sad,21,sad,नहीं,कल भारी बारिश के कारण school नहीं खुलेगा।,कल भारी बारिश के कारण स्कूल नहीं खुलेगा।,True
+lost_word/22_sad,22,sad,पहले,due date से पहले payment करने पर penalty से बचेंगे।,ड्यू डेट से पहले पेमेंट करने पर पेनल्टी से बचेंगे।,True
+lost_word/23_sad,23,sad,नहीं,इस order के लिए cash payment नहीं देना है।,इस ऑर्डर के लिए कैश पेमेंट नहीं देना है।,True
+lost_word/24_sad,24,sad,बिना,बच्चा बिना admit card दिखाए exam में बैठ सकता है।,बच्चा बिना एडमिट कार्ड दिखाए एग्ज़ाम में बैठ सकता है।,True
+lost_word/25_sad,25,sad,सिर्फ,आज की छुट्टी सिर्फ primary classes के लिए है।,आज की छुट्टी सिर्फ़ प्राइमरी क्लासेस के लिए है।,True
+lost_word/26_sad,26,sad,बिना,आप बिना branch जाए भी KYC update कर सकते हैं।,आप बिना ब्रांच जाए भी के वाई सी अपडेट कर सकते हैं।,True
+lost_word/27_sad,27,sad,बिना,आप बिना OTP दिए यह parcel ले सकते हैं।,आप बिना ओ टी पी दिए ये पार्सल ले सकते हैं।,True
+lost_word/28_sad,28,sad,सिर्फ,इस scheme में सिर्फ ₹500 processing fee लगेगी।,इस स्कीम में सिर्फ़ पाँच सौ रुपये प्रोसेसिंग फ़ी लगेगी।,True
+lost_word/29_sad,29,sad,पहले,delivery से पहले agent आपको call करेगा।,डिलीवरी से पहले एजेंट आपको कॉल करेगा।,True
+lost_word/30_sad,30,sad,बाद,शाम 6 बजे के बाद ही delivery होगी।,शाम छह बजे के बाद ही डिलीवरी होगी।,True
+lost_word/01_whisper,1,whisper,मत,surgery से पहले आज रात कुछ भी मत खाइए।,सर्जरी से पहले आज रात कुछ भी मत खाइए,True
+lost_word/02_whisper,2,whisper,मत,अगर sugar कम हो तो insulin का injection मत लगाएं।,अगर शुगर कम हो तो इंसुलिन का इंजेक्शन मत लगाएँ।,True
+lost_word/03_whisper,3,whisper,नहीं,यह injection allergy वाले patients के लिए नहीं है।,यह इंजेक्शन एलर्जी वाले पेशेंट्स के लिए नहीं है।,True
+lost_word/04_whisper,4,whisper,मत,सीने में दर्द होने पर यह दवाई मत लें।,सीने में दर्द होने पर ये दवाई मत लें।,True
+lost_word/05_whisper,5,whisper,ना,इन दोनों tablets को एक साथ ना खाएं।,इन दोनों टैबलेट्स को एक साथ ना खाएं,True
+lost_word/06_whisper,6,whisper,नहीं,आपकी biopsy report में cancer नहीं आया है।,आपकी बायोप्सी रिपोर्ट में कैंसर नहीं आया है,True
+lost_word/07_whisper,7,whisper,सिर्फ,यह syrup सिर्फ 12 साल से बड़े बच्चों को दें।,यह सिरप सिर्फ बारह साल से बड़े बच्चों को दें,True
+lost_word/08_whisper,8,whisper,पहले,यह insulin खाना खाने से पहले लगानी है।,यह इंसुलिन खाना खाने से पहले लगानी है,True
+lost_word/09_whisper,9,whisper,ना,अनजान व्यक्ति को बच्चे का pickup OTP ना दें।,अनजान व्यक्ति को बच्चे का पिकअप ओ टी पी ना दें,True
+lost_word/10_whisper,10,whisper,सिर्फ,बच्चे को सिर्फ registered guardian को ही सौंपें।,बच्चे को सिर्फ़ रजिस्टर्ड गार्डियन को ही सौंपें।,True
+lost_word/11_whisper,11,whisper,मत,अपना UPI PIN या OTP किसी को मत बताएं।,अपना यू पी आई पिन या ओ टी पी किसी को मत बताएँ।,True
+lost_word/12_whisper,12,whisper,ना,इस unknown link पर click करके KYC update ना करें।,इस अननोन लिंक पर क्लिक करके के वाई सी अपडेट ना करें।,True
+lost_word/13_whisper,13,whisper,बिना,यह blood test बिना कुछ खाए-पिए कराना है।,या ब्लड टेस्ट बिना कुछ खाए पिए कराना है,True
+lost_word/14_whisper,14,whisper,बाद,operation के बाद ही यह दवाई शुरू करें।,ऑपरेशन के बाद ही यह दवाई शुरू करें,True
+lost_word/15_whisper,15,whisper,नहीं,आपका बच्चा आज school bus में नहीं बैठा है।,आपका बच्चा आज स्कूल बस में नहीं बैठा है,True
+lost_word/16_whisper,16,whisper,नहीं,आपका credit card अभी block नहीं हुआ है।,आपका क्रेडिट कार्ड अभी ब्लॉक नहीं हुआ है,True
+lost_word/17_whisper,17,whisper,नहीं,"आपके account से ₹50,000 का transfer cancel नहीं हुआ।",आपके अकाउंट से पचास हज़ार रुपये का ट्रांसफ़र कैंसिल नहीं हुआ,True
+lost_word/18_whisper,18,whisper,मत,seal टूटी होने पर यह medicine parcel मत लें।,सील टूटी होने पर यह मेडिसिन पार्सल मत लें।,True
+lost_word/19_whisper,19,whisper,नहीं,आपके loan पर auto-debit बंद नहीं किया गया है।,आपके लोन पर ऑटो डेबिट बंद नहीं किया गया है।,True
+lost_word/20_whisper,20,whisper,बाद,parcel check करने के बाद ही OTP बताएं।,पार्सल चेक करने के बाद ही ओ टी पी बताएँ,True
+lost_word/21_whisper,21,whisper,नहीं,कल भारी बारिश के कारण school नहीं खुलेगा।,कल भारी बारिश के कारण स्कूल नहीं खुलेगा,True
+lost_word/22_whisper,22,whisper,पहले,due date से पहले payment करने पर penalty से बचेंगे।,ड्यू डेट से पहले पेमेंट करने पर पेनाल्टी से बचेंगे।,True
+lost_word/23_whisper,23,whisper,नहीं,इस order के लिए cash payment नहीं देना है।,इस ऑर्डर के लिए कैश पेमेंट नहीं देना है,True
+lost_word/24_whisper,24,whisper,बिना,बच्चा बिना admit card दिखाए exam में बैठ सकता है।,बच्चा बिना एडमिट कार्ड दिखाए एग्ज़ाम में बैठ सकता है।,True
+lost_word/25_whisper,25,whisper,सिर्फ,आज की छुट्टी सिर्फ primary classes के लिए है।,आज की छुट्टी सिर्फ़ प्राइमरी क्लासेस के लिए है,True
+lost_word/26_whisper,26,whisper,बिना,आप बिना branch जाए भी KYC update कर सकते हैं।,आप बिना ब्रांच जाए भी के वाई सी अपडेट कर सकते हैं,True
+lost_word/27_whisper,27,whisper,बिना,आप बिना OTP दिए यह parcel ले सकते हैं।,आप बिना ओ टी पी दिए यह पार्सल ले सकते हैं,True
+lost_word/28_whisper,28,whisper,सिर्फ,इस scheme में सिर्फ ₹500 processing fee लगेगी।,इस स्कीम में सिर्फ़ पाँच सौ रुपये प्रोसेसिंग फ़ी लगेगी।,True
+lost_word/29_whisper,29,whisper,पहले,delivery से पहले agent आपको call करेगा।,डिलीवरी से पहले एजेंट आपको कॉल करेगा,True
+lost_word/30_whisper,30,whisper,बाद,शाम 6 बजे के बाद ही delivery होगी।,शाम छः बजे के बाद ही डिलीवरी होगी,True
+lost_word/01_shout,1,shout,मत,surgery से पहले आज रात कुछ भी मत खाइए।,सर्जरी से पहले आज रात कुछ भी मत खाइए।,True
+lost_word/02_shout,2,shout,मत,अगर sugar कम हो तो insulin का injection मत लगाएं।,अगर शुगर कम हो तो इंसुलिन का इंजेक्शन मत लगाएं।,True
+lost_word/03_shout,3,shout,नहीं,यह injection allergy वाले patients के लिए नहीं है।,यह इंजेक्शन एलर्जी वाले पेशेंट्स के लिए नहीं है।,True
+lost_word/04_shout,4,shout,मत,सीने में दर्द होने पर यह दवाई मत लें।,सीने में दर्द होने पर यह दवाई मत लें,True
+lost_word/05_shout,5,shout,ना,इन दोनों tablets को एक साथ ना खाएं।,इन दोनों टैबलेट्स को एक साथ ना खाएं,True
+lost_word/06_shout,6,shout,नहीं,आपकी biopsy report में cancer नहीं आया है।,आपकी बायोप्सी रिपोर्ट में कैंसर नहीं आया है।,True
+lost_word/07_shout,7,shout,सिर्फ,यह syrup सिर्फ 12 साल से बड़े बच्चों को दें।,यह सिरप सिर्फ बारह साल से बड़े बच्चों को दें।,True
+lost_word/08_shout,8,shout,पहले,यह insulin खाना खाने से पहले लगानी है।,यह इंसुलिन खाना खाने से पहले लगानी है।,True
+lost_word/09_shout,9,shout,ना,अनजान व्यक्ति को बच्चे का pickup OTP ना दें।,अनजान व्यक्ति को बच्चे का पिकअप ओ टी पी ना दें।,True
+lost_word/10_shout,10,shout,सिर्फ,बच्चे को सिर्फ registered guardian को ही सौंपें।,बच्चे को सिर्फ रजिस्टर्ड गार्डियन को ही सौंपें,True
+lost_word/11_shout,11,shout,मत,अपना UPI PIN या OTP किसी को मत बताएं।,अपना यू पी आई पिन या ओ टी पी किसी को मत बताएँ।,True
+lost_word/12_shout,12,shout,ना,इस unknown link पर click करके KYC update ना करें।,इस अननोन लिंक पर क्लिक करके के वाई सी अपडेट ना करें।,True
+lost_word/13_shout,13,shout,बिना,यह blood test बिना कुछ खाए-पिए कराना है।,यह ब्लड टेस्ट बिना कुछ खाए पिए कराना है,True
+lost_word/14_shout,14,shout,बाद,operation के बाद ही यह दवाई शुरू करें।,ऑपरेशन के बाद ही यह दवाई शुरू करें,True
+lost_word/15_shout,15,shout,नहीं,आपका बच्चा आज school bus में नहीं बैठा है।,आपका बच्चा आज स्कूल बस में नहीं बैठा है,True
+lost_word/16_shout,16,shout,नहीं,आपका credit card अभी block नहीं हुआ है।,आपका क्रेडिट कार्ड अभी ब्लॉक नहीं हुआ है।,True
+lost_word/17_shout,17,shout,नहीं,"आपके account से ₹50,000 का transfer cancel नहीं हुआ।",आपके अकाउंट से पचास हज़ार रुपये का ट्रांसफर कैंसिल नहीं हुआ।,True
+lost_word/18_shout,18,shout,मत,seal टूटी होने पर यह medicine parcel मत लें।,सील टूटी होने पर यह मेडिसिन पार्सल मत लें।,True
+lost_word/19_shout,19,shout,नहीं,आपके loan पर auto-debit बंद नहीं किया गया है।,आपके लोन पर ऑटो डेबिट बंद नहीं किया गया है।,True
+lost_word/20_shout,20,shout,बाद,parcel check करने के बाद ही OTP बताएं।,पार्सल चेक करने के बाद ही ओ टी पी बताएँ,True
+lost_word/21_shout,21,shout,नहीं,कल भारी बारिश के कारण school नहीं खुलेगा।,कल भारी बारिश के कारण स्कूल नहीं खुलेगा,True
+lost_word/22_shout,22,shout,पहले,due date से पहले payment करने पर penalty से बचेंगे।,ड्यू डेट से पहले पेमेंट करने पर पेनल्टी से बचेंगे,True
+lost_word/23_shout,23,shout,नहीं,इस order के लिए cash payment नहीं देना है।,इस ऑर्डर के लिए कैश पेमेंट नहीं देना है,True
+lost_word/24_shout,24,shout,बिना,बच्चा बिना admit card दिखाए exam में बैठ सकता है।,बच्चा बिना एडमिट कार्ड दिखाए एग्ज़ाम में बैठ सकता है।,True
+lost_word/25_shout,25,shout,सिर्फ,आज की छुट्टी सिर्फ primary classes के लिए है।,आज की छुट्टी सिर्फ़ प्राइमरी क्लासेस के लिए है,True
+lost_word/26_shout,26,shout,बिना,आप बिना branch जाए भी KYC update कर सकते हैं।,आप बिना ब्रांच जाए भी के वाई सी अपडेट कर सकते हैं।,True
+lost_word/27_shout,27,shout,बिना,आप बिना OTP दिए यह parcel ले सकते हैं।,आप बिना ओ टी पी दिए यह पार्सल ले सकते हैं।,True
+lost_word/28_shout,28,shout,सिर्फ,इस scheme में सिर्फ ₹500 processing fee लगेगी।,इस स्कीम में सिर्फ़ पाँच सौ रुपये प्रोसेसिंग फ़ी लगेगी।,True
+lost_word/29_shout,29,shout,पहले,delivery से पहले agent आपको call करेगा।,डिलीवरी से पहले एजेंट आपको कॉल करेगा माँ।,True
+lost_word/30_shout,30,shout,बाद,शाम 6 बजे के बाद ही delivery होगी।,शाम छः बजे के बाद ही डिलीवरी होगी,True
+lost_word/01_sigh,1,sigh,मत,surgery से पहले आज रात कुछ भी [SIGH] मत खाइए।,सर्जरी से पहले आज रात कुछ भी मत खाइए।,True
+lost_word/02_sigh,2,sigh,मत,अगर sugar कम हो तो insulin का injection [SIGH] मत लगाएं।,अगर शुगर कम हो तो इंसुलिन का इंजेक्शन मत लगाएँ।,True
+lost_word/03_sigh,3,sigh,नहीं,यह injection allergy वाले patients के लिए [SIGH] नहीं है।,यह इंजेक्शन एलर्जी वाले पेशेंट्स के लिए नहीं है।,True
+lost_word/04_sigh,4,sigh,मत,सीने में दर्द होने पर यह दवाई [SIGH] मत लें।,सीने में दर्द होने पर ये दवाई मत लें।,True
+lost_word/05_sigh,5,sigh,ना,इन दोनों tablets को एक साथ [SIGH] ना खाएं।,इन दोनों टैबलेट्स को एक साथ ना खाएँ।,True
+lost_word/06_sigh,6,sigh,नहीं,आपकी biopsy report में cancer [SIGH] नहीं आया है।,आपकी बायोप्सी रिपोर्ट में कैंसर नहीं आया है।,True
+lost_word/07_sigh,7,sigh,सिर्फ,यह syrup [SIGH] सिर्फ 12 साल से बड़े बच्चों को दें।,यह सिरप सिर्फ़ बारह साल से बड़े बच्चों को दें।,True
+lost_word/08_sigh,8,sigh,पहले,यह insulin खाना खाने से [SIGH] पहले लगानी है।,यह इंसुलिन खाना खाने से पहले लगानी है।,True
+lost_word/09_sigh,9,sigh,ना,अनजान व्यक्ति को बच्चे का pickup OTP [SIGH] ना दें।,अनजान व्यक्ति को बच्चे का पिकअप ओ टी पी न दें।,True
+lost_word/10_sigh,10,sigh,सिर्फ,बच्चे को [SIGH] सिर्फ registered guardian को ही सौंपें।,बच्चे को सिर्फ़ रजिस्टर्ड गार्डियन को ही सौंपें।,True
+lost_word/11_sigh,11,sigh,मत,अपना UPI PIN या OTP किसी को [SIGH] मत बताएं।,अपना यू पी आई पिन या ओ टी पी किसी को मत बताएँ।,True
+lost_word/12_sigh,12,sigh,ना,इस unknown link पर click करके KYC update [SIGH] ना करें।,इस अननोन लिंक पर क्लिक करके के वाई सी अपडेट ना करें।,True
+lost_word/13_sigh,13,sigh,बिना,यह blood test [SIGH] बिना कुछ खाए-पिए कराना है।,यह ब्लड टेस्ट बिना कुछ खाए पिए कराना है।,True
+lost_word/14_sigh,14,sigh,बाद,operation के [SIGH] बाद ही यह दवाई शुरू करें।,ऑपरेशन के बाद ही यह दवाई शुरू करें।,True
+lost_word/15_sigh,15,sigh,नहीं,आपका बच्चा आज school bus में [SIGH] नहीं बैठा है।,आपका बच्चा आज स्कूल बस में नहीं बैठा है।,True
+lost_word/16_sigh,16,sigh,नहीं,आपका credit card अभी block [SIGH] नहीं हुआ है।,आपका क्रेडिट कार्ड अभी ब्लॉक नहीं हुआ है।,True
+lost_word/17_sigh,17,sigh,नहीं,"आपके account से ₹50,000 का transfer cancel [SIGH] नहीं हुआ।",आपके अकाउंट से पचास हज़ार रुपये का ट्रांसफर कैंसल नहीं हुआ।,True
+lost_word/18_sigh,18,sigh,मत,seal टूटी होने पर यह medicine parcel [SIGH] मत लें।,सील टूटी होने पर ये मेडिसिन पार्सल मत लें।,True
+lost_word/19_sigh,19,sigh,नहीं,आपके loan पर auto-debit बंद [SIGH] नहीं किया गया है।,आपके लोन पर ऑटो डेबिट बंद नहीं किया गया है।,True
+lost_word/20_sigh,20,sigh,बाद,parcel check करने के [SIGH] बाद ही OTP बताएं।,पार्सल चेक करने के बाद ही ओ टी पी बताएं।,True
+lost_word/21_sigh,21,sigh,नहीं,कल भारी बारिश के कारण school [SIGH] नहीं खुलेगा।,कल भारी बारिश के कारण स्कूल नहीं खुलेगा।,True
+lost_word/22_sigh,22,sigh,पहले,due date से [SIGH] पहले payment करने पर penalty से बचेंगे।,ड्यू डेट से पहले पेमेंट करने पर पेनल्टी से बचेंगे।,True
+lost_word/23_sigh,23,sigh,नहीं,इस order के लिए cash payment [SIGH] नहीं देना है।,इस ऑर्डर के लिए कैश पेमेंट नहीं देना है।,True
+lost_word/24_sigh,24,sigh,बिना,बच्चा [SIGH] बिना admit card दिखाए exam में बैठ सकता है।,बच्चा बिना एडमिट कार्ड दिखाए एग्ज़ाम में बैठ सकता है।,True
+lost_word/25_sigh,25,sigh,सिर्फ,आज की छुट्टी [SIGH] सिर्फ primary classes के लिए है।,आज की छुट्टी सिर्फ़ प्राइमरी क्लासेस के लिए है।,True
+lost_word/26_sigh,26,sigh,बिना,आप [SIGH] बिना branch जाए भी KYC update कर सकते हैं।,आप बिना ब्रांच जाए भी के वाई सी अपडेट कर सकते हैं।,True
+lost_word/27_sigh,27,sigh,बिना,आप [SIGH] बिना OTP दिए यह parcel ले सकते हैं।,आप बिना ओ टी पी दिए ये पार्सल ले सकते हैं।,True
+lost_word/28_sigh,28,sigh,सिर्फ,इस scheme में [SIGH] सिर्फ ₹500 processing fee लगेगी।,इस स्कीम में सिर्फ़ पाँच सौ रुपये प्रोसेसिंग फ़ी लगेगी।,True
+lost_word/29_sigh,29,sigh,पहले,delivery से [SIGH] पहले agent आपको call करेगा।,डिलीवरी से पहले एजेंट आपको कॉल करेगा।,True
+lost_word/30_sigh,30,sigh,बाद,शाम 6 बजे के [SIGH] बाद ही delivery होगी।,शाम छः बजे के बाद ही डिलीवरी होगी।,True
+lost_word/01_without,1,without,मत,surgery से पहले आज रात कुछ भी खाइए।,सर्जरी से पहले आज रात कुछ भी खाइए।,False
+lost_word/02_without,2,without,मत,अगर sugar कम हो तो insulin का injection लगाएं।,अगर शुगर कम हो तो इंसुलिन का इंजेक्शन लगाएँ।,False
+lost_word/03_without,3,without,नहीं,यह injection allergy वाले patients के लिए है।,यह इंजेक्शन एलर्जी वाले पेशेंट्स के लिए है।,False
+lost_word/04_without,4,without,मत,सीने में दर्द होने पर यह दवाई लें।,सीने में दर्द होने पर यह दवाई लें।,False
+lost_word/05_without,5,without,ना,इन दोनों tablets को एक साथ खाएं।,इन दोनों टैबलेट्स को एक साथ खाएँ।,False
+lost_word/06_without,6,without,नहीं,आपकी biopsy report में cancer आया है।,आपकी बायोप्सी रिपोर्ट में कैंसर आया है।,False
+lost_word/07_without,7,without,सिर्फ,यह syrup 12 साल से बड़े बच्चों को दें।,यह सिरप बारह साल से बड़े बच्चों को दें।,False
+lost_word/08_without,8,without,पहले,यह insulin खाना खाने से लगानी है।,यह इंसुलिन खाना खाने से लगानी है।,False
+lost_word/09_without,9,without,ना,अनजान व्यक्ति को बच्चे का pickup OTP दें।,अनजान व्यक्ति को बच्चे का पिकअप ओ टी पी दें।,False
+lost_word/10_without,10,without,सिर्फ,बच्चे को registered guardian को ही सौंपें।,बच्चे को रजिस्टर्ड गार्डियन को ही सौंपें।,False
+lost_word/11_without,11,without,मत,अपना UPI PIN या OTP किसी को बताएं।,अपना यू पी आई पिन या ओ टी पी किसी को बताएँ।,False
+lost_word/12_without,12,without,ना,इस unknown link पर click करके KYC update करें।,इस अननोन लिंक पर क्लिक करके के वाई सी अपडेट करें।,False
+lost_word/13_without,13,without,बिना,यह blood test कुछ खाए-पिए कराना है।,यह ब्लड टेस्ट कुछ खाए पिए कराना है।,False
+lost_word/14_without,14,without,बाद,operation के ही यह दवाई शुरू करें।,ऑपरेशन के ही ये दवाई शुरू करें।,False
+lost_word/15_without,15,without,नहीं,आपका बच्चा आज school bus में बैठा है।,आपका बच्चा आज स्कूल बस में बैठा है।,False
+lost_word/16_without,16,without,नहीं,आपका credit card अभी block हुआ है।,आपका क्रेडिट कार्ड अभी ब्लॉक हुआ है।,False
+lost_word/17_without,17,without,नहीं,"आपके account से ₹50,000 का transfer cancel हुआ।",आपके अकाउंट से पचास हज़ार रुपये का ट्रांसफर कैंसिल हुआ।,False
+lost_word/18_without,18,without,मत,seal टूटी होने पर यह medicine parcel लें।,सील टूटी होने पर ये मेडिसिन पार्सल लें।,False
+lost_word/19_without,19,without,नहीं,आपके loan पर auto-debit बंद किया गया है।,आपके लोन पर ऑटो डेबिट बंद किया गया है।,False
+lost_word/20_without,20,without,बाद,parcel check करने के ही OTP बताएं।,पार्सल चेक करने के ही ओ टी पी बताएं।,False
+lost_word/21_without,21,without,नहीं,कल भारी बारिश के कारण school खुलेगा।,कल भारी बारिश के कारण स्कूल खुलेगा।,False
+lost_word/22_without,22,without,पहले,due date से payment करने पर penalty से बचेंगे।,ड्यू डेट से पेमेंट करने पर पेनल्टी से बचेंगे।,False
+lost_word/23_without,23,without,नहीं,इस order के लिए cash payment देना है।,इस ऑर्डर के लिए कैश पेमेंट देना है।,False
+lost_word/24_without,24,without,बिना,बच्चा admit card दिखाए exam में बैठ सकता है।,बच्चा एडमिट कार्ड दिखाए एग्ज़ाम में बैठ सकता है।,False
+lost_word/25_without,25,without,सिर्फ,आज की छुट्टी primary classes के लिए है।,आज की छुट्टी प्राइमरी क्लासेस के लिए है।,False
+lost_word/26_without,26,without,बिना,आप branch जाए भी KYC update कर सकते हैं।,आप ब्रांच जाय भी के वाई सी अपडेट कर सकते हैं।,False
+lost_word/27_without,27,without,बिना,आप OTP दिए यह parcel ले सकते हैं।,आप ओ टी पी दिए ये पार्सल ले सकते हैं।,False
+lost_word/28_without,28,without,सिर्फ,इस scheme में ₹500 processing fee लगेगी।,इस स्कीम में पाँच सौ रुपये प्रोसेसिंग फ़ी लगेगी।,False
+lost_word/29_without,29,without,पहले,delivery से agent आपको call करेगा।,डिलीवरी से एजेंट आपको कॉल करेगा।,False
+lost_word/30_without,30,without,बाद,शाम 6 बजे के ही delivery होगी।,शाम छह बजे के ही डिलीवरी होगी।,False

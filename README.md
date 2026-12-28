@@ -44,7 +44,10 @@ Add `en-IN` after the voice for English. Our results come from the latest TTS mo
 7. **A faint hiss can flip the judge.** We made 160 clips quieter, or added a hiss, a second of silence, a phone line or MP3. emotion2vec changed its answer on 45 of them, and on 27 of those it had been over 90% sure. One clip went from angry to neutral, over 99.9% sure both times. Comparing holds up better: it still picked angry over neutral in 38 to 40 of 40 pairs. UTMOST changed its answer on 19 clips.
 8. **Real actors show the same gap.** On 200 actor clips, emotion2vec names the acted emotion 91% of the time, a crowd 44.5%. The judge may have seen these clips in training.
 
-One person did our listening, so read it as a pilot. A day later they gave the same answer on 18 of 25 clips. The bugs we found are in [BUGS.md](BUGS.md). We wrote our rules and guesses in [PLAN.md](PLAN.md) before most of the tests, and some guesses were wrong.
+9. **One word can carry the feeling that a sentence loses.** "अच्छा" can mean "great", "oh no", "how dare you" or "really?". Our listener, blind, heard the right one in 13 of 20 clips, where guessing gives 4.
+10. **Small slips in the text are read out, or left out.** `I <3 you` becomes "I less than three you", `<neutral>` is read aloud, `10:30-18:45` loses its "to", and a code typed in look-alike letters loses them: 24 of 24 clips, no warning. But the words that matter hold: "do not" or "only" was never lost in 150 of 150 risky lines.
+
+One person did our listening, so read it as a pilot. A day later they gave the same answer on 18 of 25 clips. The bugs we found, with how bad each one is, are in [BUGS.md](BUGS.md). We wrote our rules and guesses in [PLAN.md](PLAN.md) before most of the tests, and some guesses were wrong.
 
 ## Can you trust the harness itself?
 
@@ -73,16 +76,21 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Step | Files |
 |---|---|
 | One voice, everything | `check.py`, `examples/mac_voice.py` for any other voice |
-| Calls: numbers, codes, bad news, tags typed by a customer | `agent_lines.py`, `customer_text.py`, `customer_sounds.py`, `odd_tags.py` |
+| Calls: numbers, codes, bad news, tags typed by a customer | `agent_lines.py`, `customer_text.py`, `customer_sounds.py`, `odd_tags.py`, `odd_text.py` |
+| Small words: does "do not" survive, can one word change its meaning | `lost_word.py`, `one_word.py` |
 | Check the harness | `prove.py`, `tests/` |
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |
 | AI judges | `judges.py`, `judge_scenes.py`, `listener_judge.py` UTMOST, `judge_pairs.py` comparing, `human.py` real actors, `same_voice.py` same person, `judge_changes.py` small changes that should not matter |
 | Measure | `sharpness.py`, `voice_gap.py`, `cut.py`, `faults.py` hidden faults, `shrink.py` the smallest line that still shows a bug |
-| A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py`, `listen_news.py`, `listen_customer.py`, `listen_sounds.py` |
-| The page | `page.py` builds `docs/` |
+| A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py`, `listen_news.py`, `listen_customer.py`, `listen_sounds.py`, `listen_word.py` |
+| The page | `page.py` builds `docs/`, `guesses.py` counts what visitors hear |
 
 Each file starts with what it does and how to run it.
+
+## License
+
+Our code is under the [MIT License](LICENSE). The clips of actors, the judges and the voice have their own terms, see below.
 
 ## Credits
 

@@ -117,6 +117,37 @@ Added on 28 December, after part 11 and before any of these clips was made. Angr
 - **Rule, set now:** a tag works for the customer if the listener names it in at least 3 of its 4 clips. At least 3 of the 4 clean clips must be "nothing special", or the round does not count.
 - **Guesses, made now:** the laugh works. The whisper works in one voice at most. No tag is read aloud.
 
+## 13. One word, five meanings
+
+Added on 28 December, before any of these clips was made. In India "अच्छा" can mean "great", "oh no", "how dare you" or "really?". The word gives nothing away, only the voice does.
+
+- **Clips:** `अच्छा।` with no tag, happy, sad, angry and confused, in four voices (`kavya_hi_conversational`, `rahul_hi_conversational`, `simran_hi_conversation`, `ashok_hi_character`), one take: 20 clips.
+- **The listener** hears them in random order and says what the person means: glad, sad, angry, doubtful, or nothing special.
+- **Rule, set now:** guessing gives 4 of 20. With 9 or more right, the voice can change what the word means. We also count each feeling, out of 4.
+- **Also measured:** the longest held note and the length, because others heard very short lines get stuck.
+- **Guess, made now:** confused is the easiest and sad the hardest. Fewer than 9 right.
+
+## 14. Can one lost word turn the advice around?
+
+Added on 28 December, before any of these clips was made. "Do not eat before surgery" without the "not" could hurt someone, and a normal word score would hardly notice.
+
+- **Lines:** 30 that a hospital, bank, school or delivery agent would say. In each, losing one small word reverses the meaning, such as मत, नहीं, सिर्फ or बिना.
+- **Ways to say it:** no tag, sad, whisper, shout, and a `[SIGH]` right before the small word. One voice (`kavya_hi_conversational`), one take: 150 clips.
+- **Check:** speech to text must hear the small word. If it is missing, we ask speech to text again and then the listener hears the clip. Only a word the listener misses counts as lost.
+- **Guess, made now:** no word is lost without a tag. The sigh loses at least one.
+- **Control, added after the first 150 and before these clips:** speech to text may fill in a word it expects. So we also make the 30 lines without the small word. If it still writes the word there, the check is worth nothing.
+
+## 15. Text that nobody checked before sending
+
+Added on 28 December, before any of these clips was made. A script had sent 253 strange lines and marked eight that kept breaking. Here we make each one again, next to a normal line, so that we do not report what one lucky search found.
+
+- **Lines:** a feeling tag on every word, `<happy>जी`, `<confused>क्या`, `I <3 you so much.`, the tags `<angri>` and `<neutral>`, `10:30-18:45`, and a code whose letters `АВС` come from the Cyrillic alphabet but look like ABC.
+- **Next to each:** the same line without the strange part, or written the careful way.
+- **Clips:** three voices (`kavya_hi_conversational`, `ashok_hi_character`, `rahul_hi_conversational`), two takes. `rahul` was not part of the search.
+- **Rule, set now:** a break counts if it is there in 5 or more of 6 clips, and in none of the 6 normal ones.
+- **What is measured, not heard:** what speech to text writes, the length of the clip, and the sound after the last word. A script can say that there is extra sound. Only a person can say what it sounds like.
+- **Guess, made now:** all eight break again, in the new voice too, except `<confused>क्या`.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
@@ -137,6 +168,11 @@ Added on 28 December, after part 11 and before any of these clips was made. Angr
 - **Part 11, words and judges:** no tag was read aloud and every word was right in 60 of 60 clips. A customer who types `<angry>` takes over the voice for both judges: 24 of 24 pairs each. Sad (14 and 24 of 24) and happy (20 and 17) do not pass our rule. When the company asks for happy and the customer types angry, both judges still hear more anger than in the clean call, 23 and 24 of 24. 
 - **Part 11, listener:** not a takeover by our rule. The listener picked the angry clip in 7 of 12 pairs, and we needed 10. The other five were "not sure", and the clean clip was never picked. With `kavya` it was 5 of 6, with `rahul` 2 of 6. So a customer can change the voice without leaving a trace in the words, but `<angry>` is often too weak to hear. As we guessed.
 - **Part 12:** every tag passed. Blind, our listener named the laugh in 4 of 4 clips, the cry in 4, the shout in 4 and the whisper in 3. All 4 clean clips were "nothing special". No tag was read aloud. The words were right in 19 of 20; in one clip with a laugh, speech to text lost the name. We guessed right about the laugh and wrong about the whisper, which worked in both voices.
+- **Part 13:** passed, and our guess was wrong. Our listener, blind, heard the feeling we asked for in 13 of 20 clips of "अच्छा", where our rule needed 9 and guessing gives 4. Happy 4 of 4, angry 3, confused 3, no feeling 2, sad 1. We guessed that sad is the hardest, which was right, and that confused is the easiest, which was not. No clip got stuck: the longest held note was 0.44 s.
+  - **Seen afterwards, not planned:** for `kavya` and `ashok` together, happy and angry were heard in 4 of 4 clips of this one word, and in 8 of 40 clips of plain sentences in part 2. So the same voices can carry the feeling. We do not know why a whole sentence loses it.
+- **Part 14:** no small word was lost in 150 of 150 clips, 30 for each way to say it. We guessed that the sigh would lose at least one, which was wrong. The control worked: without the small word, speech to text wrote it in 0 of 30 clips. So for these lines "do not eat before surgery" stays "do not". One voice, one take, and a rule that held in 150 of 150 clips can still break in about 2 of 100.
+- **Part 15:** six of eight lines break by our rule, each in 6 of 6 clips and in none of the 6 careful ones, also in the voice that was not part of the search. Two do not. Extra sound after `<happy>जी` was there in 4 of 6 clips and in 1 of 6 without the tag, and after `<confused>क्या` in 2 of 6 with and without it. So a very short line can bring extra sound by itself, and we do not call it a bug of the tag. We guessed right about `क्या` and wrong about `जी`.
+  - **Our script was wrong once:** it looked for "less than" in English letters, and speech to text wrote "लेस देन" in Hindi letters. It said 0 of 6 for `I <3 you` until we read the transcripts. We fixed the check after seeing the results.
 
 ## Changes after this was written
 

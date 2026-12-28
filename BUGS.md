@@ -2,6 +2,20 @@
 
 Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`.
 
+| Bug | How bad | How often | Until it is fixed |
+|---|---|---|---|
+| [A customer types `[LAUGH]` in a name](#read-this-first-a-customer-can-make-the-company-laugh) | High | heard in 15 of 16 calls | delete `< > [ ]` from customer text |
+| [Emotions often sound neutral](#2-emotions-often-sound-neutral) | High | anger heard in 2 of 20 clips | play clips to a person, do not trust the tag |
+| [The voice gets stuck on one note](#1-the-voice-can-get-stuck-and-a-perfect-word-score-hides-it) | Medium | once in 1,251 clips | look for a long held note, try again |
+| [Text in `< >` is read aloud](#6-text-in-angle-brackets-is-read-aloud) | Medium | 22 of 22 | send only the tags in the docs |
+| [A time range loses its "to"](#7-a-time-range-loses-its-to) | Medium | 6 of 6 | write "से" and "तक" |
+| [Look-alike letters disappear from a code](#8-look-alike-letters-disappear-from-a-code) | Medium | 6 of 6 | check which alphabet a code uses |
+| [A tag on every word makes 2 seconds last 20](#9-a-tag-on-every-word-makes-2-seconds-last-20) | Low | 6 of 6 | one tag for one sentence |
+| [Happy adds a breath or laugh](#4-happy-adds-a-breath-or-laugh-nobody-asked-for) | Low | 6 of 30 | none yet |
+| ["तीसरे floor" brings a warning](#5-तीसरे-floor-always-brings-a-quality-warning) | Low | 15 of 15 | write floor in Hindi letters |
+
+**High:** it happens most of the time with normal text, and no warning says so. **Medium:** wrong or strange speech, but rare or only with unusual text. **Low:** small, or easy to avoid.
+
 ## Read this first: a customer can make the company laugh
 
 - **Asked:** a call that reads out the customer's name, `{name} जी, आपका loan reject हो गया है।`, with no feeling. The customer typed the name `राहुल [LAUGH]`.
@@ -61,13 +75,41 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Idea:** say in the warning which words could not be checked, and why.
 - **Files:** `results.csv`, `warnings.csv`.
 
-## 6. An empty template field is read as "less than name greater than"
+## 6. Text in angle brackets is read aloud
 
 - **Asked:** `नमस्ते <name> जी, आपका order आ गया है।`, a message where the name was never filled in.
 - **Got:** "नमस्ते less than name greater than जी". The same for `<date>`, `<year>` and `<dear>`: four of four. Two replies had the general quality warning, and none named the field.
-- **Why it matters:** this is a common mistake, and here the customer hears it.
-- **Idea:** warn when text in angle brackets is not a known tag, or do not read it.
-- **File:** `odd_tags.csv`.
+- **A neutral tag too:** `<neutral>` is not in the docs, but anyone who loops over feelings will write it. It was read aloud in 6 of 6 clips, with no warning.
+- **A misspelled tag:** `<angri>` was read aloud in 6 of 6 clips, with only the general quality warning. `<angrry>` is corrected to angry. So some spelling mistakes are saved and others reach the customer.
+- **A heart:** `I <3 you so much.` becomes "I less than three you so much" in 6 of 6.
+- **Why it matters:** these are common mistakes, and here the customer hears them.
+- **Idea:** warn when text in angle brackets is not a known tag, or do not read it. Take `<neutral>` as "no feeling".
+- **Files:** `odd_tags.csv`, `odd_text.csv`.
+
+## 7. A time range loses its "to"
+
+- **Asked:** `दुकान 10:30-18:45 खुली है।`
+- **Got:** "The shop is open ten thirty, six forty-five", in 6 of 6 clips, with no warning. "से" is missing, and nothing says that 18:45 is in the evening.
+- **Careful version:** `दुकान सुबह 10:30 से शाम 6:45 तक खुली है।` was right in 6 of 6.
+- **Also found by:** [Bulbul Says](https://github.com/brightyorcerf/sarvam-hackathon), another entry, for ranges like "5-10 ml". They report that Sarvam's older voice reads those right.
+- **File:** `odd_text.csv`.
+
+## 8. Look-alike letters disappear from a code
+
+- **Asked:** `आपका code АВС 47 है।`. The three letters are Cyrillic. They look the same as ABC, and can come in when text is copied from somewhere else.
+- **Got:** "Your code is 47" in 6 of 6 clips, with no warning. With normal letters, "A B C 47" was right in 6 of 6.
+- **Idea:** read them as the letters they look like, or warn that some text was left out.
+- **File:** `odd_text.csv`.
+
+## 9. A tag on every word makes 2 seconds last 20
+
+- **Asked:** `<happy>वो <sad>कल <angry>सुबह ...`, nine words with a tag on each.
+- **Got:** clips of 18 to 25 s, where the plain line takes 2 to 3. The words are cut apart, with up to 2 s of silence between them. 5 of 6 replies had the general quality warning.
+- **Why low:** few people write this. But the words are right, so a test that only checks words would pass it.
+- **Idea:** say in the docs how many tags one line can take.
+- **File:** `odd_text.csv`.
+
+Speech to text and a script checked 6 to 9, in three voices with two takes each. Our listener did not hear these clips. `odd_text.py` makes them again.
 
 ## Early signs, too few clips to call
 
@@ -79,6 +121,8 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 
 ## What works well
 
+- **One word, many meanings:** for "अच्छा" with four feelings and none, our listener, blind, heard the right one in 13 of 20 clips. Guessing gives 4. `answers_word.csv`.
+- **Small words that matter:** "do not", "only" or "without" was never lost in 150 of 150 risky lines, such as "do not eat before surgery", said plainly, sad, whispered, shouted, or after a sigh. One voice. `lost_word.csv`.
 - **Laugh, cry, shout and whisper:** heard right in 15 of 16 single clips, blind, on plain lines of bad news. Happy, sad and angry were much harder to hear alone. `answers_sounds.csv`.
 - **Words:** speech to text matched all 150 lines in the main run.
 - **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 other voices were caught.

@@ -107,6 +107,12 @@ def main():
     codes = calls["read_as_code"].dropna().astype(bool)
     news = pd.read_csv("data/answers_news.csv").merge(calls, on="clip", suffixes=("", "_text"))
     fits = (news["heard"] == "fits").groupby(news["asked"]).sum()
+    word = pd.read_csv("data/answers_word.csv").merge(pd.read_csv("data/one_word.csv"), on="clip")
+    word = word.assign(right=word["heard"] == word["asked"].map({"neutral": "nothing special", "happy": "glad", "sad": "sad", "angry": "angry", "confused": "doubtful"}))
+    odd = pd.read_csv("data/odd_text.csv")
+    slips = odd[odd["line"].isin(["heart", "neutral tag", "time range", "look-alike letters"])]
+    assert not slips[slips["kind"] == "careful"]["broke"].any()  # the page says so
+    slips = slips[slips["kind"] == "odd"]
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     numbers = {
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
@@ -147,6 +153,8 @@ def main():
         "news_of": len(news) // len(fits), **{f"news_{feeling}": int(n) for feeling, n in fits.items()},
         "stuck_of": f"{int((pd.read_csv('data/faults.csv')['who'] == 'ai').sum()):,}",
         "sounds": len(typed), "sounds_right": int(typed["right"].sum()),
+        "word": len(word), "word_right": int(word["right"].sum()), "word_of": len(word) // word["asked"].nunique(), **{f"word_{feeling}": int(n) for feeling, n in word.groupby("asked")["right"].sum().items()},
+        "slips": len(slips), "slips_broke": int(slips["broke"].sum()),
         "again": len(again), "again_same": int((again["heard"] == again["heard_first"]).sum()),
         "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
         "clash_words": int((clash["heard"] == clash["words"]).sum()), "clash_neutral": int((clash["heard"] == "neutral").sum()),
@@ -174,6 +182,10 @@ def main():
     examples["typed"] = [{**sound(f"customer/rahul_loan_{kind}", f"t{n}"), "name": name, "asks": asks}
                          for n, ((kind, name), asks) in enumerate(zip(NAMES.items(), ("No tag.", "The tag asks for a laugh.", "The tag asks for crying.", "The tag asks for a shout.", "The tag asks for a whisper.")), 1)]
     examples["otp"] = [{**sound("agent/kavya_otp_neutral_1", "o1"), "text": "आपका OTP 703915 है।", "meaning": "Your OTP is 703915."}]
+    examples["word"] = [{**sound(f"one_word/rahul_{feeling}", f"w{n}"), "asked": feeling} for n, feeling in enumerate(("happy", "sad", "angry", "confused", "neutral"), 1)]
+    examples["slips"] = [{**sound(f"odd_text/{line}_odd_rahul_1", f"x{n}"), "text": odd.set_index("clip")["text"][f"odd_text/{line}_odd_rahul_1"], "said": said}
+                         for n, (line, said) in enumerate({"heart": "I less than three you so much.", "neutral_tag": "Less than neutral greater than, the car is outside the house.",
+                                                           "time_range": "The shop is open ten thirty, six forty-five.", "look-alike_letters": "Your code is 47."}.items(), 1)]
     examples["stuck"] = [{**sound("check/ashok_hi_character_hi/02_sad_2", "k1"), "text": HINDI[1], "meaning": ENGLISH[1]}]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]
     fight = clash[clash["heard"] == "neutral"].drop_duplicates("words").head(2)
