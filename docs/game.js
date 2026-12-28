@@ -14,8 +14,9 @@ let round, at, sound, choose, timer;
 const shuffle = list => list.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 const line = clip => clip.meaning || clip.text;
 
-// Everybody hears these ten first, so each gets many ears. Drawn at random (seed 28): 4 angry, 2 sad, 2 happy, 2 neutral, no line twice
-const PANEL = ["g25", "g22", "g64", "g44", "g30", "g01", "g23", "g70", "g46", "g26"];
+// Everybody hears these ten first, so each gets many ears. Drawn at random (seed 28) from plain lines, whose words
+// carry no feeling: 4 angry, 2 sad, 2 happy, 2 neutral, no line twice
+const PANEL = ["g40", "g33", "g36", "g50", "g23", "g70", "g12", "g64", "g55", "g22"];
 
 // Fear has the fewest different lines, so it picks first; no line comes twice in a round
 function deal() {
