@@ -12,6 +12,9 @@ Its 20 customer clips go to speech to text once more, for word times. No text to
 """
 import csv
 import json
+import sys
+
+sys.path += ["."]  # run it from the main folder
 
 import baseline
 from baseline import HERE, WORK, check, wordless

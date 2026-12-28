@@ -1,9 +1,5 @@
 """Run with: uv run --with pytest --with numpy --with praat-parselmouth pytest"""
 import csv
-import pathlib
-import sys
-
-sys.path.insert(0, str(pathlib.Path(__file__).parents[1]))
 
 import numpy as np
 import parselmouth

@@ -21,6 +21,8 @@ import unicodedata
 
 from z3 import And, Bool, If, IntVal, Not, Or, Solver, Sum, unsat
 
+sys.path += ["feelings"]
+
 from harness import distance, word_errors
 from scenes import ENGLISH
 

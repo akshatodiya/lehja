@@ -4,7 +4,7 @@
 # ///
 """How sure a sound model (AST, trained on AudioSet) is that a clip has a laugh or crying. No requests.
 
-    uv run laugh_score.py out.csv clip.wav ...
+    uv run languages/laugh_score.py out.csv clip.wav ...
 
 0 to 1, the best second of each clip. It is a program, not a listener.
 """

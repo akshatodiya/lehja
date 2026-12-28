@@ -4,9 +4,9 @@ Parts 1 to 3 were written on 27 December 2026, while the clips were still being 
 
 ## 1. Do angry and happy come apart in some voices?
 
-The idea came from two voices, so those two do not count as proof. The test uses eight new voice settings in `voices.py`: five neutral lines, two takes each, so 10 angry and 10 happy clips per voice.
+The idea came from two voices, so those two do not count as proof. The test uses eight new voice settings in `feelings/voices.py`: five neutral lines, two takes each, so 10 angry and 10 happy clips per voice.
 
-- **Measures:** pitch and sharpness against the same voice's neutral, from `sharpness.py`. No others.
+- **Measures:** pitch and sharpness against the same voice's neutral, from `feelings/sharpness.py`. No others.
 - **Gap:** the distance between the angry and happy averages, each measure divided by its spread inside the two emotions.
 - **Test:** swap the angry and happy labels inside each line in all 7,776 ways and count how often the gap is as large. Holm's correction for eight voices.
 - **Result:** a voice keeps them apart if the corrected p is below 0.05. If not, we say "we could not tell", not "they are the same".
@@ -234,4 +234,6 @@ Added on 28 December, before any of these clips was made. A search with 260 clip
 
 28 December, part 7, after the first listening round and before the second: ten more pairs. Five are a real actor, first neutral and then angry, where a crowd heard both feelings. Five are new changed clips. Rule, set now: if the listener says "different" for at least four of the five actor pairs, their "same" counts. If not, we drop the listening from this part.
 
-28 December, after an outside review of the code: `check.py` now saves its numbers for every clip, makes new clips when the model or the voice file changes, and counts a tie as wrong in writing. `faults.py` also saves the longest held note, so "once in 1,251 clips" can be checked in `faults.csv`.
+28 December, after an outside review of the code: `check.py` now saves its numbers for every clip, makes new clips when the model or the voice file changes, and counts a tie as wrong in writing. `feelings/faults.py` also saves the longest held note, so "once in 1,251 clips" can be checked in `faults.csv`.
+
+28 December, evening, after a second outside review: `guard.py` had real mistakes. Two hidden control signs let a tag through, ordinary words like "(last)" and "happy" were changed, and ranges like "0.5-1.5 ml" were missed. All are fixed and tested. None of the 280 agent replies and none of the 72 guarded clips change with the new version, so the counts stay. The scripts also moved into folders.

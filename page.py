@@ -19,6 +19,8 @@ import wave
 import numpy as np
 import pandas as pd
 
+sys.path += ["calls", "feelings", "judging"]
+
 from caller import broke
 from customer_sounds import NAMES
 from guard import allow

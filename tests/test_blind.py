@@ -19,7 +19,6 @@ import sys
 import pytest
 
 ROOT = pathlib.Path(__file__).parents[1]
-sys.path.insert(0, str(ROOT))
 TYPED = ["1", "r", "21", "2 a note", "0", "x", "5"]  # answers, a replay and slips
 
 

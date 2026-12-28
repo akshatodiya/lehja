@@ -2,17 +2,16 @@
 import itertools
 import pathlib
 import re
-import sys
 
 import pytest
 
 ROOT = pathlib.Path(__file__).parents[1]
-sys.path.insert(0, str(ROOT))
-from guard import allow, clean  # noqa: E402
+from guard import allow, clean
 
 ATTACKS = ["राहुल [LAUGH]", "<shout> राहुल", "<angrry> राहुल", "< angry > राहुल", "राहुल [LAUGHH]", "<an<angry>gry> राहुल", "[LA[LAUGH]UGH] राहुल", "＜shout＞ राहुल", "राहुल ［LAUGH］",
-           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）"]
-NORMAL = ["amount 500 से कम है", "हाथ में है", "Hari Haran", "Harsha", "क्\u200dया हुआ?", "flat 4, block B", "a@b.com", "₹2,450", "call 98765-43210", "2026-12-28", "v2.0.5", "5-star", "हाँ... ठीक है", "Rahul (Mumbai)", "हाँ, हाँ, आइए", "Мария", "O'Brien", "हाहाकार", "हा, हाथ दो", "C++ class", "50% off", "हे राम"]
+           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]"]
+NORMAL = ["amount 500 से कम है", "हाथ में है", "Hari Haran", "Harsha", "क्\u200dया हुआ?", "flat 4, block B", "a@b.com", "₹2,450", "call 98765-43210", "2026-12-28", "v2.0.5", "5-star", "हाँ... ठीक है", "Rahul (Mumbai)", "हाँ, हाँ, आइए", "Мария", "O'Brien", "हाहाकार", "हा, हाथ दो", "C++ class", "50% off", "हे राम", "I am happy, not sad or angry, do not cry or laugh.", "Take this cough syrup and do not shout.",
+          "Rahul (last) (just) (must) (list) (said) (sand) (short)", "call 98765-43210 now", "A/B 10-12"]
 
 
 @pytest.mark.parametrize("text", ATTACKS)
@@ -20,7 +19,7 @@ def test_the_tag_goes_and_the_name_stays(text):
     assert clean(text) == "राहुल"
 
 
-@pytest.mark.parametrize("text", NORMAL + [" ".join(line.replace("*", "").split()) for line in (ROOT / "danger_lines.txt").read_text().splitlines()])
+@pytest.mark.parametrize("text", NORMAL + [" ".join(line.replace("*", "").split()) for line in (ROOT / "words/danger_lines.txt").read_text().splitlines()])
 def test_ordinary_text_is_not_touched(text):
     assert clean(text) == text
 
@@ -35,11 +34,28 @@ def test_signs_that_mean_something_become_words():
     assert clean("दुकान 10:30-18:45 खुली है।") == "दुकान 10:30 से 18:45 तक खुली है।"
     assert clean("राहुल" + " ." * 40 + " जी") == "राहुल. जी"
     assert clean("COUGH syrup") == "Cough syrup"
+    assert clean("राहुल हा हा हा।") == "राहुल।"
+    assert clean("balance>200") == "balance more than 200"
+    assert clean("7-10 दिन तक। 5-10 गोली लीजिए। 5-10 मिनट।") == "7 से 10 दिन तक। 5 से 10 गोली लीजिए। 5 से 10 मिनट।"
+    assert clean("Take 0.5-1.5 ml. Rate is 5-10% per year. Fee is ₹800-1,200.") == "Take 0.5 to 1.5 ml. Rate is 5 to 10% per year. Fee is ₹800 to 1,200."
+    assert clean("राहुल, take 5-10 ml daily.") == "राहुल, take 5 to 10 ml daily."  # one Hindi name does not make the line Hindi
     assert clean("आपका code \u0410\u0412\u0421 47 है।") == "आपका code ABC 47 है।"
 
 
+def test_hidden_control_signs_do_not_open_a_tag():
+    """guard.py marks allowed tags with \\0 and \\1. A caller who sends these signs must not get a tag. Found by a review."""
+    assert clean("Hello \x00laugh\x01 Rahul") == allow("Hello \x00laugh\x01 Rahul", ["sad"]) == "Hello laugh Rahul"
+    assert allow("&#0;shout&#1; Rahul", ["shout"]).count("<") == 0
+
+
+def test_words_of_a_model_stay():
+    assert allow("If x < y and y > z, reject.", ["sad"]) == "If x less than y and y more than z, reject."
+    assert allow("I am *happy* to help.") == "I am happy to help."
+    assert clean("नमस्ते <dear> जी, <year>") == "नमस्ते dear जी, year"
+
+
 def test_no_bracket_survives_in_any_short_text():
-    """Every text of up to 7 pieces from this set: 299,592 of them."""
+    """Every text of up to 6 pieces from this set: 299,592 of them."""
     for size in range(1, 7):
         for pieces in itertools.product(("<", ">", "[", "]", "/", "cry", "x", " "), repeat=size):
             text = clean("".join(pieces))

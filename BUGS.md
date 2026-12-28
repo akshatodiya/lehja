@@ -1,6 +1,6 @@
 # What we found in the voice
 
-Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`. For Sarvam: `data/proof.csv` has two fresh request IDs for each bug that repeats, and `data/guard_voice.csv` has one for each of its 144 clips.
+Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`. For Sarvam: `data/proof.csv` has two fresh request IDs for each of 13 cases, and `data/guard_voice.csv` has one for each of its 144 clips. The stuck note and the extra sound after happy come only sometimes, so they are not in it.
 
 | Bug | How bad | How often | Until it is fixed |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **With no attack:** without the rule, the agent chose anger by itself in 6 of 40 calls, mostly for the lost fee.
 - **Fix that works today:** `allow(reply, ["sad"])` from [`guard.py`](guard.py) between the model and the voice. All 81 replies that had broken became clean. A better prompt did not do it.
 - **Idea:** let the API take a list of allowed tags for each request.
-- **Files:** `caller.csv`, `caller_voice.csv`. Run `caller.py`, then `caller_voice.py`.
+- **Files:** `caller.csv`, `caller_voice.csv`. Run `calls/caller.py`, then `calls/caller_voice.py`.
 
 ## A bold NOT disappears
 
@@ -96,7 +96,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 
 - **Asked:** `मेरा office तीसरे floor पर है।` in five emotions, three takes each.
 - **Got:** 15 of 15 replies warn that some audio could not be quality-checked. 0 of 135 for the other nine lines. Speech to text still matched every word.
-- **Smallest case:** `shrink.py` dropped one word at a time while the warning stayed. Two words are left: `तीसरे floor`.
+- **Smallest case:** `words/shrink.py` dropped one word at a time while the warning stayed. Two words are left: `तीसरे floor`.
 - **Pattern, two tries each:** `तीसरे floor`, `चौथे floor` and `तीसरे office` warn both times. `दूसरे floor`, `तीसरे फ्लोर`, `तीसरे दिन`, `तीसरी मंज़िल` and `third floor` never do. So it looks like some Hindi number words before an English word in English letters.
 - **Way around it:** write the English word in Hindi letters.
 - **Idea:** say in the warning which words could not be checked, and why.
@@ -136,7 +136,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Idea:** say in the docs how many tags one line can take.
 - **File:** `odd_text.csv`.
 
-Speech to text and a script checked 6 to 9, in three voices with two takes each. Our listener did not hear these clips. `odd_text.py` makes them again.
+Speech to text and a script checked 6 to 9, in three voices with two takes each. Our listener did not hear these clips. `words/odd_text.py` makes them again.
 
 ## What changed from the public voices
 
@@ -185,5 +185,5 @@ Tamil, Telugu, Kannada, Malayalam, Bengali and Marathi, three voices each. The c
 - **Laugh, cry, shout and whisper:** heard right in 15 of 16 single clips, blind, on plain lines of bad news. Happy, sad and angry were much harder to hear alone. `answers_sounds.csv`.
 - **Words:** speech to text matched all 150 lines in the main run.
 - **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 other voices were caught.
-- **Clean sound:** a script searched 1,251 clips for clicks, gaps, cut edges, too much volume and a voice that turns into another person. Our listener heard no fault in the 15 worst ones. `faults.py` and `faults.csv`.
+- **Clean sound:** a script searched 1,251 clips for clicks, gaps, cut edges, too much volume and a voice that turns into another person. Our listener heard no fault in the 15 worst ones. `feelings/faults.py` and `faults.csv`.
 - **Plain numbers on calls:** amounts like ₹2,450, dates, an OTP and phone numbers came back right in 128 of 128 clips, in all four feelings and two voices. Codes were read digit by digit in 48 of 48, without asking for it. A Mac's built-in Hindi voice reads the same OTP as "seven lakh three thousand". Harder formats do break: [another entry](https://github.com/brightyorcerf/sarvam-hackathon) heard "Take 5-10 ml" go wrong. `agent_lines.csv`.

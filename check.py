@@ -31,6 +31,8 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 
+sys.path += ["feelings", "judging", "listening"]
+
 LINES = [2, 4, 6, 7, 9]
 FEELINGS = ["neutral", "happy", "sad", "angry"]
 
