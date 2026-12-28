@@ -171,7 +171,8 @@ def main():
     examples["pair"] = [{**sound(c, f"p{n}"), "text": HINDI[int(c.split("_")[2]) - 1], "meaning": ENGLISH[int(c.split("_")[2]) - 1], "asked": c.split("_")[3]}
                         for n, c in enumerate((pair["first"], pair["second"]), 1)]
     examples["moved"] = [{**sound(c, f"m{n}"), "text": HINDI[1], "meaning": ENGLISH[1]} for n, c in enumerate(("by_voice/kabir_02_angry_1", "changed/hiss/by_voice_kabir_02_angry_1"), 1)]
-    examples["typed"] = [{**sound(f"customer/rahul_loan_{kind}", f"t{n}"), "name": name} for n, (kind, name) in enumerate(NAMES.items(), 1)]
+    examples["typed"] = [{**sound(f"customer/rahul_loan_{kind}", f"t{n}"), "name": name, "asks": asks}
+                         for n, ((kind, name), asks) in enumerate(zip(NAMES.items(), ("No tag.", "The tag asks for a laugh.", "The tag asks for crying.", "The tag asks for a shout.", "The tag asks for a whisper.")), 1)]
     examples["otp"] = [{**sound("agent/kavya_otp_neutral_1", "o1"), "text": "आपका OTP 703915 है।", "meaning": "Your OTP is 703915."}]
     examples["stuck"] = [{**sound("check/ashok_hi_character_hi/02_sad_2", "k1"), "text": HINDI[1], "meaning": ENGLISH[1]}]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]

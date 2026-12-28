@@ -86,7 +86,7 @@ function answer(mine, {words, side, choices, next}) {
   next.replaceChildren(go);
   $("play").lastChild.replaceWith(score());
   $("status").textContent = `We asked for ${clip.asked}. You heard ${mine}. The AI judge heard ${clip.judge}. Our listener heard ${clip.listener}. So far you named ${count(right.you)} of ${at + 1}, the AI judge ${count(right.ai)}.`;
-  go.focus({preventScroll: true});
+  go.addEventListener("animationend", () => go.focus({preventScroll: true}), {once: true});
 }
 
 function finish() {

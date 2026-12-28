@@ -137,6 +137,7 @@
     #changes{row-gap:9px}
 
     .show{position:relative}
+    .finding:focus{outline:0}
     .finding{position:absolute;inset:0;border:0;padding:0;background:none;grid-template-columns:minmax(0,1fr) 320px;align-content:center;row-gap:22px;opacity:0;pointer-events:none;transition:opacity .25s}
     .finding.now{opacity:1;pointer-events:auto;transition:opacity .5s .15s}
     .finding :is(header>*,figure,.changes){translate:0 28px;transition:translate .25s}
@@ -208,7 +209,7 @@
   .gaps i{background:var(--angry)}
   .gaps .no{background:none;border:2px solid var(--neutral)}
   .quote{font:italic 300 clamp(34px,3.6vw,52px)/1.05 var(--serif);padding-bottom:16px}
-  .inside s{color:var(--muted);opacity:.55;text-decoration-thickness:2px}
+  .inside s{color:var(--muted);opacity:.85;text-decoration-thickness:2px}
   .inside>.quote{font-family:var(--text);font-style:normal;font-size:clamp(30px,3.8vw,56px)}
   .plot{display:block;width:100%}
   .plot text{font:14px var(--text);fill:var(--muted)}
@@ -226,7 +227,7 @@
   .todo .btn{background:var(--ink);color:var(--sheet)}
   .own{display:grid;gap:22px;justify-items:start;border-top:2px solid var(--ink);padding-top:clamp(30px,4vw,56px)}
   .own h3{font-size:clamp(40px,5.8vw,84px)}
-  .own pre{max-width:100%;overflow-x:auto;background:var(--night);color:var(--sheet);border-radius:10px;padding:18px 22px;margin:0;font-size:clamp(14px,1.4vw,18px)}
+  .own pre{max-width:100%;white-space:pre-wrap;background:var(--night);color:var(--sheet);border-radius:10px;padding:18px 22px;margin:0;font-size:clamp(14px,1.4vw,18px)}
 
   .limits{display:grid;gap:28px;padding-block:clamp(80px,10vw,150px)}
   .limits .lede{margin-bottom:22px;max-width:56ch}

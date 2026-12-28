@@ -32,6 +32,7 @@ all("[data-clip]").forEach(spot => {
 const names = $(".names"), ring = $(".ring");
 function dial(clip, now) {
   $(".call mark").textContent = clip.name;
+  $(".call+p").textContent = `Rahul, your loan was rejected. ${clip.asks}`;
   [...names.children].forEach((b, i) => b.setAttribute("aria-pressed", EX.typed[i] === clip));
   const call = player(clip, "the call");
   ring.replaceChildren(call);
@@ -58,6 +59,12 @@ function show(n) {
 }
 const watch = new IntersectionObserver(seen => seen.forEach(e => e.isIntersecting && show(marks.indexOf(e.target))), {rootMargin: "-50% 0px"});
 marks.forEach(m => watch.observe(m));
+links.forEach((a, i) => a.onclick = event => {
+  event.preventDefault();
+  if (marks[i].offsetParent) marks[i].scrollIntoView();
+  findings[i].focus({preventScroll: true});
+});
+findings.forEach(f => f.tabIndex = -1);
 findings.forEach((f, i) => f.addEventListener("focusin", () => {
   if (!f.classList.contains("now")) marks[i].scrollIntoView({behavior: "instant"});
 }));
@@ -92,7 +99,7 @@ pair.querySelector(".two").append(...order.map((clip, i) => {
   pick.setAttribute("aria-label", `Clip ${i + 1} sounds more angry`);
   pick.onclick = () => {
     pair.classList.add("shown");
-    pair.querySelectorAll(".btn").forEach(b => b.setAttribute("aria-pressed", b === pick));
+    pair.querySelectorAll(".two>div>.btn").forEach(b => b.setAttribute("aria-pressed", b === pick));
     pair.querySelector(".answer").textContent = clip.asked === "angry" ? "Yes. That one was asked for angry, the other for happy." : "That one was asked for happy. The other was asked for angry.";
   };
   return el("div", {className: clip.asked}, player(clip, "clip " + (i + 1)), el("p", {className: "was", textContent: "asked for " + clip.asked}), pick);
@@ -149,6 +156,8 @@ toggle.onclick = () => {
   else listen();
 };
 audio.addEventListener("play", () => hush?.());
+root.addEventListener("toggle", () => { silence(); hush?.(); }, true);
+new IntersectionObserver(([entry]) => entry.isIntersecting || hush?.()).observe($("#found"));
 judge();
 
 function rows(box, list) {
