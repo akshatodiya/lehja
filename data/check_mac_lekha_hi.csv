@@ -1,0 +1,41 @@
+clip,voice,language,line,asked,text,word_errors,warning,hold,extra_sound,e_neutral,e_happy,e_sad,e_angry,u_neutral,u_happy,u_sad,u_angry
+check/mac_lekha_hi/02_neutral_1,mac_lekha,hi-IN,2,neutral,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.18375,0.101753,0.0525742
+check/mac_lekha_hi/02_happy_1,mac_lekha,hi-IN,2,happy,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.18375,0.101753,0.0525742
+check/mac_lekha_hi/02_sad_1,mac_lekha,hi-IN,2,sad,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.18375,0.101753,0.0525742
+check/mac_lekha_hi/02_angry_1,mac_lekha,hi-IN,2,angry,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.18375,0.101753,0.0525742
+check/mac_lekha_hi/04_neutral_1,mac_lekha,hi-IN,4,neutral,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/04_happy_1,mac_lekha,hi-IN,4,happy,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/04_sad_1,mac_lekha,hi-IN,4,sad,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/04_angry_1,mac_lekha,hi-IN,4,angry,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/06_neutral_1,mac_lekha,hi-IN,6,neutral,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/06_happy_1,mac_lekha,hi-IN,6,happy,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/06_sad_1,mac_lekha,hi-IN,6,sad,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/06_angry_1,mac_lekha,hi-IN,6,angry,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/07_neutral_1,mac_lekha,hi-IN,7,neutral,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/07_happy_1,mac_lekha,hi-IN,7,happy,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/07_sad_1,mac_lekha,hi-IN,7,sad,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/07_angry_1,mac_lekha,hi-IN,7,angry,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/09_neutral_1,mac_lekha,hi-IN,9,neutral,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796939,0.116868,0.140164,0.0297043
+check/mac_lekha_hi/09_happy_1,mac_lekha,hi-IN,9,happy,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796939,0.116868,0.140164,0.0297043
+check/mac_lekha_hi/09_sad_1,mac_lekha,hi-IN,9,sad,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796939,0.116868,0.140164,0.0297043
+check/mac_lekha_hi/09_angry_1,mac_lekha,hi-IN,9,angry,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796939,0.116868,0.140164,0.0297043
+check/mac_lekha_hi/02_neutral_2,mac_lekha,hi-IN,2,neutral,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.183748,0.101754,0.0525746
+check/mac_lekha_hi/02_happy_2,mac_lekha,hi-IN,2,happy,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.183748,0.101754,0.0525746
+check/mac_lekha_hi/02_sad_2,mac_lekha,hi-IN,2,sad,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.183748,0.101754,0.0525746
+check/mac_lekha_hi/02_angry_2,mac_lekha,hi-IN,2,angry,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0,1,2.73689e-12,5.56748e-12,1.96875e-12,0.778174,0.183748,0.101754,0.0525746
+check/mac_lekha_hi/04_neutral_2,mac_lekha,hi-IN,4,neutral,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/04_happy_2,mac_lekha,hi-IN,4,happy,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/04_sad_2,mac_lekha,hi-IN,4,sad,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/04_angry_2,mac_lekha,hi-IN,4,angry,तुम्हारा phone table पर रखा है।,0,False,0.16,0,1,1.28085e-12,3.25696e-12,1.10946e-12,0.794924,0.125025,0.113808,0.0415678
+check/mac_lekha_hi/06_neutral_2,mac_lekha,hi-IN,6,neutral,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/06_happy_2,mac_lekha,hi-IN,6,happy,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/06_sad_2,mac_lekha,hi-IN,6,sad,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/06_angry_2,mac_lekha,hi-IN,6,angry,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,6.78392e-14,1.93075e-13,5.62154e-14,0.773816,0.16476,0.106465,0.0446972
+check/mac_lekha_hi/07_neutral_2,mac_lekha,hi-IN,7,neutral,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/07_happy_2,mac_lekha,hi-IN,7,happy,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/07_sad_2,mac_lekha,hi-IN,7,sad,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/07_angry_2,mac_lekha,hi-IN,7,angry,गाड़ी घर के बाहर खड़ी है।,0,False,0.12,0,1,8.13452e-13,2.29039e-12,6.97459e-13,0.813756,0.141379,0.0805614,0.0349001
+check/mac_lekha_hi/09_neutral_2,mac_lekha,hi-IN,9,neutral,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796938,0.116868,0.140164,0.0297042
+check/mac_lekha_hi/09_happy_2,mac_lekha,hi-IN,9,happy,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796938,0.116868,0.140164,0.0297042
+check/mac_lekha_hi/09_sad_2,mac_lekha,hi-IN,9,sad,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796938,0.116868,0.140164,0.0297042
+check/mac_lekha_hi/09_angry_2,mac_lekha,hi-IN,9,angry,Driver नीचे wait कर रहा है।,0,False,0.13,0,1,1.08622e-12,2.91338e-12,9.11883e-13,0.796938,0.116868,0.140164,0.0297042

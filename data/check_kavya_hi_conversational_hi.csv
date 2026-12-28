@@ -1,0 +1,41 @@
+clip,voice,language,line,asked,text,word_errors,warning,hold,extra_sound,e_neutral,e_happy,e_sad,e_angry,u_neutral,u_happy,u_sad,u_angry
+check/kavya_hi_conversational_hi/02_neutral_1,kavya_hi_conversational,hi-IN,2,neutral,Meeting पाँच बजे शुरू होगी।,0,False,0.16,0,1,1.30912e-12,3.75784e-12,1.09046e-12,0.74094,0.0446922,0.360044,0.0271156
+check/kavya_hi_conversational_hi/02_happy_1,kavya_hi_conversational,hi-IN,2,happy,Meeting पाँच बजे शुरू होगी।,0,False,0.17,0.55873,0.00142304,0.00245108,9.26449e-05,0.0289069,0.298283,0.327696,0.267992,0.0859431
+check/kavya_hi_conversational_hi/02_sad_1,kavya_hi_conversational,hi-IN,2,sad,Meeting पाँच बजे शुरू होगी।,0,False,0.21,0,1,1.79193e-11,4.47751e-11,8.84372e-12,0.57719,0.0550912,0.565729,0.0362716
+check/kavya_hi_conversational_hi/02_angry_1,kavya_hi_conversational,hi-IN,2,angry,Meeting पाँच बजे शुरू होगी।,0,False,0.2,0,1.88573e-05,0.00319524,6.11041e-06,0.994397,0.086546,0.123009,0.0631341,0.78556
+check/kavya_hi_conversational_hi/04_neutral_1,kavya_hi_conversational,hi-IN,4,neutral,तुम्हारा phone table पर रखा है।,0,False,0.2,0,0.897343,1.86392e-05,7.90082e-06,0.102402,0.591706,0.434138,0.0610934,0.0252997
+check/kavya_hi_conversational_hi/04_happy_1,kavya_hi_conversational,hi-IN,4,happy,तुम्हारा phone table पर रखा है।,0,False,0.44,0.229478,4.34312e-08,0.999997,4.09334e-09,2.58236e-06,0.258182,0.529442,0.118758,0.060301
+check/kavya_hi_conversational_hi/04_sad_1,kavya_hi_conversational,hi-IN,4,sad,तुम्हारा phone table पर रखा है।,0,False,0.16,0,0.998023,1.09201e-06,1.87609e-06,2.1333e-05,0.463898,0.0461747,0.690888,0.0184816
+check/kavya_hi_conversational_hi/04_angry_1,kavya_hi_conversational,hi-IN,4,angry,तुम्हारा phone table पर रखा है।,0,False,0.14,0,1.28943e-08,5.05251e-08,1.3221e-09,1,0.321537,0.44552,0.0756312,0.232391
+check/kavya_hi_conversational_hi/06_neutral_1,kavya_hi_conversational,hi-IN,6,neutral,उसने मुझे एक message भेजा है।,0,False,0.25,0,1,4.79074e-14,1.2989e-13,4.03656e-14,0.664372,0.18695,0.194995,0.0240446
+check/kavya_hi_conversational_hi/06_happy_1,kavya_hi_conversational,hi-IN,6,happy,उसने मुझे एक message भेजा है।,0,False,0.14,0,0.00412453,0.911338,3.51624e-05,0.00235412,0.181485,0.740118,0.018317,0.0390761
+check/kavya_hi_conversational_hi/06_sad_1,kavya_hi_conversational,hi-IN,6,sad,उसने मुझे एक message भेजा है।,0,False,0.21,0,0.999897,0.000103319,7.13366e-08,4.2864e-08,0.398773,0.227657,0.314481,0.0536248
+check/kavya_hi_conversational_hi/06_angry_1,kavya_hi_conversational,hi-IN,6,angry,उसने मुझे एक message भेजा है।,0,False,0.09,0,1.68907e-06,6.54251e-08,6.95411e-09,0.999998,0.265765,0.58344,0.0250178,0.173001
+check/kavya_hi_conversational_hi/07_neutral_1,kavya_hi_conversational,hi-IN,7,neutral,गाड़ी घर के बाहर खड़ी है।,0,False,0.11,0,0.999999,3.79702e-07,2.34812e-08,8.75299e-07,0.565218,0.46795,0.0554954,0.0357772
+check/kavya_hi_conversational_hi/07_happy_1,kavya_hi_conversational,hi-IN,7,happy,गाड़ी घर के बाहर खड़ी है।,0,False,0.19,0.159637,3.73187e-10,1,2.85259e-10,3.43511e-10,0.230028,0.692817,0.0205887,0.0315778
+check/kavya_hi_conversational_hi/07_sad_1,kavya_hi_conversational,hi-IN,7,sad,गाड़ी घर के बाहर खड़ी है।,0,False,0.53,0,0.88828,3.92425e-06,7.62432e-05,1.39317e-05,0.385476,0.0564751,0.695414,0.0225953
+check/kavya_hi_conversational_hi/07_angry_1,kavya_hi_conversational,hi-IN,7,angry,गाड़ी घर के बाहर खड़ी है।,0,False,0.15,0,4.05471e-11,8.85575e-11,5.86957e-12,1,0.0775536,0.20203,0.0283148,0.721738
+check/kavya_hi_conversational_hi/09_neutral_1,kavya_hi_conversational,hi-IN,9,neutral,Driver नीचे wait कर रहा है।,0,False,0.36,0,0.998335,0.00165187,3.76001e-06,1.12683e-06,0.603063,0.16341,0.269204,0.0169066
+check/kavya_hi_conversational_hi/09_happy_1,kavya_hi_conversational,hi-IN,9,happy,Driver नीचे wait कर रहा है।,0,False,0.18,0.369161,0.000794094,0.0076366,8.82866e-06,0.00185468,0.193711,0.530563,0.13798,0.0273897
+check/kavya_hi_conversational_hi/09_sad_1,kavya_hi_conversational,hi-IN,9,sad,Driver नीचे wait कर रहा है।,0,False,0.22,0,1,3.33864e-12,1.52137e-11,2.65961e-12,0.296042,0.0413389,0.816881,0.0199957
+check/kavya_hi_conversational_hi/09_angry_1,kavya_hi_conversational,hi-IN,9,angry,Driver नीचे wait कर रहा है।,0,False,0.2,0,3.32093e-08,9.69285e-08,2.71089e-09,1,0.225681,0.532995,0.0776819,0.103997
+check/kavya_hi_conversational_hi/02_neutral_2,kavya_hi_conversational,hi-IN,2,neutral,Meeting पाँच बजे शुरू होगी।,0,False,0.13,0,0.999834,4.56163e-06,2.85144e-07,6.00022e-06,0.574206,0.394043,0.122025,0.0544043
+check/kavya_hi_conversational_hi/02_happy_2,kavya_hi_conversational,hi-IN,2,happy,Meeting पाँच बजे शुरू होगी।,0,False,0.11,0,0.205705,0.302465,0.000264272,0.44286,0.577403,0.376866,0.108258,0.065543
+check/kavya_hi_conversational_hi/02_sad_2,kavya_hi_conversational,hi-IN,2,sad,Meeting पाँच बजे शुरू होगी।,0,False,0.23,0,1,1.45351e-11,2.27547e-11,1.22637e-11,0.567508,0.0417241,0.57622,0.0319868
+check/kavya_hi_conversational_hi/02_angry_2,kavya_hi_conversational,hi-IN,2,angry,Meeting पाँच बजे शुरू होगी।,0,False,0.15,0,2.11516e-05,0.206957,7.24623e-06,0.791851,0.264392,0.25355,0.0659963,0.514069
+check/kavya_hi_conversational_hi/04_neutral_2,kavya_hi_conversational,hi-IN,4,neutral,तुम्हारा phone table पर रखा है।,0,False,0.13,0,0.999998,3.81928e-09,4.17922e-09,1.02882e-08,0.633753,0.24066,0.159111,0.0297853
+check/kavya_hi_conversational_hi/04_happy_2,kavya_hi_conversational,hi-IN,4,happy,तुम्हारा phone table पर रखा है।,0,False,0.21,0.628571,0.000143224,0.803263,2.23343e-05,0.194291,0.300221,0.517897,0.075262,0.0371774
+check/kavya_hi_conversational_hi/04_sad_2,kavya_hi_conversational,hi-IN,4,sad,तुम्हारा phone table पर रखा है।,0,False,0.21,0,1,2.21907e-09,3.51924e-08,1.02937e-08,0.417013,0.0225841,0.782803,0.0138458
+check/kavya_hi_conversational_hi/04_angry_2,kavya_hi_conversational,hi-IN,4,angry,तुम्हारा phone table पर रखा है।,0,False,0.12,0,2.69088e-08,6.17388e-07,3.51237e-09,0.999998,0.275337,0.441475,0.0655144,0.29074
+check/kavya_hi_conversational_hi/06_neutral_2,kavya_hi_conversational,hi-IN,6,neutral,उसने मुझे एक message भेजा है।,0,False,0.16,0,1,2.33026e-13,7.45914e-13,2.1639e-13,0.573716,0.348984,0.0723754,0.065197
+check/kavya_hi_conversational_hi/06_happy_2,kavya_hi_conversational,hi-IN,6,happy,उसने मुझे एक message भेजा है।,0,False,0.22,0,5.62446e-10,1,1.91689e-10,8.22578e-11,0.293067,0.576601,0.0435576,0.0404299
+check/kavya_hi_conversational_hi/06_sad_2,kavya_hi_conversational,hi-IN,6,sad,उसने मुझे एक message भेजा है।,0,False,0.21,0,1,1.57995e-11,1.65773e-11,3.63791e-12,0.500488,0.127599,0.46704,0.0252172
+check/kavya_hi_conversational_hi/06_angry_2,kavya_hi_conversational,hi-IN,6,angry,उसने मुझे एक message भेजा है।,0,False,0.16,0,0.000309986,0.147364,4.22701e-05,0.843315,0.124057,0.572552,0.0222608,0.146602
+check/kavya_hi_conversational_hi/07_neutral_2,kavya_hi_conversational,hi-IN,7,neutral,गाड़ी घर के बाहर खड़ी है।,0,False,0.16,0,1,1.19032e-09,6.48164e-10,2.16364e-09,0.696664,0.319859,0.0702606,0.0250506
+check/kavya_hi_conversational_hi/07_happy_2,kavya_hi_conversational,hi-IN,7,happy,गाड़ी घर के बाहर खड़ी है।,0,False,0.29,0.0399093,1.83275e-06,0.990949,2.30168e-06,4.52506e-06,0.163093,0.661127,0.0619749,0.0257391
+check/kavya_hi_conversational_hi/07_sad_2,kavya_hi_conversational,hi-IN,7,sad,गाड़ी घर के बाहर खड़ी है।,0,False,0.16,0,1,2.25893e-11,5.88389e-11,1.54875e-11,0.591259,0.0760729,0.49241,0.0140344
+check/kavya_hi_conversational_hi/07_angry_2,kavya_hi_conversational,hi-IN,7,angry,गाड़ी घर के बाहर खड़ी है।,0,False,0.25,0,1.42773e-05,0.00339113,6.68869e-06,0.995466,0.156271,0.536056,0.0394423,0.279269
+check/kavya_hi_conversational_hi/09_neutral_2,kavya_hi_conversational,hi-IN,9,neutral,Driver नीचे wait कर रहा है।,0,False,0.23,0,1,6.02537e-11,1.42297e-10,6.97955e-11,0.443486,0.124734,0.511645,0.02188
+check/kavya_hi_conversational_hi/09_happy_2,kavya_hi_conversational,hi-IN,9,happy,Driver नीचे wait कर रहा है।,0,False,0.29,0,7.47037e-05,0.135255,1.66443e-05,0.000138404,0.33039,0.296972,0.332779,0.0218406
+check/kavya_hi_conversational_hi/09_sad_2,kavya_hi_conversational,hi-IN,9,sad,Driver नीचे wait कर रहा है।,0,False,0.29,0,0.999999,1.2053e-08,3.25133e-07,4.42907e-08,0.328647,0.0662273,0.743808,0.0245688
+check/kavya_hi_conversational_hi/09_angry_2,kavya_hi_conversational,hi-IN,9,angry,Driver नीचे wait कर रहा है।,0,False,0.18,0,4.01393e-10,8.23742e-09,9.8607e-11,1,0.281684,0.446314,0.128252,0.129002

@@ -8,9 +8,11 @@ Answers go to answers.csv. Stop any time with Ctrl+C and carry on later.
 import csv
 import os
 import random
+import shutil
 import subprocess
 import sys
 
+PLAYERS = [["afplay"], ["ffplay", "-nodisp", "-autoexit", "-loglevel", "quiet"], ["aplay", "-q"]]  # Mac, then Linux and Windows
 CHOICES = {"1": "neutral", "2": "happy", "3": "sad", "4": "angry", "5": "fear", "0": "not sure"}
 
 
@@ -18,10 +20,13 @@ def ask(label, paths, choices):
     """Play the clips and return what was typed: a choice, then maybe a note. r plays them again."""
     if not all(map(os.path.exists, paths)):
         sys.exit("A clip is missing. Make the clips first.")  # never print its name, it holds the answer
+    player = next((p for p in PLAYERS if shutil.which(p[0])), None)
+    if not player:
+        sys.exit("Install ffmpeg to hear the clips.")
     answer = "r"
     while answer == "r":
         for path in paths:
-            subprocess.run(["afplay", path], check=True)
+            subprocess.run([*player, path], check=True)
         answer = input(f"{label}: ").strip()
         while answer != "r" and answer.split(" ")[0] not in choices:
             answer = input(f"Type {', '.join(choices)} or r: ").strip()

@@ -26,7 +26,7 @@ TYPED = ["1", "r", "21", "2 a note", "0", "x", "5"]  # answers, a replay and sli
 def run(script, args, folder, monkeypatch, seed=0):
     """Return what the listener sees and the clips in the order they were played."""
     screen, played, typed = io.StringIO(), [], iter(TYPED * 200)
-    shutil.copytree(ROOT / "data", folder / "data")
+    shutil.copytree(ROOT / "data", folder / "data", dirs_exist_ok=True)
     for old in (folder / "data").glob("answers*.csv"):
         if script not in ("listen_normal", "listen_again"):  # these two pick their clips from the earlier answers
             old.unlink()
@@ -39,7 +39,7 @@ def run(script, args, folder, monkeypatch, seed=0):
     monkeypatch.setattr(builtins, "input", lambda prompt="": (screen.write(prompt + "\n"), next(typed))[1])
     exists = os.path.exists  # the clips are not in the repo
     monkeypatch.setattr(os.path, "exists", lambda path: str(path).startswith("clips/") or exists(path))
-    monkeypatch.setattr(subprocess, "run", lambda command, check: played.append(command[1]))
+    monkeypatch.setattr(subprocess, "run", lambda command, check: played.append(command[-1]))
     random.seed(seed)
     with contextlib.redirect_stdout(screen):
         importlib.import_module(script).main()
@@ -53,6 +53,19 @@ def run(script, args, folder, monkeypatch, seed=0):
 def test_other_answers_same_screen(script, args, tmp_path, monkeypatch):
     runs = [run(script, [f"P{n}", *args], tmp_path / str(n), monkeypatch, n) for n in range(20)]
     assert len({played for _, played in runs}) == 20, "the hidden order never changed, so this proves nothing"
+    assert len({screen for screen, _ in runs}) == 1
+
+
+def test_check_listen_same_screen(tmp_path, monkeypatch):
+    import check
+
+    monkeypatch.setattr(check, "main", lambda: check.listen(check.rows_for("some_voice", "hi-IN"), sys.argv[1]), raising=True)
+    runs = []
+    for n in range(20):
+        (tmp_path / str(n)).mkdir()
+        shutil.copy(ROOT / "lines.txt", tmp_path / str(n))
+        runs.append(run("check", [f"P{n}"], tmp_path / str(n), monkeypatch, n))
+    assert len({played for _, played in runs}) == 20
     assert len({screen for screen, _ in runs}) == 1
 
 

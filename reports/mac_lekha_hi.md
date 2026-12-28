@@ -22,7 +22,7 @@ This is a test, not a proof. Even a rule that held in 40 of 40 clips could still
 
 ## Does the voice change with the feeling?
 
-Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.
+Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half, and a tie counts as wrong.
 
 | Feeling | Against | emotion2vec | UTMOST |
 |---|---|---|---|

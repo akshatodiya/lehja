@@ -16,12 +16,12 @@ set -a; . ./.env; set +a
 uv run check.py kavya_hi_conversational
 ```
 
-In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, and then:
+In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, saves the numbers for every clip in `data/`, and then:
 
 - **Rules for a voice agent:** the voice never gets stuck on one note, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). A broken rule comes with its worst clip to play.
 - **In short:** one plain sentence for each feeling, at the top.
 - **Compare:** two AI judges hear two clips of the same line and pick the one with the feeling.
-- **Listen:** add `--listen your_name` and a person hears single clips, blind (this part needs a Mac).
+- **Listen:** add `--listen your_name` and a person hears single clips, blind. On Linux and Windows it plays them with ffmpeg, which we have not tried.
 
 **Any other voice works too.** Write one small file with a function that says a line, like [this example](examples/mac_voice.py), and call your own API in it. Your key for it stays on your computer:
 
@@ -76,7 +76,7 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |
 | AI judges | `judges.py`, `judge_scenes.py`, `listener_judge.py` UTMOST, `judge_pairs.py` comparing, `human.py` real actors, `same_voice.py` same person, `judge_changes.py` small changes that should not matter |
-| Measure | `sharpness.py`, `voice_gap.py`, `cut.py`, `faults.py` hidden faults |
+| Measure | `sharpness.py`, `voice_gap.py`, `cut.py`, `faults.py` hidden faults, `shrink.py` the smallest line that still shows a bug |
 | A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py`, `listen_news.py` |
 | The page | `page.py` builds `docs/` |
 

@@ -127,3 +127,5 @@ Added on 28 December, before any of these clips was made. So far the lines were 
 28 December, part 7, after the judges and before the listening: ten changed clips are mixed with five pairs where the feeling really is different, so that "same" is not always the right answer.
 
 28 December, part 7, after the first listening round and before the second: ten more pairs. Five are a real actor, first neutral and then angry, where a crowd heard both feelings. Five are new changed clips. Rule, set now: if the listener says "different" for at least four of the five actor pairs, their "same" counts. If not, we drop the listening from this part.
+
+28 December, after an outside review of the code: `check.py` now saves its numbers for every clip, makes new clips when the model or the voice file changes, and counts a tie as wrong in writing. `faults.py` also saves the longest held note, so "once in 1,251 clips" can be checked in `faults.csv`.

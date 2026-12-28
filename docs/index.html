@@ -174,7 +174,7 @@
     <h3>A perfect word score can hide a stuck voice</h3>
     <p>We asked for a sad line of about 3 seconds and got 10.8. After the first word the voice stays on one note, “like a mosquito”, as our listener put it. Speech to text still wrote every word correctly, so a test that only checks words calls this clip perfect.</p>
     <div>
-      <p>It happened once in 1,219 clips, and not again when we asked 12 more times.</p>
+      <p>It happened once in {stuck_of} clips, and not again when we asked 12 more times.</p>
       <details class="fold"><summary>Why it matters</summary><div class="leaf"><p>That sounds rare, until an agent takes thousands of calls. Our harness now looks for any note held over 1 second. Real actors never passed 0.64 seconds in 200 clips.</p></div></details>
     </div>
   </div>
@@ -195,6 +195,12 @@
 
 <section class="also wrap" id="also">
   <h2 class="big" data-lines>Smaller findings</h2>
+
+  <article class="shrink">
+    <h3>The harness shrinks a bug to two words</h3>
+    <p class="quote" lang="hi"><s>मेरा office</s> तीसरे floor <s>पर है।</s></p>
+    <p>This plain line brings a quality warning every time. Our script drops one word at a time while the warning stays, until only “third floor” is left, half in Hindi and half in English letters. Write floor in Hindi letters too, and the warning is gone. That is a bug report an engineer can use.</p>
+  </article>
 
   <article class="actors">
     <h3>With real actors too, the judge names a feeling where people hear none</h3>

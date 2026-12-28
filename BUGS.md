@@ -7,7 +7,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Asked:** `<sad>Meeting पाँच बजे शुरू होगी।`, voice `ashok_hi_character`.
 - **Got:** a clip of 10.8 s instead of about 3. After "Meeting" the voice stays on one note for 4.8 s. Our listener: "didn't sound sad, it sounded more like a stuck voice, like a mosquito."
 - **Hidden:** speech to text wrote every word correctly, and the reply carried no warning. A test that only counts words calls this clip perfect.
-- **How often:** once in 1,219 clips. The next longest hold was 1.1 s. The same request 12 more times did not get stuck again. Real actors never held a note over 0.64 s in 200 clips.
+- **How often:** once in 1,251 clips. The next longest hold was 1.1 s. The same request 12 more times did not get stuck again. Real actors never held a note over 0.64 s in 200 clips.
 - **Clip:** `02_sad_2` in [this report](reports/ashok_hi_character_hi.md), playable on [the page](https://akshatodiya.github.io/lehja/).
 - **Idea:** check each clip for a long held note before sending it, and try again. `longest_hold()` in `harness.py` does it in a few lines.
 
@@ -37,11 +37,15 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Another voice too:** `kavya_hi_conversational` did it in 4 of 10 happy clips and 0 of 30 others. In English, `simran_enhi_companion` did it in 2 of 10 happy clips and 0 of 30 others. `ashok_hi_character` did it in 3 of 10 happy and 2 of 10 sad. Found by the script, not yet heard by a person. See [the reports](reports).
 - **Idea:** add the sound only when a sound tag asks for it, or say in the docs that happy may add one.
 
-## 5. One harmless line always brings a quality warning
+## 5. "तीसरे floor" always brings a quality warning
 
 - **Asked:** `मेरा office तीसरे floor पर है।` in five emotions, three takes each.
 - **Got:** 15 of 15 replies warn that some audio could not be quality-checked. 0 of 135 for the other nine lines. Speech to text still matched every word.
-- **Idea:** say which part could not be checked, and why.
+- **Smallest case:** `shrink.py` dropped one word at a time while the warning stayed. Two words are left: `तीसरे floor`.
+- **Pattern, two tries each:** `तीसरे floor`, `चौथे floor` and `तीसरे office` warn both times. `दूसरे floor`, `तीसरे फ्लोर`, `तीसरे दिन`, `तीसरी मंज़िल` and `third floor` never do. So it looks like some Hindi number words before an English word in English letters.
+- **Way around it:** write the English word in Hindi letters.
+- **Idea:** say in the warning which words could not be checked, and why.
+- **Files:** `results.csv`, `warnings.csv`.
 
 ## Early signs, too few clips to call
 

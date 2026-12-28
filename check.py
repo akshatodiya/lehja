@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.13"
-# dependencies = ["numpy", "pandas", "praat-parselmouth", "opensmile", "torch", "torchaudio", "funasr", "huggingface_hub", "transformers", "librosa", "safetensors", "utmost @ git+https://github.com/sarulab-speech/UTMOST@a97810a5f686ca873631b33a2545e66c4c9a57e0"]
+# dependencies = ["numpy", "pandas", "praat-parselmouth", "opensmile", "torch", "torchaudio", "funasr", "huggingface_hub", "transformers", "librosa", "soundfile", "safetensors", "utmost @ git+https://github.com/sarulab-speech/UTMOST@a97810a5f686ca873631b33a2545e66c4c9a57e0"]
 # ///
 """Check how well one voice carries emotion. Everything we learned, in one command.
 
@@ -10,7 +10,7 @@
     uv run check.py kavya_hi_conversational --listen your_name
     uv run check.py any_name --voice examples/mac_voice.py    # any other voice, see that file
 
-It says five plain lines in four feelings, two takes each, and writes reports/<voice>.md:
+It says five plain lines in four feelings, two takes each, and writes reports/<voice>.md. The numbers for each clip go to data/check_<voice>.csv.
 
 - Rules: three things a voice agent needs from every clip, each with its worst clip if it breaks.
 - Compare: next to a neutral clip of the same line, do two AI judges pick the right one?
@@ -21,7 +21,9 @@ About three minutes for a new voice. Finished clips are kept.
 """
 import argparse
 import csv
+import hashlib
 import json
+import os
 import pathlib
 import random
 import time
@@ -32,10 +34,13 @@ FEELINGS = ["neutral", "happy", "sad", "angry"]
 
 
 def speaker(path):
-    """Sarvam's voice, or your own file with say(text, feeling, voice, language) that returns the bytes of a sound file."""
+    """Sarvam's voice, or your own file with say(text, feeling, voice, language) that returns the bytes of a sound file.
+
+    Also what the clips are made with, so a new model or a changed file never gets the old clips.
+    """
     if not path:
         from say import say
-        return say
+        return say, os.environ.get("TTS_MODEL", "public")
     import io
     import runpy
 
@@ -49,20 +54,20 @@ def speaker(path):
         soundfile.write(wav, x.mean(1), rate, format="WAV", subtype="PCM_16")
         return wav.getvalue(), None, None
 
-    return say_as_wav
+    return say_as_wav, hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()
 
 
-def make(row, say):
+def make(row, say, made_with):
     from harness import longest_hold, measure, transcribe, word_errors
 
     wav = pathlib.Path(f"clips/{row['clip']}.wav")
     note = wav.with_suffix(".json")
-    if not note.exists():
+    if not note.exists() or json.loads(note.read_text()).get("made_with", made_with) != made_with:
         started = time.time()
         audio, request_id, warnings = say(row["text"], row["asked"], row["voice"], row["language"])
         heard = transcribe(audio, row["language"])
         wav.write_bytes(audio)
-        note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings, "request_id": request_id}, ensure_ascii=False))
+        note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings, "request_id": request_id, "made_with": made_with}, ensure_ascii=False))
         time.sleep(max(0, 9.5 - (time.time() - started)))  # three at a time, under 20 requests a minute
     found = json.loads(note.read_text())
     return {**row, "word_errors": word_errors(row["line_options"], found["heard"]), "warning": bool(found["warnings"]), "hold": longest_hold(wav),
@@ -133,11 +138,11 @@ def report(clips, voice, language):
              "| Rule | If it breaks | Held in | Worst clip |", "|---|---|---|---|"]
     for rule, harm, badness, limit in rules(clips):
         broken = int((badness > limit).sum())
-        worst = f"`{clips.loc[badness.idxmax(), 'clip'].split('/')[-1]}` ({badness.max():.1f})" if broken else "none"
+        worst = f"`{clips.loc[badness.idxmax(), 'clip'].split('/')[-1]}` ({badness.max():.2g})" if broken else "none"
         lines.append(f"| {rule} | {harm} | {len(clips) - broken} of {len(clips)} | {worst} |")
     lines += ["", "This is a test, not a proof. Even a rule that held in 40 of 40 clips could still break in about 7 of 100.", "",
              "## Does the voice change with the feeling?", "",
-             "Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.", "",
+             "Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half, and a tie counts as wrong.", "",
              "| Feeling | Against | emotion2vec | UTMOST |", "|---|---|---|---|"]
     for feeling, other in (("angry", "neutral"), ("angry", "happy"), ("happy", "neutral"), ("sad", "neutral")):
         lines.append(f"| {feeling} | {other} | {of(compare(clips, 'e_', feeling, other))} | {of(compare(clips, 'u_', feeling, other))} |")
@@ -191,16 +196,18 @@ def listen(rows, listener):
 def main():
     args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     args.add_argument("name", help="a Sarvam voice, or any name you like with --voice")
-    args.add_argument("language", nargs="?", default="hi-IN", help="hi-IN or en-IN")
+    args.add_argument("language", nargs="?", default="hi-IN", choices=["hi-IN", "en-IN"])
     args.add_argument("--voice", metavar="FILE", help="a Python file that speaks with another voice")
     args.add_argument("--listen", metavar="NAME", help="a person listens, blind")
     args = args.parse_args()
-    rows, say = rows_for(args.name, args.language), speaker(args.voice)
+    rows, voice = rows_for(args.name, args.language), speaker(args.voice)
     with ThreadPoolExecutor(3) as pool:
-        rows = list(pool.map(lambda row: make(row, say), rows))
+        rows = list(pool.map(lambda row: make(row, *voice), rows))
     if args.listen:
         listen(rows, args.listen)
-    report(judge(rows), args.name, args.language)
+    clips = judge(rows)
+    clips.drop(columns=["line_options"]).to_csv(f"data/check_{args.name}_{args.language[:2]}.csv", index=False, float_format="%.6g")
+    report(clips, args.name, args.language)
 
 
 if __name__ == "__main__":

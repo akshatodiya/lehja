@@ -142,6 +142,7 @@ def main():
         "still_low": int(still.min()), "still_high": int(still.max()), "still_of": len(clips) // still.size,
         "calls": int((calls["kind"] == "number").sum()), "calls_right": int(calls["number_right"].dropna().astype(bool).sum()), "codes": len(codes), "codes_right": int(codes.sum()),
         "news_of": len(news) // len(fits), **{f"news_{feeling}": int(n) for feeling, n in fits.items()},
+        "stuck_of": f"{int((pd.read_csv('data/faults.csv')['who'] == 'ai').sum()):,}",
         "again": len(again), "again_same": int((again["heard"] == again["heard_first"]).sum()),
         "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
         "clash_words": int((clash["heard"] == clash["words"]).sum()), "clash_neutral": int((clash["heard"] == "neutral").sum()),

@@ -15,14 +15,14 @@ Every clip must keep every rule. A broken rule comes with its worst clip, so you
 | Rule | If it breaks | Held in | Worst clip |
 |---|---|---|---|
 | Never gets stuck: no note held for over 1 s | the caller hears a buzz, or thinks the line is dead | 40 of 40 | none |
-| Stops with the words: no sound over 0.2 s after the last one | the turn ends late, or a laugh is cut off | 36 of 40 | `04_happy_2` (0.6) |
+| Stops with the words: no sound over 0.2 s after the last one | the turn ends late, or a laugh is cut off | 36 of 40 | `04_happy_2` (0.63) |
 | The feeling never changes the words | the caller gets wrong information | 40 of 40 | none |
 
 This is a test, not a proof. Even a rule that held in 40 of 40 clips could still break in about 7 of 100.
 
 ## Does the voice change with the feeling?
 
-Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.
+Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half, and a tie counts as wrong.
 
 | Feeling | Against | emotion2vec | UTMOST |
 |---|---|---|---|

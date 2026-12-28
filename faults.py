@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.13"
-# dependencies = ["numpy", "pandas", "scipy", "librosa", "soundfile", "torch<2.9", "torchaudio<2.9", "speechbrain", "huggingface_hub<1", "requests"]
+# dependencies = ["numpy", "pandas", "scipy", "librosa", "soundfile", "praat-parselmouth", "torch<2.9", "torchaudio<2.9", "speechbrain", "huggingface_hub<1", "requests"]
 # ///
 """Look for faults that a word score cannot see, in every clip we have. Writes faults.csv.
 
@@ -10,6 +10,7 @@ click: a jump in the wave that is far bigger than the sound around it.
 gap: the voice drops out for 10 to 50 ms and comes back, in dB.
 edge: how loud the first or last 20 ms are next to the loud parts of the clip, in dB.
 flat: the longest run of samples stuck at the top of the wave, from too much volume.
+hold: the longest time on one note, in seconds. seconds: the length of the clip.
 other_person: in clips of several lines, the line least like the others (ECAPA voiceprint).
 
 The limit for each fault is the worst real actor clip, so we do not choose it. Only for
@@ -24,7 +25,9 @@ import soundfile
 from scipy.ndimage import median_filter, uniform_filter1d
 from scipy.signal import butter, sosfiltfilt
 
-FAULTS = ["click", "gap", "edge", "flat"]
+from harness import longest_hold
+
+FAULTS = ["click", "gap", "edge", "flat", "hold"]
 
 
 def click(x):
@@ -74,7 +77,7 @@ def look(path):
     raw, rate = soundfile.read(path)
     x = librosa.resample(raw, orig_sr=rate, target_sr=16000) if rate != 16000 else raw
     at_edge, usual = edge(x)
-    return {"click": click(x), "gap": gap(x), "edge": 10 * np.log10(at_edge) - usual, "flat": flat(raw)}
+    return {"click": click(x), "gap": gap(x), "edge": 10 * np.log10(at_edge) - usual, "flat": flat(raw), "hold": longest_hold(path), "seconds": len(raw) / rate}
 
 
 def voiceprints(names):
@@ -110,7 +113,7 @@ def other_person():
 
 def main():
     names = sorted(str(p.relative_to("clips").with_suffix("")) for p in pathlib.Path("clips").rglob("*.wav"))
-    names = [n for n in names if n.split("/")[0] not in ("changed", "pieces", "dropped", "stuck")]  # copies, cut pieces and retries
+    names = [n for n in names if n.split("/")[0] not in ("changed", "pieces", "dropped", "stuck", "agent") and "mac_" not in n]  # copies, cut pieces, retries, later tests
     out = pd.DataFrame([{"clip": n, "who": "actor" if n.startswith("human/") else "ai", **look(f"clips/{n}.wav")} for n in names])
     limits = out[out["who"] == "actor"][FAULTS].max()
     flags = out[FAULTS] > limits

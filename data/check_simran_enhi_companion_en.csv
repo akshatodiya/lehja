@@ -1,0 +1,41 @@
+clip,voice,language,line,asked,text,word_errors,warning,hold,extra_sound,e_neutral,e_happy,e_sad,e_angry,u_neutral,u_happy,u_sad,u_angry
+check/simran_enhi_companion_en/02_neutral_1,simran_enhi_companion,en-IN,2,neutral,The meeting will start at five.,0,False,0.25,0,0.999976,2.40482e-05,1.8805e-08,1.73688e-08,0.810781,0.201489,0.0734764,0.0815289
+check/simran_enhi_companion_en/02_happy_1,simran_enhi_companion,en-IN,2,happy,The meeting will start at five.,0,False,0.22,0,1.06371e-08,1,4.04427e-09,2.11337e-10,0.0985053,0.164264,0.0114549,0.0280049
+check/simran_enhi_companion_en/02_sad_1,simran_enhi_companion,en-IN,2,sad,The meeting will start at five.,0,False,0.24,0,0.281462,0.61662,0.0131087,0.000377035,0.554723,0.0425528,0.48588,0.0413215
+check/simran_enhi_companion_en/02_angry_1,simran_enhi_companion,en-IN,2,angry,The meeting will start at five.,0,False,0.21,0,8.78667e-07,1.56604e-05,1.15568e-07,0.999979,0.179482,0.0665408,0.0360634,0.804945
+check/simran_enhi_companion_en/04_neutral_1,simran_enhi_companion,en-IN,4,neutral,Your phone is on the table.,0,False,0.21,0,1,2.83144e-09,3.10285e-09,6.76291e-10,0.525192,0.180792,0.0307068,0.0502386
+check/simran_enhi_companion_en/04_happy_1,simran_enhi_companion,en-IN,4,happy,Your phone is on the table.,0,False,0.13,0,9.29096e-05,0.0504104,0.000167121,0.000291572,0.0669776,0.140374,0.0215047,0.0468001
+check/simran_enhi_companion_en/04_sad_1,simran_enhi_companion,en-IN,4,sad,Your phone is on the table.,0,False,0.35,0,0.00027067,0.000318447,0.272425,0.000172278,0.157901,0.0312432,0.82556,0.0629119
+check/simran_enhi_companion_en/04_angry_1,simran_enhi_companion,en-IN,4,angry,Your phone is on the table.,0,False,0.15,0,5.58513e-06,0.0772577,6.83972e-06,0.922698,0.52956,0.169719,0.0812402,0.401193
+check/simran_enhi_companion_en/06_neutral_1,simran_enhi_companion,en-IN,6,neutral,She has sent me a message.,0,False,0.18,0,1,1.74113e-13,5.00587e-13,1.48086e-13,0.803905,0.0637298,0.237692,0.0691182
+check/simran_enhi_companion_en/06_happy_1,simran_enhi_companion,en-IN,6,happy,She has sent me a message.,0,False,0.19,0.319274,1,8.38072e-10,2.98181e-10,5.2294e-10,0.551552,0.131023,0.275753,0.22612
+check/simran_enhi_companion_en/06_sad_1,simran_enhi_companion,en-IN,6,sad,She has sent me a message.,0,False,0.2,0,1,2.1535e-10,1.33686e-08,2.29234e-10,0.62277,0.0408353,0.602756,0.0449856
+check/simran_enhi_companion_en/06_angry_1,simran_enhi_companion,en-IN,6,angry,She has sent me a message.,0,False,0.38,0,1.95539e-10,1.68676e-10,1.28744e-11,1,0.0965393,0.0278208,0.0228245,0.899272
+check/simran_enhi_companion_en/07_neutral_1,simran_enhi_companion,en-IN,7,neutral,The car is parked outside the house.,0,False,0.16,0,1,1.06616e-12,2.9195e-12,9.29828e-13,0.825266,0.0615849,0.126494,0.0854842
+check/simran_enhi_companion_en/07_happy_1,simran_enhi_companion,en-IN,7,happy,The car is parked outside the house.,0,False,0.14,0,0.999985,1.51734e-05,1.4198e-07,5.10875e-08,0.850563,0.126871,0.0872958,0.047659
+check/simran_enhi_companion_en/07_sad_1,simran_enhi_companion,en-IN,7,sad,The car is parked outside the house.,0,False,0.26,0,1,3.10129e-10,1.66569e-08,3.59575e-10,0.550163,0.0192418,0.720031,0.0329728
+check/simran_enhi_companion_en/07_angry_1,simran_enhi_companion,en-IN,7,angry,The car is parked outside the house.,0,False,0.18,0,3.12992e-11,7.52857e-11,4.03684e-12,1,0.106206,0.0322874,0.0917241,0.85857
+check/simran_enhi_companion_en/09_neutral_1,simran_enhi_companion,en-IN,9,neutral,The driver is waiting downstairs.,0,False,0.15,0,0.999979,1.70886e-05,7.56613e-07,3.35947e-07,0.865245,0.125938,0.105965,0.0401546
+check/simran_enhi_companion_en/09_happy_1,simran_enhi_companion,en-IN,9,happy,The driver is waiting downstairs.,0,False,0.21,0,0.226517,0.773381,4.89561e-05,2.41952e-05,0.857,0.133836,0.106896,0.0461603
+check/simran_enhi_companion_en/09_sad_1,simran_enhi_companion,en-IN,9,sad,The driver is waiting downstairs.,0,False,0.24,0,2.27478e-06,3.81232e-07,1.11988e-06,1.99263e-07,0.343746,0.0212664,0.879471,0.0152729
+check/simran_enhi_companion_en/09_angry_1,simran_enhi_companion,en-IN,9,angry,The driver is waiting downstairs.,0,False,0.26,0,2.01243e-10,1,4.25897e-10,7.42063e-10,0.140861,0.106649,0.306316,0.545899
+check/simran_enhi_companion_en/02_neutral_2,simran_enhi_companion,en-IN,2,neutral,The meeting will start at five.,0,False,0.23,0,1.03036e-05,0.999982,2.10493e-06,4.85957e-08,0.399211,0.227656,0.0337647,0.0321785
+check/simran_enhi_companion_en/02_happy_2,simran_enhi_companion,en-IN,2,happy,The meeting will start at five.,0,False,0.25,0,3.33571e-07,1,1.39315e-08,3.58691e-09,0.749017,0.164443,0.109645,0.138552
+check/simran_enhi_companion_en/02_sad_2,simran_enhi_companion,en-IN,2,sad,The meeting will start at five.,0,False,0.29,0,1,1.21318e-09,5.90115e-10,2.99857e-11,0.407971,0.0202698,0.800284,0.021217
+check/simran_enhi_companion_en/02_angry_2,simran_enhi_companion,en-IN,2,angry,The meeting will start at five.,0,False,0.16,0.14966,0.000315569,0.545242,5.22721e-05,0.453039,0.124219,0.120483,0.0299452,0.802157
+check/simran_enhi_companion_en/04_neutral_2,simran_enhi_companion,en-IN,4,neutral,Your phone is on the table.,0,False,0.21,0,1,9.22747e-11,4.87253e-11,1.96013e-11,0.733394,0.0382155,0.380932,0.0261613
+check/simran_enhi_companion_en/04_happy_2,simran_enhi_companion,en-IN,4,happy,Your phone is on the table.,0,False,0.15,0,1.3922e-06,0.999999,1.33416e-08,3.41098e-09,0.775484,0.291727,0.0413582,0.0893331
+check/simran_enhi_companion_en/04_sad_2,simran_enhi_companion,en-IN,4,sad,Your phone is on the table.,0,False,0.19,0,0.82599,3.14587e-05,0.173795,4.96545e-05,0.34328,0.0199609,0.852464,0.0137151
+check/simran_enhi_companion_en/04_angry_2,simran_enhi_companion,en-IN,4,angry,Your phone is on the table.,0,False,0.17,0,1.60027e-06,0.00988402,3.03595e-06,0.990104,0.405523,0.312356,0.0558818,0.35297
+check/simran_enhi_companion_en/06_neutral_2,simran_enhi_companion,en-IN,6,neutral,She has sent me a message.,0,False,0.2,0,1,4.4432e-13,1.31165e-12,3.69868e-13,0.788914,0.041098,0.317828,0.0397528
+check/simran_enhi_companion_en/06_happy_2,simran_enhi_companion,en-IN,6,happy,She has sent me a message.,0,False,0.31,0.329252,1,1.03551e-08,3.49199e-09,1.6674e-09,0.528937,0.164671,0.410538,0.0952268
+check/simran_enhi_companion_en/06_sad_2,simran_enhi_companion,en-IN,6,sad,She has sent me a message.,0,False,0.12,0,1,7.35394e-14,2.03535e-13,6.37356e-14,0.714285,0.0523431,0.362465,0.103231
+check/simran_enhi_companion_en/06_angry_2,simran_enhi_companion,en-IN,6,angry,She has sent me a message.,0,False,0.14,0,3.10244e-09,6.3061e-10,3.56844e-11,1,0.0799485,0.0270249,0.0224034,0.912852
+check/simran_enhi_companion_en/07_neutral_2,simran_enhi_companion,en-IN,7,neutral,The car is parked outside the house.,0,False,0.17,0,1,3.79344e-12,7.54832e-12,2.36317e-12,0.862134,0.0889715,0.0857521,0.0473442
+check/simran_enhi_companion_en/07_happy_2,simran_enhi_companion,en-IN,7,happy,The car is parked outside the house.,0,False,0.21,0,0.000148941,0.99985,7.90094e-07,7.11015e-08,0.820583,0.0835284,0.194006,0.0324752
+check/simran_enhi_companion_en/07_sad_2,simran_enhi_companion,en-IN,7,sad,The car is parked outside the house.,0,False,0.24,0,0.936345,5.15017e-05,0.0635492,4.85265e-05,0.24675,0.00892098,0.892087,0.0317812
+check/simran_enhi_companion_en/07_angry_2,simran_enhi_companion,en-IN,7,angry,The car is parked outside the house.,0,False,0.17,0,2.93895e-11,6.21215e-11,4.38358e-12,1,0.2052,0.0658365,0.128298,0.749102
+check/simran_enhi_companion_en/09_neutral_2,simran_enhi_companion,en-IN,9,neutral,The driver is waiting downstairs.,0,False,0.16,0,0.996147,0.00102655,0.000235206,2.2898e-05,0.872464,0.139691,0.0992956,0.0218019
+check/simran_enhi_companion_en/09_happy_2,simran_enhi_companion,en-IN,9,happy,The driver is waiting downstairs.,0,False,0.19,0,5.80742e-07,0.999999,4.37233e-08,1.77626e-09,0.791419,0.1309,0.223367,0.0286052
+check/simran_enhi_companion_en/09_sad_2,simran_enhi_companion,en-IN,9,sad,The driver is waiting downstairs.,0,False,0.23,0,0.999997,9.10887e-07,1.31579e-06,7.30421e-09,0.550687,0.031241,0.699451,0.0203461
+check/simran_enhi_companion_en/09_angry_2,simran_enhi_companion,en-IN,9,angry,The driver is waiting downstairs.,0,False,0.14,0,1.49229e-07,8.52685e-07,2.08776e-08,0.999999,0.208383,0.0690254,0.0359005,0.790203

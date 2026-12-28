@@ -22,7 +22,7 @@ This is a test, not a proof. Even a rule that held in 40 of 40 clips could still
 
 ## Does the voice change with the feeling?
 
-Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half.
+Two clips, same line. Does the judge give the asked one the higher score? Guessing gives half, and a tie counts as wrong.
 
 | Feeling | Against | emotion2vec | UTMOST |
 |---|---|---|---|
@@ -41,8 +41,6 @@ Do not use this as a score. The two judges often disagree here.
 | happy | 9 of 10 | 9 of 10 |
 | sad | 9 of 10 | 10 of 10 |
 | angry | 10 of 10 | 9 of 10 |
-
-The API gave a quality warning on 0 of 40 clips.
 
 ## Can a person name it in one clip?
 

@@ -197,6 +197,8 @@
   .gaps .no{background:none;border:2px solid var(--neutral)}
   .voices .leaf{max-width:none}
   .quote{font:italic 300 clamp(34px,3.6vw,52px)/1.05 var(--serif);padding-bottom:16px}
+  .shrink s{color:var(--muted);opacity:.55;text-decoration-thickness:2px}
+  .shrink .quote{font-family:var(--text);font-style:normal;font-size:clamp(34px,6vw,88px);letter-spacing:-.02em}
   .plot{display:block;width:100%}
   .plot text{font:14px var(--text);fill:var(--muted)}
   .plot .name{font-weight:600;fill:var(--fg);paint-order:stroke;stroke:var(--field);stroke-width:4px}
@@ -230,6 +232,7 @@
     .cols{grid-template-columns:1fr 1.2fr 1fr}
     .also{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(24px,3vw,48px)}
     .also .big{grid-column:1/-1}
+    .shrink{grid-column:1/-1}
     .actors,.voices{grid-column:span 7}
     .person,.early{grid-column:span 5}
     .clash{grid-column:span 8}
