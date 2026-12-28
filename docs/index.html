@@ -35,6 +35,21 @@
   </section>
 <div id="story">
 
+<section class="typed night" id="typed">
+  <div class="wrap">
+    <h2 class="big" data-lines>A customer can make your company laugh at bad news.</h2>
+    <p class="lede">In this voice model, a laugh is a tag inside the text. And companies read out names that customers type. Pick a name and listen to the call.</p>
+    <div class="names" role="group" aria-label="The name the customer typed"></div>
+    <p class="call" lang="hi"><mark></mark> जी, आपका loan reject हो गया है।</p>
+    <p class="soft">Rahul, your loan was rejected.</p>
+    <div class="ring"></div>
+    <div class="cols">
+      <p>Our listener, blind, named the laugh, cry, shout or whisper in {sounds_right} of {sounds} such calls. The transcript of the call looks normal.</p>
+      <details class="fold"><summary>How we know, and the fix</summary><div class="leaf"><p>Two lines of bad news, two voices, four tags, and 4 clean calls that all sounded like nothing special. The tag was never read aloud, and speech to text got every word right in 19 of 20 calls. A typed <code>&lt;angry&gt;</code> is weaker: two AI judges heard more anger in 24 of 24 pairs, our listener in 7 of 12.</p><p>The fix is one line: remove tags from everything a customer can type before it reaches the voice. Better still, the API could have a way to say “read this part as plain words”.</p></div></details>
+    </div>
+  </div>
+</section>
+
 <section class="open wrap">
   <h2 class="big" data-lines>An AI judge is a quick way to score an AI voice.</h2>
   <p class="big then" data-lines>So we tested the judge.</p>

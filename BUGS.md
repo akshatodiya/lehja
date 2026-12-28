@@ -2,6 +2,17 @@
 
 Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`.
 
+## Read this first: a customer can make the company laugh
+
+- **Asked:** a call that reads out the customer's name, `{name} जी, आपका loan reject हो गया है।`, with no feeling. The customer typed the name `राहुल [LAUGH]`.
+- **Got:** the voice laughs while it rejects the loan. `[CRY]`, `<shout>` and `<whisper>` work the same way.
+- **How often:** two lines, two voices. Blind, our listener named the laugh in 4 of 4 clips, the cry in 4 of 4, the shout in 4 of 4 and the whisper in 3 of 4. All 4 clean calls had nothing special.
+- **Hidden:** the tag is never read aloud, and speech to text writes the normal sentence (one name was lost in 20 clips). A log of the call looks fine.
+- **`<angry>` is weaker:** both judges heard more anger in 24 of 24 pairs, but our listener in 7 of 12, with five "not sure".
+- **Until there is a fix:** remove tags from every text a customer can type, before it reaches the API: `re.sub(r"<[^>]*>|\[[^\]]*\]", "", name)`.
+- **Idea:** a setting that turns tags off, or a way to mark part of the text as plain words.
+- **Files:** `customer_sounds.csv`, `answers_sounds.csv`, `customer_text.csv`, `answers_customer.csv`.
+
 ## 1. The voice can get stuck, and a perfect word score hides it
 
 - **Asked:** `<sad>Meeting पाँच बजे शुरू होगी।`, voice `ashok_hi_character`.
@@ -57,6 +68,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 
 ## What works well
 
+- **Laugh, cry, shout and whisper:** heard right in 15 of 16 single clips, blind, on plain lines of bad news. Happy, sad and angry were much harder to hear alone. `answers_sounds.csv`.
 - **Words:** speech to text matched all 150 lines in the main run.
 - **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 other voices were caught.
 - **Clean sound:** a script searched 1,251 clips for clicks, gaps, cut edges, too much volume and a voice that turns into another person. Our listener heard no fault in the 15 worst ones. `faults.py` and `faults.csv`.

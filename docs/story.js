@@ -28,6 +28,18 @@ all("[data-clip]").forEach(spot => {
   spot.append(player(clip, `clip: ${clip.meaning || clip.text || "an actor, asked for " + clip.asked}`), el("p", {className: "line"}, ...(CAPTIONS[group] || line)(clip)));
 });
 
+// The call: the customer's name decides what the voice does
+const names = $(".names"), ring = $(".ring");
+function dial(clip, now) {
+  $(".call mark").textContent = clip.name;
+  [...names.children].forEach((b, i) => b.setAttribute("aria-pressed", EX.typed[i] === clip));
+  const call = player(clip, "the call");
+  ring.replaceChildren(call);
+  if (now) call.play();
+}
+names.append(...EX.typed.map(clip => el("button", {type: "button", className: "btn quiet", textContent: clip.name, lang: "hi", onclick: () => dial(clip, true)})));
+dial(EX.typed[1]);
+
 // The held note, from longest_hold() in harness.py: 4.8 s within one semitone
 const seconds = EX.stuck[0].seconds;
 for (const [name, from, to, text] of [["asked-for", 0, 3, "about 3 seconds, as asked"], ["one-note feel-sad", 3.2, 8, "one note"]]) {

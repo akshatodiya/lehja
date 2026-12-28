@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.14"
-# dependencies = ["numpy", "pandas", "librosa", "soundfile"]
+# dependencies = ["numpy", "pandas", "librosa", "soundfile", "praat-parselmouth"]
 # ///
 """Build the data and sounds for the page in docs/. Every number on the page comes from here.
 
@@ -19,6 +19,7 @@ import wave
 import numpy as np
 import pandas as pd
 
+from customer_sounds import NAMES
 from judge_changes import FEELINGS, count
 from say import VOICE
 from scenes import CLASH, ENGLISH, HINDI
@@ -100,6 +101,8 @@ def main():
     clips = changes.pivot(index=["voice", "line", "change"], columns="asked", values="e_angry")
     still = (clips["angry"] > clips["neutral"]).groupby("change").sum()  # emotion2vec, angry against neutral
     again = pd.read_csv("data/answers_again.csv").merge(plain[["listener", "clip", "heard"]], on=["listener", "clip"], suffixes=("", "_first"))
+    typed = pd.read_csv("data/answers_sounds.csv").merge(pd.read_csv("data/customer_sounds.csv"), on="clip", suffixes=("", "_text")).query("typed != 'nothing'")
+    typed = typed.assign(right=typed["heard"] == typed["typed"].map({"laugh": "laughs", "cry": "cries", "shout": "shouts", "whisper": "whispers"}))
     calls = pd.read_csv("data/agent_lines.csv")
     codes = calls["read_as_code"].dropna().astype(bool)
     news = pd.read_csv("data/answers_news.csv").merge(calls, on="clip", suffixes=("", "_text"))
@@ -143,6 +146,7 @@ def main():
         "calls": int((calls["kind"] == "number").sum()), "calls_right": int(calls["number_right"].dropna().astype(bool).sum()), "codes": len(codes), "codes_right": int(codes.sum()),
         "news_of": len(news) // len(fits), **{f"news_{feeling}": int(n) for feeling, n in fits.items()},
         "stuck_of": f"{int((pd.read_csv('data/faults.csv')['who'] == 'ai').sum()):,}",
+        "sounds": len(typed), "sounds_right": int(typed["right"].sum()),
         "again": len(again), "again_same": int((again["heard"] == again["heard_first"]).sum()),
         "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
         "clash_words": int((clash["heard"] == clash["words"]).sum()), "clash_neutral": int((clash["heard"] == "neutral").sum()),
@@ -167,6 +171,7 @@ def main():
     examples["pair"] = [{**sound(c, f"p{n}"), "text": HINDI[int(c.split("_")[2]) - 1], "meaning": ENGLISH[int(c.split("_")[2]) - 1], "asked": c.split("_")[3]}
                         for n, c in enumerate((pair["first"], pair["second"]), 1)]
     examples["moved"] = [{**sound(c, f"m{n}"), "text": HINDI[1], "meaning": ENGLISH[1]} for n, c in enumerate(("by_voice/kabir_02_angry_1", "changed/hiss/by_voice_kabir_02_angry_1"), 1)]
+    examples["typed"] = [{**sound(f"customer/rahul_loan_{kind}", f"t{n}"), "name": name} for n, (kind, name) in enumerate(NAMES.items(), 1)]
     examples["otp"] = [{**sound("agent/kavya_otp_neutral_1", "o1"), "text": "आपका OTP 703915 है।", "meaning": "Your OTP is 703915."}]
     examples["stuck"] = [{**sound("check/ashok_hi_character_hi/02_sad_2", "k1"), "text": HINDI[1], "meaning": ENGLISH[1]}]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]

@@ -136,6 +136,7 @@ Added on 28 December, after part 11 and before any of these clips was made. Angr
 - **Part 10, bad news:** the tone fit in 8 of 8 clips with no feeling asked, 7 of 8 with sad and 4 of 8 with happy. Happy felt wrong in 3 and one was "not sure". Our guesses were right here. With 8 clips each it is an early sign.
 - **Part 11, words and judges:** no tag was read aloud and every word was right in 60 of 60 clips. A customer who types `<angry>` takes over the voice for both judges: 24 of 24 pairs each. Sad (14 and 24 of 24) and happy (20 and 17) do not pass our rule. When the company asks for happy and the customer types angry, both judges still hear more anger than in the clean call, 23 and 24 of 24. 
 - **Part 11, listener:** not a takeover by our rule. The listener picked the angry clip in 7 of 12 pairs, and we needed 10. The other five were "not sure", and the clean clip was never picked. With `kavya` it was 5 of 6, with `rahul` 2 of 6. So a customer can change the voice without leaving a trace in the words, but `<angry>` is often too weak to hear. As we guessed.
+- **Part 12:** every tag passed. Blind, our listener named the laugh in 4 of 4 clips, the cry in 4, the shout in 4 and the whisper in 3. All 4 clean clips were "nothing special". No tag was read aloud. The words were right in 19 of 20; in one clip with a laugh, speech to text lost the name. We guessed right about the laugh and wrong about the whisper, which worked in both voices.
 
 ## Changes after this was written
 
