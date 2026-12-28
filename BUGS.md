@@ -46,6 +46,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 ## Early signs, too few clips to call
 
 - **Long text:** with one tag before six lines, all 9 single lines we heard (happy, sad, angry) sounded neutral, even the first.
+- **Bad news:** for lines like "your payment failed", the tone fit in 8 of 8 clips with no tag, 7 of 8 with sad and 4 of 8 with happy. So leave bad news without a tag. `answers_news.csv`.
 - **Changing emotion inside a clip:** a change to happy was heard 2 of 2 times, to angry or sad 0 of 4.
 - **Making weak emotions stronger:** punctuation, another tag or another voice gave the asked feeling in 3 of 18 clips. No fix to recommend.
 - **Words against voice:** when the words and the tag disagreed, 4 of 8 clips sounded neutral.

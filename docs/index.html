@@ -180,6 +180,19 @@
   </div>
 </section>
 
+<section class="calls wrap" id="calls">
+  <h2 class="digits" aria-label="Your OTP is 7 0 3 9 1 5">7 0 3 9 1 5</h2>
+  <div data-clip="otp 0"></div>
+  <div class="cols">
+    <h3>What works: numbers on a call</h3>
+    <p>Amounts, dates, an OTP and phone numbers came back right in {calls_right} of {calls} clips, in every feeling. Codes were read digit by digit in {codes_right} of {codes}, and we never asked for that. The voice built into a Mac reads this OTP as “seven lakh three thousand nine hundred fifteen”.</p>
+    <div>
+      <p>And bad news, like “your payment failed”? With no feeling asked, the tone fit in {news_neutral} of {news_of} clips. Sad fit in {news_sad}, happy in {news_happy}.</p>
+      <details class="fold"><summary>How we know</summary><div class="leaf"><p>Two Hindi voices. Eight lines with a number, four feelings, two takes, written back by Sarvam speech to text. For bad news, one listener heard four lines in each voice, blind, and said if the tone fits. A few clips, so an early sign: leave bad news without a feeling, and do not ask for happy.</p></div></details>
+    </div>
+  </div>
+</section>
+
 <section class="also wrap" id="also">
   <h2 class="big" data-lines>Smaller findings</h2>
 
@@ -244,7 +257,12 @@
       <li><h3 class="huge">Let it compare two clips</h3><p>Same line, same voice. For angry, our two judges then agreed with each other and with our listener.</p></li>
       <li><h3 class="huge">Then ask a few people</h3><p>Play single clips to people who do not know the voice. That is how users will hear it, and only people can tell you if the feeling comes through.</p></li>
     </ol>
-    <a class="btn" href="https://github.com/akshatodiya/lehja">Get the code</a>
+    <div class="own">
+      <h3 class="big">Or test your own voice</h3>
+      <pre class="label"><code>uv run check.py any_name --voice your_file.py</code></pre>
+      <p>Any voice, any API: write one small file that says a line. Its key stays on your computer. Sarvam speech to text checks the words, so you need a Sarvam key too. On a Mac's built-in voice, which knows no feelings, the harness said “no clear change from neutral” for all three. That is the right answer.</p>
+      <a class="btn" href="https://github.com/akshatodiya/lehja#check-any-voice-with-one-command">Get the code</a>
+    </div>
   </div>
 </section>
 

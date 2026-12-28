@@ -179,6 +179,10 @@
   }
   .cols{display:grid;gap:24px clamp(32px,5vw,80px)}
 
+  .calls{padding-block:clamp(40px,5vw,70px)}
+  .digits{font:400 clamp(58px,14.5vw,220px)/1 var(--display);letter-spacing:0;white-space:nowrap}
+  .calls>div:first-of-type{margin:clamp(20px,3vw,40px) 0 clamp(30px,4vw,56px);max-width:560px}
+
   .also{padding-block:clamp(40px,5vw,70px) clamp(60px,7vw,100px)}
   .also .big{padding-bottom:clamp(30px,4vw,60px)}
   .also article{display:grid;gap:16px;align-content:start;border-top:1px solid var(--fg);padding:22px 0 56px}
@@ -206,6 +210,9 @@
   .todo h3{grid-column:1/-1;font-size:clamp(46px,8.6vw,132px)}
   .todo p{max-width:62ch}
   .todo .btn{background:var(--ink);color:var(--sheet)}
+  .own{display:grid;gap:22px;justify-items:start;border-top:2px solid var(--ink);padding-top:clamp(30px,4vw,56px)}
+  .own h3{font-size:clamp(40px,5.8vw,84px)}
+  .own pre{max-width:100%;overflow-x:auto;background:var(--night);color:var(--sheet);border-radius:10px;padding:18px 22px;margin:0;font-size:clamp(14px,1.4vw,18px)}
 
   .limits,.method{display:grid;gap:28px;padding-top:clamp(80px,10vw,150px)}
   .limits p{margin-top:18px;max-width:52ch}
