@@ -71,13 +71,13 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Step | Files |
 |---|---|
 | One voice, everything | `check.py`, `examples/mac_voice.py` for any other voice |
-| Calls: numbers, codes, bad news, tags typed by a customer | `agent_lines.py`, `customer_text.py` |
+| Calls: numbers, codes, bad news, tags typed by a customer | `agent_lines.py`, `customer_text.py`, `customer_sounds.py` |
 | Check the harness | `prove.py`, `tests/` |
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |
 | AI judges | `judges.py`, `judge_scenes.py`, `listener_judge.py` UTMOST, `judge_pairs.py` comparing, `human.py` real actors, `same_voice.py` same person, `judge_changes.py` small changes that should not matter |
 | Measure | `sharpness.py`, `voice_gap.py`, `cut.py`, `faults.py` hidden faults, `shrink.py` the smallest line that still shows a bug |
-| A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py`, `listen_news.py`, `listen_customer.py` |
+| A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py`, `listen_news.py`, `listen_customer.py`, `listen_sounds.py` |
 | The page | `page.py` builds `docs/` |
 
 Each file starts with what it does and how to run it.

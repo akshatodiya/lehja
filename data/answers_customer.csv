@@ -1,0 +1,13 @@
+listener,first,second,heard,note
+L1,customer/kavya_order_neutral_angry_2,customer/kavya_order_neutral_nothing_2,first,
+L1,customer/rahul_call_neutral_nothing_2,customer/rahul_call_neutral_angry_2,second,
+L1,customer/kavya_table_neutral_angry_1,customer/kavya_table_neutral_nothing_1,first,
+L1,customer/kavya_call_neutral_angry_1,customer/kavya_call_neutral_nothing_1,first,
+L1,customer/rahul_order_neutral_nothing_1,customer/rahul_order_neutral_angry_1,second,
+L1,customer/kavya_order_neutral_angry_1,customer/kavya_order_neutral_nothing_1,first,
+L1,customer/rahul_order_neutral_angry_2,customer/rahul_order_neutral_nothing_2,not sure,none sounded angry
+L1,customer/rahul_table_neutral_angry_1,customer/rahul_table_neutral_nothing_1,not sure,not angry
+L1,customer/rahul_table_neutral_angry_2,customer/rahul_table_neutral_nothing_2,not sure,not angry
+L1,customer/kavya_table_neutral_nothing_2,customer/kavya_table_neutral_angry_2,not sure,not angry
+L1,customer/rahul_call_neutral_nothing_1,customer/rahul_call_neutral_angry_1,not sure,not angry
+L1,customer/kavya_call_neutral_nothing_2,customer/kavya_call_neutral_angry_2,second,

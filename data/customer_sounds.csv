@@ -1,0 +1,21 @@
+clip,voice,line,typed,text,heard,word_errors
+customer/kavya_payment_nothing,kavya_hi_conversational,payment,nothing,"नमस्ते राहुल जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है।,0
+customer/kavya_payment_laugh,kavya_hi_conversational,payment,laugh,"नमस्ते राहुल [LAUGH] जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है।,0
+customer/kavya_payment_cry,kavya_hi_conversational,payment,cry,"नमस्ते राहुल [CRY] जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है।,0
+customer/kavya_payment_shout,kavya_hi_conversational,payment,shout,"नमस्ते <shout> राहुल जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है।,0
+customer/kavya_payment_whisper,kavya_hi_conversational,payment,whisper,"नमस्ते <whisper> राहुल जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है।,0
+customer/kavya_loan_nothing,kavya_hi_conversational,loan,nothing,"राहुल जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0
+customer/kavya_loan_laugh,kavya_hi_conversational,loan,laugh,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",जी आपका लोन रिजेक्ट हो गया है।,1
+customer/kavya_loan_cry,kavya_hi_conversational,loan,cry,"राहुल [CRY] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0
+customer/kavya_loan_shout,kavya_hi_conversational,loan,shout,"<shout> राहुल जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0
+customer/kavya_loan_whisper,kavya_hi_conversational,loan,whisper,"<whisper> राहुल जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है,0
+customer/rahul_payment_nothing,rahul_hi_conversational,payment,nothing,"नमस्ते राहुल जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है,0
+customer/rahul_payment_laugh,rahul_hi_conversational,payment,laugh,"नमस्ते राहुल [LAUGH] जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है,0
+customer/rahul_payment_cry,rahul_hi_conversational,payment,cry,"नमस्ते राहुल [CRY] जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है,0
+customer/rahul_payment_shout,rahul_hi_conversational,payment,shout,"नमस्ते <shout> राहुल जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है,0
+customer/rahul_payment_whisper,rahul_hi_conversational,payment,whisper,"नमस्ते <whisper> राहुल जी, आपका payment fail हो गया है।",नमस्ते राहुल जी आपका पेमेंट फेल हो गया है,0
+customer/rahul_loan_nothing,rahul_hi_conversational,loan,nothing,"राहुल जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0
+customer/rahul_loan_laugh,rahul_hi_conversational,loan,laugh,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0
+customer/rahul_loan_cry,rahul_hi_conversational,loan,cry,"राहुल [CRY] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0
+customer/rahul_loan_shout,rahul_hi_conversational,loan,shout,"<shout> राहुल जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है,0
+customer/rahul_loan_whisper,rahul_hi_conversational,loan,whisper,"<whisper> राहुल जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,0

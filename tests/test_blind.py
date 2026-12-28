@@ -47,7 +47,7 @@ def run(script, args, folder, monkeypatch, seed=0):
 
 
 @pytest.mark.parametrize("script, args", [
-    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []), ("listen_faults", []), ("listen_again", []), ("listen_changed", []), ("listen_news", []),
+    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []), ("listen_faults", []), ("listen_again", []), ("listen_changed", []), ("listen_news", []), ("listen_sounds", []),
     ("listen_scenes", ["scenes"]), ("listen_scenes", ["pieces"]), ("listen_scenes", ["fixes"]), ("listen_scenes", ["voices"]),
 ])
 def test_other_answers_same_screen(script, args, tmp_path, monkeypatch):
