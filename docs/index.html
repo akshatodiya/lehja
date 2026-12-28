@@ -50,9 +50,21 @@
   </div>
 </section>
 
+<section class="stuck wrap" id="stuck">
+  <h2 class="huge then" data-lines>“like a mosquito”</h2>
+  <div class="held" data-clip="stuck 0"></div>
+  <div class="cols">
+    <h3>A perfect word score can hide a stuck voice</h3>
+    <div>
+      <p>We asked for a sad line of about 3 seconds and got 10.8, most of it on one note. Speech to text still wrote every word correctly, so a test that only checks words calls this clip perfect.</p>
+      <details class="fold"><summary>How rare is it?</summary><div class="leaf"><p>It happened once in {stuck_of} clips, and not again when we asked 12 more times. That sounds rare, until an agent takes thousands of calls. Our harness now looks for any note held over 1 second. Real actors never passed 0.64 seconds in 200 clips.</p></div></details>
+    </div>
+  </div>
+</section>
+
 <section class="open wrap">
-  <h2 class="big" data-lines>An AI judge is a quick way to score an AI voice.</h2>
-  <p class="big then" data-lines>So we tested the judge.</p>
+  <h2 class="big" data-lines>Ask this voice for anger, and you may not hear it.</h2>
+  <p class="big then" data-lines>And an AI judge will not warn you.</p>
   <p class="lede">Four tests, most with clips you can play. <strong>This is a pilot with one listener.</strong></p>
 </section>
 
@@ -60,9 +72,9 @@
   <div class="pin">
     <nav class="list" aria-label="The four tests">
       <ol>
-        <li><a href="#test-1">Judge against listener</a></li>
-        <li><a href="#test-2">Judge against judge</a></li>
-        <li><a href="#test-3">Alone or side by side</a></li>
+        <li><a href="#test-1">Anger, rarely heard</a></li>
+        <li><a href="#test-2">There, but hard to hear</a></li>
+        <li><a href="#test-3">We tested our judges</a></li>
         <li><a href="#test-4">A faint hiss</a></li>
       </ol>
       <p class="label">A pilot with one listener</p>
@@ -71,14 +83,14 @@
     <div class="show">
       <article class="finding">
         <header>
-          <p class="number">{ear_angry_first} <small>vs</small> {ear_angry_person}</p>
-          <h3>The AI judge hears anger that our listener doesn't</h3>
-          <p>Two Hindi voices, asked to sound angry. Both named the feeling, one clip at a time.</p>
+          <p class="number">{ear_angry_person} <small>of</small> {ear_angry}</p>
+          <h3>We asked for anger. Our listener heard it twice</h3>
+          <p>Two Hindi voices, plain lines, one clip at a time. An AI judge said {ear_angry_first}, so a test that trusts it would call this voice fine.</p>
         </header>
         <figure>
           <div class="crowds">
-            <div><div class="marks" data-marks="ear_angry_first ear_angry"></div><p><b>AI judge</b> heard anger in {ear_angry_first} of {ear_angry}</p></div>
             <div><div class="marks" data-marks="ear_angry_person ear_angry"></div><p><b>Our listener</b> heard anger in {ear_angry_person} of {ear_angry}</p></div>
+            <div><div class="marks" data-marks="ear_angry_first ear_angry"></div><p><b>AI judge</b> heard anger in {ear_angry_first} of {ear_angry}</p></div>
           </div>
         </figure>
         <details class="fold">
@@ -96,9 +108,32 @@
 
       <article class="finding">
         <header>
+          <p class="number">{pairs_right} <small>of</small> {pairs}</p>
+          <h3>The feeling is there, but hard to hear alone</h3>
+          <p>With two clips of the same line and voice, our listener found the angrier or sadder one. Guessing gives 12.</p>
+          <p class="limit">Two clips differ. That does not mean one moves you.</p>
+        </header>
+        <figure class="pair" id="pair">
+          <figcaption>Which one sounds more angry?</figcaption>
+          <div class="two"></div>
+          <p class="answer" role="status"></p>
+        </figure>
+        <details class="fold">
+          <summary>How we know</summary>
+          <div class="leaf">
+            <p>Pairs from eight voices. Angry against happy: {pairs_happy} of {pairs_kind} right. Angry against neutral: {pairs_neutral} of {pairs_kind}. Sad against neutral: {pairs_sad} of {pairs_kind}. Each is {pairs_happy~pairs_kind}.</p>
+            <p>So the model does change its voice, and not by a little: angry is 2 to 8 semitones higher than neutral, depending on the voice. But alone, that can pass for a person who simply has a high, sharp voice.</p>
+            <p>So we tried one more thing: before some clips, our listener first heard the person's normal voice. The asked feeling was heard in {alone_right} of {alone} clips alone ({alone_right~alone}) and in {after_right} of {after} after the normal voice ({after_right~after}). These were angry, happy and sad clips in six voices. Anger alone went from {alone_angry} to {after_angry} of {after_angry_of}. All {calm_right} neutral clips still sounded neutral.</p>
+            <p>It went the way we guessed, but with so few clips it could still be luck (p = 0.06).</p>
+          </div>
+        </details>
+      </article>
+
+      <article class="finding">
+        <header>
           <p class="number">{tts_angry_first} <small>vs</small> {tts_angry_listener}</p>
-          <h3>Two AI judges give opposite verdicts, until they compare</h3>
-          <p>On the same {tts_angry} angry clips. Then each picks the angrier of two clips, and they agree.</p>
+          <h3>So can an AI judge test it? Two of them say opposite things</h3>
+          <p>On the same {tts_angry} angry clips. When each picks the angrier of two clips instead, they agree.</p>
           <p class="limit">Comparing shows a difference, not a feeling.</p>
         </header>
         <figure class="slope" id="slope">
@@ -120,29 +155,6 @@
             <p>For the pairs, each of the same {tts_angry} clips meets three happy ones with the same line and voice, which makes {versus} pairs. A judge picks the clip it gives the higher angry score. We used every possible pair, so clips repeat and we give no range. In eight new voices: emotion2vec {versus_emotion2vec_happy_new} and UTMOST {versus_utmost_happy_new} of {versus_new}.</p>
             <p>Comparing does not settle everything. For happy in <a href="https://github.com/akshatodiya/lehja/blob/main/reports/simran_enhi_companion_en.md">an English voice</a>, one judge was right in 20 of 20 pairs and the other in only 12. When they still disagree, a person has to listen.</p>
             <p>Which judge is closer to people? On {actors} actor clips, UTMOST gave the crowd's answer on {actors_listener}% and emotion2vec on {actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on {flat_first} of {actors_flat}, UTMOST on {flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.</p>
-          </div>
-        </details>
-      </article>
-
-      <article class="finding">
-        <header>
-          <p class="number">{pairs_right} <small>of</small> {pairs}</p>
-          <h3>Hard to name alone, easy to hear side by side</h3>
-          <p>With two clips of the same line and voice, our listener found the angrier or sadder one. Guessing gives 12.</p>
-          <p class="limit">Two clips differ. That does not mean one moves you.</p>
-        </header>
-        <figure class="pair" id="pair">
-          <figcaption>Which one sounds more angry?</figcaption>
-          <div class="two"></div>
-          <p class="answer" role="status"></p>
-        </figure>
-        <details class="fold">
-          <summary>How we know</summary>
-          <div class="leaf">
-            <p>Pairs from eight voices. Angry against happy: {pairs_happy} of {pairs_kind} right. Angry against neutral: {pairs_neutral} of {pairs_kind}. Sad against neutral: {pairs_sad} of {pairs_kind}. Each is {pairs_happy~pairs_kind}.</p>
-            <p>So the model does change its voice, and not by a little: angry is 2 to 8 semitones higher than neutral, depending on the voice. But alone, that can pass for a person who simply has a high, sharp voice.</p>
-            <p>So we tried one more thing: before some clips, our listener first heard the person's normal voice. The asked feeling was heard in {alone_right} of {alone} clips alone ({alone_right~alone}) and in {after_right} of {after} after the normal voice ({after_right~after}). These were angry, happy and sad clips in six voices. Anger alone went from {alone_angry} to {after_angry} of {after_angry_of}. All {calm_right} neutral clips still sounded neutral.</p>
-            <p>It went the way we guessed, but with so few clips it could still be luck (p = 0.06).</p>
           </div>
         </details>
       </article>
@@ -179,18 +191,6 @@
     </div>
   </div>
   <i class="mark" id="test-1"></i><i class="mark" id="test-2"></i><i class="mark" id="test-3"></i><i class="mark" id="test-4"></i>
-</section>
-
-<section class="stuck wrap" id="stuck">
-  <h2 class="huge then" data-lines>“like a mosquito”</h2>
-  <div class="held" data-clip="stuck 0"></div>
-  <div class="cols">
-    <h3>A perfect word score can hide a stuck voice</h3>
-    <div>
-      <p>We asked for a sad line of about 3 seconds and got 10.8, most of it on one note. Speech to text still wrote every word correctly, so a test that only checks words calls this clip perfect.</p>
-      <details class="fold"><summary>How rare is it?</summary><div class="leaf"><p>It happened once in {stuck_of} clips, and not again when we asked 12 more times. That sounds rare, until an agent takes thousands of calls. Our harness now looks for any note held over 1 second. Real actors never passed 0.64 seconds in 200 clips.</p></div></details>
-    </div>
-  </div>
 </section>
 
 <section class="calls wrap" id="calls">
