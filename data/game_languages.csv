@@ -1,11 +1,11 @@
 clip,language,asked,voice,meaning,text,heard,request_id,judge
 game_languages/ta_02,ta,angry,aravind_ta_ads,The meeting will start at five.,Meeting five-க்கு start ஆகும்.,மீட்டிங் ஃபைவுக்கு ஸ்டார்ட் ஆகும்,20261228_47c46ed9-de95-49a6-9e5e-b39ec7fc13cb,angry
 game_languages/ta_03,ta,angry,gokul_ta_narration,He is coming by the morning train tomorrow.,அவரு நாளைக்கு morning train-ல வராரு.,அவரு நாளைக்கு மார்னிங் ட்ரெயின்ல வராரு.,20261228_0c2377ba-10e7-4199-88dd-60d1c819e9ea,angry
-game_languages/ta_09,ta,angry,aravind_ta_ads,The driver is waiting downstairs.,Driver downstairs wait பண்ணிட்டு இருக்காரு.,டிரைவர் டவுன் ஸ்டேர்ஸ் வெயிட் பண்ணிட்டுருக்காரு,20261228_186ce1ca-6b9c-4f04-9888-1f2741dfad1d,angry
+game_languages/ta_19,ta,angry,aravind_ta_ads,The driver is waiting downstairs.,Driver downstairs-ல wait பண்ணிட்டு இருக்காரு.,டிரைவர் டவுன் ஸ்டேர்ஸ்ல வெயிட் பண்ணிட்டு இருக்காரு.,20261228_0b2abbc7-6373-4513-8862-5ae4b8b13c64,happy
 game_languages/ta_10,ta,angry,gokul_ta_narration,A new bank has opened next to the shop.,அந்த shop பக்கத்துல ஒரு new bank open பண்ணிருக்காங்க.,அந்த ஷாப் பக்கத்தில் ஒரு நியூ பேங்க் ஓப்பன் பண்ணியிருக்காங்க,20261228_e7a65a35-3721-4319-8bec-fe899dd72865,angry
 game_languages/ta_07,ta,sad,aravind_ta_ads,The car is parked outside the house.,கார் வீட்டுக்கு வெளியில park பண்ணி இருக்கு.,கார் வீட்டுக்கு வெளியில் பார்க் பண்ணி இருக்குது,20261228_7c8b7428-ee1c-4f55-8585-f007dd4595f9,neutral
 game_languages/ta_04,ta,sad,gokul_ta_narration,Your phone is on the table.,உங்க phone table மேல இருக்கு.,உங்கள் ஃபோன் டேபிள் மேலே இருக்கு,20261228_10def209-2631-4f9d-9a87-cdfd52669a86,neutral
-game_languages/ta_05,ta,happy,aravind_ta_ads,I have shut down the laptop.,நான் laptop-அ shut down பண்ணிட்டேன்.,நான் லேப்டாப்பை ஷட் டவுன் பண்ணிட்டேன்,20261228_85672c3c-4abd-4ecf-86a2-e45b19c10d01,angry
+game_languages/ta_15,ta,happy,aravind_ta_ads,I have shut down the laptop.,நான் laptop-அ shut down பண்ணிட்டேன்.,நான் லேப்டாப்பை ஷட் டவுன் பண்ணிட்டேன்,20261228_99509416-2923-4054-9b0d-2c1924a7734f,neutral
 game_languages/ta_01,ta,happy,gokul_ta_narration,My office is on the third floor.,என் office third floor-ல இருக்கு.,என் ஆஃபீஸ் தேர்ட் ஃப்ளோரில் இருக்கு,20261228_a6d54f6d-dc6e-45f9-b67f-c2f4321674c2,happy
 game_languages/ta_08,ta,neutral,aravind_ta_ads,Everyone came to class today.,இன்னைக்கு எல்லாரும் class-க்கு வந்தாங்க.,இன்னைக்கு எல்லாரும் கிளாஸுக்கு வந்தாங்க,20261228_a75b6b41-6062-4861-87f6-6aa0455e3177,neutral
 game_languages/ta_06,ta,neutral,gokul_ta_narration,She has sent me a message.,அவங்க எனக்கு message அனுப்புனாங்க.,அவங்க எனக்கு மெசேஜ் அனுப்புனாங்க.,20261228_1e243063-0d96-44da-913a-144abdad5169,neutral

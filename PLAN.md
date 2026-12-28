@@ -227,6 +227,8 @@ Added on 28 December, before these clips were made. A visitor of the page who sp
 - **Part 18:** eleven of twelve lines are bugs by our rule, each lost in 6 of 6 clips with no warning. Forty dots are not: the end was missing in 4 of 6, and we needed 5. After `guard.py` the word was there in all 72 clips, so also for the red cross. We guessed eleven and got twelve.
   - **Changed afterwards:** `clean` kept the word "neutral" from `<neutral>`, and the voice said it. Now it goes completely. We made those six clips again.
 
+- **Part 19:** not a finding about the voice, and our guess was wrong. The Tamil speaker called all four laptop clips clear, in both voices and both spellings. So the unclear words in the first clip did not come back. In the four driver clips the voice is not to blame: the line itself lacks a word ending. It should be "downstairs-la". Sarvam Translate wrote it that way, we do not speak Tamil, and speech to text only told us that the voice had read our line. Both lines on the page are new now. A test that compares speech with its own text cannot see that the text is wrong.
+
 ## Changes after this was written
 
 27 December, after parts 1 and 2 and before part 3, following an outside review:

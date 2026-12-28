@@ -35,16 +35,20 @@ VOICES = {
     "bn": ("roopa_bn_conversational", "roopa_bn_conversational"),
     "mr": ("mrunal_mr_narration", "ishita_mr_conversational"),
 }
+# A Tamil speaker found a word ending missing in one translated line, and unclear words in one clip. Both are new here,
+# with new names, so that guesses about the old sound do not count for them. PLAN.md, part 19
+AGAIN = {"ta_09": ("ta_19", "Driver downstairs-ல wait பண்ணிட்டு இருக்காரு."), "ta_05": ("ta_15", "நான் laptop-அ shut down பண்ணிட்டேன்.")}
 FEELINGS = ["angry"] * 4 + ["sad"] * 2 + ["happy"] * 2 + ["neutral"] * 2
 
 
 def make(job):
     code, n, feeling, voice = job
-    path = FOLDER / f"{code}_{n:02}.wav"
+    name, text = AGAIN.get(f"{code}_{n:02}", (f"{code}_{n:02}", None))
+    path = FOLDER / f"{name}.wav"
     note = path.with_suffix(".json")
     if not note.exists():
         started = time.time()
-        text = call("translate", {"input": ENGLISH[n - 1], "source_language_code": "en-IN", "target_language_code": f"{code}-IN", "model": "mayura:v1", "mode": "modern-colloquial"})["translated_text"]
+        text = text or call("translate", {"input": ENGLISH[n - 1], "source_language_code": "en-IN", "target_language_code": f"{code}-IN", "model": "mayura:v1", "mode": "modern-colloquial"})["translated_text"]
         audio, request_id, _ = say(text, feeling, voice, f"{code}-IN")
         path.write_bytes(audio)
         note.write_text(json.dumps({"text": text, "heard": transcribe(audio, f"{code}-IN")["transcript"], "request_id": request_id}, ensure_ascii=False))
