@@ -1,6 +1,6 @@
 # Rules we wrote before looking
 
-Written on 27 December 2026, while the clips were still being made. Nobody had measured, judged or heard them. Any later change is listed at the end.
+Parts 1 to 3 were written on 27 December 2026, while the clips were still being made. Nobody had measured, judged or heard them. Later parts say when they were added. Any later change is listed at the end.
 
 ## 1. Do angry and happy come apart in some voices?
 
@@ -52,6 +52,28 @@ Added on 27 December after an outside review and before the listener heard any o
 - **Question:** the same six answers, one clip at a time.
 - **Rule, set now:** if our listener names anger in 7 or more of the 10, the 2 of 20 in part 2 is not just a strict listener. With 4 or fewer, it probably is, and the page will say so. In between, we cannot tell.
 - **Limits:** these are American actors speaking English, so language and acting style differ too.
+
+## 7. Does the judge change its mind when the feeling did not change?
+
+Added on 28 December, before any changed clip was made or judged. We test the judges here, not the voice.
+
+- **Clips:** 160 from the eight voices: neutral, happy, sad and angry, five lines, first take. Also 40 real actor clips from CREMA-D, ten of each feeling, picked with seed 28.
+- **Changes, one at a time:** 10 dB quieter, one second of silence at the end, a faint hiss 30 dB under the voice, a phone line (8 kHz, mu-law), and MP3 at 32 kbit/s. The words, the voice and the acting stay the same.
+- **Judges:** emotion2vec and UTMOST. First we judge the unchanged clips twice. If a judge does not repeat itself, the test means nothing.
+- **Alone:** in how many clips does the named feeling change?
+- **Pairs:** angry, happy and sad against neutral, same line and voice. In how many pairs does the winner change, when both clips get the change, and when only the clip with the feeling gets it?
+- **Rule, set now:** a judge passes a change if at most 1 in 20 of its answers move.
+- **Guess, made now:** the phone line moves more than 1 in 20 single answers for both judges, and pairs move less than single clips. Quieter should not move emotion2vec, because it evens out the volume itself.
+- **Limits:** a single answer has four options and a pair only two, so pairs have less room to change. We assume a person hears the same feeling after each change. If a judge fails, our listener checks that on ten clips.
+
+## 8. Which other faults hide behind a perfect word score?
+
+Added on 28 December, before running it. The stuck voice came from listening. Now a script looks for five more faults in every clip we already have.
+
+- **Faults:** a click, a gap of 10 to 50 ms inside a sound, a clip that starts or ends while the voice is still loud, flat tops from too much volume, and a voice that turns into another person inside a long clip.
+- **Limit for each fault:** the worst value among our 280 real actor clips. An AI clip is flagged only if it is worse than every real one, so we do not choose the limits. For the changed voice we have no long actor clips, so the limit is how alike two different AI voices are.
+- **A person decides:** the listener hears the flagged clips mixed with as many random ones, without knowing which is which. A fault counts only if the listener hears it.
+- **Result:** the count for each fault, also when it is zero.
 
 ## What came out
 
