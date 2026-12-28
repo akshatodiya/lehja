@@ -8,6 +8,7 @@
     uv run check.py kavya_hi_conversational
     uv run check.py simran_enhi_companion en-IN
     uv run check.py kavya_hi_conversational --listen your_name
+    uv run check.py any_name --voice examples/mac_voice.py    # any other voice, see that file
 
 It says five plain lines in four feelings, two takes each, and writes reports/<voice>.md:
 
@@ -18,11 +19,11 @@ It says five plain lines in four feelings, two takes each, and writes reports/<v
 
 About three minutes for a new voice. Finished clips are kept.
 """
+import argparse
 import csv
 import json
 import pathlib
 import random
-import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -30,9 +31,29 @@ LINES = [2, 4, 6, 7, 9]
 FEELINGS = ["neutral", "happy", "sad", "angry"]
 
 
-def make(row):
+def speaker(path):
+    """Sarvam's voice, or your own file with say(text, feeling, voice, language) that returns the bytes of a sound file."""
+    if not path:
+        from say import say
+        return say
+    import io
+    import runpy
+
+    import soundfile
+
+    yours = runpy.run_path(path)["say"]
+
+    def say_as_wav(*asked):
+        x, rate = soundfile.read(io.BytesIO(yours(*asked)), always_2d=True)
+        wav = io.BytesIO()
+        soundfile.write(wav, x.mean(1), rate, format="WAV", subtype="PCM_16")
+        return wav.getvalue(), None, None
+
+    return say_as_wav
+
+
+def make(row, say):
     from harness import longest_hold, measure, transcribe, word_errors
-    from say import say
 
     wav = pathlib.Path(f"clips/{row['clip']}.wav")
     note = wav.with_suffix(".json")
@@ -126,7 +147,9 @@ def report(clips, voice, language):
         part = clips[clips["asked"] == feeling]
         named = [int((part[[m + f for f in FEELINGS]].idxmax(axis=1) == m + feeling).sum()) for m in ("e_", "u_")]
         lines.append(f"| {feeling} | {named[0]} of {len(part)} | {named[1]} of {len(part)} |")
-    lines += ["", f"The API gave a quality warning on {int(clips['warning'].sum())} of {len(clips)} clips.", "", "## Can a person name it in one clip?", ""]
+    if clips["warning"].any():
+        lines += ["", f"The API gave a quality warning on {int(clips['warning'].sum())} of {len(clips)} clips."]
+    lines += ["", "## Can a person name it in one clip?", ""]
     answers = pathlib.Path("data/answers_check.csv")
     heard = [r for r in csv.DictReader(answers.open())] if answers.exists() else []
     asked = dict(zip(clips["clip"], clips["asked"]))
@@ -166,18 +189,18 @@ def listen(rows, listener):
 
 
 def main():
-    args = sys.argv[1:]
-    listener = args[args.index("--listen") + 1] if "--listen" in args else None
-    names = args[:args.index("--listen")] if listener else args
-    if not names:
-        sys.exit(__doc__)
-    voice, language = names[0], names[1] if len(names) > 1 else "hi-IN"
-    rows = rows_for(voice, language)
+    args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    args.add_argument("name", help="a Sarvam voice, or any name you like with --voice")
+    args.add_argument("language", nargs="?", default="hi-IN", help="hi-IN or en-IN")
+    args.add_argument("--voice", metavar="FILE", help="a Python file that speaks with another voice")
+    args.add_argument("--listen", metavar="NAME", help="a person listens, blind")
+    args = args.parse_args()
+    rows, say = rows_for(args.name, args.language), speaker(args.voice)
     with ThreadPoolExecutor(3) as pool:
-        rows = list(pool.map(make, rows))
-    if listener:
-        listen(rows, listener)
-    report(judge(rows), voice, language)
+        rows = list(pool.map(lambda row: make(row, say), rows))
+    if args.listen:
+        listen(rows, args.listen)
+    report(judge(rows), args.name, args.language)
 
 
 if __name__ == "__main__":

@@ -42,8 +42,6 @@ Do not use this as a score. The two judges often disagree here.
 | sad | 0 of 10 | 6 of 10 |
 | angry | 10 of 10 | 3 of 10 |
 
-The API gave a quality warning on 0 of 40 clips.
-
 ## Can a person name it in one clip?
 
 Blind, one clip at a time. Listeners: 1.

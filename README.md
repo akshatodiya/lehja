@@ -23,6 +23,14 @@ In about four minutes you get a report like [this one](reports/kavya_hi_conversa
 - **Compare:** two AI judges hear two clips of the same line and pick the one with the feeling.
 - **Listen:** add `--listen your_name` and a person hears single clips, blind (this part needs a Mac).
 
+**Any other voice works too.** Write one small file with a function that says a line, like [this example](examples/mac_voice.py), and call your own API in it. Your key for it stays on your computer:
+
+```
+uv run check.py any_name --voice your_file.py
+```
+
+The example is the voice built into every Mac, which knows no feelings. [Its report](reports/mac_lekha_hi.md) says that nothing changes, as it should.
+
 Add `en-IN` after the voice for English. Our results come from the latest TTS model given to Beta Testers. Set `TTS_MODEL` in `.env` to choose the model. Without it the scripts use the public one, so your results will differ. The first run also downloads the two judges, about 2 GB.
 
 ## What we found
@@ -62,7 +70,8 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 
 | Step | Files |
 |---|---|
-| One voice, everything | `check.py` |
+| One voice, everything | `check.py`, `examples/mac_voice.py` for any other voice |
+| Calls: numbers, codes, bad news | `agent_lines.py` |
 | Check the harness | `prove.py`, `tests/` |
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |

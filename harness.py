@@ -42,9 +42,10 @@ def words_of(text):
     return re.sub(r"(?<=[^\s\d])-(?=[^\s\d])", " ", text).split()
 
 
-def transcribe(audio, language="hi-IN"):
+def transcribe(audio, language="hi-IN", mode="verbatim"):
+    """verbatim writes numbers as they were spoken, transcribe writes them as digits."""
     edge = uuid.uuid4().hex
-    fields = {"model": "saaras:v4", "language_code": language, "mode": "verbatim", "timestamp_granularity": "word"}
+    fields = {"model": "saaras:v4", "language_code": language, "mode": mode, "timestamp_granularity": "word"}
     body = "".join(f'--{edge}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k, v in fields.items())
     body += f'--{edge}\r\nContent-Disposition: form-data; name="file"; filename="clip.wav"\r\nContent-Type: audio/wav\r\n\r\n'
     return call("speech-to-text", body.encode() + audio + f"\r\n--{edge}--\r\n".encode(), f"multipart/form-data; boundary={edge}")

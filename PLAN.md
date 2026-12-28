@@ -75,6 +75,25 @@ Added on 28 December, before running it. The stuck voice came from listening. No
 - **A person decides:** the listener hears the flagged clips mixed with as many random ones, without knowing which is which. A fault counts only if the listener hears it.
 - **Result:** the count for each fault, also when it is zero.
 
+## 9. Does the harness stay quiet when there is no feeling?
+
+Added on 28 December, before running it. `check.py` can now test any voice through one small file. The first other voice is a control: Lekha, the Hindi voice built into every Mac. It gets the same lines and is never told the feeling.
+
+- **It should say:** no clear change for angry, happy and sad.
+- **If it says a feeling is clear,** the harness invents feelings, and we have to fix it before anything else.
+- **Limit:** a voice that says the same line in exactly the same way every time is the easiest control.
+
+## 10. Can a voice agent use these voices for real calls?
+
+Added on 28 December, before any of these clips was made. So far the lines were everyday ones. A wrong amount costs more than a flat voice.
+
+- **Numbers:** eight lines an Indian voice agent says every day: money taken, an order number, an EMI, a date, an OTP, a platform, a tax rate and a phone number. Neutral, happy, sad and angry, two voices (`kavya_hi_conversational`, `rahul_hi_conversational`), two takes: 128 clips.
+- **Rule 1, the number stays right:** Sarvam speech to text writes the clip back, and its digits must be the digits of the line. We tried the check on the Mac voice first: 8 of 8 right.
+- **Rule 2, a code is not read as one big number:** nobody can type an OTP they heard as "seven lakh three thousand". It breaks if we hear hundred, thousand or lakh. This covers the order number, the OTP and the phone number: 48 clips.
+- **Bad news:** four lines such as "your payment failed", with no tag, sad and happy, two voices: 24 clips. The listener hears them blind and says if the tone fits the news.
+- **Guesses, made now:** rule 1 holds in every clip. Rule 2 breaks for the order number and the OTP. No tag fits the news in most clips. Happy feels wrong in less than half, because our listener often hears no feeling at all.
+- **A person decides:** a wrong number counts only if the listener hears it too, because speech to text can also be wrong.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
@@ -89,6 +108,7 @@ Added on 28 December, before running it. The stuck voice came from listening. No
   - **Our guesses:** right that volume does not move emotion2vec. Wrong that the phone line breaks both judges, UTMOST passed with exactly 1 in 20. Pairs moved less than single answers, except for emotion2vec with the hiss (14 of 120 pairs, 16 of 160 clips).
   - **Our listener:** said the feeling stayed the same in 15 of 15 changed clips. But they also said "same" for 4 of 5 pairs where we asked the voice for neutral and then angry. With real actors, neutral and then angry, they said "different" in only 2 of 5. Our rule needed 4, so we drop the listening from this part. The question "is the feeling the same?" was too weak to catch a real difference. What we can say without it: the silence leaves every sample of the voice as it was.
 - **Part 8:** nothing new. Our listener heard no fault in any of the 30 clips, flagged or not. On flat tops no AI clip was worse than the real actors, and no long clip turned into another person (0 of 44). We did not plant a known fault, so a very small one could have been missed. The stuck voice is still the only hidden fault we know of.
+- **Part 9:** passed. For the Mac voice the report says "no clear change" for all three feelings. emotion2vec never picked the asked clip, 0 of 80 pairs, and UTMOST did in 8 of 80, where the two clips are the same file and tiny rounding decides. Both judges called all 40 clips neutral. The voice kept every rule in 40 of 40 clips.
 
 ## Changes after this was written
 
