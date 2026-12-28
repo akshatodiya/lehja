@@ -106,7 +106,7 @@ function finish() {
   const n = round.length, ai = count(r => r.mine === r.clip.judge), us = count(r => r.mine === r.clip.listener);
   const verdict = el("h2", {className: "title", tabIndex: -1});
   const rows = [["We asked for", r => r.clip.asked], ["You", r => r.mine], ["AI judge", r => r.clip.judge], ["Our listener", r => r.clip.listener]];
-  const again = el("button", {type: "button", className: "btn hear", textContent: "Play 10 more", onclick: start});
+  const again = el("button", {type: "button", className: "btn hear", textContent: "Want to play more? 10 new clips", onclick: start});
   $("end").replaceChildren(
     el("div", {className: "words"}, el("p", {className: "label", textContent: `Your ear, ${n} voices`}), verdict),
     el("dl", {className: "same"}, ...[["our listener", us], ["the AI judge", ai]].map(([who, k]) =>
