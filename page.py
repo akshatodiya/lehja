@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.14"
-# dependencies = ["numpy", "pandas", "librosa", "soundfile", "praat-parselmouth"]
+# dependencies = ["numpy", "pandas"]
 # ///
 """Build the data and sounds for the page in docs/. Every number on the page comes from here.
 
@@ -8,7 +8,7 @@
     uv run page.py
     python3 -m http.server -d docs 8000
 
-Only clips a person has already judged blind go into the game. Needs a Mac (afconvert).
+Only clips a person has already judged blind go into the game. Making the sounds needs ffmpeg.
 """
 import json
 import pathlib
@@ -39,7 +39,7 @@ def sound(clip, number):
     out = DOCS / "clips" / f"{number}.m4a"
     out.parent.mkdir(parents=True, exist_ok=True)
     if not out.exists():
-        subprocess.run(["afconvert", "-f", "m4af", "-d", "aac@22050", "-b", "64000", f"clips/{clip}.wav", str(out)], check=True)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f"clips/{clip}.wav", "-ar", "22050", "-b:a", "64k", str(out)], check=True)
     with wave.open(f"clips/{clip}.wav") as w:
         rate = w.getframerate()
         x = np.abs(np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float))

@@ -15,10 +15,8 @@ Judging takes a while. If judge_changes.csv is there, this only counts it again.
 import pathlib
 from concurrent.futures import ProcessPoolExecutor
 
-import librosa
 import numpy as np
 import pandas as pd
-import soundfile
 
 FEELINGS = ["neutral", "happy", "sad", "angry"]
 FOLDER = pathlib.Path("clips/changed")
@@ -27,6 +25,8 @@ OUT = pathlib.Path("data/judge_changes.csv")
 
 def phone(x, rate):
     """8 kHz and 8 bits a sample, mu-law, as on a normal phone call."""
+    import librosa
+
     x = np.clip(librosa.resample(x, orig_sr=rate, target_sr=8000), -1, 1)
     x = librosa.mu_expand(librosa.mu_compress(x, mu=255, quantize=True), mu=255, quantize=True)
     return librosa.resample(x, orig_sr=8000, target_sr=rate)
@@ -50,6 +50,9 @@ CHANGES = {
 
 def change(clip, name):
     """Save the changed clip and return its name, for the judges."""
+    import librosa
+    import soundfile
+
     new = f"changed/{name.replace(' ', '_')}/{clip.replace('/', '_')}"
     path = pathlib.Path(f"clips/{new}.wav")
     path.parent.mkdir(parents=True, exist_ok=True)

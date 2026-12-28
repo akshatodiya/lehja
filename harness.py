@@ -22,7 +22,6 @@ import uuid
 import wave
 
 import numpy as np
-import parselmouth
 
 from say import EMOTIONS, call, say
 
@@ -86,6 +85,8 @@ def measure(audio, words):
     active = loud > loud.max() - 35
     spoken = active & (when >= start) & (when <= end)
 
+    import parselmouth  # here, so that scripts which only count need no sound packages
+
     voice = parselmouth.Sound(x, rate).extract_part(start, max(end, start + 0.1))
     hertz = voice.to_pitch(pitch_floor=90, pitch_ceiling=500).selected_array["frequency"]
     pitch = 12 * np.log2(hertz[hertz > 0] / 100) if (hertz > 0).any() else np.array([np.nan])
@@ -105,6 +106,8 @@ def longest_hold(path):
 
     In 200 clips of real actors it never passed 0.64. A stuck voice holds for seconds.
     """
+    import parselmouth
+
     hertz = parselmouth.Sound(str(path)).to_pitch(0.01, 75, 600).selected_array["frequency"]
     longest = start = 0
     for end in range(len(hertz)):

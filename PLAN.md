@@ -184,6 +184,15 @@ Added on 28 December, before any of these clips was made. A search with 260 clip
 - **Rule, set now:** a line is a bug if the word is lost in 5 or more of 6 clips. The guard works for a line if the word is there in all 6 after it.
 - **Guess, made now:** all twelve are bugs. The guard works for eleven. "मना है:" for the red cross may sound odd, but the word will be there.
 
+## 19. Does a Tamil speaker understand what speech to text calls perfect?
+
+Added on 28 December, before these clips were made. A visitor of the page who speaks Tamil told us that two of our ten Tamil clips had words that sounded like gibberish: "I have shut down the laptop" and "The driver is waiting downstairs". Speech to text had written every word of both. Both came from one voice, `aravind_ta_ads`, and both have English words inside a Tamil line.
+
+- **Clips:** the same two lines, new takes, in two voices (`aravind_ta_ads`, `gokul_ta_narration`), with the English words once in English letters and once in Tamil letters. Eight clips, each line with the feeling it had before. `languages/tamil.py` makes them.
+- **The listener** is the same Tamil speaker. They get the clips as files 1 to 8 in random order, without the voice or the spelling, and say for each one: clear, or which words are not.
+- **Rule, set now:** it is a finding if at least 2 of the 8 are not clear although speech to text wrote every word. If the unclear ones share a voice or a spelling, we name that only as a sign, because there are two clips in each group.
+- **Guess, made now:** the English letters in the voice `aravind` are not clear again, and the Tamil letters are.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
