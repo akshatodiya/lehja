@@ -45,7 +45,7 @@ export function player(clip, name) {
     time.textContent = `${(at || clip.seconds).toFixed(1)}s`;
     [...bars.children].forEach((bar, i, all) => bar.classList.toggle("past", i / all.length < at / clip.seconds));
   };
-  box.play = () => { own(); audio.play().catch(paint); };
+  box.play = () => { own(); audio.play().catch(() => { if (audio.error) active = null; box.paint(0, false); }); };  // after a failed load, the next tap loads it again
   box.toggle = () => active === box && !audio.paused ? audio.pause() : box.play();
   button.onclick = box.toggle;
   seek.oninput = () => { const at = seek.value; own(); audio.currentTime = at; };
@@ -66,6 +66,6 @@ export function lines(heading, text = heading.textContent.trim()) {
   heading.classList.remove("in");
   heading.classList.add("lines");
   heading.ariaLabel = text;
-  heading.replaceChildren(...text.split(/\s+/).flatMap(w => [el("span", {className: "word"}, el("span", {textContent: w})), " "]));
+  heading.replaceChildren(...text.split(/[ \n]+/).flatMap(w => [el("span", {className: "word"}, el("span", {textContent: w})), " "]));
   seen.observe(heading);
 }

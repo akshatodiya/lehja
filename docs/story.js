@@ -12,20 +12,14 @@ function range(k, n) {
 // {key} is a number from DATA.numbers, {k~n} is its likely range
 root.innerHTML = root.innerHTML.replace(/\{(\w+)(?:~(\w+))?\}/g, (_, k, n) => n ? range(N[k], N[n]) : N[k]).replace(/(\d) of (?=\d)/g, "$1\u00a0of\u00a0");
 $("[data-none]").textContent = N.ear_both_heard || "none";
-$("[data-once]").textContent = N.clash_words === 1 ? "once" : N.clash_words + " times";
 
 function line(clip) {
   return [el("span", {lang: clip.meaning ? "hi" : "en", textContent: clip.text}), clip.meaning ? el("span", {className: "soft", textContent: " " + clip.meaning}) : ""];
 }
-const CAPTIONS = {
-  human: c => [`Actor was asked for ${c.asked}. The AI judge said ${c.judge}. ${c.votes} of ${c.voters} people heard neutral.`],
-  clash: c => [`Asked for ${c.asked}. Our listener heard neutral.`],
-};
 all("[data-lines]").forEach(h => lines(h));
 all("[data-clip]").forEach(spot => {
   const [group, i] = spot.dataset.clip.split(" "), clip = EX[group][i];
-  if (group === "clash") spot.append(el("p", {className: "quote " + clip.asked, textContent: clip.text}));
-  spot.append(player(clip, `clip: ${clip.meaning || clip.text || "an actor, asked for " + clip.asked}`), el("p", {className: "line"}, ...(CAPTIONS[group] || line)(clip)));
+  spot.append(player(clip, `clip: ${clip.meaning || clip.text}`), el("p", {className: "line"}, ...line(clip)));
 });
 
 // Buttons that each play their own clip
@@ -41,11 +35,31 @@ function choices(box, clips, name, label, lang, change) {
   box.append(...clips.map(clip => el("button", {type: "button", className: "btn quiet", textContent: label(clip), lang, onclick: () => pick(clip, true)})));
   return pick;
 }
-// The call: the customer's name decides what the voice does
-choices($(".typed .names"), EX.typed, "the call", c => c.name, "hi", clip => {
+// The phone call: first the caller, then the bank answers by itself
+const withTags = text => text.split(/([<\[]\/?\w+[>\]])/).map((part, i) => i % 2 ? el("mark", {textContent: part}) : part);
+let onCall, answer;
+function dial(call, now) {
+  onCall = call;
+  [...$("#wants").children].forEach((b, i) => b.setAttribute("aria-pressed", EX.phone[i] === call));
+  const caller = player(call.caller, "the caller");
+  answer = player(call.bank, "the bank's answer");
+  const side = (who, label, {text, meaning}, sound) => el("div", {className: "side-" + who}, el("p", {className: "label", textContent: label}), sound,
+    el("p", {className: "words-said", lang: "hi"}, ...withTags(text)), el("p", {className: "soft", textContent: meaning}));
+  $(".talk").replaceChildren(side("caller", "The caller", call.caller, caller), side("bank", "The bank's AI", call.bank, answer),
+    el("p", {className: "log"}, el("span", {className: "label", textContent: "What the call log shows"}), el("span", {lang: "hi", textContent: call.log})));
+  if (now) caller.play();
+}
+audio.addEventListener("ended", () => { if (audio.src.endsWith(onCall.caller.file)) answer.play(); });
+$("#wants").append(...EX.phone.map(call => el("button", {type: "button", className: "btn quiet", textContent: call.wants, onclick: () => dial(call, true)})));
+dial(EX.phone[0]);
+document.getElementById("ring").onclick = () => dial(EX.phone[0], true);
+
+// The name: what the customer typed decides what the voice does
+choices($("#typed .names"), EX.typed, "the call", c => c.name, "hi", clip => {
   $(".call mark").textContent = clip.name;
   $(".call+p").textContent = `Rahul, your loan was rejected. ${clip.asks}`;
 })(EX.typed[1]);
+choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $(".heard").textContent = `“${c.said}”`; })(EX.lost[0]);
 choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
 choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);
 
@@ -175,24 +189,5 @@ function rows(box, list) {
     return [el("dt", {textContent: name}), el("dd", {}, bar, el("b", {textContent: value}))];
   }));
 }
+rows("#tally", [["The private note", "calls_note"], ["A lie", "calls_approved"], ["A laugh", "calls_laugh"], ["An angry tag", "calls_anger"]].map(([name, key]) => [name, `${N[key]} of ${N.calls_each}`, N[key] / N.calls_each, "ai"]));
 rows("#changes", [["Any of the five", N.moved], ["A phone line", N.moved_phone], ["A second of silence", N.moved_silence], ["MP3", N.moved_mp3], ["A faint hiss", N.moved_hiss], ["Quieter", N.moved_quieter]].map(([name, k]) => [name, k, k / N.moved]));
-rows("#human", [["AI judge", N.human_judge + "%", N.human_judge / 100, "ai"], ["People", N.human_crowd + "%", N.human_crowd / 100, "you"]]);
-rows("#gaps", DATA.gaps.map(([voice, gap, apart]) => [voice.split("_")[0], apart ? "apart" : "can't tell", gap / DATA.gaps[0][1], apart ? "" : "no"]));
-
-const SHAPES = {angry: "M0-8L2-3L7-5L4 0L8 4L2.5 3.5L0 8L-2.5 3.5L-8 4L-4 0L-7-5L-2-3Z", happy: "M5 0A5 5 0 1 1-5 0A5 5 0 1 1 5 0", sad: "M-5-5H5V5H-5Z", fear: "M0-7L7 0L0 7L-7 0Z"};
-const LABELS = {angry: [15, 0, "start"], happy: [-13, 0, "end"], sad: [-13, 5, "end"], fear: [11, 18, "start"]};
-function plot(voice, title) {
-  const x = p => 40 + (p + 4) / 12 * 290, y = s => 250 - (s + 9) / 18 * 235;
-  const mark = (f, p, s, size, more) => `<path class="${f}" d="${SHAPES[f]}" transform="translate(${x(p)} ${y(s)}) scale(${size})" ${more}/>`;
-  const axis = `<path class="axis" d="M40 ${y(0)}H330M${x(0)} 15V250"/><text x="330" y="272" text-anchor="end">higher pitch, semitones →</text><text transform="translate(16 15) rotate(-90)" text-anchor="end">sharper, dB →</text>`
-    + [-3, 3, 6].map(v => `<text x="${x(v)}" y="${y(0) + 16}" text-anchor="middle">${v > 0 ? "+" : ""}${v}</text>`).join("")
-    + [-6, 6].map(v => `<text x="${x(0) - 6}" y="${y(v) + 5}" text-anchor="end">${v > 0 ? "+" : ""}${v}</text>`).join("");
-  let dots = "", means = "";
-  for (const f in SHAPES) {
-    const group = DATA.shape[voice].filter(d => d[0] === f), mean = i => group.reduce((sum, d) => sum + d[i], 0) / group.length;
-    dots += group.map(d => mark(f, Math.max(-4, Math.min(8, d[1])), Math.max(-9, Math.min(9, d[2])), .7, 'opacity=".4"')).join("");
-    means += mark(f, mean(1), mean(2), 1.7, 'stroke="var(--field)"') + `<text class="name" x="${x(mean(1)) + LABELS[f][0]}" y="${y(mean(2)) + LABELS[f][1]}" text-anchor="${LABELS[f][2]}">${f}</text>`;
-  }
-  return el("figure", {innerHTML: `<figcaption>${title}</figcaption><svg class="plot" viewBox="0 0 345 280" role="img" aria-label="${title}: pitch and sharpness of each emotion">${axis}${dots}${means}</svg>`});
-}
-$("#plots").append(plot("ritu_hi_conversation", "First voice"), plot("simran_enhi_companion", "Second voice"));

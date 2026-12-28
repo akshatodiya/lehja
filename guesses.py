@@ -29,8 +29,9 @@ def count(clip, answer):
 
 if __name__ == "__main__":
     page = pathlib.Path("docs/data.js").read_text()
-    clips = json.loads(page[page.index("{"):page.rindex("}") + 1])["game"]
-    rows = [{"clip": c["file"][6:9], "asked": c["asked"], "listener": c["listener"], "judge": c["judge"], **{a: count(c["file"][6:9], a) for a in ANSWERS}} for c in clips]
+    data = json.loads(page[page.index("{"):page.rindex("}") + 1])
+    clips = data["game"] + sum(data["more"].values(), [])
+    rows = [{"clip": c["file"][6:-4], "asked": c["asked"], "listener": c.get("listener", ""), "judge": c["judge"], **{a: count(c["file"][6:-4], a) for a in ANSWERS}} for c in clips]
     with open("data/guesses.csv", "w", newline="") as f:
         out = csv.DictWriter(f, rows[0].keys())
         out.writeheader()
