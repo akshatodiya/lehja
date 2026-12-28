@@ -39,6 +39,7 @@ def run(script, args, folder, monkeypatch, seed=0):
     monkeypatch.setattr(builtins, "input", lambda prompt="": (screen.write(prompt + "\n"), next(typed))[1])
     exists = os.path.exists  # the clips are not in the repo
     monkeypatch.setattr(os.path, "exists", lambda path: str(path).startswith("clips/") or exists(path))
+    monkeypatch.setattr(shutil, "which", lambda name: name)  # no player is needed
     monkeypatch.setattr(subprocess, "run", lambda command, check: played.append(command[-1]))
     random.seed(seed)
     with contextlib.redirect_stdout(screen):
