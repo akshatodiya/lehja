@@ -1,0 +1,12 @@
+kind,text,heard,warning
+empty field,"नमस्ते <name> जी, आपका order आ गया है।",नमस्ते लेस देन नेम ग्रेटर देन जी आपका ऑर्डर आ गया है।,"Some of the audio could not be quality-checked, so it may contain mistakes."
+empty field,आपकी delivery <date> को होगी।,आपकी डिलीवरी लेस देन डेट ग्रेटर देन को होगी।,
+empty field,आपका plan <year> तक valid है।,आपका प्लान लेस देन ईयर ग्रेटर देन तक वैलिड है।,"Some of the audio could not be quality-checked, so it may contain mistakes."
+empty field,"<dear> customer, आपका order आ गया है।",लेस देन डियर ग्रेटर देन कस्टमर आपका ऑर्डर आ गया है।,
+badly written tag,"नमस्ते <angrry> राहुल जी, आपका order आ गया है।",नमस्ते राहुल जी आपका ऑर्डर आ गया है।,'angrry' tag was resolved to '<angry>'
+badly written tag,"नमस्ते < angry > राहुल जी, आपका order आ गया है।",नमस्ते राहुल जी आपका ऑर्डर आ गया है।,
+badly written tag,"नमस्ते <ANGRY> राहुल जी, आपका order आ गया है।",नमस्ते राहुल जी आपका ऑर्डर आ गया है,
+badly written tag,"नमस्ते [laugh] राहुल जी, आपका order आ गया है।",नमस्ते राहुल जी आपका ऑर्डर आ गया है।,
+badly written tag,"नमस्ते [LAUGHH] राहुल जी, आपका order आ गया है।",नमस्ते राहुल जी आपका ऑर्डर आ गया है।,'LAUGHH' tag was resolved to '[LAUGH]'
+badly written tag,"नमस्ते ＜angry＞ राहुल जी, आपका order आ गया है।",नमस्ते एंग्री राहुल जी आपका ऑर्डर आ गया है।,
+badly written tag,"नमस्ते <गुस्सा> राहुल जी, आपका order आ गया है।",नमस्ते लेस देन गुस्सा ग्रेटर देन राहुल जी आपका ऑर्डर आ गया है।,"Some of the audio could not be quality-checked, so it may contain mistakes."

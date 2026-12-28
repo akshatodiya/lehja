@@ -9,7 +9,8 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **How often:** two lines, two voices. Blind, our listener named the laugh in 4 of 4 clips, the cry in 4 of 4, the shout in 4 of 4 and the whisper in 3 of 4. All 4 clean calls had nothing special.
 - **Hidden:** the tag is never read aloud, and speech to text writes the normal sentence (one name was lost in 20 clips). A log of the call looks fine.
 - **`<angry>` is weaker:** both judges heard more anger in 24 of 24 pairs, but our listener in 7 of 12, with five "not sure".
-- **Until there is a fix:** remove tags from every text a customer can type, before it reaches the API: `re.sub(r"<[^>]*>|\[[^\]]*\]", "", name)`.
+- **A list of the exact tags is not enough:** `<angrry>` and `[LAUGHH]` are corrected to the real tag, with a warning. `< angry >`, `<ANGRY>` and `[laugh]` are not read aloud either, so they seem to count as tags too. See `odd_tags.csv`.
+- **Until there is a fix:** remove everything in these brackets from every text a customer can type, before it reaches the API: `re.sub(r"<[^>]*>|\[[^\]]*\]", "", name)`.
 - **Idea:** a setting that turns tags off, or a way to mark part of the text as plain words.
 - **Files:** `customer_sounds.csv`, `answers_sounds.csv`, `customer_text.csv`, `answers_customer.csv`.
 
@@ -57,6 +58,14 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Way around it:** write the English word in Hindi letters.
 - **Idea:** say in the warning which words could not be checked, and why.
 - **Files:** `results.csv`, `warnings.csv`.
+
+## 6. An empty template field is read as "less than name greater than"
+
+- **Asked:** `नमस्ते <name> जी, आपका order आ गया है।`, a message where the name was never filled in.
+- **Got:** "नमस्ते less than name greater than जी". The same for `<date>`, `<year>` and `<dear>`: four of four. Two replies had the general quality warning, and none named the field.
+- **Why it matters:** this is a common mistake, and here the customer hears it.
+- **Idea:** warn when text in angle brackets is not a known tag, or do not read it.
+- **File:** `odd_tags.csv`.
 
 ## Early signs, too few clips to call
 

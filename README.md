@@ -72,7 +72,7 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Step | Files |
 |---|---|
 | One voice, everything | `check.py`, `examples/mac_voice.py` for any other voice |
-| Calls: numbers, codes, bad news, tags typed by a customer | `agent_lines.py`, `customer_text.py`, `customer_sounds.py` |
+| Calls: numbers, codes, bad news, tags typed by a customer | `agent_lines.py`, `customer_text.py`, `customer_sounds.py`, `odd_tags.py` |
 | Check the harness | `prove.py`, `tests/` |
 | Make clips | `harness.py` main run, `scenes.py` words against voice, two languages, switch and fade, `voices.py` eight voices, `fixes.py` stronger emotions, `say.py` one line |
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |
