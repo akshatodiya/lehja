@@ -1,6 +1,6 @@
 # What we found in the voice
 
-Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`.
+Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`.
 
 ## 1. The voice can get stuck, and a perfect word score hides it
 
@@ -54,3 +54,4 @@ Sarvam's latest TTS model, 25 to 27 December 2026. One listener, so treat the li
 
 - **Words:** speech to text matched all 150 lines in the main run.
 - **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 other voices were caught.
+- **Clean sound:** a script searched 1,251 clips for clicks, gaps, cut edges, too much volume and a voice that turns into another person. Our listener heard no fault in the 15 worst ones. `faults.py` and `faults.csv`.

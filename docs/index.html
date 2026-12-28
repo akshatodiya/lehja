@@ -54,7 +54,7 @@ dt{color:var(--soft)}dd{margin:0;font-weight:600}
 .plots .name{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}
 .grid{stroke:var(--line)}
 .angry{fill:var(--angry)}.happy{fill:var(--happy)}.sad{fill:var(--sad)}.fear{fill:var(--fear)}
-.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 24px;margin:22px 0 6px;padding:0;list-style:none}
+.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 24px;margin:22px 0 6px;padding:0;list-style:none}
 .short li{border-top:2px solid var(--ink);padding-top:10px;font-size:16px;line-height:1.4}
 .short b{display:block;font-size:32px;font-weight:800;line-height:1.15}
 .gaps{display:grid;grid-template-columns:auto 1fr auto;gap:6px 14px;align-items:center;margin:14px 0;font-size:16px}
@@ -114,6 +114,16 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
   </section>
 
   <section class="card">
+    <h3>Add a faint hiss, and the judge changes its mind</h3>
+    <p>We took one angry clip and put a faint hiss under it. The voice is the same recording. The judge, emotion2vec, was over 99.9% sure both times:</p>
+    <div id="ex-moved"></div>
+    <p>So we did this to 160 AI clips, with five small changes a caller would hardly care about. How often did the judge change its answer?</p>
+    <div id="moved"></div>
+    <p id="moved-text"></p>
+    <p class="soft small" id="moved-note"></p>
+  </section>
+
+  <section class="card">
     <h3>If you test an AI voice, do this</h3>
     <p><strong>1. Do not trust one AI judge that names the feeling.</strong> Another judge may say the opposite.</p>
     <p><strong>2. Ask the judge to compare two clips</strong> of the same line and voice. For angry, our two judges then agreed with each other and with our listener.</p>
@@ -122,7 +132,7 @@ footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padd
 
   <section class="card">
     <h3>What this does not prove</h3>
-    <p><strong>We had one listener.</strong> Other people may hear more or less feeling in the same clips. Real anger was easy for our listener to hear, but that does not make one person a crowd.</p>
+    <p><strong>We had one listener.</strong> Other people may hear more or less feeling in the same clips. Real anger was easy for our listener to hear, but that does not make one person a crowd. <span id="again"></span></p>
     <p><strong>Comparing shows that two clips differ, not that either one moves you.</strong> A judge or a person could pick the higher or sharper voice without feeling any anger in it.</p>
   </section>
 
@@ -329,10 +339,16 @@ $("happy").textContent = `${N.extra_happy} of ${N.happy} happy clips had an extr
 examples("ex-happy", DATA.examples.happy, said);
 examples("ex-stuck", DATA.examples.stuck, said);
 $("clash").textContent = `We gave happy words a sad or angry voice, and sad words a happy or angry one. In ${N.clash} clips heard so far, ${N.clash_neutral} sounded neutral, the voice won ${N.clash_voice} times and the words won ${N.clash_words === 1 ? "once" : N.clash_words + " times"}. This is an early sign, not a result.`;
+examples("ex-moved", DATA.examples.moved.map((c, i) => ({...c, judge: ["angry", "neutral"][i], what: ["As it came", "With a faint hiss"][i]})), c => `${c.what}. The judge says ${c.judge}.`);
+meters("moved", [["Quieter", N.moved_quieter, N.moved_of, "ai"], ["A faint hiss", N.moved_hiss, N.moved_of, "ai"], ["MP3", N.moved_mp3, N.moved_of, "ai"], ["A second of silence at the end", N.moved_silence, N.moved_of, "ai"], ["A phone line", N.moved_phone, N.moved_of, "ai"]]);
+$("moved-text").textContent = `At least one change moved its answer in ${N.moved} of ${N.moved_of} clips. In ${N.moved_sure} of those it had been over 90% sure before. UTMOST, the second judge, moved in ${N.moved_listener}. Comparing holds up better: next to a neutral clip, emotion2vec still picked the angry one in ${N.still_low} to ${N.still_high} of ${N.still_of} pairs, whatever we changed.`;
+$("moved-note").textContent = "Asked twice about an unchanged clip, both judges gave the same answer every time. We tried to check by ear that the feeling stays the same. Our listener said yes for all 15 clips, but in the same test they noticed only 2 of 5 real changes of feeling by actors, so we do not count it. The page plays smaller copies of the clips the judge heard.";
+$("again").textContent = `A day later, our listener gave the same answer on ${N.again_same} of ${N.again} clips.`;
 $("short").append(...[
   [`${N.ear_angry_first} vs ${N.ear_angry_person}`, `Test 1, ${N.ear_angry} angry clips: an AI judge heard anger in ${N.ear_angry_first}, our listener in ${N.ear_angry_person}.`],
   [`${N.tts_angry_first} vs ${N.tts_angry_listener}`, `Test 2, ${N.tts_angry} other angry clips: two AI judges, opposite verdicts. They agree once they compare.`],
   [`${N.pairs_right} of ${N.pairs}`, "Test 3, pairs from eight voices: side by side, our listener could tell which clip had the feeling."],
+  [`${N.moved} of ${N.moved_of}`, "Test 4, small changes: a hiss, a phone line, MP3 or silence, and the AI judge names another feeling."],
 ].map(([big, text]) => el("li", {}, el("b", {textContent: big}), text)));
 $("pair-text").textContent = `Alone, our listener heard anger in ${N.ear_angry_person} of ${N.ear_angry} clips. So we played two clips together, same line and same voice, and asked which one sounds more angry, or more sad. Now the answer was right ${N.pairs_right} times out of ${N.pairs}. Guessing gives 12.`;
 meters("pairs", [["Angry against happy", N.pairs_happy, N.pairs_kind, "you"], ["Angry against neutral", N.pairs_neutral, N.pairs_kind, "you"], ["Sad against neutral", N.pairs_sad, N.pairs_kind, "you"]]);

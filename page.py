@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.14"
-# dependencies = ["numpy", "pandas"]
+# dependencies = ["numpy", "pandas", "librosa", "soundfile"]
 # ///
 """Build the data and sounds for the page in docs/. Every number on the page comes from here.
 
@@ -19,6 +19,7 @@ import wave
 import numpy as np
 import pandas as pd
 
+from judge_changes import FEELINGS, count
 from say import VOICE
 from scenes import CLASH, ENGLISH, HINDI
 
@@ -90,6 +91,15 @@ def main():
     normal = normal[normal["asked"] != "neutral"]
     helped, said_it = normal["normal"].notna(), normal["heard"] == normal["asked"]
     was_angry = normal["asked"] == "angry"
+    changes = pd.read_csv("data/judge_changes.csv").query("set == 'ai'")
+    answers = changes.assign(e=changes[["e_" + f for f in FEELINGS]].idxmax(axis=1), u=changes[["u_" + f for f in FEELINGS]].idxmax(axis=1))
+    answers = {judge: answers.pivot(index="clip", columns="change", values=judge) for judge in "eu"}
+    moved = {judge: a.ne(a["none"], axis=0).any(axis=1) for judge, a in answers.items()}
+    sure = changes[changes["change"] == "none"].set_index("clip")[["e_" + f for f in FEELINGS]].max(axis=1) > 0.9
+    by_change = count(changes).set_index(["judge", "change"])["answer_moved"]
+    clips = changes.pivot(index=["voice", "line", "change"], columns="asked", values="e_angry")
+    still = (clips["angry"] > clips["neutral"]).groupby("change").sum()  # emotion2vec, angry against neutral
+    again = pd.read_csv("data/answers_again.csv").merge(plain[["listener", "clip", "heard"]], on=["listener", "clip"], suffixes=("", "_first"))
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     numbers = {
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
@@ -123,6 +133,10 @@ def main():
         "other": int((others["heard"] == "different").sum()), "other_of": len(others),
         "extra_happy": int((extra & (results["emotion"] == "happy")).sum()), "happy": int((results["emotion"] == "happy").sum()),
         "extra_rest": int((extra & (results["emotion"] != "happy")).sum()), "rest": int((results["emotion"] != "happy").sum()),
+        "moved_of": len(sure), "moved": int(moved["e"].sum()), "moved_sure": int((moved["e"] & sure).sum()), "moved_listener": int(moved["u"].sum()),
+        **{f"moved_{name}": int(by_change["emotion2vec", name]) for name in ("quieter", "silence", "hiss", "phone", "mp3")},
+        "still_low": int(still.min()), "still_high": int(still.max()), "still_of": len(clips) // still.size,
+        "again": len(again), "again_same": int((again["heard"] == again["heard_first"]).sum()),
         "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
         "clash_words": int((clash["heard"] == clash["words"]).sum()), "clash_neutral": int((clash["heard"] == "neutral").sum()),
     }
@@ -145,6 +159,7 @@ def main():
     pair = two[two["right"] & (two["feeling"] == "angry") & (two["against"] == "happy")].iloc[0]
     examples["pair"] = [{**sound(c, f"p{n}"), "text": HINDI[int(c.split("_")[2]) - 1], "meaning": ENGLISH[int(c.split("_")[2]) - 1], "asked": c.split("_")[3]}
                         for n, c in enumerate((pair["first"], pair["second"]), 1)]
+    examples["moved"] = [{**sound(c, f"m{n}"), "text": HINDI[1], "meaning": ENGLISH[1]} for n, c in enumerate(("by_voice/kabir_02_angry_1", "changed/hiss/by_voice_kabir_02_angry_1"), 1)]
     examples["stuck"] = [{**sound("check/ashok_hi_character_hi/02_sad_2", "k1"), "text": HINDI[1], "meaning": ENGLISH[1]}]
     examples["happy"] = [{**sound("04_happy_2", "e1"), "text": HINDI[3], "meaning": ENGLISH[3]}]
     fight = clash[clash["heard"] == "neutral"].drop_duplicates("words").head(2)
