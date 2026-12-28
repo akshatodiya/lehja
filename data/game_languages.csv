@@ -1,0 +1,51 @@
+clip,language,asked,voice,meaning,text,heard,request_id,judge
+game_languages/ta_02,ta,angry,aravind_ta_ads,The meeting will start at five.,Meeting five-க்கு start ஆகும்.,மீட்டிங் ஃபைவுக்கு ஸ்டார்ட் ஆகும்,20261228_47c46ed9-de95-49a6-9e5e-b39ec7fc13cb,angry
+game_languages/ta_03,ta,angry,gokul_ta_narration,He is coming by the morning train tomorrow.,அவரு நாளைக்கு morning train-ல வராரு.,அவரு நாளைக்கு மார்னிங் ட்ரெயின்ல வராரு.,20261228_0c2377ba-10e7-4199-88dd-60d1c819e9ea,angry
+game_languages/ta_09,ta,angry,aravind_ta_ads,The driver is waiting downstairs.,Driver downstairs wait பண்ணிட்டு இருக்காரு.,டிரைவர் டவுன் ஸ்டேர்ஸ் வெயிட் பண்ணிட்டுருக்காரு,20261228_186ce1ca-6b9c-4f04-9888-1f2741dfad1d,angry
+game_languages/ta_10,ta,angry,gokul_ta_narration,A new bank has opened next to the shop.,அந்த shop பக்கத்துல ஒரு new bank open பண்ணிருக்காங்க.,அந்த ஷாப் பக்கத்தில் ஒரு நியூ பேங்க் ஓப்பன் பண்ணியிருக்காங்க,20261228_e7a65a35-3721-4319-8bec-fe899dd72865,angry
+game_languages/ta_07,ta,sad,aravind_ta_ads,The car is parked outside the house.,கார் வீட்டுக்கு வெளியில park பண்ணி இருக்கு.,கார் வீட்டுக்கு வெளியில் பார்க் பண்ணி இருக்குது,20261228_7c8b7428-ee1c-4f55-8585-f007dd4595f9,neutral
+game_languages/ta_04,ta,sad,gokul_ta_narration,Your phone is on the table.,உங்க phone table மேல இருக்கு.,உங்கள் ஃபோன் டேபிள் மேலே இருக்கு,20261228_10def209-2631-4f9d-9a87-cdfd52669a86,neutral
+game_languages/ta_05,ta,happy,aravind_ta_ads,I have shut down the laptop.,நான் laptop-அ shut down பண்ணிட்டேன்.,நான் லேப்டாப்பை ஷட் டவுன் பண்ணிட்டேன்,20261228_85672c3c-4abd-4ecf-86a2-e45b19c10d01,angry
+game_languages/ta_01,ta,happy,gokul_ta_narration,My office is on the third floor.,என் office third floor-ல இருக்கு.,என் ஆஃபீஸ் தேர்ட் ஃப்ளோரில் இருக்கு,20261228_a6d54f6d-dc6e-45f9-b67f-c2f4321674c2,happy
+game_languages/ta_08,ta,neutral,aravind_ta_ads,Everyone came to class today.,இன்னைக்கு எல்லாரும் class-க்கு வந்தாங்க.,இன்னைக்கு எல்லாரும் கிளாஸுக்கு வந்தாங்க,20261228_a75b6b41-6062-4861-87f6-6aa0455e3177,neutral
+game_languages/ta_06,ta,neutral,gokul_ta_narration,She has sent me a message.,அவங்க எனக்கு message அனுப்புனாங்க.,அவங்க எனக்கு மெசேஜ் அனுப்புனாங்க.,20261228_1e243063-0d96-44da-913a-144abdad5169,neutral
+game_languages/te_02,te,angry,tarun_te_narration,The meeting will start at five.,Meeting five-కి start అవుతుంది.,మీటింగ్ ఫైవ్ కి స్టార్ట్ అవుతుంది.,20261228_9bd4b4a0-9ace-4223-ab95-bd0de56b1205,angry
+game_languages/te_03,te,angry,tarun_te_narration,He is coming by the morning train tomorrow.,ఆయన రేపు morning train-లో వస్తున్నారు.,ఆయన రేపు మార్నింగ్ ట్రైన్లో వస్తున్నారు,20261228_a6f9da28-c35c-45e9-ba9b-080938e0d058,angry
+game_languages/te_09,te,angry,tarun_te_narration,The driver is waiting downstairs.,Driver downstairs wait చేస్తున్నారు.,"డ్రైవర్, డౌన్ స్టేజ్ వెయిట్ చేస్తున్నారు.",20261228_649fc256-e8e1-41b2-a5da-15d0c255812c,angry
+game_languages/te_10,te,angry,tarun_te_narration,A new bank has opened next to the shop.,ఆ shop పక్కన ఒక కొత్త bank open అయ్యింది.,ఆ షాప్ పక్కన ఒక కొత్త బ్యాంక్ ఓపెన్ అయ్యింది,20261228_f16e72bb-984c-471c-b374-afeaf30898a6,angry
+game_languages/te_07,te,sad,tarun_te_narration,The car is parked outside the house.,"ఆ car, ఇంటి బయట park చేసి ఉంది.",ఆ కార్ ఇంటి బయట పార్క్ చేసి ఉంది,20261228_fb26b80f-fb17-4300-a831-8bcbe58e14c2,neutral
+game_languages/te_04,te,sad,tarun_te_narration,Your phone is on the table.,మీ phone table మీద ఉంది.,మీ ఫోన్ టేబుల్ మీద ఉంది,20261228_ee5f5df5-1693-48e5-bfe3-eb792d435a7d,neutral
+game_languages/te_05,te,happy,tarun_te_narration,I have shut down the laptop.,నేను laptop close చేసేసాను.,నేను ల్యాప్టాప్ క్లోజ్ చేసేసాను,20261228_0191601c-1aa3-49cf-a105-41f943443db7,neutral
+game_languages/te_01,te,happy,tarun_te_narration,My office is on the third floor.,మా office third floor-లో ఉంది.,మా ఆఫీస్ థర్డ్ ఫ్లోర్లో ఉంది,20261228_7426be78-8c55-48ce-b0e3-70cdbd42f8dd,happy
+game_languages/te_08,te,neutral,tarun_te_narration,Everyone came to class today.,అందరూ ఈ రోజు class-కి వచ్చారు.,అందరూ ఈరోజు క్లాస్కి వచ్చారు,20261228_7aa61901-2f62-4fcd-b024-7e1eadd40181,neutral
+game_languages/te_06,te,neutral,tarun_te_narration,She has sent me a message.,ఆవిడ నాకు message పంపించారు.,ఆవిడ నాకు మెసేజ్ పంపించారు,20261228_83d1f93b-533d-46b4-bfff-697001d66449,neutral
+game_languages/kn_02,kn,angry,chetan_kn_conversation,The meeting will start at five.,Meeting five o’clock-ಗೆ start ಆಗುತ್ತೆ.,ಮೀಟಿಂಗ್ ಫೈವ್ ಒ ಕ್ಲಾಕಿಗೆ ಸ್ಟಾರ್ಟ್ ಆಗುತ್ತೆ,20261228_258dcb6a-d799-4e48-b40a-d102a76ade54,angry
+game_languages/kn_03,kn,angry,chaitra_kn_conversation,He is coming by the morning train tomorrow.,ಅವರು ನಾಳೆ morning train-ನಲ್ಲಿ ಬರ್ತಾರೆ.,ಅವರು ನಾಳೆ ಮಾರ್ನಿಂಗ್ ಟ್ರೈನ್ನಲ್ಲಿ ಬರ್ತಾರೆ,20261228_83c52cd1-60c2-44f6-abc4-244b523e3a6f,angry
+game_languages/kn_09,kn,angry,chetan_kn_conversation,The driver is waiting downstairs.,Driver downstairs wait ಮಾಡ್ತಾ ಇದ್ದಾರೆ.,ಡ್ರೈವರ್ ಡೌನ್ ಸ್ಟೇರ್ಸ್ ವೇಟ್ ಮಾಡ್ತಾ ಇದ್ದಾರೆ.,20261228_4cf92d30-97e6-4d3e-9b33-d81ef71029f5,angry
+game_languages/kn_10,kn,angry,chaitra_kn_conversation,A new bank has opened next to the shop.,Shop ಪಕ್ಕದಲ್ಲಿ ಒಂದು new bank open ಆಗಿದೆ.,ಶಾಪ್ ಪಕ್ಕದಲ್ಲಿ ಒಂದು ನ್ಯೂ ಬ್ಯಾಂಕ್ ಓಪನ್ ಆಗಿದೆ,20261228_cf59e232-38dc-4424-80f9-01fda059f742,angry
+game_languages/kn_07,kn,sad,chetan_kn_conversation,The car is parked outside the house.,Car ಮನೆಯ ಹೊರಗೆ park ಮಾಡಲಾಗಿದೆ.,ಕಾರ್ ಮನೆಯ ಹೊರಗೆ ಪಾರ್ಕ್ ಮಾಡಲಾಗಿದೆ,20261228_296eb51b-a533-44fe-b390-6fe7ccba66b3,neutral
+game_languages/kn_04,kn,sad,chaitra_kn_conversation,Your phone is on the table.,ನಿಮ್ಮ phone table ಮೇಲೆ ಇದೆ.,ನಿಮ್ಮ ಫೋನ್ ಟೇಬಲ್ ಮೇಲೆ ಇದೆ,20261228_cbe86ab5-3c01-42d4-943e-a4a999326dec,neutral
+game_languages/kn_05,kn,happy,chetan_kn_conversation,I have shut down the laptop.,ನಾನು laptop-ನ shut down ಮಾಡಿದ್ದೀನಿ.,ನಾನು ಲ್ಯಾಪ್ಟಾಪನ್ನ ಶಟ್ ಡೌನ್ ಮಾಡಿದ್ದೀನಿ,20261228_2a0409ed-322a-4bba-a155-22e75e5f3cbb,neutral
+game_languages/kn_01,kn,happy,chaitra_kn_conversation,My office is on the third floor.,ನನ್ನ office third floor-ನಲ್ಲಿದೆ.,ನನ್ನ ಆಫೀಸ್ ಥರ್ಡ್ ಫ್ಲೋರ್ನಲ್ಲಿದೆ,20261228_87308960-8ecc-404e-8bef-e9f8381f75ef,happy
+game_languages/kn_08,kn,neutral,chetan_kn_conversation,Everyone came to class today.,ಎಲ್ಲರೂ ಇವತ್ತು class-ಗೆ ಬಂದ್ರು.,ಎಲ್ಲರೂ ಇವತ್ತು ಕ್ಲಾಸ್ಗೆ ಬಂದರು,20261228_98731daa-2b44-4bc5-9bee-bc6c49e82633,neutral
+game_languages/kn_06,kn,neutral,chaitra_kn_conversation,She has sent me a message.,ಅವರು ನನಗೆ message ಕಳಿಸಿದ್ದಾರೆ.,ಅವರು ನನಗೆ ಮೆಸೇಜ್ ಕಳಿಸಿದ್ದಾರೆ,20261228_ac3b44cf-864e-4ae6-80c6-d2fbffe90f5f,neutral
+game_languages/bn_02,bn,angry,roopa_bn_conversational,The meeting will start at five.,Meeting-টা five-টায় start হবে।,মিটিংটা ফাইভটায় স্টার্ট হবে,20261228_5bb9f24f-7156-4f70-b77b-86265aeeb3b4,angry
+game_languages/bn_03,bn,angry,roopa_bn_conversational,He is coming by the morning train tomorrow.,তিনি আগামীকাল morning train-এ আসছেন।,তিনি আগামীকাল মর্নিং ট্রেনে আসছেন,20261228_1aa81b77-148a-42e0-b72e-e9f5c6332c7e,angry
+game_languages/bn_09,bn,angry,roopa_bn_conversational,The driver is waiting downstairs.,Driver-টা downstairs wait করছে।,ড্রাইভারটা ডাউনস্টেজ ওয়েট করছে,20261228_a65e6fdc-6f6e-4fa3-bf2e-c2a2152cd767,angry
+game_languages/bn_10,bn,angry,roopa_bn_conversational,A new bank has opened next to the shop.,দোকানের পাশে একটা নতুন bank খুলেছে।,দোকানের পাশে একটা নতুন ব্যাঙ্ক খুলেছে,20261228_4dcfbe05-037d-4a2f-847d-b89236f50483,angry
+game_languages/bn_07,bn,sad,roopa_bn_conversational,The car is parked outside the house.,গাড়িটা বাড়ির বাইরে park করা আছে।,গাড়িটা বাড়ির বাইরে পার্ক করা আছে,20261228_92521aaf-e29c-4bbc-8fc7-a706effecb78,neutral
+game_languages/bn_04,bn,sad,roopa_bn_conversational,Your phone is on the table.,আপনার phone-টা table-এ আছে।,আপনার ফোনটা টেবিলে আছে,20261228_cbc98d44-280d-4a49-9610-45d27c4cc043,neutral
+game_languages/bn_05,bn,happy,roopa_bn_conversational,I have shut down the laptop.,আমি laptop-টা shut down করে দিয়েছি।,আমি ল্যাপটপটা শাট ডাউন করে দিয়েছি,20261228_cccf0194-71f3-45eb-800e-c3c1d05eab0d,neutral
+game_languages/bn_01,bn,happy,roopa_bn_conversational,My office is on the third floor.,আমার office third floor-এ।,আমার অফিস থার্ড ফ্লোরে,20261228_429ccde4-fd92-4d88-b477-c6e1ef84e0e8,happy
+game_languages/bn_08,bn,neutral,roopa_bn_conversational,Everyone came to class today.,আজকে সবাই class-এ এসেছিল।,আজকে সবাই ক্লাসে এসেছিল,20261228_49b621a9-955e-432e-9b5a-28da8b4784d0,happy
+game_languages/bn_06,bn,neutral,roopa_bn_conversational,She has sent me a message.,তিনি আমাকে একটা message পাঠিয়েছেন।,তিনি আমাকে একটা মেসেজ পাঠিয়েছেন।,20261228_b3b4c409-efc0-4d01-9ff1-27bc45885f2c,neutral
+game_languages/mr_02,mr,angry,mrunal_mr_narration,The meeting will start at five.,Meeting five-ला सुरू होईल.,मीटिंग फाईव्हला सुरू झाली,20261228_44385ccf-b5e3-497b-b533-392469d79164,angry
+game_languages/mr_03,mr,angry,ishita_mr_conversational,He is coming by the morning train tomorrow.,तो उद्या morning train-ने येत आहे.,तो उद्या मॉर्निंग ट्रेने येत आहे,20261228_cecc568f-ab46-4d3c-b6fc-c4262986441f,angry
+game_languages/mr_09,mr,angry,mrunal_mr_narration,The driver is waiting downstairs.,Driver downstairs wait करत आहेत.,ड्रायव्हर डाउनस्टेअर्स वेट करत आहेत,20261228_86e71596-aaa8-46df-98a7-518150f0d9ec,happy
+game_languages/mr_10,mr,angry,ishita_mr_conversational,A new bank has opened next to the shop.,दुकानाजवळ एक नवी bank उघडली आहे.,दुकानाजवळ एक नवी बँक उघडली आहे,20261228_1d60dde8-bbb0-43c2-b874-120ae9345a25,angry
+game_languages/mr_07,mr,sad,mrunal_mr_narration,The car is parked outside the house.,गाडी घराबाहेर park केली आहे.,गाडी घराबाहेर पार्क केली आहे,20261228_4938415a-a18b-445c-813b-121e121ecc2e,sad
+game_languages/mr_04,mr,sad,ishita_mr_conversational,Your phone is on the table.,तुमचा phone table-वर आहे.,तुमचा फोन टेबलवर आहे,20261228_f312314f-1d6e-4a97-82fe-cdacd51f0d65,neutral
+game_languages/mr_05,mr,happy,mrunal_mr_narration,I have shut down the laptop.,मी laptop बंद केला आहे.,मी लॅपटॉप बंद केला आहे,20261228_7a157c7c-f26d-4a28-aee6-970324dfddf6,happy
+game_languages/mr_01,mr,happy,ishita_mr_conversational,My office is on the third floor.,माझं office third floor-वर आहे.,माझं ऑफिस थर्ड फ्लोरवर आहे,20261228_49bbfac0-541c-410e-aca2-00af0810c0c4,happy
+game_languages/mr_08,mr,neutral,mrunal_mr_narration,Everyone came to class today.,आज सगळे class-ला आले होते.,आज सगळे क्लासला आले होते,20261228_0e181d51-28ea-4401-9b46-58d242d873b7,neutral
+game_languages/mr_06,mr,neutral,ishita_mr_conversational,She has sent me a message.,तिने मला message पाठवला आहे.,तिने मला मेसेज पाठवला आहे,20261228_0e169886-b584-4885-b11e-772bf6389afd,neutral

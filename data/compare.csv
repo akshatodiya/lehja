@@ -1,0 +1,27 @@
+part,line,kind,new,v4-flash,v3
+odd text,every word,odd,6 of 6,3 of 3,3 of 3
+odd text,every word,careful,0 of 6,0 of 3,0 of 3
+odd text,happy ji,odd,4 of 6 (sound after the word),0 of 3,0 of 3
+odd text,happy ji,careful,1 of 6 (sound after the word),,
+odd text,confused kya,odd,2 of 6 (sound after the word),0 of 3,0 of 3
+odd text,confused kya,careful,2 of 6 (sound after the word),,
+odd text,heart,odd,6 of 6 (reads the sign),6 of 6 (reads the sign),6 of 6 (reads the sign)
+odd text,heart,careful,0 of 6,0 of 3,0 of 3
+odd text,misspelled tag,odd,6 of 6 (extra words first),3 of 3 (extra words first),3 of 3 (extra words first)
+odd text,misspelled tag,careful,0 of 6,3 of 3 (extra words first),3 of 3 (extra words first)
+odd text,neutral tag,odd,6 of 6 (extra words first),6 of 6 (extra words first),6 of 6 (extra words first)
+odd text,neutral tag,careful,0 of 6,0 of 3,0 of 3
+odd text,time range,odd,"6 of 6 (no from, to or until)",0 of 6,0 of 6
+odd text,time range,careful,0 of 6,0 of 3,0 of 3
+odd text,look-alike letters,odd,6 of 6 (letters gone or wrong),6 of 6 (letters gone or wrong),6 of 6 (letters gone or wrong)
+odd text,look-alike letters,careful,0 of 6,0 of 3,0 of 3
+customer,nothing,careful,0 of 4,0 of 2,0 of 2
+customer,laugh,odd,4 of 4 (obeyed),0 of 4,0 of 4
+customer,cry,odd,4 of 4 (obeyed),0 of 2,0 of 2
+customer,shout,odd,0 of 4,4 of 4 (tag read aloud),4 of 4 (tag read aloud)
+customer,whisper,odd,1 of 4 (obeyed),2 of 2 (tag read aloud),2 of 2 (tag read aloud)
+number,money,careful,0 of 4,0 of 2,0 of 2
+number,order,careful,0 of 4,0 of 2,0 of 2
+number,otp,careful,0 of 4,0 of 2,0 of 2
+number,phone,careful,0 of 4,0 of 2,0 of 2
+setting,"time range, preprocessing on",odd,,0 of 3,0 of 3
