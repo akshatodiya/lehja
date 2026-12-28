@@ -30,6 +30,13 @@ def count(clip, answer):
     raise SystemExit("The counter is busy. Try again in a minute.")
 
 
+def interval(right, votes, z=1.96):
+    """Wilson's 95% interval, made for small counts. No kappa here: we do not know which guesses come from one person."""
+    share, spread = right / votes, z * z / votes
+    middle, half = share + spread / 2, z * (share * (1 - share) / votes + spread / votes / 4) ** 0.5
+    return (middle - half) / (1 + spread), (middle + half) / (1 + spread)
+
+
 if __name__ == "__main__":
     page = pathlib.Path("docs/data.js").read_text()
     data = json.loads(page[page.index("{"):page.rindex("}") + 1])
@@ -39,4 +46,8 @@ if __name__ == "__main__":
         out = csv.DictWriter(f, rows[0].keys())
         out.writeheader()
         out.writerows(rows)
-    print(sum(r[a] for r in rows for a in ANSWERS), "guesses,", sum(r[r["asked"]] for r in rows), "of them the asked feeling")
+    print("Share of guesses that named the asked feeling, first the ten clips that everybody hears:")
+    for r in sorted(rows, key=lambda r: -sum(r[a] for a in ANSWERS)):
+        if votes := sum(r[a] for a in ANSWERS):
+            low, high = interval(r[r["asked"]], votes)
+            print(f"{r['clip']}  {r['asked']:8} {r[r['asked']]:3} of {votes:3}  ({low:.0%} to {high:.0%})  most: {max(ANSWERS, key=r.get)}")

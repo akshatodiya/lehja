@@ -59,6 +59,28 @@ choices($("#typed .names"), EX.typed, "the call", c => c.name, "hi", clip => {
   $(".call mark").textContent = clip.name;
   $(".call+p").textContent = `Rahul, your loan was rejected. ${clip.asks}`;
 })(EX.typed[1]);
+
+// The real guard.py from the repo, run by Python in the browser. It loads with the first try
+let python;
+const loadGuard = () => python ??= (async () => {
+  const {loadPyodide} = await import("https://cdn.jsdelivr.net/pyodide/v0.29.2/full/pyodide.mjs");
+  const [py, code] = await Promise.all([loadPyodide(), fetch("https://raw.githubusercontent.com/akshatodiya/lehja/main/guard.py").then(reply => reply.ok ? reply.text() : Promise.reject())]);
+  py.FS.writeFile("guard.py", code);
+  return py.pyimport("guard").clean;
+})();
+$("#try form").onsubmit = async event => {
+  event.preventDefault();
+  const typed = $("#attack").value, out = $("#try .call");
+  out.textContent = "Loading Python...";
+  try {
+    const safe = (await loadGuard())(typed);
+    out.replaceChildren(el("span", {className: "label", textContent: "The voice gets "}), safe || "nothing at all");
+  } catch {
+    python = null;
+    out.textContent = "Python did not load. Please try again.";
+  }
+};
+
 choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $(".heard").textContent = `“${c.said}”`; })(EX.lost[0]);
 choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
 choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);

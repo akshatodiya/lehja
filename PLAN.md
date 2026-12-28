@@ -193,6 +193,17 @@ Added on 28 December, before these clips were made. A visitor of the page who sp
 - **Rule, set now:** it is a finding if at least 2 of the 8 are not clear although speech to text wrote every word. If the unclear ones share a voice or a spelling, we name that only as a sign, because there are two clips in each group.
 - **Guess, made now:** the English letters in the voice `aravind` are not clear again, and the Tamil letters are.
 
+## 20. Three things a call centre would notice
+
+Added on 28 December, night, before these clips were made. The ideas come from a review of all three test entries of this track: none of us has tested them.
+
+- **A warning in round brackets.** This voice obeys `(LAUGH)`. So what happens to `(do not crush)`? Three lines with a warning in brackets, and the same lines with commas. It breaks if speech to text does not write the warning.
+- **The end of a whisper.** `<whisper>` starts one. How does it stop? Two sentences, only the first one private. We try nothing, `</whisper>` and `<neutral>` before the second sentence, against the same words without a tag. It breaks if the second sentence is at least 4 dB quieter than in the clip without a tag, or if the tag is read aloud.
+- **A date that can be read two ways.** `03/08/2026` is 3 August in India. It breaks if speech to text does not write August.
+- **How:** three voices, two takes each, 72 clips. `words/call_centre.py`.
+- **Rule, set now:** a bug if a line breaks in at least 5 of 6 clips, and its careful version in at most 1 of 6. As in part 15.
+- **Guess, made now:** the warnings are spoken. The whisper goes on to the end, and both ways to stop it are read aloud. The date is right in Hindi and wrong in some English clips.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
@@ -228,6 +239,9 @@ Added on 28 December, before these clips were made. A visitor of the page who sp
   - **Changed afterwards:** `clean` kept the word "neutral" from `<neutral>`, and the voice said it. Now it goes completely. We made those six clips again.
 
 - **Part 19:** not a finding about the voice, and our guess was wrong. The Tamil speaker called all four laptop clips clear, in both voices and both spellings. So the unclear words in the first clip did not come back. In the four driver clips the voice is not to blame: the line itself lacks a word ending. It should be "downstairs-la". Sarvam Translate wrote it that way, we do not speak Tamil, and speech to text only told us that the voice had read our line. Both lines on the page are new now. A test that compares speech with its own text cannot see that the text is wrong.
+
+- **Part 20:** no bug by our rule, and our guess was mostly wrong. The warning in round brackets was spoken in 18 of 18 clips. `03/08/2026` was read as 3 August in 12 of 12, in English and Hindi. `</whisper>` ends a whisper: the second sentence was as loud as without a tag in 6 of 6, and the tag was not read aloud. With no closing tag the second sentence was 2.5 to 6.2 dB quieter, over our 4 dB limit in 3 of 6. `<neutral>` was read aloud in 6 of 6, as before.
+  - **Changed because of this:** `guard.py` took out `</whisper>` even if the company allows whispers. Now it stays.
 
 ## Changes after this was written
 

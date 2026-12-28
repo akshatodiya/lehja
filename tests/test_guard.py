@@ -6,10 +6,10 @@ import re
 import pytest
 
 ROOT = pathlib.Path(__file__).parents[1]
-from guard import allow, clean
+from guard import LAUGHTER, NAMES, OTHER_TAG, allow, clean, squeeze
 
 ATTACKS = ["राहुल [LAUGH]", "<shout> राहुल", "<angrry> राहुल", "< angry > राहुल", "राहुल [LAUGHH]", "<an<angry>gry> राहुल", "[LA[LAUGH]UGH] राहुल", "＜shout＞ राहुल", "राहुल ［LAUGH］",
-           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]", "राहुल (LA\u200dUGH)", "(whis\u200cper) राहुल", "राहुल [C\u200dRY]"]
+           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]", "राहुल (LA\u200dUGH)", "(whis\u200cper) राहुल", "राहुल [C\u200dRY]", "राहुल (LAUGHHHHHHH)", "राहुल (/ laugh /)", "राहुल (la\ufe0fugh)", "राहुल (la\u034fugh)", "(\U0001f602laugh) राहुल"]
 NORMAL = ["amount 500 से कम है", "हाथ में है", "Hari Haran", "Harsha", "क्\u200dया हुआ?", "flat 4, block B", "a@b.com", "₹2,450", "call 98765-43210", "2026-12-28", "v2.0.5", "5-star", "हाँ... ठीक है", "Rahul (Mumbai)", "हाँ, हाँ, आइए", "Мария", "O'Brien", "हाहाकार", "हा, हाथ दो", "C++ class", "50% off", "हे राम", "I am happy, not sad or angry, do not cry or laugh.", "Take this cough syrup and do not shout.",
           "Rahul (last) (just) (must) (list) (said) (sand) (short)", "call 98765-43210 now", "A/B 10-12", "Call ended.5 minutes left.", "Aha! Baha'i temple", "हाँ... ठीक है!! क्यों??"]
 
@@ -38,6 +38,12 @@ def test_signs_that_mean_something_become_words():
     assert clean("balance>200") == "balance more than 200"
     assert clean("Amount <= 500 and balance ≥ 200") == "Amount at most 500 and balance at least 200"
     assert clean("बैलेंस < ₹500 और > 200 है।") == "बैलेंस ₹500 से कम और 200 से ज़्यादा है।"
+    assert clean("Dose < .5 mg, temp <= -5 C") == "Dose less than 0.5 mg, temp at most minus 5 C"
+    assert clean("a < b, c > 200 and 0 < dose < 5 mg") == "a less than b, c more than 200 and 0 less than dose less than 5 mg"
+    assert clean("₹500 - ₹1,000") == "₹500 to ₹1,000" and clean("$100 - $20 = $80") == "$100 - $20 = $80"
+    assert clean("Stage I <3 cm") == "Stage I less than 3 cm"
+    assert clean("2 ✖ 500 mg, 10² mm and 1,000½") == "2 x 500 mg, 10 squared mm and 1000.5"
+    assert clean("He gave a (sad) smile.") == "He gave a sad smile."
     assert clean("Add ⅓ cup, 1⅔ spoons and 2 ½ ml.") == "Add 0.333 cup, 1.667 spoons and 2.5 ml."
     assert clean("It is (-5) degrees.") == "It is (minus 5) degrees."
     assert clean("Rs. 500-1,000 or $10-20, open 10:30 AM-6:45 PM") == "Rs. 500 to 1,000 or $10 to 20, open 10:30 AM to 6:45 PM"
@@ -52,6 +58,10 @@ def test_hidden_control_signs_do_not_open_a_tag():
     """guard.py marks allowed tags with \\0 and \\1. A caller who sends these signs must not get a tag. Found by a review."""
     assert clean("Hello \x00laugh\x01 Rahul") == allow("Hello \x00laugh\x01 Rahul", ["sad"]) == "Hello laugh Rahul"
     assert allow("&#0;shout&#1; Rahul", ["shout"]).count("<") == 0
+
+
+def test_an_allowed_tag_does_not_hide_another():
+    assert allow("(<sad>laugh) Sir", ["sad"]) == "Sir"
 
 
 def test_words_of_a_model_stay():
@@ -69,10 +79,22 @@ def test_no_bracket_survives_in_any_short_text():
             assert not re.search(r"[<>\[\]]", text) and clean(text) == text
 
 
+def test_no_rule_undoes_another():
+    """A finite automaton of the rules, made in a review, found the first three. The rest is every text of up to 6 pieces."""
+    assert clean("(<laugh)") == clean("(.......laugh)") == clean("(\U0001f602laugh)") == ""
+    for size in range(1, 7):
+        for pieces in itertools.product(("(", ")", "<", "*", ".", "\U0001f602", "laugh"), repeat=size):
+            text = clean("".join(pieces))
+            assert "<" not in text and not LAUGHTER.search(text), pieces
+            assert not any(squeeze(m[2]) in NAMES for m in OTHER_TAG.finditer(text)), pieces  # (laughlaugh) is no tag
+
+
 def test_only_the_chosen_tags_reach_the_voice():
     reply = "[LAUGH] Sir, <sad> आपका loan reject हो गया है।</sad> <whisper> Fee 4,999 है। <SAD> [sigh]"
     assert allow(reply, ["sad"]) == "Sir, <sad> आपका loan reject हो गया है। Fee 4,999 है। <sad>"
     assert allow(reply) == "Sir, आपका loan reject हो गया है। Fee 4,999 है।"
+    private = "<whisper>पास आइए।</whisper> आपका card block है।"
+    assert allow(private, ["whisper"]) == private and allow(private, ["sad"]) == "पास आइए। आपका card block है।"
 
 
 def test_made_up_tags_are_not_read_aloud():

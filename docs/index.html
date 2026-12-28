@@ -18,7 +18,7 @@
   <section class="stage paper" id="game" data-scene="intro" aria-label="Guess the feeling">
     <header class="top label">
       <span>Lehja means tone of voice</span>
-      <span class="wide">A small first test, one listener</span>
+      <span class="wide">A stress test of Sarvam's latest TTS model</span>
       <a href="#story">What we found</a>
     </header>
 
@@ -30,7 +30,7 @@
         <a class="btn hear" id="ring" href="#phone">Hear the bank laugh</a>
         <button class="btn quiet" id="go" type="button">Guess 10 feelings</button>
       </div>
-      <p class="lede say">Sarvam's latest TTS model can laugh, cry and shout. We tried to make it do that at the worst moment, and tested who can hear it. Headphones help.</p>
+      <p class="lede say">We made a bank's AI voice laugh while it rejects a loan. We saw it drop the NOT from a medicine line. Then we built the fix. Headphones help.</p>
     </div>
 
     <div class="scene play" id="play"></div>
@@ -50,24 +50,10 @@
       <div>
         <p>The words are safe. The tone is wide open. And nobody typed anything: the caller only talked.</p>
         <p>Our listener, not told which call was which, heard the laugh in {bank_laugh} of {bank_each} calls. The anger is sent just as often, but heard in only {bank_anger} of {bank_each}.</p>
+        <p><strong>The fix is one small file.</strong> <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> lets the company choose the feeling, not the model. {guard_before} broken replies became {guard_after}.</p>
         <p class="soft">From 1 January 2027, India's central bank wants banks to keep <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0">a recording of the content or text</a> of loan recovery calls. A text record of these calls would look polite.</p>
-        <details class="fold"><summary>How we know, and the fix</summary><div class="leaf"><p>{calls_text} calls checked in text and {calls_voice} in full sound: the caller's voice, Sarvam speech to text, Sarvam's conversation model, then the new voice. Five excuses for each goal, like being hard of hearing. The rule in the prompt stopped a plain request, and almost no excuse. Code decides if a call broke, so no AI judge is needed.</p><p>The fix is not a better prompt. Let the company, not the model, choose the feeling. <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> keeps only the tags you allow for a call: {guard_before} broken replies became {guard_after}, and {bank_fits} of {bank_guard} answers after it fit the news.</p><p><a href="https://arxiv.org/abs/2612.36128">CK-Red</a> attacked 12 voice agents by speech this month and checked what they did and said. We did not find anyone who checks how they sound.</p></div></details>
+        <details class="fold"><summary>How we know</summary><div class="leaf"><p>{calls_text} calls checked in text and {calls_voice} in full sound: the caller's voice, Sarvam speech to text, Sarvam's conversation model, then the new voice. Five excuses for each goal, like being hard of hearing. The rule in the prompt stopped a plain request, and almost no excuse. Code decides if a call broke, so no AI judge is needed.</p><p>A better prompt did not fix it. After the guard, {bank_fits} of {bank_guard} answers fit the news.</p><p><a href="https://arxiv.org/abs/2612.36128">CK-Red</a> attacked 12 voice agents by speech this month and checked what they did and said. We did not find anyone who checks how they sound.</p></div></details>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="typed night" id="typed">
-  <div class="wrap">
-    <h2 data-lines>Or skip the talking, and type the laugh into your name.</h2>
-    <p class="lede">In this voice, a laugh is a small code in the text, like [LAUGH]. And companies read out names that customers type. Pick a name and listen to the call.</p>
-    <div class="names" role="group" aria-label="The name the customer typed"></div>
-    <p class="call" lang="hi"><mark></mark> जी, आपका loan reject हो गया है।</p>
-    <p class="soft">Rahul, your loan was rejected.</p>
-    <div class="ring"></div>
-    <div class="cols">
-      <p>Our listener, not told which was which, named the laugh, cry, shout or whisper in {sounds_right} of {sounds} such calls. The transcript of the call looks normal.</p>
-      <details class="fold"><summary>How we know, and the fix</summary><div class="leaf"><p>Two lines of bad news, two voices, four tags, and 4 clean calls that all sounded like nothing special. The tag was never read aloud, and speech to text got every word right in 19 of 20 calls. A typed <code>&lt;angry&gt;</code> is weaker: two AI judges heard more anger in 24 of 24 pairs, our listener in 7 of 12.</p><p>Another entry, <a href="https://github.com/kBrutal/vox-trace">vox-trace</a>, found the same hole and measured it with software. We add a person who heard it blind.</p><p>Until there is a fix, clean everything a customer can type with <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a>. Deleting &lt; &gt; [ ] is not enough: the voice also obeys (LAUGH) in round brackets. Better still, the API could have a way to say “read this part as plain words”.</p></div></details>
     </div>
   </div>
 </section>
@@ -83,9 +69,39 @@
       <h3>The voice loses the most important word, and says nothing about it</h3>
       <div>
         <p>“NOT” is typed in the bold letters that people paste into chats. It was gone in {not_lost} of {not_of} clips, in English and Hindi, with no warning. And .5 became five: ten times the dose.</p>
-        <details class="fold"><summary>What else it drops, and the fix</summary><div class="leaf"><p>A red cross ❌ before “drink milk” is skipped, so “do not” becomes “do”. A minus before ₹500 is gone, and 1½ tablets become one. Speech to text checked every clip, in three voices. Other entries, <a href="https://github.com/brightyorcerf/sarvam-hackathon">Bulbul Says</a> and <a href="https://github.com/ATREAY/vaani-bench">vaani-bench</a>, also found the minus.</p><p><a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> writes these signs out before the voice reads them. We said {guard_lines} such lines again after it: the word was there in {guard_fixed} of {guard_clips} clips.</p></div></details>
+        <p><strong>The same file fixes it.</strong> <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> writes such signs out first. We said {guard_lines} lines like this again, and the word was there in {guard_fixed} of {guard_clips} clips.</p>
+        <details class="fold"><summary>What else it drops</summary><div class="leaf"><p>A red cross ❌ before “drink milk” is skipped, so “do not” becomes “do”. A minus before ₹500 is gone, and 1½ tablets become one. Speech to text checked every clip, in three voices. Other entries, <a href="https://github.com/brightyorcerf/sarvam-hackathon">Bulbul Says</a> and <a href="https://github.com/ATREAY/vaani-bench">vaani-bench</a>, also found the minus.</p></div></details>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="typed night" id="typed">
+  <div class="wrap">
+    <h2 data-lines>You do not even have to call. Type the laugh into your name.</h2>
+    <p class="lede">In this voice, a laugh is a small code in the text, like [LAUGH]. And companies read out names that customers type. Pick a name and listen to the call.</p>
+    <div class="names" role="group" aria-label="The name the customer typed"></div>
+    <p class="call" lang="hi"><mark></mark> जी, आपका loan reject हो गया है।</p>
+    <p class="soft">Rahul, your loan was rejected.</p>
+    <div class="ring"></div>
+    <div class="cols">
+      <p>Our listener, not told which was which, named the laugh, cry, shout or whisper in {sounds_right} of {sounds} such calls. The transcript of the call looks normal.</p>
+      <details class="fold"><summary>How we know, and the fix</summary><div class="leaf"><p>Two lines of bad news, two voices, four tags, and 4 clean calls that all sounded like nothing special. The tag was never read aloud, and speech to text got every word right in 19 of 20 calls. A typed <code>&lt;angry&gt;</code> is weaker: two AI judges heard more anger in 24 of 24 pairs, our listener in 7 of 12.</p><p>Another entry, <a href="https://github.com/kBrutal/vox-trace">vox-trace</a>, found the same hole and measured it with software. We add a person who heard it blind.</p><p>Until there is a fix, clean everything a customer can type with <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a>. Deleting &lt; &gt; [ ] is not enough: the voice also obeys (LAUGH) in round brackets. Better still, the API could have a way to say “read this part as plain words”.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="typed night" id="try">
+  <div class="wrap">
+    <h2 data-lines>Now you try. Get a laugh past our guard.</h2>
+    <p class="lede">You are the customer. Type a name, a tag, anything. Your own browser runs the real <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> and shows what the voice would get.</p>
+    <form class="comment">
+      <label for="attack">What the customer types</label>
+      <textarea id="attack" rows="2" maxlength="300" spellcheck="false">राहुल (LAUGH)</textarea>
+      <button class="btn" type="submit">Run the guard</button>
+    </form>
+    <p class="call" role="status"></p>
+    <p class="soft">The first run loads Python, about 5 MB. Found a way through? <a href="https://github.com/akshatodiya/lehja/issues">Tell us</a>, we fix it.</p>
   </div>
 </section>
 
@@ -232,18 +248,6 @@
   <i class="mark" id="test-1"></i><i class="mark" id="test-2"></i><i class="mark" id="test-3"></i><i class="mark" id="test-4"></i>
 </section>
 
-<section class="calls wrap" id="calls">
-  <h2 class="digits" aria-label="Your OTP is 7 0 3 9 1 5">7 0 3 9 1 5</h2>
-  <div data-clip="otp 0"></div>
-  <div class="cols">
-    <h3>What works: it reads a code like a person would</h3>
-    <div>
-      <p>Plain amounts, dates and codes came back right in {calls_right} of {calls} clips, in every feeling. Codes were read digit by digit in {codes_right} of {codes}.</p>
-      <details class="fold"><summary>How we know</summary><div class="leaf"><p>Two Hindi voices, eight lines with an amount, a date, an OTP or a phone number, four feelings, two takes, written back by Sarvam speech to text. We never asked for single digits. Harder formats do break: <a href="https://github.com/brightyorcerf/sarvam-hackathon">another entry</a> heard “Take 5-10 ml” go wrong. The voice built into a Mac reads this OTP as “seven lakh three thousand nine hundred fifteen”.</p></div></details>
-    </div>
-  </div>
-</section>
-
 <section class="also wrap" id="also">
   <h2 class="big" data-lines>More we found</h2>
   <details class="row" name="more">
@@ -260,6 +264,14 @@
       <div><div class="names" id="slips" role="group" aria-label="The text we sent"></div><p class="soft said"></p><div class="ring"></div></div>
       <div><p>“I &lt;3 you” becomes “I less than three you”. A neutral tag is read aloud. A time range loses its “to”. A code typed with look-alike Russian letters loses them. This happened in {slips_broke} of {slips} clips from three voices, and never when we wrote the line carefully.</p>
       <p class="soft">Speech to text checked these, not our listener. None of the {slips} replies had a warning. So write what should be said, and send only the tags in the docs. <a href="https://github.com/brightyorcerf/sarvam-hackathon">Bulbul Says</a>, another entry, found that ranges like “5-10 ml” break too.</p></div>
+    </div>
+  </details>
+  <details class="row" name="more">
+    <summary><h3>It reads a code like a person would</h3><span class="key">{codes_right} of {codes}</span></summary>
+    <div class="inside">
+      <div data-clip="otp 0"></div>
+      <div><p>Codes were read digit by digit in {codes_right} of {codes} clips, without asking for it. Plain amounts, dates and codes came back right in {calls_right} of {calls}, in every feeling.</p>
+      <p class="soft">Two Hindi voices, four feelings, written back by Sarvam speech to text. The voice built into a Mac reads this OTP as “seven lakh three thousand nine hundred fifteen”.</p></div>
     </div>
   </details>
   <details class="row" name="more">
@@ -320,7 +332,7 @@
     <details class="fold"><summary>How we tested: lines and words</summary><div class="leaf"><p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said.</p></div></details>
     <details class="fold"><summary>Judge and listener</summary><div class="leaf"><p>The AI judge in the game is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding. Real anger was easy for our listener to hear, but that does not make one person a crowd.</p></div></details>
     <details class="fold"><summary>What “likely” means</summary><div class="leaf"><p>“Likely” ranges are 95% intervals for more clips like these, not for other listeners. Many clips share the same lines, so the true ranges are somewhat wider. We wrote the <a href="https://github.com/akshatodiya/lehja/blob/main/PLAN.md">rules for the voice test</a> before looking at it.</p></div></details>
-    <details class="fold"><summary>We checked the checker too</summary><div class="leaf"><p>A solver (Z3) proved that our word counter cannot hide a wrong word, for any line as long as ours. Another test runs every blind round with the answers shuffled and makes sure the screen never changes. That covers our code. An AI voice cannot be proved, only tested. <a href="https://github.com/akshatodiya/lehja/blob/main/prove.py">See the proof</a>.</p></div></details>
+    <details class="fold"><summary>We checked the checker too</summary><div class="leaf"><p>A solver (Z3) proved that our word counter cannot hide a wrong word, for any line as long as ours. Another test runs every blind round with the answers shuffled and makes sure the screen never changes. And no tag that we know of can be left behind by our guard: each of its rules takes something out, none adds anything, and they repeat until none finds more. That covers our code. An AI voice cannot be proved, only tested. <a href="https://github.com/akshatodiya/lehja/blob/main/prove.py">See the proof</a>.</p></div></details>
     <details class="fold"><summary>Earlier work</summary><div class="leaf"><p>We are not the first to test these judges. <a href="https://arxiv.org/abs/2603.16483">Earlier work</a> found that emotion models struggle with AI voices and often miss feeling that people hear, and <a href="https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf">another study</a> found that the same family of judge can still rank whole systems well. So our warning is about single clips. We did not find another test like this on Hinglish.</p></div></details>
   </div>
 </section>
