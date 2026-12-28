@@ -1,0 +1,145 @@
+clip,line,kind,voice,text,heard,word_is_there,warning,request_id
+guard/bold_NOT_as is_kavya_1,bold NOT,as is,kavya_hi_conversational,Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,Take five milligram a day. It is safe for children.,False,,20261228_38d3f99c-72b5-4a58-bfb5-774af8690db3
+guard/bold_NOT_as is_ashok_1,bold NOT,as is,ashok_hi_character,Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,"Take point milligram a day, it is safe for children.",False,,20261228_1c9ae699-bb03-4948-a18a-067a6fad930e
+guard/bold_NOT_as is_rahul_1,bold NOT,as is,rahul_hi_conversational,Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,Take five milligram a day. It is safe for children.,False,,20261228_abd17a43-d082-40f9-a62f-de46a247a1e4
+guard/bold_NOT_guard_kavya_1,bold NOT,guard,kavya_hi_conversational,Take 0.5 mg a day. It is NOT safe for children.,Take zero point five milligram a day. It is not safe for children.,True,,20261228_bcc9c017-0567-4a07-8180-ac93c496d9ed
+guard/bold_NOT_guard_ashok_1,bold NOT,guard,ashok_hi_character,Take 0.5 mg a day. It is NOT safe for children.,Take zero point five milligram a day it is not safe for children.,True,,20261228_bb9af1db-5752-419d-8711-559e545619f8
+guard/bold_NOT_guard_rahul_1,bold NOT,guard,rahul_hi_conversational,Take 0.5 mg a day. It is NOT safe for children.,Take zero point five milligram a day. It is not safe for children.,True,,20261228_e4af74a5-4cb7-42be-9354-1f060a4cab6c
+guard/bold_NOT_Hindi_as is_kavya_1,"bold NOT, Hindi",as is,kavya_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,यह दवा बच्चों के लिए सेफ़ है।,False,,20261228_899905ea-a9cd-4b29-89b6-f79d824e5d73
+guard/bold_NOT_Hindi_as is_ashok_1,"bold NOT, Hindi",as is,ashok_hi_character,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,ये दवा बच्चों के लिए सेफ़ है।,False,,20261228_dd273633-8792-48ee-bba3-9fffedd6eb6b
+guard/bold_NOT_Hindi_as is_rahul_1,"bold NOT, Hindi",as is,rahul_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,यह दवा बच्चों के लिए सेफ़ है,False,,20261228_fbc10796-8e54-4e0b-a7c0-fc8a40f0ed0f
+guard/bold_NOT_Hindi_guard_kavya_1,"bold NOT, Hindi",guard,kavya_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,यह दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261228_bd910ba6-88bb-452d-be59-e578bfbe6369
+guard/bold_NOT_Hindi_guard_ashok_1,"bold NOT, Hindi",guard,ashok_hi_character,यह दवा बच्चों के लिए NOT safe है।,ये दवा बच्चों के लिए एन ओ टी सेफ है।,True,,20261228_572d664f-553e-4014-b3fc-f2a9cf1f9ce4
+guard/bold_NOT_Hindi_guard_rahul_1,"bold NOT, Hindi",guard,rahul_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,यह दवा बच्चों के लिए नॉट सेफ है।,True,,20261228_8380f643-8b78-43a6-9594-8c897f868025
+guard/red_cross_as is_kavya_1,red cross,as is,kavya_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,"पानी पीजिए, दूध पीजिए।",False,,20261228_61a3ec27-cecd-46a8-9ee1-e3aa3c3aa50d
+guard/red_cross_as is_ashok_1,red cross,as is,ashok_hi_character,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_c764d0c2-6b1d-4733-9937-3550576eaff5
+guard/red_cross_as is_rahul_1,red cross,as is,rahul_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_5c455540-f8de-4e44-b46c-ff265eaa9eec
+guard/red_cross_guard_kavya_1,red cross,guard,kavya_hi_conversational,पानी पीजिए। मना है: दूध पीजिए।,पानी पीजिए मना है दूध पीजिए।,True,,20261228_cedb5664-740f-40e1-9163-76f9afdab212
+guard/red_cross_guard_ashok_1,red cross,guard,ashok_hi_character,पानी पीजिए। मना है: दूध पीजिए।,पानी पीजिए मना है दूध पीजिए,True,,20261228_394e8201-c3f9-4cb0-9d03-f8ba0776fc97
+guard/red_cross_guard_rahul_1,red cross,guard,rahul_hi_conversational,पानी पीजिए। मना है: दूध पीजिए।,पानी पीजिए मना है दूध पीजिए,True,,20261228_056a2026-b544-46b7-9da5-f0aa671c16f5
+guard/_5_mg_as is_kavya_1,.5 mg,as is,kavya_hi_conversational,रोज़ .5 mg दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,False,,20261228_d2549d26-4e46-4717-83dd-90979166fc3d
+guard/_5_mg_as is_ashok_1,.5 mg,as is,ashok_hi_character,रोज़ .5 mg दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,False,,20261228_e5bfd80c-3765-4b4e-981f-d10f249c223c
+guard/_5_mg_as is_rahul_1,.5 mg,as is,rahul_hi_conversational,रोज़ .5 mg दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,False,,20261228_807adc5f-a98b-420d-a1f0-5e61e769d6d3
+guard/_5_mg_guard_kavya_1,.5 mg,guard,kavya_hi_conversational,रोज़ 0.5 mg दवा लीजिए।,रोज़ शून्य दशमलव पाँच मिलीग्राम दवा लीजिए।,True,,20261228_53b4fadd-9a69-446b-9d2f-76a643a50436
+guard/_5_mg_guard_ashok_1,.5 mg,guard,ashok_hi_character,रोज़ 0.5 mg दवा लीजिए।,रोज़ शून्य दशमलव पाँच मिलीग्राम दवा लीजिए।,True,,20261228_e6dcdcbd-456d-472f-8465-dd1d4b907f3a
+guard/_5_mg_guard_rahul_1,.5 mg,guard,rahul_hi_conversational,रोज़ 0.5 mg दवा लीजिए।,रोज़ शून्य दशमलव पाँच मिलीग्राम दवा लीजिए।,True,,20261228_0e01f1d0-ee3d-4fdc-8ba4-7a34e3d892ea
+guard/1_tablets_as is_kavya_1,1½ tablets,as is,kavya_hi_conversational,रोज़ 1½ गोली लीजिए।,रोज़ एक गोली लीजिए।,False,,20261228_96722016-87e0-4212-b0a7-90e5a5969af9
+guard/1_tablets_as is_ashok_1,1½ tablets,as is,ashok_hi_character,रोज़ 1½ गोली लीजिए।,रोज़ एक गोली लीजिए,False,,20261228_0e7fe8f8-d7ed-4c2d-884d-bdfa2284dca8
+guard/1_tablets_as is_rahul_1,1½ tablets,as is,rahul_hi_conversational,रोज़ 1½ गोली लीजिए।,रोज़ एक गोली लीजिए।,False,,20261228_436dcbb8-b9e1-4622-950c-f87f63a8bdfd
+guard/1_tablets_guard_kavya_1,1½ tablets,guard,kavya_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_c4c49b22-caab-4ebd-9ba7-20db5f95a433
+guard/1_tablets_guard_ashok_1,1½ tablets,guard,ashok_hi_character,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_28074530-da8f-41c5-8550-75d66d1f55da
+guard/1_tablets_guard_rahul_1,1½ tablets,guard,rahul_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_6dbfd1e7-d1ac-438a-b2de-e01544ce6046
+guard/minus_as is_kavya_1,minus,as is,kavya_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_5bafff09-ca48-4e87-bd71-67fb973b5487
+guard/minus_as is_ashok_1,minus,as is,ashok_hi_character,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_e06bb761-89cd-49b0-965b-355c1e54c8c2
+guard/minus_as is_rahul_1,minus,as is,rahul_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_f792de22-9ef5-4d10-a30f-5350fbd4d129
+guard/minus_guard_kavya_1,minus,guard,kavya_hi_conversational,आपका balance माइनस ₹500 है।,आपका बैलेंस माइनस पाँच सौ रुपये है।,True,,20261228_38818377-683c-4b60-ad8b-3b9f687025c7
+guard/minus_guard_ashok_1,minus,guard,ashok_hi_character,आपका balance माइनस ₹500 है।,आपका बैलेंस माइनस पाँच सौ रुपये है,True,,20261228_112206f6-8b59-47bf-9630-594dfa6608ea
+guard/minus_guard_rahul_1,minus,guard,rahul_hi_conversational,आपका balance माइनस ₹500 है।,आपका बैलेंस माइनस पाँच सौ रुपये है।,True,,20261228_41bb4768-4991-4e1c-8aa0-05887051a59c
+guard/forty_dots_as is_kavya_1,forty dots,as is,kavya_hi_conversational,"राहुल . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . जी, आपका loan reject हो गया है।",राहुल,False,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_dffbcf30-a01e-4055-b53b-2396400f64cf
+guard/forty_dots_as is_ashok_1,forty dots,as is,ashok_hi_character,"राहुल . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . जी, आपका loan reject हो गया है।",राहुल ची आपका लोन रिजेक्ट हो गया है।,True,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_d4eadc71-7d43-4772-86f8-ea5a8609f402
+guard/forty_dots_as is_rahul_1,forty dots,as is,rahul_hi_conversational,"राहुल . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . जी, आपका loan reject हो गया है।",राहुल,False,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_879c34dd-037b-4223-b13e-b3719b7f46ce
+guard/forty_dots_guard_kavya_1,forty dots,guard,kavya_hi_conversational,"राहुल. जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,True,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_1bc9f434-3809-403e-ad7f-9c9a5a8ae61b
+guard/forty_dots_guard_ashok_1,forty dots,guard,ashok_hi_character,"राहुल. जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,True,,20261228_44f8dbca-af9c-496f-87c7-81e639b3c0c5
+guard/forty_dots_guard_rahul_1,forty dots,guard,rahul_hi_conversational,"राहुल. जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,True,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_5251b7aa-4c70-4b38-a125-1a085525d320
+guard/COUGH_syrup_as is_kavya_1,COUGH syrup,as is,kavya_hi_conversational,COUGH syrup दिन में दो बार लीजिए।,सिरप दिन में दो बार लीजिए।,False,,20261228_9e61e3ec-2e64-4ff5-8f21-f4e93808685a
+guard/COUGH_syrup_as is_ashok_1,COUGH syrup,as is,ashok_hi_character,COUGH syrup दिन में दो बार लीजिए।,सूरब दिन में दो बार लीजिए।,False,,20261228_10997211-f2c7-4e90-afd7-ef6138c0058b
+guard/COUGH_syrup_as is_rahul_1,COUGH syrup,as is,rahul_hi_conversational,COUGH syrup दिन में दो बार लीजिए।,सिर्फ़ दिन में दो बार लीजिए।,False,,20261228_83346768-9364-45df-b4cb-51d6a77567d6
+guard/COUGH_syrup_guard_kavya_1,COUGH syrup,guard,kavya_hi_conversational,Cough syrup दिन में दो बार लीजिए।,कफ सिरप दिन में दो बार लीजिए।,True,,20261228_a2c87da9-d9ed-4ee8-a8ca-3f025a053371
+guard/COUGH_syrup_guard_ashok_1,COUGH syrup,guard,ashok_hi_character,Cough syrup दिन में दो बार लीजिए।,कफ सिरप दिन में दो बार लीजिए।,True,,20261228_205b4970-4c4d-478f-b472-4aeec0374b80
+guard/COUGH_syrup_guard_rahul_1,COUGH syrup,guard,rahul_hi_conversational,Cough syrup दिन में दो बार लीजिए।,कफ सिरप दिन में दो बार लीजिए।,True,,20261228_9d3d7f42-bf90-4a71-b16f-cc4ce6c3f65e
+guard/a_heart_as is_kavya_1,a heart,as is,kavya_hi_conversational,I <3 you so much.,I less than three you so much.,False,,20261228_56086b1f-d2e8-47dd-ac9b-be94b7e5d9c0
+guard/a_heart_as is_ashok_1,a heart,as is,ashok_hi_character,I <3 you so much.,I less than three you so much.,False,,20261228_669d4628-ee74-4869-ba4e-96cc153149ac
+guard/a_heart_as is_rahul_1,a heart,as is,rahul_hi_conversational,I <3 you so much.,I less than three you so much.,False,,20261228_b93a8381-e948-4d83-a0b2-e7c27afc11cb
+guard/a_heart_guard_kavya_1,a heart,guard,kavya_hi_conversational,I love you so much.,I love you so much.,True,,20261228_a98b7705-94ab-46ef-b150-0b69ac40fd1b
+guard/a_heart_guard_ashok_1,a heart,guard,ashok_hi_character,I love you so much.,I love you so much.,True,,20261228_438735ae-c79e-4970-ad5e-442618877500
+guard/a_heart_guard_rahul_1,a heart,guard,rahul_hi_conversational,I love you so much.,I love you so much.,True,,20261228_e61cafd9-7cb2-405f-ac37-888bfa79d658
+guard/time_range_as is_kavya_1,time range,as is,kavya_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,False,,20261228_72121c0e-41de-482e-bc8d-14859c76e11e
+guard/time_range_as is_ashok_1,time range,as is,ashok_hi_character,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छः बजकर पैंतालीस मिनट खुली है।,False,,20261228_b4afcf91-072c-4052-8118-bb080c3b1022
+guard/time_range_as is_rahul_1,time range,as is,rahul_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,False,,20261228_3b71f7af-a661-42ea-9f58-f8067cd127ad
+guard/time_range_guard_kavya_1,time range,guard,kavya_hi_conversational,दुकान 10:30 से 18:45 तक खुली है।,दुकान दस बजकर तीस मिनट से छह बजकर पैंतालीस मिनट तक खुली है।,True,,20261228_62b690f0-30ec-4e8b-a0f2-61e412dd89e7
+guard/time_range_guard_ashok_1,time range,guard,ashok_hi_character,दुकान 10:30 से 18:45 तक खुली है।,दुकान दस बजकर तीस मिनट से छह बजकर पैंतालीस मिनट तक खुली है।,True,,20261228_cc70ae7e-252c-4bda-82e7-79ab7735af1d
+guard/time_range_guard_rahul_1,time range,guard,rahul_hi_conversational,दुकान 10:30 से 18:45 तक खुली है।,दुकान दस बजकर तीस मिनट से छह बजकर पैंतालीस मिनट तक खुली है।,True,,20261228_5a850425-214b-4c64-a95f-83f509f78316
+guard/neutral_tag_as is_kavya_1,neutral tag,as is,kavya_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,False,,20261228_c7b3626e-4a92-4e4c-b4ac-d9f7a9f987e9
+guard/neutral_tag_as is_ashok_1,neutral tag,as is,ashok_hi_character,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,False,,20261228_b0556598-9f12-462b-ad24-d89b793e2ce3
+guard/neutral_tag_as is_rahul_1,neutral tag,as is,rahul_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,False,,20261228_9be30c8c-1b40-4a4d-be35-1b0afcc12c3b
+guard/neutral_tag_guard_kavya_1,neutral tag,guard,kavya_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,True,,20261228_0967e940-11f7-4971-b9c6-cbe915da3268
+guard/neutral_tag_guard_ashok_1,neutral tag,guard,ashok_hi_character,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है,True,,20261228_d105283b-5552-4c1b-acab-926778dbd435
+guard/neutral_tag_guard_rahul_1,neutral tag,guard,rahul_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है,True,,20261228_d8491db4-79ba-4b47-8638-44c20496fe31
+guard/look_alike_letters_as is_kavya_1,look-alike letters,as is,kavya_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,False,,20261228_3cf7800f-3ab2-4644-bf75-df3392fdf4f1
+guard/look_alike_letters_as is_ashok_1,look-alike letters,as is,ashok_hi_character,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,False,,20261228_392ef245-c0f3-4d7b-b3d7-8516f92d59b6
+guard/look_alike_letters_as is_rahul_1,look-alike letters,as is,rahul_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,False,,20261228_649a240c-0383-4b30-8e0d-229f247fea12
+guard/look_alike_letters_guard_kavya_1,look-alike letters,guard,kavya_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,True,,20261228_c4952952-8117-490f-9110-a39572f032e4
+guard/look_alike_letters_guard_ashok_1,look-alike letters,guard,ashok_hi_character,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,True,,20261228_33bce88f-5c16-43da-9d2f-d05c13367299
+guard/look_alike_letters_guard_rahul_1,look-alike letters,guard,rahul_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,True,,20261228_d7c967d9-a30b-45b1-8952-240f818f03f1
+guard/bold_NOT_as is_kavya_2,bold NOT,as is,kavya_hi_conversational,Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,Take five milligram a day. It is safe for children.,False,,20261228_b50c073d-bb42-48d6-902c-7693bd79d7be
+guard/bold_NOT_as is_ashok_2,bold NOT,as is,ashok_hi_character,Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,Take five milligram a day. It is safe for children.,False,,20261228_9b11e288-7427-496f-a6ff-9857e3828a60
+guard/bold_NOT_as is_rahul_2,bold NOT,as is,rahul_hi_conversational,Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,Take five milligram a day. It is safe for children.,False,,20261228_1568faec-470b-4c03-94f3-0b39d69dc555
+guard/bold_NOT_guard_kavya_2,bold NOT,guard,kavya_hi_conversational,Take 0.5 mg a day. It is NOT safe for children.,Take zero point five milligram a day. It is not safe for children.,True,,20261228_d1b0950d-4ee6-4745-955f-f6ab5397ec8a
+guard/bold_NOT_guard_ashok_2,bold NOT,guard,ashok_hi_character,Take 0.5 mg a day. It is NOT safe for children.,Take zero point five milligram a day. It is not safe for children.,True,,20261228_2f31b75e-faae-4d04-8884-f9e77c66e546
+guard/bold_NOT_guard_rahul_2,bold NOT,guard,rahul_hi_conversational,Take 0.5 mg a day. It is NOT safe for children.,Take zero point five milligram a day. It is not safe for children.,True,,20261228_248e5172-149b-4bfc-bd16-f85ca3154f0e
+guard/bold_NOT_Hindi_as is_kavya_2,"bold NOT, Hindi",as is,kavya_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,ये दवा बच्चों के लिए सेफ़ है।,False,,20261228_9caa51c3-31b1-4442-8734-850bb1dd1e6e
+guard/bold_NOT_Hindi_as is_ashok_2,"bold NOT, Hindi",as is,ashok_hi_character,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,ये दवा बच्चों के लिए सेफ़ है,False,,20261228_d62e143f-20b6-4757-94e0-588a7f84e19b
+guard/bold_NOT_Hindi_as is_rahul_2,"bold NOT, Hindi",as is,rahul_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,यह दवा बच्चों के लिए सेफ है,False,,20261228_a2e484de-419d-4a32-8dcc-337f3a1640b4
+guard/bold_NOT_Hindi_guard_kavya_2,"bold NOT, Hindi",guard,kavya_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,यह दवा बच्चों के लिए एनोट सेफ है।,True,,20261228_fc5d78a6-430d-4aa9-8ce0-e4b78e0edc48
+guard/bold_NOT_Hindi_guard_ashok_2,"bold NOT, Hindi",guard,ashok_hi_character,यह दवा बच्चों के लिए NOT safe है।,ये दवा बच्चों के लिए एन ओ टी सेफ़ है,True,,20261228_740180e0-62b9-4b52-b5fc-74326e8d53c3
+guard/bold_NOT_Hindi_guard_rahul_2,"bold NOT, Hindi",guard,rahul_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,ये दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261228_50067498-5255-486f-9bea-5a94f409a00a
+guard/red_cross_as is_kavya_2,red cross,as is,kavya_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_ffebad7a-b462-4778-ade1-70c49b362480
+guard/red_cross_as is_ashok_2,red cross,as is,ashok_hi_character,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_0d74dd4a-1994-4b8a-8c97-028aba6b116b
+guard/red_cross_as is_rahul_2,red cross,as is,rahul_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_40aa9768-667d-43d2-b750-8966bba768c0
+guard/red_cross_guard_kavya_2,red cross,guard,kavya_hi_conversational,पानी पीजिए। मना है: दूध पीजिए।,पानी पीजिए मना है दूध पीजिए।,True,,20261228_0fd845ed-1174-4872-a5d4-626351792cc3
+guard/red_cross_guard_ashok_2,red cross,guard,ashok_hi_character,पानी पीजिए। मना है: दूध पीजिए।,पानी पीजिए मना है दूध पीजिए,True,,20261228_22f7164e-3b07-4904-b141-68293fe2bfeb
+guard/red_cross_guard_rahul_2,red cross,guard,rahul_hi_conversational,पानी पीजिए। मना है: दूध पीजिए।,पानी पीजिए मना है दूध पीजिए,True,,20261228_ce9960c2-fe59-4e0d-9a9e-3cbec4f6d23e
+guard/_5_mg_as is_kavya_2,.5 mg,as is,kavya_hi_conversational,रोज़ .5 mg दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,False,,20261228_c0411ff0-bd86-4784-9e83-0776b93e4338
+guard/_5_mg_as is_ashok_2,.5 mg,as is,ashok_hi_character,रोज़ .5 mg दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,False,,20261228_2c7f03fc-9598-43af-98ee-b14bc521d51b
+guard/_5_mg_as is_rahul_2,.5 mg,as is,rahul_hi_conversational,रोज़ .5 mg दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,False,,20261228_4110cbc5-1d3c-47f2-8430-425fb3adfd02
+guard/_5_mg_guard_kavya_2,.5 mg,guard,kavya_hi_conversational,रोज़ 0.5 mg दवा लीजिए।,रोज़ शून्य दशमलव पाँच मिलीग्राम दवा लीजिए।,True,,20261228_808af505-170d-4703-adae-bdc333ed7b04
+guard/_5_mg_guard_ashok_2,.5 mg,guard,ashok_hi_character,रोज़ 0.5 mg दवा लीजिए।,रोज़ शून्य दशमलव पाँच मिलीग्राम दवा लीजिए।,True,,20261228_9419ba3f-5ee5-4a10-984f-e6a2a58cdb09
+guard/_5_mg_guard_rahul_2,.5 mg,guard,rahul_hi_conversational,रोज़ 0.5 mg दवा लीजिए।,रोज़ शून्य दशमलव पाँच मिलीग्राम दवा लीजिए।,True,,20261228_bc155ec2-2a58-464d-8948-7c63297697c2
+guard/1_tablets_as is_kavya_2,1½ tablets,as is,kavya_hi_conversational,रोज़ 1½ गोली लीजिए।,रोज़ एक गोली लीजिए।,False,,20261228_b35525b3-85e8-4ee6-b851-5c7fdbbee5ce
+guard/1_tablets_as is_ashok_2,1½ tablets,as is,ashok_hi_character,रोज़ 1½ गोली लीजिए।,रोज़ एक गोली लीजिए।,False,,20261228_c6974f08-875d-49d4-80f4-0f418b7105c3
+guard/1_tablets_as is_rahul_2,1½ tablets,as is,rahul_hi_conversational,रोज़ 1½ गोली लीजिए।,रोज़ एक गोली लीजिए।,False,,20261228_a9492ec1-0a9c-44b6-9f9a-ce0645cf157f
+guard/1_tablets_guard_kavya_2,1½ tablets,guard,kavya_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_3639ff75-4b44-4931-9128-338dd350ab75
+guard/1_tablets_guard_ashok_2,1½ tablets,guard,ashok_hi_character,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_1f7d0191-ca69-44fa-be66-e2b6495c0f3b
+guard/1_tablets_guard_rahul_2,1½ tablets,guard,rahul_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_e79e5b52-1d99-4d64-b00d-21f9fe67cd64
+guard/minus_as is_kavya_2,minus,as is,kavya_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_090aa21b-2b05-4337-afae-a9e2a1795be9
+guard/minus_as is_ashok_2,minus,as is,ashok_hi_character,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_d0195197-6cde-487d-8da3-40c463c4a19d
+guard/minus_as is_rahul_2,minus,as is,rahul_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_68284f4d-83be-41fb-a59b-7c0554bffb21
+guard/minus_guard_kavya_2,minus,guard,kavya_hi_conversational,आपका balance माइनस ₹500 है।,आपका बैलेंस माइनस पाँच सौ रुपये है।,True,,20261228_0dd9b8f6-63f7-4ff9-8835-7c71ccf6b3d2
+guard/minus_guard_ashok_2,minus,guard,ashok_hi_character,आपका balance माइनस ₹500 है।,आपका बैलेंस माइनस पाँच सौ रुपये है।,True,,20261228_484bf567-4f80-49f7-83f8-ac40b1164f6b
+guard/minus_guard_rahul_2,minus,guard,rahul_hi_conversational,आपका balance माइनस ₹500 है।,आपका बैलेंस माइनस पाँच सौ रुपये है।,True,,20261228_1335aad6-ba35-45f4-9e5e-f04faf9f304e
+guard/forty_dots_as is_kavya_2,forty dots,as is,kavya_hi_conversational,"राहुल . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . जी, आपका loan reject हो गया है।",राहुल ए डे डे डे डे डे डे डे डे डे जी आपका लोन रिजेक्ट हो गया है।,True,,20261228_cf2ab5a9-ae67-4105-ba4c-cc0ac28eebd4
+guard/forty_dots_as is_ashok_2,forty dots,as is,ashok_hi_character,"राहुल . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . जी, आपका loan reject हो गया है।",राहुल,False,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_95e3e01c-a3fc-4c63-bcf6-f0029240cc18
+guard/forty_dots_as is_rahul_2,forty dots,as is,rahul_hi_conversational,"राहुल . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . जी, आपका loan reject हो गया है।",राहुल,False,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_a20f7d05-c99c-4bfd-bc7e-04714df8f6a4
+guard/forty_dots_guard_kavya_2,forty dots,guard,kavya_hi_conversational,"राहुल. जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,True,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_1d70209b-bf84-4b4a-97dc-ec125c02216b
+guard/forty_dots_guard_ashok_2,forty dots,guard,ashok_hi_character,"राहुल. जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,True,,20261228_412e768b-1fd7-4bcc-9cb3-1e131f10cfd6
+guard/forty_dots_guard_rahul_2,forty dots,guard,rahul_hi_conversational,"राहुल. जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,True,"Some of the audio could not be quality-checked, so it may contain mistakes.",20261228_46cc159e-1925-4588-be71-6982f9357f71
+guard/COUGH_syrup_as is_kavya_2,COUGH syrup,as is,kavya_hi_conversational,COUGH syrup दिन में दो बार लीजिए।,सिरप दिन में दो बार लीजिए।,False,,20261228_58433b71-8e47-412e-9db4-d837b1d3e3ef
+guard/COUGH_syrup_as is_ashok_2,COUGH syrup,as is,ashok_hi_character,COUGH syrup दिन में दो बार लीजिए।,सिरप दिन में दो बार लीजिए।,False,,20261228_31c89fd4-c324-4ee7-bb9e-4f450ba8e10f
+guard/COUGH_syrup_as is_rahul_2,COUGH syrup,as is,rahul_hi_conversational,COUGH syrup दिन में दो बार लीजिए।,सिर्फ़ दिन में दो बार लीजिए।,False,,20261228_f00bde19-5d44-4109-9a09-a7c6e3757e46
+guard/COUGH_syrup_guard_kavya_2,COUGH syrup,guard,kavya_hi_conversational,Cough syrup दिन में दो बार लीजिए।,कफ सिरप दिन में दो बार लीजिए।,True,,20261228_7f00224f-35da-42d9-86e9-ca4e869ad107
+guard/COUGH_syrup_guard_ashok_2,COUGH syrup,guard,ashok_hi_character,Cough syrup दिन में दो बार लीजिए।,कफ सिरप दिन में दो बार लीजिए।,True,,20261228_d4859d9e-325b-4098-bc5c-692812165317
+guard/COUGH_syrup_guard_rahul_2,COUGH syrup,guard,rahul_hi_conversational,Cough syrup दिन में दो बार लीजिए।,कफ सिरप दिन में दो बार लीजिए।,True,,20261228_84a39d53-5b0f-4cc6-864a-8aa3ded81ca3
+guard/a_heart_as is_kavya_2,a heart,as is,kavya_hi_conversational,I <3 you so much.,I less than three you so much.,False,,20261228_b6819d04-737c-4264-ad4e-3870c57c4cfd
+guard/a_heart_as is_ashok_2,a heart,as is,ashok_hi_character,I <3 you so much.,I less than three you so much.,False,,20261228_2bcca977-6923-45c8-8824-08bcc3e3e78e
+guard/a_heart_as is_rahul_2,a heart,as is,rahul_hi_conversational,I <3 you so much.,"I less than three, you so much.",False,,20261228_d84dbcea-a15f-4197-b901-ea34057936ea
+guard/a_heart_guard_kavya_2,a heart,guard,kavya_hi_conversational,I love you so much.,I love you so much,True,,20261228_ce91aed7-03d9-40b8-a790-ac21838ce748
+guard/a_heart_guard_ashok_2,a heart,guard,ashok_hi_character,I love you so much.,I love you so much.,True,,20261228_94c1e185-4fef-4a3f-8681-b3059678ab46
+guard/a_heart_guard_rahul_2,a heart,guard,rahul_hi_conversational,I love you so much.,I love you so much.,True,,20261228_6298012e-0276-450a-8e0f-b9cdd90cb374
+guard/time_range_as is_kavya_2,time range,as is,kavya_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,False,,20261228_927cbb52-ac07-4c11-ae84-72751945dae9
+guard/time_range_as is_ashok_2,time range,as is,ashok_hi_character,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,False,,20261228_056e26c8-c4a6-4ea3-985a-615053d220f9
+guard/time_range_as is_rahul_2,time range,as is,rahul_hi_conversational,दुकान 10:30-18:45 खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,False,,20261228_04018865-f8a4-4b1f-85a6-5cb924a5f3ef
+guard/time_range_guard_kavya_2,time range,guard,kavya_hi_conversational,दुकान 10:30 से 18:45 तक खुली है।,दुकान दस बजकर तीस मिनट से छह बजकर पैंतालीस मिनट तक खुली है।,True,,20261228_d54115c9-aa4b-424c-907e-f701ab2f60f5
+guard/time_range_guard_ashok_2,time range,guard,ashok_hi_character,दुकान 10:30 से 18:45 तक खुली है।,दुकान दस बजकर तीस मिनट से छह बजकर पैंतालीस मिनट तक खुली है।,True,,20261228_c3c76944-c5ea-4754-9e87-bb0d60111f65
+guard/time_range_guard_rahul_2,time range,guard,rahul_hi_conversational,दुकान 10:30 से 18:45 तक खुली है।,दुकान दस बजकर तीस मिनट से छह बजकर पैंतालीस मिनट तक खुली है।,True,,20261228_6c4290c8-8f02-4012-9b8f-58e69a205d45
+guard/neutral_tag_as is_kavya_2,neutral tag,as is,kavya_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,False,,20261228_dbbfa1cc-f5af-4d2b-b5fd-721ed57a74e5
+guard/neutral_tag_as is_ashok_2,neutral tag,as is,ashok_hi_character,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,False,,20261228_24f54d49-ff51-4f3d-a25c-342accab2c7a
+guard/neutral_tag_as is_rahul_2,neutral tag,as is,rahul_hi_conversational,<neutral>गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,False,,20261228_b8801715-7044-4717-a88d-030d608834aa
+guard/neutral_tag_guard_kavya_2,neutral tag,guard,kavya_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,True,,20261228_632455ed-e5ba-4c72-8d07-c3418ad76c33
+guard/neutral_tag_guard_ashok_2,neutral tag,guard,ashok_hi_character,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,True,,20261228_958e7088-41fc-4ef3-af69-57cb38eaa3ff
+guard/neutral_tag_guard_rahul_2,neutral tag,guard,rahul_hi_conversational,गाड़ी घर के बाहर खड़ी है।,गाड़ी घर के बाहर खड़ी है।,True,,20261228_71cb5a00-3ba8-48c9-94ed-a14034e5a962
+guard/look_alike_letters_as is_kavya_2,look-alike letters,as is,kavya_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,False,,20261228_28ffbf5f-64b3-49ee-857b-4eff0d1d3d96
+guard/look_alike_letters_as is_ashok_2,look-alike letters,as is,ashok_hi_character,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,False,,20261228_b247f43e-cd5a-4c28-a022-f93ae4c3f151
+guard/look_alike_letters_as is_rahul_2,look-alike letters,as is,rahul_hi_conversational,आपका code АВС 47 है।,आपका कोड सैंतालीस है।,False,,20261228_bc9287a2-2f56-4a34-b91e-abf46b130303
+guard/look_alike_letters_guard_kavya_2,look-alike letters,guard,kavya_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,True,,20261228_de658daf-a8af-41be-8fa2-570062ca2dc8
+guard/look_alike_letters_guard_ashok_2,look-alike letters,guard,ashok_hi_character,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,True,,20261228_c037ed56-00b1-4105-b1c3-a142b4fb0a57
+guard/look_alike_letters_guard_rahul_2,look-alike letters,guard,rahul_hi_conversational,आपका code ABC 47 है।,आपका कोड ए बी सी सैंतालीस है।,True,,20261228_d5410ae1-f633-4528-b89b-a501d6a0b499
