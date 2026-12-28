@@ -3,7 +3,7 @@
     python3 guesses.py
 
 The page adds one to an anonymous count for each guess. Anyone can play, more than once,
-so this is a hint about our clips and not a test. Takes about three minutes.
+so this is a hint about our clips and not a test. Takes about five minutes.
 """
 import csv
 import json
@@ -17,14 +17,17 @@ ANSWERS = ["neutral", "happy", "sad", "angry", "fear", "not sure"]
 
 def count(clip, answer):
     url = f"https://abacus.jasoncameron.dev/get/lehja/{clip}-{answer.replace(' ', '-')}"
-    time.sleep(0.4)  # 30 requests in 10 seconds are allowed
-    try:
-        with urllib.request.urlopen(url, timeout=20) as reply:
-            return json.load(reply)["value"]
-    except urllib.error.HTTPError as error:
-        if error.code == 404:  # nobody gave this answer yet
-            return 0
-        raise
+    for wait in (0.4, 10, 20):  # 30 requests in 10 seconds are allowed
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(url, timeout=20) as reply:
+                return json.load(reply)["value"]
+        except urllib.error.HTTPError as error:
+            if error.code == 404:  # nobody gave this answer yet
+                return 0
+            if error.code != 429:
+                raise
+    raise SystemExit("The counter is busy. Try again in a minute.")
 
 
 if __name__ == "__main__":

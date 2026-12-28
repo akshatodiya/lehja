@@ -122,10 +122,14 @@ def rules(clips):
     ]
 
 
+def told_apart(clips, feeling):
+    """Can each judge tell this feeling from neutral? At least 17 of 20 pairs right, our rule of thumb."""
+    return [right / pairs >= 0.85 for right, pairs in (compare(clips, mark, feeling, "neutral") for mark in ("e_", "u_"))]
+
+
 def verdict(clips, feeling):
-    """One plain sentence. Clear means at least 17 of 20 pairs right, our rule of thumb."""
-    right, pairs = zip(*(compare(clips, mark, feeling, "neutral") for mark in ("e_", "u_")))
-    clear = [r / n >= 0.85 for r, n in zip(right, pairs)]
+    """One plain sentence."""
+    clear = told_apart(clips, feeling)
     if all(clear):
         return "The voice changes, and both judges can tell. A person still has to say if it is heard."
     if any(clear):
@@ -203,10 +207,12 @@ def listen(rows, listener):
 
 
 def gate(clips, old=None):
-    """Rules that break, or with an earlier check, rules that break more often than they did then."""
+    """Rules that break. With an earlier check: rules that break more often than then, and feelings that got lost."""
     broken = lambda c: [int((badness > limit).sum()) for _, _, badness, limit in rules(c)]
     before = [0, 0, 0] if old is None else broken(old)
-    return [f"{rule}: broken in {now} clips, before {then}" for (rule, *_), now, then in zip(rules(clips), broken(clips), before) if now > then]
+    worse = [f"{rule}: broken in {now} clips, before {then}" for (rule, *_), now, then in zip(rules(clips), broken(clips), before) if now > then]
+    lost = [] if old is None else [f for f in FEELINGS[1:] if all(told_apart(old, f)) and not any(told_apart(clips, f))]
+    return worse + [f"{f}: both judges could tell it from neutral before, now neither can" for f in lost]
 
 
 def main():
@@ -215,8 +221,8 @@ def main():
     args.add_argument("language", nargs="?", default="hi-IN", choices=["hi-IN", "en-IN"])
     args.add_argument("--voice", metavar="FILE", help="a Python file that speaks with another voice")
     args.add_argument("--listen", metavar="NAME", help="a person listens, blind")
-    args.add_argument("--gate", action="store_true", help="exit code 1 if a rule breaks. Only rules can fail a voice, the judges cannot")
-    args.add_argument("--against", metavar="NAME", help="with --gate: fail only if a rule breaks more often than in this earlier check")
+    args.add_argument("--gate", action="store_true", help="exit code 1 if a rule breaks")
+    args.add_argument("--against", metavar="NAME", help="with --gate: fail if a rule breaks more often than in this earlier check, or if a feeling got lost")
     args = args.parse_args()
     rows, voice = rows_for(args.name, args.language), speaker(args.voice)
     with ThreadPoolExecutor(3) as pool:
@@ -230,7 +236,7 @@ def main():
         import pandas as pd
 
         worse = gate(clips, pd.read_csv(f"data/check_{args.against}_{args.language[:2]}.csv") if args.against else None)
-        print("\nGATE:", "do not ship. " + "; ".join(worse) if worse else "no rule got worse. A person should still listen.")
+        print("\nGATE:", "do not ship. " + "; ".join(worse) if worse else "nothing got worse. A person should still listen.")
         sys.exit(bool(worse))
 
 

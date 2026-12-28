@@ -1,4 +1,4 @@
-"""Run with: uv run --with pytest --with numpy --with praat-parselmouth pytest"""
+"""Run with: uv run --with pytest --with numpy --with pandas --with praat-parselmouth pytest"""
 import csv
 
 import numpy as np

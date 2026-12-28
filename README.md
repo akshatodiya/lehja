@@ -51,7 +51,7 @@ The example is the voice built into every Mac, which knows no feelings. [Its rep
 
 Add `en-IN` after the voice for English. Our results come from the latest TTS model given to Beta Testers. Set `TTS_MODEL` in `.env` to choose the model. Without it the scripts use the public one, so your results will differ. The first run also downloads the two judges, about 2 GB.
 
-**Before a release:** `uv run check.py new_name --gate --against old_name` ends with exit code 1 if a rule breaks more often than before. Only rules can stop a release. The judges cannot, because they flip.
+**Before a release:** `uv run check.py new_name --gate --against old_name` ends with exit code 1 if a rule breaks more often than before. It also stops if a feeling got lost: both judges could tell it from neutral before, and now neither can. One judge alone never stops a release, because judges flip.
 
 ## Protect your own agent
 
@@ -63,7 +63,7 @@ line = f"{clean(customer_name)} जी, आपका loan reject हो गय�
 line = allow(model_reply, ["sad"])                                # text from a language model
 ```
 
-`clean` takes out every tag, also hidden ones like `&lt;shout&gt;` or `[LA[LAUGH]UGH]`, and leaves ordinary words alone. `allow` keeps only the feelings you chose for this call. The tests try 299,592 short texts and 28 attacks. A review found a hidden control sign that got a tag through, and ordinary words like "(last)" that got lost. Both are fixed and tested since 28 December.
+`clean` takes out every tag, also hidden ones like `&lt;shout&gt;` or `[LA[LAUGH]UGH]`, and leaves ordinary words alone. `allow` keeps only the feelings you chose for this call. The tests try 299,592 short texts and 31 attacks. Two reviews found hidden signs that got a tag through, ordinary words like "(last)" that got lost, and `<= 500` that turned into "= 500". All are fixed and tested since 28 December.
 
 ## Can you trust the harness itself?
 
@@ -84,7 +84,7 @@ Every answer, measurement and judge result is in [data/](data). This recounts ev
 
 ```
 uv run page.py --numbers
-uv run --with pytest --with numpy --with praat-parselmouth pytest
+uv run --with pytest --with numpy --with pandas --with praat-parselmouth pytest
 ```
 
 ## Where things are

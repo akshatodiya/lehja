@@ -7,7 +7,7 @@ jobs:
       fail-fast: false
       matrix:
         run:
-          - uv run --with pytest --with numpy --with praat-parselmouth pytest
+          - uv run --with pytest --with numpy --with pandas --with praat-parselmouth pytest
           - uv run prove.py
           - uv run page.py --numbers
     steps:

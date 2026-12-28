@@ -13,6 +13,9 @@ import urllib.request
 
 EMOTIONS = ["neutral", "happy", "sad", "angry", "fear"]
 VOICE = "ritu_hi_conversation"
+MODEL = os.environ.get("TTS_MODEL", "bulbul:v4-flash")
+if "TTS_MODEL" not in os.environ:
+    print(f"TTS_MODEL is not set, so this uses the public model {MODEL}.", file=sys.stderr)
 
 
 def call(path, body, content_type="application/json"):
@@ -42,7 +45,7 @@ def say(text, emotion, voice=VOICE, language="hi-IN"):
     reply = call("text-to-speech", {
         "text": text,
         "language_code": language,
-        "model": os.environ.get("TTS_MODEL", "bulbul:v4-flash"),
+        "model": MODEL,
         "speaker": voice,
     })
     return base64.b64decode(reply["audios"][0]), reply.get("request_id"), reply.get("warnings")

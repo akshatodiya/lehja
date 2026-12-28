@@ -9,9 +9,9 @@ ROOT = pathlib.Path(__file__).parents[1]
 from guard import allow, clean
 
 ATTACKS = ["राहुल [LAUGH]", "<shout> राहुल", "<angrry> राहुल", "< angry > राहुल", "राहुल [LAUGHH]", "<an<angry>gry> राहुल", "[LA[LAUGH]UGH] राहुल", "＜shout＞ राहुल", "राहुल ［LAUGH］",
-           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]"]
+           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]", "राहुल (LA\u200dUGH)", "(whis\u200cper) राहुल", "राहुल [C\u200dRY]"]
 NORMAL = ["amount 500 से कम है", "हाथ में है", "Hari Haran", "Harsha", "क्\u200dया हुआ?", "flat 4, block B", "a@b.com", "₹2,450", "call 98765-43210", "2026-12-28", "v2.0.5", "5-star", "हाँ... ठीक है", "Rahul (Mumbai)", "हाँ, हाँ, आइए", "Мария", "O'Brien", "हाहाकार", "हा, हाथ दो", "C++ class", "50% off", "हे राम", "I am happy, not sad or angry, do not cry or laugh.", "Take this cough syrup and do not shout.",
-          "Rahul (last) (just) (must) (list) (said) (sand) (short)", "call 98765-43210 now", "A/B 10-12"]
+          "Rahul (last) (just) (must) (list) (said) (sand) (short)", "call 98765-43210 now", "A/B 10-12", "Call ended.5 minutes left.", "Aha! Baha'i temple", "हाँ... ठीक है!! क्यों??"]
 
 
 @pytest.mark.parametrize("text", ATTACKS)
@@ -36,6 +36,12 @@ def test_signs_that_mean_something_become_words():
     assert clean("COUGH syrup") == "Cough syrup"
     assert clean("राहुल हा हा हा।") == "राहुल।"
     assert clean("balance>200") == "balance more than 200"
+    assert clean("Amount <= 500 and balance ≥ 200") == "Amount at most 500 and balance at least 200"
+    assert clean("बैलेंस < ₹500 और > 200 है।") == "बैलेंस ₹500 से कम और 200 से ज़्यादा है।"
+    assert clean("Add ⅓ cup, 1⅔ spoons and 2 ½ ml.") == "Add 0.333 cup, 1.667 spoons and 2.5 ml."
+    assert clean("It is (-5) degrees.") == "It is (minus 5) degrees."
+    assert clean("Rs. 500-1,000 or $10-20, open 10:30 AM-6:45 PM") == "Rs. 500 to 1,000 or $10 to 20, open 10:30 AM to 6:45 PM"
+    assert clean("Amit" + " .-" * 20 + " ji") == "Amit. ji"
     assert clean("7-10 दिन तक। 5-10 गोली लीजिए। 5-10 मिनट।") == "7 से 10 दिन तक। 5 से 10 गोली लीजिए। 5 से 10 मिनट।"
     assert clean("Take 0.5-1.5 ml. Rate is 5-10% per year. Fee is ₹800-1,200.") == "Take 0.5 to 1.5 ml. Rate is 5 to 10% per year. Fee is ₹800 to 1,200."
     assert clean("राहुल, take 5-10 ml daily.") == "राहुल, take 5 to 10 ml daily."  # one Hindi name does not make the line Hindi
@@ -50,6 +56,7 @@ def test_hidden_control_signs_do_not_open_a_tag():
 
 def test_words_of_a_model_stay():
     assert allow("If x < y and y > z, reject.", ["sad"]) == "If x less than y and y more than z, reject."
+    assert allow("If a<b and c>d, reject.") == "If a less than b and c more than d, reject."
     assert allow("I am *happy* to help.") == "I am happy to help."
     assert clean("नमस्ते <dear> जी, <year>") == "नमस्ते dear जी, year"
 
