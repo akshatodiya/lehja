@@ -125,7 +125,19 @@ def main():
     lost = pd.read_csv("data/guard_voice.csv")
     nots, after = lost[lost["line"].str.startswith("bold NOT") & (lost["kind"] == "as is")], lost[lost["kind"] == "guard"]
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
+    old = pd.read_csv("data/compare.csv").set_index(["line", "kind"])[["new", "v4-flash", "v3"]]
+    tens = pd.read_csv("data/languages.csv")
+    tens = tens[tens["kind"] == "odd"]
+
+    def versions(key, *lines):
+        """How often these lines broke, in the new voice and in the two public ones."""
+        counts = [[[int(n) for n in cell.split(" (")[0].split(" of ")] for cell in old.loc[line]] for line in lines]
+        return {f"{key}_{name}": " of ".join(str(sum(count[v][i] for count in counts)) for i in (0, 1)) for v, name in enumerate(("new", "flash", "v3"))}
+
     numbers = {
+        **versions("range", ("time range", "odd")), **versions("names", ("laugh", "odd"), ("cry", "odd")),
+        **versions("tag", ("misspelled tag", "careful")), **versions("neutral", ("neutral tag", "odd")),
+        "tens_broke": int(tens["broke"].sum()), "tens": len(tens),
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
         "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
         "flat": len(flat), "flat_judge": int((flat["emotion2vec"] == flat["asked"]).sum()),

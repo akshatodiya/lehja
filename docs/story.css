@@ -208,6 +208,10 @@
   .also{padding-block:clamp(40px,5vw,70px) clamp(60px,7vw,100px)}
   .also .big{padding-bottom:clamp(30px,4vw,60px)}
   .row{border-top:1px solid var(--fg)}
+  .grid{border-collapse:collapse;width:100%;align-self:start}
+  .grid th,.grid td{padding:10px 12px 10px 0;border-bottom:1px solid var(--muted);text-align:left;font-weight:400;vertical-align:top}
+  .grid td{white-space:nowrap}
+  .grid tr:first-child th{color:var(--muted)}
   .row:last-child{border-bottom:1px solid var(--fg)}
   .row summary{display:flex;align-items:baseline;justify-content:space-between;gap:8px 32px;padding:20px 0;cursor:pointer;list-style:none;transition:padding .3s var(--ease)}
   .row summary::-webkit-details-marker{display:none}

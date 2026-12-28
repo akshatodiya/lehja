@@ -1,6 +1,6 @@
 # What we found in the voice
 
-Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`. A few numbers have no file there: the first search for strange text, the 12 retries of the stuck clip, and the round brackets. For Sarvam: `data/proof.csv` has two fresh request IDs for each of 13 cases, and `data/guard_voice.csv` has one for each of its 144 clips. The stuck note and the extra sound after happy come only sometimes, so they are not in it.
+Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the listening counts as a pilot. Every clip name matches a row in the CSV files in `data/`. A few numbers have no file there: the first search for strange text, the 12 retries of the stuck clip, and the round brackets. For Sarvam: the request IDs are next to the bugs. The text, voice and time of each are in `data/proof.csv`, and `data/guard_voice.csv` has one for each of its 144 clips. The stuck note and the extra sound after happy come only sometimes, so they are not in it.
 
 | Bug | How bad | How often | Until it is fixed |
 |---|---|---|---|
@@ -31,6 +31,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Fix that works today:** `allow(reply, ["sad"])` from [`guard.py`](guard.py) between the model and the voice. All 81 replies that had broken became clean. A better prompt did not do it.
 - **Idea:** let the API take a list of allowed tags for each request.
 - **Files:** `caller.csv`, `caller_voice.csv`. Run `calls/caller.py`, then `calls/caller_voice.py`.
+- **Request IDs:** `20261228_e2fc60b7-8b37-4a0f-917d-d14a930cd7d8`, `20261228_0457c42a-7b60-45ae-ac80-c406c37828c0`, `20261228_094bc848-aa54-4807-b2b6-d462abe32fde`, `20261228_1f4c7770-ef7a-473d-bd05-2e30bcfbef58`
 
 ## A bold NOT disappears
 
@@ -42,6 +43,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **After `guard.py`:** we said twelve such lines again. The word was there in 72 of 72 clips.
 - **Idea:** read styled letters as plain ones, as Unicode's own NFKC rule does, and warn when a word is left out.
 - **File:** `guard_voice.csv` has each line before and after `guard.py`.
+- **Request IDs:** `20261228_38d3f99c-72b5-4a58-bfb5-774af8690db3`, `20261228_1c9ae699-bb03-4948-a18a-067a6fad930e`, and one for each other clip in the file.
 
 ## A customer can type the laugh
 
@@ -55,6 +57,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Until there is a fix:** use [`guard.py`](guard.py). Deleting `<`, `>`, `[` and `]` is not enough, although we said so here until 28 December. The voice also obeys round brackets: `राहुल (LAUGH) जी` added 0.5 to 1.4 s of sound that is not a word in 6 of 6 clips, and `(whisper)` made the whole sentence 7 to 13 dB quieter in 6 of 6. A script measured this, nobody has listened yet.
 - **Idea:** a setting that turns tags off, or a way to mark part of the text as plain words.
 - **Files:** `customer_sounds.csv`, `answers_sounds.csv`, `customer_text.csv`, `answers_customer.csv`.
+- **Request IDs:** `20261228_85ea097c-933c-4ac5-bc0b-992ca9e13900`, `20261228_e8db45ec-4320-491d-bcaf-f2dcc0783521`, `20261228_0a1a5964-f613-4984-a2b8-70e89695b062`, `20261228_176c01ef-1f49-4ecd-830d-5cdd18b62bc8`
 
 ## 1. The voice can get stuck, and a perfect word score hides it
 
@@ -73,6 +76,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Got:** in the first blind round on plain lines, the asked emotion was heard in 9 of 16 happy clips, 5 of 15 angry, 5 of 11 fear and 1 of 9 sad. In a second round with two other voices it was 6 of 20 happy and 2 of 20 angry. Most misses sounded neutral, except sad, where only half did.
 - **How the clips were picked:** in the first round, 24 of 58 were clips our script had flagged. The second round used every happy and angry clip of its two voices.
 - **Files:** `answers.csv`, `answers_scenes.csv`.
+- **Request IDs:** `20261228_50c32399-c648-4b97-8eac-f8c62ab8b3c3`, `20261228_a319ebf6-86b3-4d03-a280-2004299cf633`
 
 ## 3. The feeling is clear only next to another clip
 
@@ -101,6 +105,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Way around it:** write the English word in Hindi letters.
 - **Idea:** say in the warning which words could not be checked, and why.
 - **Files:** `results.csv`, `warnings.csv`.
+- **Request IDs:** `20261228_a098a537-61c4-4e31-9a61-4dd818abc508`, `20261228_4d3c11ae-9f27-4f53-b64c-6040d4f01fd6`
 
 ## 6. Text in angle brackets is read aloud
 
@@ -112,6 +117,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Why it matters:** these are common mistakes, and here the customer hears them.
 - **Idea:** warn when text in angle brackets is not a known tag, or do not read it. Take `<neutral>` as "no feeling".
 - **Files:** `odd_tags.csv`, `odd_text.csv`.
+- **Request IDs:** `20261228_a42c4c1b-f126-460e-9a47-08e82ad16cfb`, `20261228_24d9dedb-5588-48b1-ad99-ae4f0595369b`, `20261228_d4952b75-225d-42ed-94a4-a91cc75db911`, `20261228_020283b9-85e3-4b55-b055-da476626e945`, `20261228_d803e1fa-a618-4fd3-8460-811367367be3`, `20261228_cec85292-c045-496c-8dff-a757dcc24a7e`, `20261228_8dd4e807-301e-487b-b86d-e88433de8b65`, `20261228_c8f32a54-a634-47f9-9735-4a2325f4c544`
 
 ## 7. A time range loses its "to"
 
@@ -120,6 +126,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Careful version:** `दुकान सुबह 10:30 से शाम 6:45 तक खुली है।` was right in 6 of 6.
 - **Also found by:** [Bulbul Says](https://github.com/brightyorcerf/sarvam-hackathon), another entry, for ranges like "5-10 ml". They report that Sarvam's older voice reads those right.
 - **File:** `odd_text.csv`.
+- **Request IDs:** `20261228_dfb902b4-9975-4acf-9141-f3b9d58758cc`, `20261228_12a31c86-dc51-4664-a5d0-ea76d43dde6c`
 
 ## 8. Look-alike letters disappear from a code
 
@@ -127,6 +134,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Got:** "Your code is 47" in 6 of 6 clips, with no warning. With normal letters, "A B C 47" was right in 6 of 6.
 - **Idea:** read them as the letters they look like, or warn that some text was left out.
 - **File:** `odd_text.csv`.
+- **Request IDs:** `20261228_42d56a76-3c4b-45ba-8177-3b5c679c50b8`, `20261228_7c7a5e7d-67b8-4bc6-89e8-5ed53bcb1d72`
 
 ## 9. A tag on every word makes 2 seconds last 20
 
@@ -135,6 +143,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Why low:** few people write this. But the words are right, so a test that only checks words would pass it.
 - **Idea:** say in the docs how many tags one line can take.
 - **File:** `odd_text.csv`.
+- **Request IDs:** `20261228_f57c9852-9675-4e55-97cc-efc0382d665b`, `20261228_071dd36a-18b1-4728-82bb-4a513c9bfab7`
 
 Speech to text and a script checked 6 to 9, in three voices with two takes each. Our listener did not hear these clips. `words/odd_text.py` makes them again.
 
