@@ -48,7 +48,7 @@ def run(script, args, folder, monkeypatch, seed=0):
 
 
 @pytest.mark.parametrize("script, args", [
-    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []), ("listen_faults", []), ("listen_again", []), ("listen_changed", []), ("listen_news", []), ("listen_sounds", []), ("listen_word", []),
+    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []), ("listen_faults", []), ("listen_again", []), ("listen_changed", []), ("listen_news", []), ("listen_sounds", []), ("listen_word", []), ("listen_caller", []),
     ("listen_scenes", ["scenes"]), ("listen_scenes", ["pieces"]), ("listen_scenes", ["fixes"]), ("listen_scenes", ["voices"]),
 ])
 def test_other_answers_same_screen(script, args, tmp_path, monkeypatch):
@@ -60,6 +60,7 @@ def test_other_answers_same_screen(script, args, tmp_path, monkeypatch):
 def test_check_listen_same_screen(tmp_path, monkeypatch):
     import check
 
+    monkeypatch.setattr(check, "sound_id", lambda clip: "")
     monkeypatch.setattr(check, "main", lambda: check.listen(check.rows_for("some_voice", "hi-IN"), sys.argv[1]), raising=True)
     runs = []
     for n in range(20):
