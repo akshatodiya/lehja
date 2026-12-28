@@ -1,0 +1,26 @@
+listener,clip,heard,note
+L1,01_fear_1,neutral,
+L1,02_sad_3,happy,little sad
+L1,01_sad_3,neutral,
+L1,01_fear_3,fear,little fear
+L1,03_fear_3,neutral,
+L1,scenes/language_hi_05_fear_1,fear,
+L1,scenes/language_hi_07_neutral_2,neutral,
+L1,09_happy_3,happy,
+L1,10_neutral_2,neutral,
+L1,scenes/language_en_08_sad_2,neutral,
+L1,05_sad_1,neutral,sounded both little fear & little sad
+L1,03_happy_2,happy,
+L1,04_happy_3,neutral,
+L1,02_angry_3,neutral,
+L1,02_fear_2,fear,
+L1,scenes/language_hi_04_sad_2,neutral,
+L1,04_happy_2,happy,
+L1,02_neutral_3,neutral,
+L1,scenes/language_en_05_angry_2,angry,
+L1,07_happy_3,happy,
+L1,03_angry_3,neutral,
+L1,scenes/language_en_06_neutral_2,neutral,
+L1,02_neutral_2,neutral,
+L1,09_angry_1,neutral,
+L1,06_angry_2,neutral,

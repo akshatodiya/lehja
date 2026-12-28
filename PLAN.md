@@ -79,7 +79,7 @@ Added on 28 December, before running it. The stuck voice came from listening. No
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.
 - **Part 2: our guess was wrong.** The asked emotion was heard in 3 of 20 clips from the wide-gap voice (`kavya_hi_conversational`) and 5 of 20 from the small-gap one (`ashok_hi_character`). 31 of 40 sounded neutral.
-- **Part 3:** on 28 December.
+- **Part 3:** same answer in 18 of 25 clips (72%), kappa 0.48. That is above our "low" line of 0.4, and close to the 70% of CREMA-D raters. All five angry clips got the same answer as the first time, four of them neutral.
 - **Part 4:** right 21 of 24 times, 7 of 8 for each kind, exact two-sided p = 0.0003. We guessed right for angry against neutral, and wrong for angry against happy, which was far better than half. One answer was "second" when typed, and the listener called it "not sure" before seeing any result. We count it as wrong. Our reading of it, "too weak to name", was itself wrong: the change is large when measured. Part 5 follows from that.
 - **Part 5:** the asked feeling was heard in 4 of 18 clips alone and 9 of 18 after the normal voice, as we guessed. Anger went from 2 of 6 to 5 of 6. In five voice and feeling pairs only the second half was right, in none only the first: exact p = 0.06, so this is a strong hint and not proof. All 12 neutral clips were called neutral. One clip was typed as happy with the note "little sad". We left it as typed.
 - **Part 6:** our listener named anger in 8 of 10 real angry clips, which passes the rule we set (7 or more). Over all 25 clips, 20 matched. So the 2 of 20 in part 2 is not just a strict listener.
@@ -87,7 +87,8 @@ Added on 28 December, before running it. The stuck voice came from listening. No
   - **Pairs:** UTMOST passes every change, at most 4 of 120 winners moved. emotion2vec moved in 5 to 14 of 120 and passes only volume, and phone when both clips are changed. The totals hardly move: emotion2vec picks angry over neutral in 38 to 40 of 40 pairs, whatever we change.
   - **Real actors:** on a phone line emotion2vec named 3 of 10 sad clips. Without it, 10 of 10. Few clips, so an early sign.
   - **Our guesses:** right that volume does not move emotion2vec. Wrong that the phone line breaks both judges, UTMOST passed with exactly 1 in 20. Pairs moved less than single answers, except for emotion2vec with the hiss (14 of 120 pairs, 16 of 160 clips).
-  - **Still open:** our listener has to say if the feeling really stays the same.
+  - **Our listener, first round:** the feeling stayed the same in 10 of 10 changed clips. But they also said "same" for 4 of 5 pairs where we asked the voice for neutral and then angry, and "not sure" for the fifth. So this round cannot show that they would notice a real difference.
+- **Part 8:** nothing new. Our listener heard no fault in any of the 30 clips, flagged or not. On flat tops no AI clip was worse than the real actors, and no long clip turned into another person (0 of 44). We did not plant a known fault, so a very small one could have been missed. The stuck voice is still the only hidden fault we know of.
 
 ## Changes after this was written
 
@@ -102,3 +103,5 @@ Added on 28 December, before running it. The stuck voice came from listening. No
 - So the listener hears 30 clips, not all 59 flagged ones: the five worst clicks, the five worst gaps, all five loud edges and 15 clips without a flag.
 
 28 December, part 7, after the judges and before the listening: ten changed clips are mixed with five pairs where the feeling really is different, so that "same" is not always the right answer.
+
+28 December, part 7, after the first listening round and before the second: ten more pairs. Five are a real actor, first neutral and then angry, where a crowd heard both feelings. Five are new changed clips. Rule, set now: if the listener says "different" for at least four of the five actor pairs, their "same" counts. If not, we drop the listening from this part.
