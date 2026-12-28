@@ -14,8 +14,16 @@ let round, at, sound, choose, timer;
 const shuffle = list => list.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 const line = clip => clip.meaning || clip.text;
 
+// Everybody hears these ten first, so each gets many ears. Drawn at random (seed 28): 4 angry, 2 sad, 2 happy, 2 neutral, no line twice
+const PANEL = ["g25", "g22", "g64", "g44", "g30", "g01", "g23", "g70", "g46", "g26"];
+
 // Fear has the fewest different lines, so it picks first; no line comes twice in a round
 function deal() {
+  if (!heard.size) {
+    const first = DATA.game.filter(c => PANEL.includes(c.file.slice(6, 9)));
+    first.forEach(c => heard.add(c));
+    return shuffle(first).map(clip => ({clip}));
+  }
   const used = new Set();
   const clips = FEELINGS.slice(0, 5).reverse().flatMap(f => {
     const pool = shuffle(DATA.game.filter(c => c.asked === f)).sort((a, b) => heard.has(a) - heard.has(b)), picked = [];
@@ -121,6 +129,7 @@ function start() {
   ask();
 }
 $("go").onclick = start;
+if (location.search === "?play") start();
 
 addEventListener("keydown", event => {
   if (stage.dataset.scene !== "play" || event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
