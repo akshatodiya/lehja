@@ -4,372 +4,286 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lehja: The Art of Tone</title>
-<meta name="description" content="Can an AI voice carry emotion, and can AI judges hear it? Listen, guess, and compare your ear with a machine.">
+<meta name="description" content="We asked an AI voice to speak with feeling. Listen, name the feeling, and see whether you hear like an AI judge or like our listener.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;800&display=swap">
-<style>
-:root{--bg:#eef2f1;--card:#fff;--ink:#14211f;--soft:#50625e;--line:#cfdad7;--you:#a8325e;--ai:#17697a;--second:#85650f;--angry:#c8352b;--happy:#b07a00;--sad:#2563c9;--fear:#7a4bb5;--on:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1716;--card:#182321;--ink:#e8f0ee;--soft:#9db0ab;--line:#2d3d3a;--you:#f08bb0;--ai:#6cc5d8;--second:#e3bd5b;--angry:#f0705f;--happy:#e0ab2e;--sad:#6aa5f2;--fear:#b790ea;--on:#0f1716}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Anek Devanagari",system-ui,sans-serif}
-main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}
-header{padding-top:40px}
-.word{font-size:clamp(84px,22vw,176px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0 0 4px -4px}
-h1{font-size:26px;font-weight:600;line-height:1.25;margin:0 0 12px}
-h2{font-size:28px;font-weight:600;line-height:1.25;margin:72px 0 8px;text-wrap:balance}
-h3{font-size:21px;font-weight:600;line-height:1.3;margin:0 0 6px;text-wrap:balance}
-p{margin:0 0 14px;max-width:62ch}
-.soft{color:var(--soft)}
-.small{font-size:15.5px}
-a{color:inherit;text-underline-offset:3px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:20px}
-button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;padding:12px 14px 8px;min-height:46px;cursor:pointer}
-button:hover:not(:disabled){border-color:var(--ink)}
-:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
-button.main{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
-.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
-.player{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 16px}
-.player{position:relative}.time{flex:none;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:4.6em;text-align:right}
-.player .icon{flex:none;width:0;height:0;border-left:15px solid;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:3px}
-.player.on .icon{width:14px;height:16px;border:solid;border-width:0 5px;margin:0 2px}
-.bars{flex:1;display:flex;align-items:center;gap:2px;height:46px;min-width:0}
-.bars i{flex:1;background:var(--soft);opacity:.55;border-radius:2px;min-height:3px}
-.bars i.past{background:var(--ink);opacity:1}
-.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
-.choices button.mine{background:var(--you);border-color:var(--you);color:var(--on);font-weight:600}
-@media (max-width:430px){.choices{grid-template-columns:repeat(2,1fr)}}
-.reveal{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
-.reveal dl,.score{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0 0 14px}
-dt{color:var(--soft)}dd{margin:0;font-weight:600}
-.you{color:var(--you)}.ai{color:var(--ai)}
-.meter{margin:14px 0}
-.meter div.track{height:14px;background:var(--bg);border-radius:4px;margin-top:4px}
-.meter div.fill{height:100%;border-radius:0 4px 4px 0}
-.meter b{font-size:20px}
-.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin:14px 0}
-.plots figure{margin:0}.plots figcaption{font-weight:600;margin-bottom:4px}
-.plots svg{display:block;width:100%;height:auto}
-.plots text{font:14px "Anek Devanagari",system-ui,sans-serif;fill:var(--soft)}
-.plots .name{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}
-.grid{stroke:var(--line)}
-.angry{fill:var(--angry)}.happy{fill:var(--happy)}.sad{fill:var(--sad)}.fear{fill:var(--fear)}
-.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:4px 24px;margin:22px 0 6px;padding:0;list-style:none}
-.short li{border-top:2px solid var(--ink);padding-top:10px;font-size:16px;line-height:1.4}
-.short b{display:block;font-size:32px;font-weight:800;line-height:1.15}
-.gaps{display:grid;grid-template-columns:auto 1fr auto;gap:6px 14px;align-items:center;margin:14px 0;font-size:16px}
-.gaps i{height:12px;border-radius:0 4px 4px 0;background:var(--angry)}.gaps i.no{background:var(--soft)}
-.more{margin-top:24px}.more summary{cursor:pointer;font-weight:600;font-size:20px;padding:10px 0}
-.example{margin-top:12px}.example p{margin-top:8px}
-footer{margin-top:72px;padding-bottom:56px;border-top:1px solid var(--line);padding-top:22px}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600&family=Anek+Latin:wght@400;500;600&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="game.css">
+<link rel="stylesheet" href="story.css">
 </head>
 <body>
-<header>
-  <div class="word" lang="hi">लहजा</div>
-  <h1>Lehja: The Art of Tone</h1>
-  <p>Lehja means tone of voice. Not what you say, but how you say it. We asked Sarvam's latest TTS model to speak with feeling, then asked two kinds of judges what they heard: a person and an AI. They often disagree. Which one are you closer to?</p>
-  <ul class="short" id="short"></ul>
-  <p class="small soft">A pilot with one listener. <a href="#found">All findings</a></p>
-</header>
 <main>
-  <section class="card" id="game" aria-live="polite"></section>
+  <section class="stage paper" id="game" data-scene="intro" aria-label="Guess the feeling">
+    <header class="top label">
+      <span>Lehja means tone of voice</span>
+      <span class="wide">A pilot with one listener</span>
+      <a href="#story">What we found</a>
+    </header>
 
-  <h2 id="found">What we found</h2>
-  <p class="soft">AI judges are a quick way to score an AI voice. Before trusting one, we checked it against people.</p>
+    <div class="face" id="face" aria-hidden="true"></div>
 
-  <section class="card">
-    <h3>The AI judge hears anger that our listener doesn't</h3>
-    <p>We asked two Hindi voices to sound angry on plain lines. Then the AI judge and our listener each named the feeling, one clip at a time:</p>
-    <div id="angry"></div>
-    <p class="soft small" id="angry-note"></p>
-    <p id="strict"></p>
-    <p>The judge called both of these angry. Our listener heard no feeling in them.</p>
-    <div id="ex-angry"></div>
+    <div class="scene intro">
+      <h1><span class="display" lang="hi">लहजा</span> <span class="title art"><span class="sr">Lehja: </span>The Art of Tone</span></h1>
+      <button class="btn hear go" id="go" type="button">Play the first voice</button>
+      <p class="lede say">We asked Sarvam's latest TTS model to speak with feeling. Name what you hear in 10 short clips. Headphones help.</p>
+    </div>
+
+    <div class="scene play" id="play"></div>
+    <div class="scene end" id="end"></div>
+    <p class="sr" role="status" id="status"></p>
   </section>
+<div id="story">
 
-  <section class="card">
-    <h3>The feeling is hard to name alone, and easy to hear side by side</h3>
-    <p id="pair-text"></p>
-    <div id="pairs"></div>
-    <p id="pair-more"></p>
-    <div id="normal"></div>
-    <p class="soft small" id="normal-note"></p>
-    <p>Try it. Which of these two sounds more angry?</p>
-    <div id="ex-pair"></div>
-  </section>
+<section class="open wrap">
+  <h2 class="big" data-lines>An AI judge is a quick way to score an AI voice.</h2>
+  <p class="big then" data-lines>So we tested the judge.</p>
+  <p class="lede">Four tests, most with clips you can play. <strong>This is a pilot with one listener.</strong></p>
+</section>
 
-  <section class="card">
-    <h3>Two AI judges give opposite verdicts on anger, until they compare</h3>
-    <p>We gave 30 angry clips from our first voice to two AI judges. UTMOST, the second one, learned from 262 people rating emotional AI voices. How many did each one call angry?</p>
-    <div id="flip"></div>
-    <p id="flip-text"></p>
-    <p class="soft small" id="flip-note"></p>
-    <p>Then both judges got the same 30 clips again, now next to a happy clip with the same line and voice. Each angry clip meets three happy ones, which makes 90 pairs. Which of the two is angrier?</p>
-    <div id="versus"></div>
-    <p id="versus-text"></p>
-    <p class="soft small" id="versus-note"></p>
-    <p>Comparing does not settle everything. For happy in <a href="https://github.com/akshatodiya/lehja/blob/main/reports/simran_enhi_companion_en.md">an English voice</a>, one judge was right in 20 of 20 pairs and the other in only 12. When they still disagree, a person has to listen.</p>
-    <p id="both"></p>
-  </section>
+<section class="found" id="found" aria-label="What we found">
+  <div class="pin">
+    <svg class="thread" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-80 650C180 820 330 560 480 400S820 90 960 330 1180 720 1520 300"/></svg>
+    <nav class="list" aria-label="The four tests">
+      <ol>
+        <li><a href="#test-1"><span class="label">Test 1</span>The judge hears anger our listener doesn't</a></li>
+        <li><a href="#test-2"><span class="label">Test 2</span>Two judges, opposite verdicts</a></li>
+        <li><a href="#test-3"><span class="label">Test 3</span>Hard alone, easy side by side</a></li>
+        <li><a href="#test-4"><span class="label">Test 4</span>A faint hiss changes its mind</a></li>
+      </ol>
+      <p class="label">A pilot with one listener</p>
+    </nav>
 
-  <section class="card">
-    <h3>Add a faint hiss, and the judge changes its mind</h3>
-    <p>We took one angry clip and put a faint hiss under it. The voice is the same recording. The judge, emotion2vec, was over 99.9% sure both times:</p>
-    <div id="ex-moved"></div>
-    <p>So we did this to 160 AI clips, with five small changes a caller would hardly care about. How often did the judge change its answer?</p>
-    <div id="moved"></div>
-    <p id="moved-text"></p>
-    <p class="soft small" id="moved-note"></p>
-  </section>
+    <div class="show">
+      <article class="finding">
+        <header>
+          <p class="number">{ear_angry_first} <small>vs</small> {ear_angry_person}</p>
+          <h3>The AI judge hears anger that our listener doesn't</h3>
+          <p>We asked two Hindi voices to sound angry on plain lines. Then the judge and our listener each named the feeling, one clip at a time.</p>
+        </header>
+        <figure>
+          <div class="crowds">
+            <div><div class="marks" data-marks="ear_angry_first ear_angry"></div><p><b>AI judge</b> heard anger in {ear_angry_first} of {ear_angry}</p></div>
+            <div><div class="marks" data-marks="ear_angry_person ear_angry"></div><p><b>Our listener</b> heard anger in {ear_angry_person} of {ear_angry}</p></div>
+          </div>
+          <figcaption>The judge called both of these angry. Our listener heard no feeling in them.</figcaption>
+          <div class="two"><div data-clip="angry 0"></div><div data-clip="angry 1"></div></div>
+        </figure>
+        <details class="fold">
+          <summary>How we know</summary>
+          <div class="leaf">
+            <p>The marks are counts, not clip by clip. The AI judge is emotion2vec. For more clips like these: AI judge {ear_angry_first~ear_angry}, our listener {ear_angry_person~ear_angry}.</p>
+            <p>In our first round, with other voices: AI judge {angry_judge} of {angry}, listener {angry_person} of {angry}.</p>
+            <p>UTMOST, a second AI judge, heard anger in {ear_angry_listener} of the {ear_angry} clips. Even two judges that agree are not enough: both called {ear_both} of these clips angry, and our listener heard anger in <span data-none="ear_both_heard"></span> of those {ear_both}.</p>
+            <p>Is our listener just hard to please? It does not look like it. With real actors (American, in English), where a crowd had agreed on the feeling, our listener heard anger in {real_angry_heard} of {real_angry} angry clips.</p>
+          </div>
+        </details>
+      </article>
 
-  <section class="card">
-    <h3>If you test an AI voice, do this</h3>
-    <p><strong>1. Do not trust one AI judge that names the feeling.</strong> Another judge may say the opposite.</p>
-    <p><strong>2. Ask the judge to compare two clips</strong> of the same line and voice. For angry, our two judges then agreed with each other and with our listener.</p>
-    <p><strong>3. Then play single clips to a few people who do not know the voice.</strong> That is how users will hear it, and only people can tell you if the feeling comes through.</p>
-  </section>
+      <article class="finding">
+        <header>
+          <p class="number">{tts_angry_first} <small>vs</small> {tts_angry_listener}</p>
+          <h3>Two AI judges give opposite verdicts, until they compare</h3>
+          <p>Of {tts_angry} other angry clips, one judge called {tts_angry_first} angry and the other {tts_angry_listener}. Then each had to pick the angrier of two clips. Now they agree: {versus_emotion2vec_happy} and {versus_utmost_happy} of {versus}.</p>
+          <p class="limit">Comparing shows a difference, not a feeling.</p>
+        </header>
+        <figure class="slope" id="slope">
+          <div class="field">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <p class="tip a"><b>{tts_angry_first} of {tts_angry}</b>emotion2vec</p>
+            <p class="tip b"><b>{tts_angry_listener} of {tts_angry}</b>UTMOST</p>
+            <p class="tip a right"><b>{versus_emotion2vec_happy} of {versus}</b>emotion2vec</p>
+            <p class="tip b right"><b>{versus_utmost_happy} of {versus}</b>UTMOST</p>
+            <p class="half label">guessing gives half</p>
+            <button class="btn" type="button">Let them compare</button>
+          </div>
+          <div class="axis"><p><b>One clip alone</b>Clips it calls angry</p><p class="right"><b>Two clips together</b>Pairs where it picks the angry one</p></div>
+        </figure>
+        <details class="fold">
+          <summary>How we know</summary>
+          <div class="leaf">
+            <p>These are {tts_angry} clips from our first voice. UTMOST learned from 262 people rating emotional AI voices. Alone: emotion2vec {tts_angry_first~tts_angry}, UTMOST {tts_angry_listener~tts_angry}. A report using only the first judge would say angry works. A report using only the second would say it fails. UTMOST called {tts_angry_happy} of the {tts_angry} angry clips happy.</p>
+            <p>For the pairs, each of the same {tts_angry} clips meets three happy ones with the same line and voice, which makes {versus} pairs. A judge picks the clip it gives the higher angry score. We used every possible pair, so clips repeat and we give no range. In eight new voices: emotion2vec {versus_emotion2vec_happy_new} and UTMOST {versus_utmost_happy_new} of {versus_new}.</p>
+            <p>Comparing does not settle everything. For happy in <a href="https://github.com/akshatodiya/lehja/blob/main/reports/simran_enhi_companion_en.md">an English voice</a>, one judge was right in 20 of 20 pairs and the other in only 12. When they still disagree, a person has to listen.</p>
+            <p>Which judge is closer to people? On {actors} actor clips, UTMOST gave the crowd's answer on {actors_listener}% and emotion2vec on {actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on {flat_first} of {actors_flat}, UTMOST on {flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.</p>
+          </div>
+        </details>
+      </article>
 
-  <section class="card">
-    <h3>What this does not prove</h3>
-    <p><strong>We had one listener.</strong> Other people may hear more or less feeling in the same clips. Real anger was easy for our listener to hear, but that does not make one person a crowd. <span id="again"></span></p>
-    <p><strong>Comparing shows that two clips differ, not that either one moves you.</strong> A judge or a person could pick the higher or sharper voice without feeling any anger in it.</p>
-  </section>
+      <article class="finding">
+        <header>
+          <p class="number">{pairs_right} <small>of</small> {pairs}</p>
+          <h3>Hard to name alone, easy to hear side by side</h3>
+          <p>Alone, our listener heard anger in {ear_angry_person} of {ear_angry} clips. With two clips of the same line and voice, they found the more angry or more sad one {pairs_right} times out of {pairs}. Guessing gives 12.</p>
+          <p class="limit">Comparing shows that two clips differ, not that either one moves you.</p>
+        </header>
+        <figure class="pair" id="pair">
+          <figcaption>Which one sounds more angry?</figcaption>
+          <div class="two"></div>
+          <p class="answer" role="status"></p>
+        </figure>
+        <details class="fold">
+          <summary>How we know</summary>
+          <div class="leaf">
+            <p>Pairs from eight voices. Angry against happy: {pairs_happy} of {pairs_kind} right. Angry against neutral: {pairs_neutral} of {pairs_kind}. Sad against neutral: {pairs_sad} of {pairs_kind}. Each is {pairs_happy~pairs_kind}.</p>
+            <p>So the model does change its voice, and not by a little: angry is 2 to 8 semitones higher than neutral, depending on the voice. But alone, that can pass for a person who simply has a high, sharp voice.</p>
+            <p>So we tried one more thing: before some clips, our listener first heard the person's normal voice. The asked feeling was heard in {alone_right} of {alone} clips alone ({alone_right~alone}) and in {after_right} of {after} after the normal voice ({after_right~after}). These were angry, happy and sad clips in six voices. Anger alone went from {alone_angry} to {after_angry} of {after_angry_of}. All {calm_right} neutral clips still sounded neutral.</p>
+            <p>It went the way we guessed, but with so few clips it could still be luck (p = 0.06).</p>
+          </div>
+        </details>
+      </article>
 
-  <section class="card">
-    <h3>The AI judge names a feeling even where people hear none</h3>
-    <p>Is this only about AI voices? We tried the judge on real actors, who said plain sentences in a given emotion. How often did each one name that emotion?</p>
-    <div id="human"></div>
-    <p class="soft small" id="human-note"></p>
-    <div id="ex-human"></div>
-  </section>
+      <article class="finding night">
+        <header>
+          <p class="number">{moved} <small>of</small> {moved_of}</p>
+          <h3>Add a faint hiss, and the judge changes its mind</h3>
+          <p>We made five small changes to {moved_of} AI clips. In {moved} of them, at least one change moved the judge's answer.</p>
+        </header>
+        <figure id="hiss">
+          <div class="sign" aria-hidden="true"><span class="lit-angry">angry</span><span class="lit-neutral">neutral</span></div>
+          <p class="verdict"><span role="status"></span> It was over 99.9% sure both times.</p>
+          <div class="desk">
+            <div class="player"><button class="btn" type="button" aria-label="Play the clip on repeat"></button></div>
+            <button class="switch" type="button" role="switch" aria-checked="false"><i></i>Faint hiss</button>
+          </div>
+          <p class="line"></p>
+        </figure>
+        <div class="changes">
+          <p class="label">Answers changed, out of {moved_of}</p>
+          <dl id="changes"></dl>
+        </div>
+        <details class="fold">
+          <summary>How we know</summary>
+          <div class="leaf">
+            <p>The sign shows one angry clip. The voice is the same recording both times, and the judge is emotion2vec. The five are changes a caller would hardly care about. For more clips like these: quieter {moved_quieter~moved_of}, hiss {moved_hiss~moved_of}, MP3 {moved_mp3~moved_of}, a second of silence at the end {moved_silence~moved_of}, phone line {moved_phone~moved_of}.</p>
+            <p>In {moved_sure} of the {moved} clips the judge had been over 90% sure before. UTMOST, the second judge, moved in {moved_listener}. Comparing holds up better: next to a neutral clip, emotion2vec still picked the angry one in {still_low} to {still_high} of {still_of} pairs, whatever we changed.</p>
+            <p>Asked twice about an unchanged clip, both judges gave the same answer every time.</p>
+            <p>We tried to check by ear that the feeling stays the same. Our listener said yes for all 15 clips, but in the same test they noticed only 2 of 5 real changes of feeling by actors, so we do not count it. The page plays smaller copies of the clips the judge heard.</p>
+          </div>
+        </details>
+      </article>
+    </div>
+  </div>
+  <i class="mark" id="test-1"></i><i class="mark" id="test-2"></i><i class="mark" id="test-3"></i><i class="mark" id="test-4"></i>
+</section>
 
-  <section class="card">
+<section class="stuck wrap" id="stuck">
+  <h2 class="huge then" data-lines>“like a mosquito”</h2>
+  <div class="held" data-clip="stuck 0"></div>
+  <div class="cols">
     <h3>A perfect word score can hide a stuck voice</h3>
-    <p>We asked for a sad line of about 3 seconds and got 10.8. After the first word the voice stays on one note, "like a mosquito", as our listener put it. Speech to text still wrote every word correctly, so a test that only checks words calls this clip perfect.</p>
-    <div id="ex-stuck"></div>
-    <p class="soft small">It happened once in 1,219 clips, and not again when we asked 12 more times. That sounds rare, until an agent takes thousands of calls. Our harness now looks for any note held over 1 second. Real actors never passed 0.64 seconds in 200 clips.</p>
-  </section>
+    <p>We asked for a sad line of about 3 seconds and got 10.8. After the first word the voice stays on one note, “like a mosquito”, as our listener put it. Speech to text still wrote every word correctly, so a test that only checks words calls this clip perfect.</p>
+    <div>
+      <p>It happened once in 1,219 clips, and not again when we asked 12 more times.</p>
+      <details class="fold"><summary>Why it matters</summary><div class="leaf"><p>That sounds rare, until an agent takes thousands of calls. Our harness now looks for any note held over 1 second. Real actors never passed 0.64 seconds in 200 clips.</p></div></details>
+    </div>
+  </div>
+</section>
 
-  <section class="card">
-    <h3>Happy can add a laugh nobody asked for</h3>
-    <p id="happy"></p>
-    <div id="ex-happy"></div>
-  </section>
+<section class="also wrap" id="also">
+  <h2 class="big" data-lines>Smaller findings</h2>
 
-  <section class="card">
+  <article class="actors">
+    <h3>With real actors too, the judge names a feeling where people hear none</h3>
+    <p>Actors said plain sentences in a given emotion. How often was it named, from sound alone?</p>
+    <dl class="shares" id="human"></dl>
+    <p class="soft">The judge may have met these clips in training, which would lift its score.</p>
+    <div class="two"><div data-clip="human 0"></div><div data-clip="human 1"></div></div>
+    <details class="fold"><summary>How we know</summary><div class="leaf">
+      <p>{human_clips} random CREMA-D clips, each with votes from at least 7 people. AI judge {human_judge_n~human_clips}, people {human_crowd_n~human_clips}.</p>
+      <p>On {flat} emotional clips most people heard neutral, and the judge still named the actor's emotion on {flat_judge} of them. The judge and the crowd gave the same answer on only {human_agree}%. People could also pick disgust.</p>
+    </div></details>
+  </article>
+
+  <article class="person">
     <h3>What works: it stays the same person</h3>
-    <p id="same"></p>
-    <div id="ex-same"></div>
-  </section>
+    <p>Our listener checked emotional clips against the same voice speaking neutrally. {same} of {same_of} sounded like the same person. Here is one voice, neutral and then angry:</p>
+    <div data-clip="same 0"></div><div data-clip="same 1"></div>
+    <details class="fold"><summary>How we know</summary><div class="leaf"><p>A speaker model compared the emotional clips with neutral ones and with five other voices. Our listener then checked 18 pairs: {same} of {same_of} emotional clips and {same_neutral} of 4 neutral ones sounded like the same person, and all {other} different voices were caught.</p></div></details>
+  </article>
 
-  <details class="more">
-    <summary>More tests: eight voices, words against voice, long text</summary>
-  <section class="card">
-    <h3>A wider gap on paper did not help the ear</h3>
-    <p>Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
-    <div class="plots" id="plots"></div>
-    <p class="soft small">Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral.</p>
-    <p>So we tried eight more voices. The bar is the gap between angry and happy.</p>
-    <div class="gaps" id="gaps"></div>
-    <p id="gap-text"></p>
-  </section>
-  <section class="card">
+  <article class="clash">
     <h3>When words and voice fight, the feeling often disappears</h3>
-    <p id="clash"></p>
-    <div id="ex-clash"></div>
-  </section>
-  <section class="card">
+    <div class="two"><div data-clip="clash 0"></div><div data-clip="clash 1"></div></div>
+    <p>We gave happy words a sad or angry voice, and sad words a happy or angry one. In {clash} clips heard so far, {clash_neutral} sounded neutral, the voice won {clash_voice} times and the words won <span data-once="clash_words"></span>. This is an early sign, not a result.</p>
+  </article>
+
+  <article class="laugh">
+    <h3>Happy can add a laugh nobody asked for</h3>
+    <div data-clip="happy 0"></div>
+    <p>{extra_happy} of {happy} happy clips had an extra breath or laugh after the last word.</p>
+    <details class="fold"><summary>How we know</summary><div class="leaf"><p>None of the other {rest} clips passed the same 0.2 second cutoff. On another happy clip, our listener said the laugh felt cut off from the line.</p></div></details>
+  </article>
+
+  <article class="voices">
+    <h3>A wider gap on paper did not help the ear</h3>
+    <p>The bar is the gap between angry and happy in eight more voices.</p>
+    <dl class="gaps" id="gaps"></dl>
+    <p>We guessed the voice with the widest gap would be the easiest to hear. We were wrong: our listener heard the asked emotion in {ear_wide} of {ear_wide_of} of its clips, and in {ear_small} of {ear_small_of} from the voice with the smallest gap.</p>
+    <details class="fold"><summary>How we know</summary><div class="leaf">
+      <p>In {voices_apart} of {voices} voices, angry and happy come apart in the measurements. Then our listener heard {ear} clips, blind, from the voice with the widest gap and the one with the smallest. {ear_neutral} of {ear} sounded neutral.</p>
+      <p>It started with our first two voices. Each dot is one Hindi clip, placed by how much higher and sharper it is than the same voice speaking neutrally. In the first voice, angry sits on top of happy. In the second, angry moves away.</p>
+      <div class="two" id="plots"></div>
+      <p>Large marks are averages. Sharper means more energy above 1 kHz, as when a person pushes their voice. In the first voice, the angry clips are not louder than neutral.</p>
+    </div></details>
+  </article>
+
+  <article class="early">
     <h3>Three more tests, still early</h3>
-    <p id="more-fade"></p>
-    <p id="more-turn"></p>
-    <p id="more-fixes"></p>
-  </section>
-  </details>
+    <p><strong>Long text.</strong> We put one emotion tag before six plain lines, then played single lines. All {fade_neutral} of {fade} sounded neutral, even the first line.</p>
+    <p><strong>Changing emotion inside a clip.</strong> A change to happy was heard {turn_happy} of {turn_happy_of} times, a change to angry or sad {turn_rest} of {turn_rest_of}.</p>
+    <p><strong>Making weak emotions stronger.</strong> We tried punctuation, another tag and another voice for sad, angry and fear. The feeling was heard in {fixes_heard} of {fixes} clips, so we have no fix to recommend yet.</p>
+  </article>
+</section>
 
-  <h2>How we tested</h2>
-  <p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said. The AI judge in the game is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen.</p>
-  <p><strong>We checked the checker too.</strong> A solver (Z3) proved that our word counter cannot hide a wrong word, for any line as long as ours. Another test runs every blind round with the answers shuffled and makes sure the screen never changes. That covers our code. An AI voice cannot be proved, only tested. <a href="https://github.com/akshatodiya/lehja/blob/main/prove.py">See the proof</a>.</p>
-  <p>We are not the first to test these judges. <a href="https://arxiv.org/abs/2603.16483">Earlier work</a> found that emotion models struggle with AI voices and often miss feeling that people hear, and <a href="https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf">another study</a> found that the same family of judge can still rank whole systems well. So our warning is about single clips. We did not find another test like this on Hinglish.</p>
-  <p><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. In the first round, half the clips were ones our script had flagged. The examples on this page were picked to show each finding. "Likely" ranges are 95% intervals for more clips like these, not for other listeners. Many clips share the same lines, so the true ranges are somewhat wider. We wrote the <a href="https://github.com/akshatodiya/lehja/blob/main/PLAN.md">rules for the voice test</a> before looking at it.</p>
-</main>
-<footer class="small soft">
-  <p>Code and method: <a href="https://github.com/akshatodiya/lehja">github.com/akshatodiya/lehja</a>. Built for the Sarvam Year-End Hackathon, Beta Testers track.</p>
-  <p>Actor clips and votes: <a href="https://github.com/CheyneyComputerScience/CREMA-D">CREMA-D</a> (Cao et al., 2014), Open Database License. Second judge: <a href="https://arxiv.org/abs/2612.00824">UTMOST</a>, CC BY-NC 4.0. Your guesses stay in this tab.</p>
+<section class="todo" id="do-this">
+  <div class="wrap">
+    <h2 data-lines>If you test an AI voice, do this</h2>
+    <ol>
+      <li><h3 class="huge">Do not trust one judge</h3><p>When it names the feeling, another judge may say the opposite.</p></li>
+      <li><h3 class="huge">Let it compare two clips</h3><p>Same line, same voice. For angry, our two judges then agreed with each other and with our listener.</p></li>
+      <li><h3 class="huge">Then ask a few people</h3><p>Play single clips to people who do not know the voice. That is how users will hear it, and only people can tell you if the feeling comes through.</p></li>
+    </ol>
+    <a class="btn" href="https://github.com/akshatodiya/lehja">Get the code</a>
+  </div>
+</section>
+
+<section class="limits wrap" id="limits">
+  <h2 data-lines>What this does not prove</h2>
+  <div>
+    <h3 class="big">We had one listener.</h3>
+    <p>Other people may hear more or less feeling in the same clips. Real anger was easy for our listener to hear, but that does not make one person a crowd. A day later, our listener gave the same answer on {again_same} of {again} clips.</p>
+  </div>
+  <div>
+    <h3 class="big">Comparing shows that two clips differ, not that either one moves you.</h3>
+    <p>A judge or a person could pick the higher or sharper voice without feeling any anger in it.</p>
+  </div>
+</section>
+
+<section class="method wrap" id="method">
+  <h2 data-lines>How we tested</h2>
+  <div>
+    <p class="lede"><strong>Read this as a pilot.</strong> One person did our listening, so their answers show where to look, not a final score. The examples on this page were picked to show each finding.</p>
+    <details class="fold"><summary>Lines and words</summary><div class="leaf"><p>Our main lines are everyday Hinglish and Hindi, checked with Sarvam 105B to make sure the words alone carry no feeling. Sarvam speech to text checks that every word was said.</p></div></details>
+    <details class="fold"><summary>Judge and listener</summary><div class="leaf"><p>The AI judge in the game is emotion2vec, an open speech emotion model. Listening was blind: the listener was not told which emotion was asked for. Two mistyped answers were corrected after a second listen. In the first round, half the clips were ones our script had flagged.</p></div></details>
+    <details class="fold"><summary>What “likely” means</summary><div class="leaf"><p>“Likely” ranges are 95% intervals for more clips like these, not for other listeners. Many clips share the same lines, so the true ranges are somewhat wider. We wrote the <a href="https://github.com/akshatodiya/lehja/blob/main/PLAN.md">rules for the voice test</a> before looking at it.</p></div></details>
+    <details class="fold"><summary>We checked the checker too</summary><div class="leaf"><p>A solver (Z3) proved that our word counter cannot hide a wrong word, for any line as long as ours. Another test runs every blind round with the answers shuffled and makes sure the screen never changes. That covers our code. An AI voice cannot be proved, only tested. <a href="https://github.com/akshatodiya/lehja/blob/main/prove.py">See the proof</a>.</p></div></details>
+    <details class="fold"><summary>Earlier work</summary><div class="leaf"><p>We are not the first to test these judges. <a href="https://arxiv.org/abs/2603.16483">Earlier work</a> found that emotion models struggle with AI voices and often miss feeling that people hear, and <a href="https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf">another study</a> found that the same family of judge can still rank whole systems well. So our warning is about single clips. We did not find another test like this on Hinglish.</p></div></details>
+  </div>
+</section>
+
+<footer class="night">
+  <div class="wrap">
+    <p>Code and method: <a href="https://github.com/akshatodiya/lehja">github.com/akshatodiya/lehja</a>. Built for the Sarvam Year-End Hackathon, Beta Testers track.</p>
+    <p>Actor clips and votes: <a href="https://github.com/CheyneyComputerScience/CREMA-D">CREMA-D</a> (Cao et al., 2014), Open Database License. Second judge: <a href="https://arxiv.org/abs/2612.00824">UTMOST</a>, CC BY-NC 4.0. Your guesses stay in this tab.</p>
+  </div>
+  <p class="display" lang="hi" aria-hidden="true">लहजा</p>
 </footer>
+
+</div>
+</main>
 <script src="data.js"></script>
-<script>
-const $ = id => document.getElementById(id), N = DATA.numbers;
-const FEELINGS = ["neutral", "happy", "sad", "angry", "fear", "not sure"];
-const audio = new Audio();
-let active = null;
-
-function el(tag, props = {}, ...kids) {
-  const e = Object.assign(document.createElement(tag), props);
-  e.append(...kids);
-  return e;
-}
-function stop() {
-  if (!active) return;
-  active.classList.remove("on");
-  active.querySelectorAll("i").forEach(b => b.classList.remove("past"));
-  active.querySelector(".time").textContent = active.dataset.length;
-  active = null;
-}
-function player(clip, name) {
-  const bars = el("span", {className: "bars", ariaHidden: "true"}, ...clip.bars.map(h => { const b = el("i"); b.style.height = 100 * h + "%"; return b; }));
-  const time = el("span", {className: "time", textContent: clip.seconds.toFixed(1) + " s"});
-  const button = el("button", {className: "player", ariaLabel: "Play " + name}, el("span", {className: "icon"}), bars, time);
-  button.onclick = event => {
-    const box = bars.getBoundingClientRect(), spot = (event.clientX - box.left) / box.width;
-    if (active === button && !audio.paused && event.detail && spot > 0 && spot < 1) { audio.currentTime = spot * audio.duration; return; }
-    const again = active === button && !audio.paused;
-    audio.pause(); stop();
-    if (again) return;
-    active = button; button.classList.add("on"); button.dataset.length = time.textContent;
-    audio.src = clip.file; audio.play().catch(stop);
-  };
-  return button;
-}
-audio.onended = stop;
-(function draw() {
-  if (active && audio.duration) {
-    const bars = active.querySelectorAll("i"), at = audio.currentTime / audio.duration * bars.length;
-    bars.forEach((b, i) => b.classList.toggle("past", i < at));
-    active.querySelector(".time").textContent = `${audio.currentTime.toFixed(1)} / ${active.dataset.length}`;
-  }
-  requestAnimationFrame(draw);
-})();
-
-let round, at, tally;
-const shuffle = list => list.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-function start() {
-  round = shuffle(FEELINGS.slice(0, 5).flatMap(f => shuffle(DATA.game.filter(c => c.asked === f)).slice(0, 2)));
-  at = 0; tally = {you: 0, ai: 0, sameAi: 0, sameUs: 0};
-  show();
-}
-function show() {
-  audio.pause(); stop();
-  const clip = round[at], reveal = el("div");
-  const choices = el("div", {className: "choices"}, ...FEELINGS.map((f, i) => el("button", {textContent: f, onclick: e => answer(f, e.currentTarget)})));
-  function answer(f, button) {
-    choices.querySelectorAll("button").forEach(b => b.disabled = true);
-    button.classList.add("mine");
-    tally.you += f === clip.asked; tally.ai += clip.judge === clip.asked; tally.sameAi += f === clip.judge; tally.sameUs += f === clip.listener;
-    const next = el("button", {className: "main", textContent: at + 1 < round.length ? "Next clip" : "See your score", onclick: () => ++at < round.length ? show() : finish()});
-    reveal.className = "reveal";
-    reveal.append(
-      el("dl", {}, el("dt", {textContent: "We asked for"}), el("dd", {textContent: clip.asked}),
-        el("dt", {textContent: "You heard"}), el("dd", {className: "you", textContent: f}),
-        el("dt", {textContent: "AI judge heard"}), el("dd", {className: "ai", textContent: clip.judge}),
-        el("dt", {textContent: "Our listener heard"}), el("dd", {textContent: clip.listener})),
-      el("p", {className: "soft small", textContent: `So far: you ${tally.you}, AI judge ${tally.ai}, out of ${at + 1}`}),
-      el("p", {}, el("span", {lang: clip.meaning ? "hi" : "en", textContent: clip.text}), clip.meaning ? el("span", {className: "soft", textContent: "  " + clip.meaning}) : ""), next);
-    next.focus({preventScroll: true});
-  }
-  $("game").replaceChildren(
-    el("div", {className: "row"}, el("h3", {textContent: "What do you feel in the voice?"}), el("span", {className: "soft small", textContent: `Clip ${at + 1} of ${round.length}`})),
-    el("p", {className: "soft small", textContent: "Headphones help. Judge the voice, not the words. You don't need to know Hindi."}),
-    player(clip, "the clip"), choices, reveal);
-  if ($("game").getBoundingClientRect().top < 0) $("game").scrollIntoView();
-}
-function finish() {
-  audio.pause(); stop();
-  const n = round.length;
-  $("game").replaceChildren(
-    el("h3", {textContent: tally.sameAi > tally.sameUs ? "You hear more like the AI judge" : tally.sameAi < tally.sameUs ? "You hear more like our human listener" : "You sit right between the person and the machine"}),
-    el("dl", {className: "score"},
-      el("dt", {textContent: "You named the asked emotion"}), el("dd", {className: "you", textContent: `${tally.you} of ${n}`}),
-      el("dt", {textContent: "The AI judge named it"}), el("dd", {className: "ai", textContent: `${tally.ai} of ${n}`}),
-      el("dt", {textContent: "You agreed with the AI judge"}), el("dd", {textContent: `${tally.sameAi} of ${n}`}),
-      el("dt", {textContent: "You agreed with our listener"}), el("dd", {textContent: `${tally.sameUs} of ${n}`})),
-    el("p", {className: "soft small", textContent: "A low score is not a bad ear. It can mean the feeling was never in the voice."}),
-    el("button", {className: "main", textContent: "Play 10 more", onclick: start}));
-}
-
-// Wilson 95% range: where the true rate probably lies, given this few clips
-function range(k, n) {
-  const p = k / n, z = 1.96, mid = p + z * z / (2 * n), wide = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)), all = 1 + z * z / n;
-  return `likely ${Math.round(100 * (mid - wide) / all)} to ${Math.round(100 * (mid + wide) / all)}%`;
-}
-function meters(id, rows) {
-  $(id).append(...rows.map(([label, k, n, colour, percent]) => {
-    const likely = id === "versus" ? "" : range(k, n) + "  ";
-    const share = 100 * k / n;
-    const fill = el("div", {className: "fill"}); fill.style.cssText = `width:${share}%;background:var(--${colour})`;
-    return el("div", {className: "meter"}, el("div", {className: "row"}, el("span", {textContent: label}), el("span", {}, el("span", {className: "soft small", textContent: likely}), el("b", {textContent: percent ? percent + "%" : `${k} of ${n}`}))), el("div", {className: "track"}, fill));
-  }));
-}
-function examples(id, list, line) {
-  $(id).append(...list.map((c, i) => el("div", {className: "example"}, player(c, "example " + (i + 1)), el("p", {className: "soft small", textContent: line(c)}))));
-}
-const said = c => `${c.text}  ${c.meaning}`.trim();
-
-const MARKS = {angry: "M0-6L6 5H-6Z", happy: "M5 0A5 5 0 1 1-5 0A5 5 0 1 1 5 0", sad: "M-5-5H5V5H-5Z", fear: "M0-7L7 0L0 7L-7 0Z"};
-const LABELS = {angry: [13, 0, "start"], happy: [-12, 0, "end"], sad: [-12, 5, "end"], fear: [10, 18, "start"]};
-function plot(voice, title) {
-  const x = p => 40 + (p + 4) / 12 * 290, y = s => 250 - (s + 9) / 18 * 235;
-  const parts = [`<line class="grid" x1="40" x2="330" y1="${y(0)}" y2="${y(0)}"/><line class="grid" x1="${x(0)}" x2="${x(0)}" y1="15" y2="250"/>`,
-    `<text x="330" y="272" text-anchor="end">higher pitch, semitones &#8594;</text><text transform="translate(16 15) rotate(-90)" text-anchor="end">sharper, dB &#8594;</text>`,
-    ...[-3, 3, 6].map(v => `<text x="${x(v)}" y="${y(0) + 16}" text-anchor="middle">${v > 0 ? "+" : ""}${v}</text>`), ...[-6, 6].map(v => `<text x="${x(0) - 6}" y="${y(v) + 5}" text-anchor="end">${v > 0 ? "+" : ""}${v}</text>`)];
-  let labels = "";
-  for (const f of Object.keys(MARKS)) {
-    const dots = DATA.shape[voice].filter(d => d[0] === f), mean = i => dots.reduce((a, d) => a + d[i], 0) / dots.length;
-    const mark = (p, s, size, style, tip = "") => `<path class="${f}" d="${MARKS[f]}" transform="translate(${x(p)} ${y(s)}) scale(${size})" ${style}><title>${tip}</title></path>`;
-    parts.push(...dots.map(d => mark(Math.max(-4, Math.min(8, d[1])), Math.max(-9, Math.min(9, d[2])), .7, 'opacity=".4"', `${f}: ${d[1]} semitones, ${d[2]} dB`)));
-    labels += mark(mean(1), mean(2), 1.7, 'stroke="var(--card)"', `${f}, average`) + `<text class="name" x="${x(mean(1)) + LABELS[f][0]}" y="${y(mean(2)) + LABELS[f][1]}" text-anchor="${LABELS[f][2]}">${f}</text>`;
-  }
-  return el("figure", {}, el("figcaption", {textContent: title}), Object.assign(el("div"), {innerHTML: `<svg viewBox="0 0 345 280" role="img" aria-label="${title}: pitch and sharpness of each emotion">${parts.join("")}${labels}</svg>`}));
-}
-$("plots").append(plot("ritu_hi_conversation", "First voice"), plot("simran_enhi_companion", "Second voice"));
-meters("human", [["AI judge", N.human_judge_n, N.human_clips, "ai", N.human_judge], ["People, from sound alone", N.human_crowd_n, N.human_clips, "you", N.human_crowd]]);
-$("human-note").textContent = `${N.human_clips} random CREMA-D clips, each with votes from at least 7 people. On ${N.flat} emotional clips most people heard neutral, and the judge still named the actor's emotion on ${N.flat_judge} of them. The judge and the crowd gave the same answer on only ${N.human_agree}%. People could also pick disgust. The judge may have met these clips in training, which would lift its score.`;
-examples("ex-human", DATA.examples.human, c => `Actor was asked for ${c.asked}. The AI judge said ${c.judge}. ${c.votes} of ${c.voters} people heard neutral.`);
-meters("flip", [["emotion2vec, the judge used so far", N.tts_angry_first, N.tts_angry, "ai"], ["UTMOST, taught by listeners", N.tts_angry_listener, N.tts_angry, "second"]]);
-$("flip-text").textContent = `A report using only the first judge would say angry works. A report using only the second would say it fails. The second judge called ${N.tts_angry_happy} of the ${N.tts_angry} angry clips happy.`;
-$("flip-note").textContent = `Which one is closer to people? On ${N.actors} actor clips, UTMOST gave the crowd's answer on ${N.actors_listener}% and emotion2vec on ${N.actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on ${N.flat_first} of ${N.actors_flat}, UTMOST on ${N.flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.`;
-meters("versus", [["emotion2vec picked the angry one", N.versus_emotion2vec_happy, N.versus, "ai"], ["UTMOST picked the angry one", N.versus_utmost_happy, N.versus, "second"]]);
-$("both").textContent = `And even two judges that agree are not enough. Of the ${N.ear_angry} clips in test 1, both called ${N.ear_both} angry. Our listener heard anger in ${N.ear_both_heard || "none"} of those ${N.ear_both}.`;
-$("versus-text").textContent = "The judges that gave opposite verdicts now say almost the same thing, and so does our listener. So if you test a voice with an AI judge, give it two clips to compare. Then ask a person if the feeling can be heard in one clip, because comparing cannot tell you that.";
-$("versus-note").textContent = `A judge picks the clip it gives the higher angry score. We used every possible pair, so clips repeat and we give no range. In eight new voices: emotion2vec ${N.versus_emotion2vec_happy_new} and UTMOST ${N.versus_utmost_happy_new} of ${N.versus_new}. Guessing gives half.`;
-meters("angry", [["AI judge heard anger", N.ear_angry_first, N.ear_angry, "ai"], ["Our listener heard anger", N.ear_angry_person, N.ear_angry, "you"]]);
-$("angry-note").textContent = `In our first round, with other voices: AI judge ${N.angry_judge} of ${N.angry}, listener ${N.angry_person} of ${N.angry}. UTMOST heard anger in ${N.ear_angry_listener} of the ${N.ear_angry} clips above.`;
-examples("ex-angry", DATA.examples.angry, said);
-$("happy").textContent = `${N.extra_happy} of ${N.happy} happy clips had an extra breath or laugh after the last word. None of the other ${N.rest} clips passed the same 0.2 second cutoff. On another happy clip, our listener said the laugh felt cut off from the line.`;
-examples("ex-happy", DATA.examples.happy, said);
-examples("ex-stuck", DATA.examples.stuck, said);
-$("clash").textContent = `We gave happy words a sad or angry voice, and sad words a happy or angry one. In ${N.clash} clips heard so far, ${N.clash_neutral} sounded neutral, the voice won ${N.clash_voice} times and the words won ${N.clash_words === 1 ? "once" : N.clash_words + " times"}. This is an early sign, not a result.`;
-examples("ex-moved", DATA.examples.moved.map((c, i) => ({...c, judge: ["angry", "neutral"][i], what: ["As it came", "With a faint hiss"][i]})), c => `${c.what}. The judge says ${c.judge}.`);
-meters("moved", [["Quieter", N.moved_quieter, N.moved_of, "ai"], ["A faint hiss", N.moved_hiss, N.moved_of, "ai"], ["MP3", N.moved_mp3, N.moved_of, "ai"], ["A second of silence at the end", N.moved_silence, N.moved_of, "ai"], ["A phone line", N.moved_phone, N.moved_of, "ai"]]);
-$("moved-text").textContent = `At least one change moved its answer in ${N.moved} of ${N.moved_of} clips. In ${N.moved_sure} of those it had been over 90% sure before. UTMOST, the second judge, moved in ${N.moved_listener}. Comparing holds up better: next to a neutral clip, emotion2vec still picked the angry one in ${N.still_low} to ${N.still_high} of ${N.still_of} pairs, whatever we changed.`;
-$("moved-note").textContent = "Asked twice about an unchanged clip, both judges gave the same answer every time. We tried to check by ear that the feeling stays the same. Our listener said yes for all 15 clips, but in the same test they noticed only 2 of 5 real changes of feeling by actors, so we do not count it. The page plays smaller copies of the clips the judge heard.";
-$("again").textContent = `A day later, our listener gave the same answer on ${N.again_same} of ${N.again} clips.`;
-$("short").append(...[
-  [`${N.ear_angry_first} vs ${N.ear_angry_person}`, `Test 1, ${N.ear_angry} angry clips: an AI judge heard anger in ${N.ear_angry_first}, our listener in ${N.ear_angry_person}.`],
-  [`${N.tts_angry_first} vs ${N.tts_angry_listener}`, `Test 2, ${N.tts_angry} other angry clips: two AI judges, opposite verdicts. They agree once they compare.`],
-  [`${N.pairs_right} of ${N.pairs}`, "Test 3, pairs from eight voices: side by side, our listener could tell which clip had the feeling."],
-  [`${N.moved} of ${N.moved_of}`, "Test 4, small changes: a hiss, a phone line, MP3 or silence, and the AI judge names another feeling."],
-].map(([big, text]) => el("li", {}, el("b", {textContent: big}), text)));
-$("pair-text").textContent = `Alone, our listener heard anger in ${N.ear_angry_person} of ${N.ear_angry} clips. So we played two clips together, same line and same voice, and asked which one sounds more angry, or more sad. Now the answer was right ${N.pairs_right} times out of ${N.pairs}. Guessing gives 12.`;
-meters("pairs", [["Angry against happy", N.pairs_happy, N.pairs_kind, "you"], ["Angry against neutral", N.pairs_neutral, N.pairs_kind, "you"], ["Sad against neutral", N.pairs_sad, N.pairs_kind, "you"]]);
-$("pair-more").textContent = `So the model does change its voice, and not by a little: angry is 2 to 8 semitones higher than neutral, depending on the voice. But alone, that can pass for a person who simply has a high, sharp voice. So we tried one more thing: before some clips, our listener first heard the person's normal voice. `;
-examples("ex-pair", DATA.examples.pair, said);
-meters("normal", [["Clip alone", N.alone_right, N.alone, "you"], ["After the person's normal voice", N.after_right, N.after, "you"]]);
-$("normal-note").textContent = `Clips where the asked feeling was heard: angry, happy and sad in six voices. Anger alone went from ${N.alone_angry} to ${N.after_angry} of ${N.after_angry_of}. All ${N.calm_right} neutral clips still sounded neutral. It went the way we guessed, but with so few clips it could still be luck (p = 0.06).`;
-$("strict").textContent = `Is our listener just hard to please? It does not look like it. With real actors (American, in English), where a crowd had agreed on the feeling, our listener heard anger in ${N.real_angry_heard} of ${N.real_angry} angry clips.`;
-$("ex-pair").append(el("details", {className: "small soft"}, el("summary", {textContent: "Show the answer"}), `The ${DATA.examples.pair[0].asked === "angry" ? "first" : "second"} one was asked for angry, the other for happy.`));
-$("gaps").append(...DATA.gaps.flatMap(([voice, gap, apart]) => {
-  const bar = el("i", {className: apart ? "" : "no"}); bar.style.width = 100 * gap / 4 + "%";
-  return [el("span", {textContent: voice.split("_")[0]}), bar, el("span", {className: "soft", textContent: apart ? "apart" : "can't tell"})];
-}));
-$("gap-text").textContent = `In ${N.voices_apart} of ${N.voices} voices, angry and happy come apart in the measurements. Then our listener heard ${N.ear} clips, blind, from the voice with the widest gap and the one with the smallest. We guessed the wide gap would win. We were wrong: the asked emotion was heard in ${N.ear_wide} of ${N.ear_wide_of} clips from the wide one and ${N.ear_small} of ${N.ear_small_of} from the small one. ${N.ear_neutral} of ${N.ear} sounded neutral.`;
-examples("ex-clash", DATA.examples.clash, c => `${said(c)} Asked for ${c.asked}. Our listener heard neutral.`);
-$("more-fade").textContent = `Long text: we put one emotion tag before six plain lines, then played single lines. All ${N.fade_neutral} of ${N.fade} sounded neutral, even the first line.`;
-$("more-turn").textContent = `Changing emotion inside a clip: a change to happy was heard ${N.turn_happy} of ${N.turn_happy_of} times, a change to angry or sad ${N.turn_rest} of ${N.turn_rest_of}.`;
-$("more-fixes").textContent = `Making weak emotions stronger: we tried punctuation, another tag and another voice for sad, angry and fear. The feeling was heard in ${N.fixes_heard} of ${N.fixes} clips, so we have no fix to recommend yet.`;
-$("same").textContent = `A speaker model compared the emotional clips with neutral ones and with five other voices. Our listener then checked 18 pairs: ${N.same} of ${N.same_of} emotional clips and ${N.same_neutral} of 4 neutral ones sounded like the same person, and all ${N.other} different voices were caught. These two are the same voice.`;
-examples("ex-same", DATA.examples.same, said);
-start();
-</script>
+<script type="module" src="game.js"></script>
+<script type="module" src="story.js"></script>
 </body>
 </html>
