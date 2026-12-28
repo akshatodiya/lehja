@@ -1,0 +1,16 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        run:
+          - uv run --with pytest --with numpy --with praat-parselmouth pytest
+          - uv run prove.py
+          - uv run page.py --numbers
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: ${{ matrix.run }}
