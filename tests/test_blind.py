@@ -7,11 +7,13 @@ clips and the screen must stay the same.
 """
 import builtins
 import contextlib
+import csv
 import importlib
 import io
 import os
 import pathlib
 import random
+import re
 import shutil
 import subprocess
 import sys
@@ -84,6 +86,15 @@ def test_pair_screen_does_not_say_which_clip(tmp_path, monkeypatch):
     monkeypatch.setattr(listen_pairs, "pairs", lambda who: [(f, other, b, a) for f, other, a, b in real(who)])
     after = run("listen_pairs", ["P"], tmp_path / "b", monkeypatch)
     assert before[0] == after[0] and before[1] != after[1]
+
+
+def test_a_line_and_its_opposite_show_the_same_choices():
+    from listen_opposite import shown
+
+    seen = {}
+    for row in csv.DictReader(open(ROOT / "data/opposite.csv")):
+        seen.setdefault(re.sub(r"[^\w\s\u0900-\u0963]", "", row["text"]), set()).add((row["means"], shown(row)))
+    assert len(seen) == 6 and all(len({means for means, _ in v}) == 2 and len({choice for _, choice in v}) == 1 for v in seen.values())
 
 
 def test_a_missing_clip_does_not_print_its_name():

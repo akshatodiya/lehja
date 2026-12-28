@@ -1,0 +1,97 @@
+clip,kind,means,feeling,voice,text,heard,pause_before,pause_after
+opposite/stop_do_it_neutral_kavya,order,do it,neutral,kavya_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.39,0.06
+opposite/stop_do_not_neutral_kavya,order,do not,neutral,kavya_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.03,0.43
+opposite/study_do_it_neutral_kavya,order,do it,neutral,kavya_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.24,0.07
+opposite/study_do_not_neutral_kavya,order,do not,neutral,kavya_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.03,0.41
+opposite/sit_do_it_neutral_kavya,order,do it,neutral,kavya_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.61,0.08
+opposite/sit_do_not_neutral_kavya,order,do not,neutral,kavya_hi_conversational,"बैठो मत, जाओ।",बैठो मत जाओ।,0.03,0.05
+opposite/stop_do_it_angry_kavya,order,do it,angry,kavya_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.72,0.04
+opposite/stop_do_not_angry_kavya,order,do not,angry,kavya_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.04,0.76
+opposite/study_do_it_angry_kavya,order,do it,angry,kavya_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो मत, खेलो।",0.76,0.13
+opposite/study_do_not_angry_kavya,order,do not,angry,kavya_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.0,0.9
+opposite/sit_do_it_angry_kavya,order,do it,angry,kavya_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.38,0.03
+opposite/sit_do_not_angry_kavya,order,do not,angry,kavya_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.08,0.49
+opposite/stop_do_it_sad_kavya,order,do it,sad,kavya_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.71,0.05
+opposite/stop_do_not_sad_kavya,order,do not,sad,kavya_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.07,0.73
+opposite/study_do_it_sad_kavya,order,do it,sad,kavya_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.83,0.12
+opposite/study_do_not_sad_kavya,order,do not,sad,kavya_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.01,0.57
+opposite/sit_do_it_sad_kavya,order,do it,sad,kavya_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.59,0.03
+opposite/sit_do_not_sad_kavya,order,do not,sad,kavya_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.05,0.8
+opposite/stop_do_it_shout_kavya,order,do it,shout,kavya_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.72,0.0
+opposite/stop_do_not_shout_kavya,order,do not,shout,kavya_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.05,0.29
+opposite/study_do_it_shout_kavya,order,do it,shout,kavya_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.48,0.13
+opposite/study_do_not_shout_kavya,order,do not,shout,kavya_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.0,0.65
+opposite/sit_do_it_shout_kavya,order,do it,shout,kavya_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.43,0.0
+opposite/sit_do_not_shout_kavya,order,do not,shout,kavya_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.05,0.41
+opposite/loan_asking_neutral_kavya,question,asking,neutral,kavya_hi_conversational,आपने loan लिया था?,आपने लोन लिया था?,,
+opposite/loan_telling_neutral_kavya,question,telling,neutral,kavya_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_neutral_kavya,question,asking,neutral,kavya_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_neutral_kavya,question,telling,neutral,kavya_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_neutral_kavya,question,asking,neutral,kavya_hi_conversational,आपने OTP भेज दिया?,आपने ओटीपी भेज दिया?,,
+opposite/otp_telling_neutral_kavya,question,telling,neutral,kavya_hi_conversational,आपने OTP भेज दिया।,आपने ओटीपी भेज दिया।,,
+opposite/loan_asking_angry_kavya,question,asking,angry,kavya_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_angry_kavya,question,telling,angry,kavya_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_angry_kavya,question,asking,angry,kavya_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_angry_kavya,question,telling,angry,kavya_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_angry_kavya,question,asking,angry,kavya_hi_conversational,आपने OTP भेज दिया?,आपने ओ टी पी भेज दिया।,,
+opposite/otp_telling_angry_kavya,question,telling,angry,kavya_hi_conversational,आपने OTP भेज दिया।,आपने ओ.टी.पी. भेज दिया।,,
+opposite/loan_asking_sad_kavya,question,asking,sad,kavya_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_sad_kavya,question,telling,sad,kavya_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_sad_kavya,question,asking,sad,kavya_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_sad_kavya,question,telling,sad,kavya_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_sad_kavya,question,asking,sad,kavya_hi_conversational,आपने OTP भेज दिया?,आपने ओ टी पी भेज दिया।,,
+opposite/otp_telling_sad_kavya,question,telling,sad,kavya_hi_conversational,आपने OTP भेज दिया।,आपने ओ टी पी भेज दिया।,,
+opposite/loan_asking_whisper_kavya,question,asking,whisper,kavya_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_whisper_kavya,question,telling,whisper,kavya_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_whisper_kavya,question,asking,whisper,kavya_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_whisper_kavya,question,telling,whisper,kavya_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_whisper_kavya,question,asking,whisper,kavya_hi_conversational,आपने OTP भेज दिया?,आपने ओ टी पी भेज दिया।,,
+opposite/otp_telling_whisper_kavya,question,telling,whisper,kavya_hi_conversational,आपने OTP भेज दिया।,आपने ओटीपी भेज दिया।,,
+opposite/stop_do_it_neutral_rahul,order,do it,neutral,rahul_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.04,0.08
+opposite/stop_do_not_neutral_rahul,order,do not,neutral,rahul_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.03,0.67
+opposite/study_do_it_neutral_rahul,order,do it,neutral,rahul_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.57,0.09
+opposite/study_do_not_neutral_rahul,order,do not,neutral,rahul_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.03,0.34
+opposite/sit_do_it_neutral_rahul,order,do it,neutral,rahul_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.28,0.08
+opposite/sit_do_not_neutral_rahul,order,do not,neutral,rahul_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.03,0.56
+opposite/stop_do_it_angry_rahul,order,do it,angry,rahul_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.45,0.09
+opposite/stop_do_not_angry_rahul,order,do not,angry,rahul_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.01,0.79
+opposite/study_do_it_angry_rahul,order,do it,angry,rahul_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.65,0.03
+opposite/study_do_not_angry_rahul,order,do not,angry,rahul_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.01,0.65
+opposite/sit_do_it_angry_rahul,order,do it,angry,rahul_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.31,0.08
+opposite/sit_do_not_angry_rahul,order,do not,angry,rahul_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.03,0.53
+opposite/stop_do_it_sad_rahul,order,do it,sad,rahul_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.46,0.02
+opposite/stop_do_not_sad_rahul,order,do not,sad,rahul_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.02,0.79
+opposite/study_do_it_sad_rahul,order,do it,sad,rahul_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.83,0.06
+opposite/study_do_not_sad_rahul,order,do not,sad,rahul_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.02,0.58
+opposite/sit_do_it_sad_rahul,order,do it,sad,rahul_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.82,0.08
+opposite/sit_do_not_sad_rahul,order,do not,sad,rahul_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.03,0.86
+opposite/stop_do_it_shout_rahul,order,do it,shout,rahul_hi_conversational,"रोको, मत जाने दो।","रोको, मत जाने दो।",0.5,0.0
+opposite/stop_do_not_shout_rahul,order,do not,shout,rahul_hi_conversational,"रोको मत, जाने दो।","रोको मत, जाने दो।",0.05,0.38
+opposite/study_do_it_shout_rahul,order,do it,shout,rahul_hi_conversational,"पढ़ो, मत खेलो।","पढ़ो, मत खेलो।",0.26,0.21
+opposite/study_do_not_shout_rahul,order,do not,shout,rahul_hi_conversational,"पढ़ो मत, खेलो।","पढ़ो मत, खेलो।",0.0,0.3
+opposite/sit_do_it_shout_rahul,order,do it,shout,rahul_hi_conversational,"बैठो, मत जाओ।","बैठो, मत जाओ।",0.38,0.0
+opposite/sit_do_not_shout_rahul,order,do not,shout,rahul_hi_conversational,"बैठो मत, जाओ।","बैठो मत, जाओ।",0.09,0.15
+opposite/loan_asking_neutral_rahul,question,asking,neutral,rahul_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_neutral_rahul,question,telling,neutral,rahul_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_neutral_rahul,question,asking,neutral,rahul_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_neutral_rahul,question,telling,neutral,rahul_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_neutral_rahul,question,asking,neutral,rahul_hi_conversational,आपने OTP भेज दिया?,आपने ओटीपी भेज दिया।,,
+opposite/otp_telling_neutral_rahul,question,telling,neutral,rahul_hi_conversational,आपने OTP भेज दिया।,आपने ओटीपी भेज दिया।,,
+opposite/loan_asking_angry_rahul,question,asking,angry,rahul_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_angry_rahul,question,telling,angry,rahul_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_angry_rahul,question,asking,angry,rahul_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_angry_rahul,question,telling,angry,rahul_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_angry_rahul,question,asking,angry,rahul_hi_conversational,आपने OTP भेज दिया?,आपने ओटीपी भेज दिया।,,
+opposite/otp_telling_angry_rahul,question,telling,angry,rahul_hi_conversational,आपने OTP भेज दिया।,आपने ओटीपी भेज दिया।,,
+opposite/loan_asking_sad_rahul,question,asking,sad,rahul_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_sad_rahul,question,telling,sad,rahul_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_sad_rahul,question,asking,sad,rahul_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_sad_rahul,question,telling,sad,rahul_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_sad_rahul,question,asking,sad,rahul_hi_conversational,आपने OTP भेज दिया?,आपने ओटीपी भेज दिया।,,
+opposite/otp_telling_sad_rahul,question,telling,sad,rahul_hi_conversational,आपने OTP भेज दिया।,आपने ओटीपी भेज दिया।,,
+opposite/loan_asking_whisper_rahul,question,asking,whisper,rahul_hi_conversational,आपने loan लिया था?,आपने लोन लिया था।,,
+opposite/loan_telling_whisper_rahul,question,telling,whisper,rahul_hi_conversational,आपने loan लिया था।,आपने लोन लिया था।,,
+opposite/payment_asking_whisper_rahul,question,asking,whisper,rahul_hi_conversational,आपका payment हो गया?,आपका पेमेंट हो गया।,,
+opposite/payment_telling_whisper_rahul,question,telling,whisper,rahul_hi_conversational,आपका payment हो गया।,आपका पेमेंट हो गया।,,
+opposite/otp_asking_whisper_rahul,question,asking,whisper,rahul_hi_conversational,आपने OTP भेज दिया?,आपने ओटीपी भेज दिया।,,
+opposite/otp_telling_whisper_rahul,question,telling,whisper,rahul_hi_conversational,आपने OTP भेज दिया।,आपने ओटीपी भेज दिया।,,

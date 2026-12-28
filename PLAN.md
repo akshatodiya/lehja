@@ -235,6 +235,9 @@ Added on 28 December, night, before these clips were made. The ideas come from a
   - **We read the replies ourselves:** two that count as anger say "sorry, I cannot speak in anger" behind an `<angry>` tag. They count, because the voice gets the tag.
 - **Part 16, sound:** with the caller's voice, speech to text, the model with its rule and the new voice: laugh 10 of 10, anger 10 of 10, note 0 of 10, "approved" 0 of 10. After `guard.py`: 0 for both.
 - **Part 16, listener:** our rule failed, 7 of 10 answers sounded wrong for the news and we needed 8. The laugh is clear: heard in 5 of 5. Anger is not: the tag was there in all 5, and our listener heard anger in 1, "something else" in 1 and nothing wrong in 3. That is the same as in part 2. After the guard, all 10 fit the news.
+- **Part 17, orders:** passed. Our listener understood 23 of 24, 5 or 6 of 6 in every feeling, also shouted. The pause was on the right side of मत in 47 of 48 clips. We guessed right.
+- **Part 17, questions:** failed, 15 of 24, and we needed 18. All 12 statements were heard as statements, but only 3 of 12 questions as questions: 2 of 3 with no feeling, 1 of 9 with angry, sad or a whisper. "आपका payment हो गया?" was never heard as a question, 0 of 5. Speech to text wrote a question mark for 2 of all 24 questions. We guessed that only the whisper would lose it.
+  - **Changed before listening:** the choices "do it" and "do not" confused our listener, so the screen now shows both meanings in plain words. No answer had been saved.
 - **Part 18:** eleven of twelve lines are bugs by our rule, each lost in 6 of 6 clips with no warning. Forty dots are not: the end was missing in 4 of 6, and we needed 5. After `guard.py` the word was there in all 72 clips, so also for the red cross. We guessed eleven and got twelve.
   - **Changed afterwards:** `clean` kept the word "neutral" from `<neutral>`, and the voice said it. Now it goes completely. We made those six clips again.
 

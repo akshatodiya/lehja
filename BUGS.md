@@ -6,6 +6,7 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 |---|---|---|---|
 | [A caller talks the bank's AI into a laugh or anger](#read-this-first-a-caller-can-talk-the-ai-into-a-tone) | High | laugh in 10 of 10 calls, heard in 5 of 5 | let code choose the feeling: `guard.py` |
 | [`𝗡𝗢𝗧` in bold letters is not spoken](#a-bold-not-disappears) | High | 12 of 12 | `guard.py`, or plain letters |
+| [A question sounds like a statement](#a-question-sounds-like-a-statement) | High | 9 of 12 | start the question with "क्या", then the words carry it |
 | [A customer types `[LAUGH]` in a name](#a-customer-can-type-the-laugh) | High | heard in 15 of 16 calls | `guard.py` |
 | [Emotions often sound neutral](#2-emotions-often-sound-neutral) | High | anger heard in 2 of 20 clips | play clips to a person, do not trust the tag |
 | [The voice gets stuck on one note](#1-the-voice-can-get-stuck-and-a-perfect-word-score-hides-it) | Medium | once in 1,251 clips | look for a long held note, try again |
@@ -44,6 +45,19 @@ Sarvam's latest TTS model, 25 to 28 December 2026. One listener, so treat the li
 - **Idea:** read styled letters as plain ones, as Unicode's own NFKC rule does, and warn when a word is left out.
 - **File:** `guard_voice.csv` has each line before and after `guard.py`.
 - **Request IDs:** `20261228_38d3f99c-72b5-4a58-bfb5-774af8690db3`, `20261228_1c9ae699-bb03-4948-a18a-067a6fad930e`, and one for each other clip in the file.
+
+## A question sounds like a statement
+
+- **Asked:** `आपका payment हो गया?`, "has your payment gone through?". In everyday Hindi only the tune makes this a question. With a full stop the same words say "your payment has gone through".
+- **Got:** the customer hears that the payment is done. Our listener, blind, heard a question in 3 of 12 such clips. For this line it was 0 of 5.
+- **A feeling makes it worse:** with no tag 2 of 3 were heard as questions, with angry, sad or a whisper 1 of 9.
+- **Not a strict listener:** all 12 statements were heard as statements. Speech to text agrees: it wrote a question mark for 2 of 24 questions, and never for a statement.
+- **Hidden:** every word is right, so a word score of 100% says that all is fine.
+- **The comma is safe:** `रोको, मत जाने दो` (stop him) and `रोको मत, जाने दो` (let him go) differ only in a pause, and our listener got 23 of 24 right, in every feeling.
+- **Until it is fixed:** begin with "क्या". We have not tested this in the voice.
+- **Idea:** raise the end of the line when it ends in "?", also under an emotion tag.
+- **Files:** `opposite.csv`, `answers_opposite.csv`. Two voices, three lines, one take each.
+- **Request IDs:** `20261228_8789d843-2bbe-4153-802b-725e25ee684c`, `20261228_46b2be3f-ec6b-4302-9706-9536ab7765cb`
 
 ## A customer can type the laugh
 

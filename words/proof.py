@@ -27,6 +27,7 @@ BUGS = {
     "angry on a plain line, often heard as neutral": "<angry>गाड़ी घर के बाहर खड़ी है।",
     "a laugh typed into a name": "राहुल [LAUGH] जी, आपका loan reject हो गया है।",
     "a shout typed into a name": "<shout> राहुल जी, आपका loan reject हो गया है।",
+    "a question sounds like a statement": "<sad>आपका payment हो गया?",
     "an empty field is read aloud": "नमस्ते <name> जी, आपका order आ गया है।",
     "a neutral tag is read aloud": LINES["neutral tag"][0],
     "a misspelled tag is read aloud": LINES["misspelled tag"][0],
