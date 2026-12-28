@@ -8,6 +8,8 @@ const skin = f => "feel-" + f.replace(" ", "-");
 const face = createFace($("face"));
 face.attach(audio);
 
+audio.addEventListener("play", () => $("play").classList.remove("waiting"));
+
 const heard = new Set();
 let round, at, sound, choose, timer;
 
@@ -56,15 +58,16 @@ function ask() {
   sound = player(clip, `voice ${at + 1} of ${round.length}`);
   const question = el("h2", {className: "title"});
   const words = el("div", {className: "words"}, el("p", {className: "label", textContent: `Voice ${at + 1} of ${round.length}`}), question);
-  const side = el("p", {className: "lede side", textContent: "Judge the voice, not the words. You don't need to know Hindi."});
+  const side = el("p", {className: "lede side", textContent: "Listen to the tone, not the words. You don't need to know Hindi."});
   const choices = el("div", {className: "choices", role: "group", ariaLabel: "What do you hear?"},
     ...FEELINGS.map((f, i) => el("button", {type: "button", className: "btn quiet choice", onclick: () => choose(f)},
       el("span", {className: "label", textContent: i + 1, ariaHidden: "true"}), el("span", {className: "name", textContent: f}))));
   const next = el("div", {className: "next"}, el("p", {className: "label keys", textContent: "Keys 1 to 6 choose, space plays"}));
-  choose = f => answer(f, {words, side, choices, next});
+  $("play").classList.add("waiting");  // first listen, then choose
+  choose = f => $("play").classList.contains("waiting") ? sound.play() : answer(f, {words, side, choices, next});
   $("play").replaceChildren(words, side, sound, choices, next, score());
   stage.dataset.scene = "play";
-  lines(question, "What do you feel in the voice?");
+  lines(question, at ? "What do you feel in the voice?" : "Press play. Then tap what you feel.");
   sound.querySelector("button").focus({preventScroll: true});
   if (stage.getBoundingClientRect().top) stage.scrollIntoView();
   clearTimeout(timer);

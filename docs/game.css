@@ -27,6 +27,11 @@
 .play .title{font-size:clamp(38px,3.3vw,52px)}
 .play .feeling{font-size:clamp(76px,8.2vw,122px);line-height:.95;font-style:italic;color:var(--feel-text)}
 .play .player{grid-area:sound}
+.play .choices{transition:opacity .4s}
+.waiting .choices{opacity:.35}
+.waiting .player .btn{animation:call 1.6s infinite}
+@keyframes call{from{box-shadow:0 0 0 0 rgb(255 194 75/.9)}70%,to{box-shadow:0 0 0 26px rgb(255 194 75/0)}}
+@media (prefers-reduced-motion:reduce){.waiting .player .btn{animation:none;box-shadow:0 0 0 8px rgb(255 194 75/.5)}}
 .side{grid-area:side;justify-self:end;width:min(100%,17em)}
 .meaning{display:block;color:var(--muted);font-size:17px;margin-top:4px}
 .choices{grid-area:choices;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
