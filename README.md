@@ -77,7 +77,7 @@ uv run --with pytest --with numpy --with praat-parselmouth pytest
 | Check the lines are neutral | `text_check.py` with Sarvam 105B |
 | AI judges | `judges.py`, `judge_scenes.py`, `listener_judge.py` UTMOST, `judge_pairs.py` comparing, `human.py` real actors, `same_voice.py` same person, `judge_changes.py` small changes that should not matter |
 | Measure | `sharpness.py`, `voice_gap.py`, `cut.py`, `faults.py` hidden faults |
-| A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py` |
+| A person listens | `listen.py`, `listen_scenes.py`, `listen_same.py`, `listen_pairs.py`, `listen_normal.py`, `listen_people.py`, `listen_again.py`, `listen_changed.py`, `listen_faults.py`, `listen_news.py` |
 | The page | `page.py` builds `docs/` |
 
 Each file starts with what it does and how to run it.

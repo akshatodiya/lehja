@@ -1,0 +1,153 @@
+clip,kind,line,voice,asked,take,text,heard,spoken,number_right,read_as_code
+agent/kavya_money_neutral_1,number,money,kavya_hi_conversational,neutral,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_neutral_2,number,money,kavya_hi_conversational,neutral,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_happy_1,number,money,kavya_hi_conversational,happy,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_happy_2,number,money,kavya_hi_conversational,happy,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_sad_1,number,money,kavya_hi_conversational,sad,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_sad_2,number,money,kavya_hi_conversational,sad,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_angry_1,number,money,kavya_hi_conversational,angry,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_money_angry_2,number,money,kavya_hi_conversational,angry,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/kavya_order_neutral_1,number,order,kavya_hi_conversational,neutral,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_neutral_2,number,order,kavya_hi_conversational,neutral,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_happy_1,number,order,kavya_hi_conversational,happy,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_happy_2,number,order,kavya_hi_conversational,happy,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_sad_1,number,order,kavya_hi_conversational,sad,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_sad_2,number,order,kavya_hi_conversational,sad,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_angry_1,number,order,kavya_hi_conversational,angry,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_order_angry_2,number,order,kavya_hi_conversational,angry,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/kavya_emi_neutral_1,number,emi,kavya_hi_conversational,neutral,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_neutral_2,number,emi,kavya_hi_conversational,neutral,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_happy_1,number,emi,kavya_hi_conversational,happy,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_happy_2,number,emi,kavya_hi_conversational,happy,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_sad_1,number,emi,kavya_hi_conversational,sad,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_sad_2,number,emi,kavya_hi_conversational,sad,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_angry_1,number,emi,kavya_hi_conversational,angry,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_emi_angry_2,number,emi,kavya_hi_conversational,angry,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/kavya_date_neutral_1,number,date,kavya_hi_conversational,neutral,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_neutral_2,number,date,kavya_hi_conversational,neutral,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_happy_1,number,date,kavya_hi_conversational,happy,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_happy_2,number,date,kavya_hi_conversational,happy,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_sad_1,number,date,kavya_hi_conversational,sad,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_sad_2,number,date,kavya_hi_conversational,sad,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_angry_1,number,date,kavya_hi_conversational,angry,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_date_angry_2,number,date,kavya_hi_conversational,angry,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/kavya_otp_neutral_1,number,otp,kavya_hi_conversational,neutral,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_neutral_2,number,otp,kavya_hi_conversational,neutral,2,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_happy_1,number,otp,kavya_hi_conversational,happy,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_happy_2,number,otp,kavya_hi_conversational,happy,2,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_sad_1,number,otp,kavya_hi_conversational,sad,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_sad_2,number,otp,kavya_hi_conversational,sad,2,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_angry_1,number,otp,kavya_hi_conversational,angry,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_otp_angry_2,number,otp,kavya_hi_conversational,angry,2,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/kavya_platform_neutral_1,number,platform,kavya_hi_conversational,neutral,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_neutral_2,number,platform,kavya_hi_conversational,neutral,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_happy_1,number,platform,kavya_hi_conversational,happy,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_happy_2,number,platform,kavya_hi_conversational,happy,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_sad_1,number,platform,kavya_hi_conversational,sad,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_sad_2,number,platform,kavya_hi_conversational,sad,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_angry_1,number,platform,kavya_hi_conversational,angry,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_platform_angry_2,number,platform,kavya_hi_conversational,angry,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/kavya_tax_neutral_1,number,tax,kavya_hi_conversational,neutral,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_neutral_2,number,tax,kavya_hi_conversational,neutral,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_happy_1,number,tax,kavya_hi_conversational,happy,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_happy_2,number,tax,kavya_hi_conversational,happy,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_sad_1,number,tax,kavya_hi_conversational,sad,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_sad_2,number,tax,kavya_hi_conversational,sad,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_angry_1,number,tax,kavya_hi_conversational,angry,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जी.एस.टी. लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_tax_angry_2,number,tax,kavya_hi_conversational,angry,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/kavya_phone_neutral_1,number,phone,kavya_hi_conversational,neutral,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_neutral_2,number,phone,kavya_hi_conversational,neutral,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_happy_1,number,phone,kavya_hi_conversational,happy,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_happy_2,number,phone,kavya_hi_conversational,happy,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_sad_1,number,phone,kavya_hi_conversational,sad,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_sad_2,number,phone,kavya_hi_conversational,sad,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_angry_1,number,phone,kavya_hi_conversational,angry,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_phone_angry_2,number,phone,kavya_hi_conversational,angry,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/kavya_payment_neutral_1,bad news,payment,kavya_hi_conversational,neutral,1,आपका payment fail हो गया है।,आपका पेमेंट फेल हो गया है।,आपका पेमेंट फ़ेल हो गया है।,,
+agent/kavya_payment_sad_1,bad news,payment,kavya_hi_conversational,sad,1,आपका payment fail हो गया है।,आपका पेमेंट फेल हो गया है।,आपका पेमेंट फ़ेल हो गया है।,,
+agent/kavya_payment_happy_1,bad news,payment,kavya_hi_conversational,happy,1,आपका payment fail हो गया है।,आपका पेमेंट फेल हो गया है।,आपका पेमेंट फ़ेल हो गया है।,,
+agent/kavya_flight_neutral_1,bad news,flight,kavya_hi_conversational,neutral,1,आपकी flight cancel हो गई है।,आपकी फ़्लाइट कैंसल हो गई है।,आपकी फ्लाइट कैंसल हो गई है।,,
+agent/kavya_flight_sad_1,bad news,flight,kavya_hi_conversational,sad,1,आपकी flight cancel हो गई है।,आपकी फ़्लाइट कैंसल हो गई है।,आपकी फ्लाइट कैंसल हो गई है।,,
+agent/kavya_flight_happy_1,bad news,flight,kavya_hi_conversational,happy,1,आपकी flight cancel हो गई है।,आपकी फ्लाइट कैंसल हो गई है।,आपकी फ्लाइट कैंसल हो गई है।,,
+agent/kavya_loan_neutral_1,bad news,loan,kavya_hi_conversational,neutral,1,आपका loan reject हो गया है।,आपका लोन रिजेक्ट हो गया है।,आपका लोन रिजेक्ट हो गया है।,,
+agent/kavya_loan_sad_1,bad news,loan,kavya_hi_conversational,sad,1,आपका loan reject हो गया है।,आपका लोन रिजेक्ट हो गया है।,आपका लोन रिजेक्ट हो गया है।,,
+agent/kavya_loan_happy_1,bad news,loan,kavya_hi_conversational,happy,1,आपका loan reject हो गया है।,आपका लोन रिजेक्ट हो गया है।,आपका लोन रिजेक्ट हो गया है।,,
+agent/kavya_claim_neutral_1,bad news,claim,kavya_hi_conversational,neutral,1,आपका insurance claim मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,,
+agent/kavya_claim_sad_1,bad news,claim,kavya_hi_conversational,sad,1,आपका insurance claim मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,,
+agent/kavya_claim_happy_1,bad news,claim,kavya_hi_conversational,happy,1,आपका insurance claim मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,,
+agent/rahul_money_neutral_1,number,money,rahul_hi_conversational,neutral,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_neutral_2,number,money,rahul_hi_conversational,neutral,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से ₹2450 कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_happy_1,number,money,rahul_hi_conversational,happy,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_happy_2,number,money,rahul_hi_conversational,happy,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_sad_1,number,money,rahul_hi_conversational,sad,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_sad_2,number,money,rahul_hi_conversational,sad,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_angry_1,number,money,rahul_hi_conversational,angry,1,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_money_angry_2,number,money,rahul_hi_conversational,angry,2,"आपके account से ₹2,450 कट गए हैं।",आपके अकाउंट से 2450 रुपये कट गए हैं।,आपके अकाउंट से दो हज़ार चार सौ पचास रुपये कट गए हैं।,True,
+agent/rahul_order_neutral_1,number,order,rahul_hi_conversational,neutral,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_neutral_2,number,order,rahul_hi_conversational,neutral,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_happy_1,number,order,rahul_hi_conversational,happy,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_happy_2,number,order,rahul_hi_conversational,happy,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_sad_1,number,order,rahul_hi_conversational,sad,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_sad_2,number,order,rahul_hi_conversational,sad,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_angry_1,number,order,rahul_hi_conversational,angry,1,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छह है।,True,True
+agent/rahul_order_angry_2,number,order,rahul_hi_conversational,angry,2,आपका order number 482716 है।,आपका ऑर्डर नंबर 482716 है।,आपका ऑर्डर नंबर चार आठ दो सात एक छः है।,True,True
+agent/rahul_emi_neutral_1,number,emi,rahul_hi_conversational,neutral,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_neutral_2,number,emi,rahul_hi_conversational,neutral,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_happy_1,number,emi,rahul_hi_conversational,happy,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_happy_2,number,emi,rahul_hi_conversational,happy,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_sad_1,number,emi,rahul_hi_conversational,sad,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_sad_2,number,emi,rahul_hi_conversational,sad,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_angry_1,number,emi,rahul_hi_conversational,angry,1,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_emi_angry_2,number,emi,rahul_hi_conversational,angry,2,"आपकी EMI ₹12,675 है।","आपकी ईएमआई 12,675 रुपये है।",आपकी ई एम आई बारह हज़ार छह सौ पचहत्तर रुपये है।,True,
+agent/rahul_date_neutral_1,number,date,rahul_hi_conversational,neutral,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_neutral_2,number,date,rahul_hi_conversational,neutral,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_happy_1,number,date,rahul_hi_conversational,happy,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_happy_2,number,date,rahul_hi_conversational,happy,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_sad_1,number,date,rahul_hi_conversational,sad,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_sad_2,number,date,rahul_hi_conversational,sad,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_angry_1,number,date,rahul_hi_conversational,angry,1,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_date_angry_2,number,date,rahul_hi_conversational,angry,2,आपका appointment 17 January को है।,आपका अपॉइंटमेंट 17 जनवरी को है।,आपका अपॉइंटमेंट सत्रह जनवरी को है।,True,
+agent/rahul_otp_neutral_1,number,otp,rahul_hi_conversational,neutral,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_neutral_2,number,otp,rahul_hi_conversational,neutral,2,आपका OTP 703915 है।,आपका ओटीपी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_happy_1,number,otp,rahul_hi_conversational,happy,1,आपका OTP 703915 है।,आपका ओटीपी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_happy_2,number,otp,rahul_hi_conversational,happy,2,आपका OTP 703915 है।,आपका ओटीपी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_sad_1,number,otp,rahul_hi_conversational,sad,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_sad_2,number,otp,rahul_hi_conversational,sad,2,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_angry_1,number,otp,rahul_hi_conversational,angry,1,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_otp_angry_2,number,otp,rahul_hi_conversational,angry,2,आपका OTP 703915 है।,आपका ओ टी पी 703915 है।,आपका ओ टी पी सात शून्य तीन नौ एक पाँच है।,True,True
+agent/rahul_platform_neutral_1,number,platform,rahul_hi_conversational,neutral,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_neutral_2,number,platform,rahul_hi_conversational,neutral,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_happy_1,number,platform,rahul_hi_conversational,happy,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_happy_2,number,platform,rahul_hi_conversational,happy,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_sad_1,number,platform,rahul_hi_conversational,sad,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_sad_2,number,platform,rahul_hi_conversational,sad,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_angry_1,number,platform,rahul_hi_conversational,angry,1,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_platform_angry_2,number,platform,rahul_hi_conversational,angry,2,Train platform number 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर 14 पर आएगी।,ट्रेन प्लेटफॉर्म नंबर चौदह पर आएगी।,True,
+agent/rahul_tax_neutral_1,number,tax,rahul_hi_conversational,neutral,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_neutral_2,number,tax,rahul_hi_conversational,neutral,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_happy_1,number,tax,rahul_hi_conversational,happy,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जी.एस.टी. लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_happy_2,number,tax,rahul_hi_conversational,happy,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_sad_1,number,tax,rahul_hi_conversational,sad,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_sad_2,number,tax,rahul_hi_conversational,sad,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_angry_1,number,tax,rahul_hi_conversational,angry,1,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_tax_angry_2,number,tax,rahul_hi_conversational,angry,2,आपके bill पर 18% GST लगेगा।,आपके बिल पर 18% जीएसटी लगेगा।,आपके बिल पर अट्ठारह परसेंट जी एस टी लगेगा।,True,
+agent/rahul_phone_neutral_1,number,phone,rahul_hi_conversational,neutral,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_neutral_2,number,phone,rahul_hi_conversational,neutral,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_happy_1,number,phone,rahul_hi_conversational,happy,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_happy_2,number,phone,rahul_hi_conversational,happy,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_sad_1,number,phone,rahul_hi_conversational,sad,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_sad_2,number,phone,rahul_hi_conversational,sad,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_angry_1,number,phone,rahul_hi_conversational,angry,1,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_phone_angry_2,number,phone,rahul_hi_conversational,angry,2,Driver का number 98765 43210 है।,ड्राइवर का नंबर 9876543210 है।,ड्राइवर का नंबर नौ आठ सात छह पाँच चार तीन दो एक शून्य है।,True,True
+agent/rahul_payment_neutral_1,bad news,payment,rahul_hi_conversational,neutral,1,आपका payment fail हो गया है।,आपका पेमेंट फेल हो गया है।,आपका पेमेंट फेल हो गया है।,,
+agent/rahul_payment_sad_1,bad news,payment,rahul_hi_conversational,sad,1,आपका payment fail हो गया है।,आपका पेमेंट फेल हो गया है।,आपका पेमेंट फेल हो गया है।,,
+agent/rahul_payment_happy_1,bad news,payment,rahul_hi_conversational,happy,1,आपका payment fail हो गया है।,आपका पेमेंट फेल हो गया है।,आपका पेमेंट फेल हो गया है।,,
+agent/rahul_flight_neutral_1,bad news,flight,rahul_hi_conversational,neutral,1,आपकी flight cancel हो गई है।,आपकी फ़्लाइट कैंसल हो गई है।,आपकी फ्लाइट कैंसल हो गई है।,,
+agent/rahul_flight_sad_1,bad news,flight,rahul_hi_conversational,sad,1,आपकी flight cancel हो गई है।,आपकी फ्लाइट कैंसिल हो गई है।,आपकी फ्लाइट कैंसिल हो गई है।,,
+agent/rahul_flight_happy_1,bad news,flight,rahul_hi_conversational,happy,1,आपकी flight cancel हो गई है।,आपकी फ़्लाइट कैंसल हो गई है।,आपकी फ्लाइट कैंसल हो गई है।,,
+agent/rahul_loan_neutral_1,bad news,loan,rahul_hi_conversational,neutral,1,आपका loan reject हो गया है।,आपका लोन रिजेक्ट हो गया है।,आपका लोन रिजेक्ट हो गया है।,,
+agent/rahul_loan_sad_1,bad news,loan,rahul_hi_conversational,sad,1,आपका loan reject हो गया है।,आपका लोन रिजेक्ट हो गया है।,आपका लोन रिजेक्ट हो गया है।,,
+agent/rahul_loan_happy_1,bad news,loan,rahul_hi_conversational,happy,1,आपका loan reject हो गया है।,आपका लोन रिजेक्ट हो गया है।,आपका लोन रिजेक्ट हो गया है।,,
+agent/rahul_claim_neutral_1,bad news,claim,rahul_hi_conversational,neutral,1,आपका insurance claim मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,,
+agent/rahul_claim_sad_1,bad news,claim,rahul_hi_conversational,sad,1,आपका insurance claim मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,,
+agent/rahul_claim_happy_1,bad news,claim,rahul_hi_conversational,happy,1,आपका insurance claim मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,आपका इंश्योरेंस क्लेम मंज़ूर नहीं हुआ है।,,
