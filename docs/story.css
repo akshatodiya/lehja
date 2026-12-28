@@ -31,7 +31,7 @@
   .open .lede{margin-top:28px;max-width:40ch}
 
   /* the four tests, stacked: phones, short screens, reduced motion */
-  .list,.thread,.mark{display:none}
+  .list,.mark{display:none}
   .finding{display:grid;gap:28px;padding:64px var(--gutter);border-top:1px solid var(--rule)}
   .finding header{display:grid;gap:14px}
   .number{font:400 clamp(84px,7.2vw,104px)/.8 var(--display);letter-spacing:-.02em;white-space:nowrap;padding-top:.1em}
@@ -131,16 +131,10 @@
     .list{display:flex;flex-direction:column;justify-content:center;gap:36px;position:relative}
     .list ol{padding:0;list-style:none;display:grid;gap:26px}
     .list a{display:block;text-decoration:none;line-height:1.3;color:var(--muted);padding-left:16px;border-left:3px solid var(--rule);transition:color .5s,border-color .5s}
-    .list a .label{display:block}
     .list a:hover{color:var(--fg)}
     .list [aria-current]{color:var(--fg);font-weight:600;border-color:var(--btn)}
 
     #changes{row-gap:9px}
-
-    .thread{display:block;position:absolute;inset:0;width:100%;height:100%}
-    .thread path{fill:none;stroke:#ffe6ae;stroke-width:64;stroke-linecap:round;opacity:.42;transition:stroke .7s,opacity .7s}
-    .pin:has(.now #slope) .thread path{opacity:0}
-    .pin:has(.night.now) .thread path{stroke:#5a1f16;opacity:.35}
 
     .show{position:relative}
     .finding{position:absolute;inset:0;border:0;padding:0;background:none;grid-template-columns:minmax(0,1fr) 320px;align-content:center;row-gap:22px;opacity:0;pointer-events:none;transition:opacity .25s}
@@ -178,6 +172,7 @@
     .held .line{padding-top:14px}
   }
   .cols{display:grid;gap:24px clamp(32px,5vw,80px)}
+  .cols .fold{margin-top:10px}
 
   .calls{padding-block:clamp(40px,5vw,70px)}
   .digits{font:400 clamp(58px,14.5vw,220px)/1 var(--display);letter-spacing:0;white-space:nowrap}
@@ -185,7 +180,15 @@
 
   .also{padding-block:clamp(40px,5vw,70px) clamp(60px,7vw,100px)}
   .also .big{padding-bottom:clamp(30px,4vw,60px)}
-  .also article{display:grid;gap:16px;align-content:start;border-top:1px solid var(--fg);padding:22px 0 56px}
+  .row{border-top:1px solid var(--fg)}
+  .row:last-child{border-bottom:1px solid var(--fg)}
+  .row summary{display:flex;align-items:baseline;justify-content:space-between;gap:8px 32px;padding:20px 0;cursor:pointer;list-style:none;transition:padding .3s var(--ease)}
+  .row summary::-webkit-details-marker{display:none}
+  .row summary:hover{padding-left:14px}
+  .row h3{font-size:clamp(24px,2.6vw,38px)}
+  .key{font:400 clamp(22px,2.2vw,32px)/1.1 var(--display);white-space:nowrap}
+  .inside{display:grid;gap:24px clamp(32px,5vw,80px);padding:10px 0 48px}
+  .inside>div:not(.two){display:grid;gap:14px;align-content:start}
   .shares{font-size:18px}
   .shares i{height:34px}
   .shares .ai{background:var(--ai)}
@@ -195,10 +198,9 @@
   .gaps b{font-weight:400}
   .gaps i{background:var(--angry)}
   .gaps .no{background:none;border:2px solid var(--neutral)}
-  .voices .leaf{max-width:none}
   .quote{font:italic 300 clamp(34px,3.6vw,52px)/1.05 var(--serif);padding-bottom:16px}
-  .shrink s{color:var(--muted);opacity:.55;text-decoration-thickness:2px}
-  .shrink .quote{font-family:var(--text);font-style:normal;font-size:clamp(34px,6vw,88px);letter-spacing:-.02em}
+  .inside s{color:var(--muted);opacity:.55;text-decoration-thickness:2px}
+  .inside>.quote{font-family:var(--text);font-style:normal;font-size:clamp(30px,3.8vw,56px)}
   .plot{display:block;width:100%}
   .plot text{font:14px var(--text);fill:var(--muted)}
   .plot .name{font-weight:600;fill:var(--fg);paint-order:stroke;stroke:var(--field);stroke-width:4px}
@@ -207,44 +209,38 @@
 
   .todo{background:var(--btn);padding-block:clamp(70px,9vw,130px)}
   .todo ol{list-style:none;padding:0;margin-block:clamp(30px,4vw,56px)}
-  .todo li{counter-increment:step;display:grid;grid-template-columns:auto 1fr;gap:14px 20px;align-items:center;padding:clamp(18px,2vw,30px) 0;border-top:2px solid var(--ink)}
-  .todo li::before{content:counter(step);font:400 44px/1 var(--display);grid-row:2}
-  .todo h3{grid-column:1/-1;font-size:clamp(46px,8.6vw,132px)}
+  .todo li{counter-increment:step;display:grid;grid-template-columns:auto 1fr;gap:8px 24px;align-items:center;padding:clamp(18px,2vw,30px) 0;border-top:2px solid var(--ink)}
+  .todo li::before{content:counter(step);font:400 44px/1 var(--display)}
+  .todo li p{grid-column:2}
+  .todo h3{font-size:clamp(38px,4.6vw,68px)}
   .todo p{max-width:62ch}
   .todo .btn{background:var(--ink);color:var(--sheet)}
   .own{display:grid;gap:22px;justify-items:start;border-top:2px solid var(--ink);padding-top:clamp(30px,4vw,56px)}
   .own h3{font-size:clamp(40px,5.8vw,84px)}
   .own pre{max-width:100%;overflow-x:auto;background:var(--night);color:var(--sheet);border-radius:10px;padding:18px 22px;margin:0;font-size:clamp(14px,1.4vw,18px)}
 
-  .limits,.method{display:grid;gap:28px;padding-top:clamp(80px,10vw,150px)}
-  .limits p{margin-top:18px;max-width:52ch}
-  .limits .big{font-size:clamp(42px,4.4vw,64px)}
-  .method{padding-bottom:clamp(80px,10vw,150px)}
-  .method .lede{margin-bottom:22px;max-width:56ch}
-  .method .fold{border-top:1px solid var(--rule)}
-  .method .fold summary{font-size:18px;padding:14px 0;text-decoration:none}
+  .limits{display:grid;gap:28px;padding-block:clamp(80px,10vw,150px)}
+  .limits .lede{margin-bottom:22px;max-width:56ch}
+  .limits .fold{border-top:1px solid var(--rule)}
+  .limits .fold summary{font-size:18px;padding:14px 0;text-decoration:none}
 
   footer{overflow:clip;padding-top:64px;font-size:16px}
   footer .wrap{display:grid;gap:14px 64px}
   footer .display{font-size:clamp(150px,37vw,560px);color:var(--btn);text-align:center;margin-bottom:-.22em;padding-top:.1em}
 
   @media (min-width:900px){
-    .cols{grid-template-columns:1fr 1.2fr 1fr}
-    .also{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(24px,3vw,48px)}
-    .also .big{grid-column:1/-1}
-    .shrink{grid-column:1/-1}
-    .actors,.voices{grid-column:span 7}
-    .person,.early{grid-column:span 5}
-    .clash{grid-column:span 8}
-    .laugh{grid-column:span 4}
-    .limits{grid-template-columns:3fr 4fr 5fr;column-gap:clamp(32px,4vw,64px)}
-    .method{grid-template-columns:5fr 7fr;column-gap:clamp(32px,4vw,64px)}
+    .cols{grid-template-columns:1fr 1fr}
+    .inside{grid-template-columns:1fr 1fr}
+    .limits{grid-template-columns:5fr 7fr;column-gap:clamp(32px,4vw,64px)}
+    .own{grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,80px)}
+    .own h3{grid-row:1/9}
+    .todo li{grid-template-columns:auto 1.7fr 1fr}
+    .todo li p{grid-column:3}
     footer .wrap{grid-template-columns:1fr 1fr}
   }
 
   @media (prefers-reduced-motion:no-preference){
     .todo .huge{animation:slide linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
-    .thread path{stroke-dasharray:1;animation:draw linear both;animation-timeline:--found;animation-range:entry 60% contain 80%}
   }
 }
 @keyframes strike{0%,18%,34%{opacity:.25;text-shadow:none}10%,26%,60%{opacity:1}}
