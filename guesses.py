@@ -1,0 +1,38 @@
+"""What do visitors of the page hear? Writes guesses.csv.
+
+    python3 guesses.py
+
+The page adds one to an anonymous count for each guess. Anyone can play, more than once,
+so this is a hint about our clips and not a test. Takes about three minutes.
+"""
+import csv
+import json
+import pathlib
+import time
+import urllib.error
+import urllib.request
+
+ANSWERS = ["neutral", "happy", "sad", "angry", "fear", "not sure"]
+
+
+def count(clip, answer):
+    url = f"https://abacus.jasoncameron.dev/get/lehja/{clip}-{answer.replace(' ', '-')}"
+    time.sleep(0.4)  # 30 requests in 10 seconds are allowed
+    try:
+        with urllib.request.urlopen(url, timeout=20) as reply:
+            return json.load(reply)["value"]
+    except urllib.error.HTTPError as error:
+        if error.code == 404:  # nobody gave this answer yet
+            return 0
+        raise
+
+
+if __name__ == "__main__":
+    page = pathlib.Path("docs/data.js").read_text()
+    clips = json.loads(page[page.index("{"):page.rindex("}") + 1])["game"]
+    rows = [{"clip": c["file"][6:9], "asked": c["asked"], "listener": c["listener"], "judge": c["judge"], **{a: count(c["file"][6:9], a) for a in ANSWERS}} for c in clips]
+    with open("data/guesses.csv", "w", newline="") as f:
+        out = csv.DictWriter(f, rows[0].keys())
+        out.writeheader()
+        out.writerows(rows)
+    print(sum(r[a] for r in rows for a in ANSWERS), "guesses,", sum(r[r["asked"]] for r in rows), "of them the asked feeling")

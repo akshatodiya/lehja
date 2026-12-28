@@ -67,6 +67,8 @@ function answer(mine, {words, side, choices, next}) {
   choose = null;
   clearTimeout(timer);
   round[at].mine = mine;
+  // One anonymous count for each clip and answer. guesses.py reads them
+  if (location.hostname === "akshatodiya.github.io") fetch(`https://abacus.jasoncameron.dev/hit/lehja/${clip.file.slice(6, 9)}-${mine.replace(" ", "-")}`).catch(() => {});
   wear(clip.asked);
   choices.classList.add("told");
   [...choices.children].forEach((button, i) => {
