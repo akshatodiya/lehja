@@ -1,0 +1,1401 @@
+clip,asked,voice,line,set,change,e_neutral,e_happy,e_sad,e_angry,u_neutral,u_happy,u_sad,u_angry
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,none,0.00137614,5.44022e-05,5.77131e-05,1.9587e-05,0.371838,0.114305,0.245042,0.0594468
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,none,4.43469e-07,0.999999,1.0679e-07,3.19903e-09,0.0752013,0.194874,0.0268606,0.0598699
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,none,0.00173303,1.07952e-05,0.998201,1.79101e-06,0.307084,0.0127606,0.850544,0.0175595
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,none,2.32517e-07,2.87437e-07,4.08683e-08,0.999999,0.0824332,0.0597311,0.0719218,0.823889
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,none,1,4.41737e-12,1.09713e-11,5.54144e-12,0.719297,0.0456192,0.373208,0.0243058
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,none,4.60421e-10,1,6.07447e-10,1.11647e-10,0.324059,0.189271,0.455771,0.0207067
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,none,0.00143711,3.95749e-07,7.1542e-07,7.73991e-07,0.308039,0.0235003,0.845872,0.0124581
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,none,1.02584e-10,2.51147e-10,8.74726e-12,1,0.324316,0.425398,0.12956,0.146286
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,none,1,2.32652e-10,7.71428e-11,5.51161e-11,0.776182,0.0669435,0.239911,0.02047
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,none,1.65927e-09,1,3.0443e-10,2.79274e-11,0.295019,0.184608,0.360203,0.0521563
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,none,0.00286087,2.16198e-05,0.995438,2.39039e-05,0.320209,0.0180808,0.799051,0.0300714
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,none,7.05714e-06,5.36363e-07,6.56307e-08,0.99999,0.128394,0.400731,0.0261932,0.356489
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,none,0.999995,4.57644e-06,4.18289e-08,7.16954e-09,0.654418,0.0965678,0.377941,0.0249125
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,none,1.06513e-09,1,5.77682e-10,7.63042e-11,0.2232,0.438485,0.126678,0.0338013
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,none,0.997184,3.58928e-05,0.000315093,8.39677e-06,0.231438,0.0185924,0.876532,0.0153173
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,none,3.2574e-11,9.57305e-11,4.31362e-12,1,0.244574,0.438875,0.0583828,0.237364
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,none,1,2.12126e-11,2.87704e-11,1.2956e-11,0.531361,0.01758,0.723365,0.0162473
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,none,4.58258e-09,1,2.10782e-09,3.18528e-10,0.212034,0.243022,0.244244,0.0383095
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,none,0.000761052,0.00046783,0.742462,0.000143722,0.233443,0.0286558,0.864597,0.0135108
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,none,4.94204e-07,0.999999,1.84143e-08,6.51498e-08,0.148286,0.319946,0.0909364,0.102424
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,none,0.999967,1.11124e-05,3.76837e-07,1.98514e-05,0.731095,0.254183,0.101497,0.0488521
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,none,0.234129,0.168152,0.000684481,0.0124885,0.258945,0.508022,0.102974,0.0566023
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,none,1,4.99778e-13,1.54355e-12,4.39437e-13,0.702278,0.063962,0.369613,0.057249
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,none,8.85259e-05,0.0266808,1.85668e-05,0.517327,0.0730738,0.150987,0.0399961,0.768952
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,none,1,5.12469e-10,5.4913e-10,4.2038e-09,0.727332,0.368598,0.0439181,0.0220875
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,none,9.90931e-05,0.979573,3.83694e-06,0.00124847,0.388485,0.356967,0.146587,0.028335
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,none,0.999783,7.46107e-07,1.14163e-06,0.000170658,0.593032,0.0508791,0.538441,0.017933
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,none,2.40823e-07,2.81311e-06,5.86727e-08,0.999992,0.216391,0.537048,0.0524655,0.243718
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,none,1,6.31152e-14,1.53671e-13,5.03782e-14,0.669592,0.223749,0.149568,0.0281662
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,none,1.54358e-09,1,2.83758e-10,6.55598e-10,0.371186,0.674137,0.0245268,0.0314177
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,none,1,3.96621e-14,1.12171e-13,3.42855e-14,0.604765,0.218496,0.216692,0.0363102
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,none,0.00332272,0.975682,5.15029e-05,0.00381006,0.165224,0.580901,0.0224719,0.202317
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,none,0.999924,1.03492e-05,3.82181e-07,6.51385e-05,0.633317,0.366965,0.0820667,0.0299614
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,none,7.4149e-06,0.982141,4.21194e-06,1.18059e-05,0.343974,0.550017,0.0925183,0.0454296
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,none,1,8.72386e-14,2.46615e-13,6.96079e-14,0.522087,0.0391792,0.674997,0.0190593
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,none,2.61018e-09,3.69298e-08,5.72487e-10,1,0.117216,0.532918,0.0318909,0.234329
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,none,1,5.42163e-12,2.05569e-11,6.18971e-12,0.473903,0.154729,0.429901,0.019031
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,none,0.00131031,0.0210044,1.59021e-05,0.110506,0.340848,0.451364,0.130574,0.0413739
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,none,0.611894,2.25115e-05,9.82069e-06,1.91204e-05,0.350283,0.0865471,0.672258,0.0144881
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,none,1.08783e-07,3.01315e-05,5.27158e-08,0.999965,0.26144,0.538698,0.0948609,0.0817632
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,none,0.999998,7.52935e-07,1.75697e-07,8.67938e-08,0.641203,0.0691981,0.464229,0.0503929
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,none,0.63835,0.361551,6.81393e-05,1.13731e-05,0.686465,0.19328,0.194534,0.048193
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,none,0.57996,0.419814,0.000193477,1.84429e-05,0.412527,0.0225677,0.702943,0.0180697
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,none,4.54284e-07,0.000455702,2.05188e-07,0.999537,0.331772,0.276799,0.096316,0.419984
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,none,1,9.58572e-13,2.43508e-12,7.52437e-13,0.43218,0.0535775,0.70015,0.0190945
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,none,1.07157e-05,0.999529,8.72267e-05,1.1672e-06,0.203345,0.206893,0.465081,0.0348516
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,none,0.999865,2.69712e-05,4.04044e-05,2.76976e-06,0.442356,0.0559574,0.667519,0.0233526
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,none,1.06565e-09,1.09234e-08,1.00164e-10,1,0.276743,0.191119,0.132468,0.4023
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,none,1,1.05472e-11,9.77788e-12,3.64795e-12,0.638284,0.23079,0.111676,0.0500642
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,none,2.14998e-06,0.999998,6.2731e-08,7.90829e-09,0.152116,0.579437,0.0517783,0.0558465
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,none,1,2.07776e-12,4.64102e-12,1.41736e-12,0.572537,0.0742257,0.443211,0.0441505
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,none,0.904788,0.000683599,2.62511e-05,0.0332474,0.235138,0.466559,0.0354444,0.137631
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,none,5.37321e-05,6.70223e-05,2.24497e-06,2.1097e-06,0.215637,0.144988,0.0246988,0.0458565
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,none,3.91513e-10,1,4.25834e-10,1.22623e-10,0.123178,0.567429,0.0135692,0.0170413
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,none,1,7.62555e-11,9.17577e-10,1.74695e-11,0.454437,0.0402199,0.711755,0.0202019
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,none,1.41948e-10,1.42488e-09,2.10721e-11,1,0.0870391,0.216748,0.0636583,0.566251
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,none,1,6.9323e-11,1.08749e-09,3.43246e-11,0.536255,0.0422003,0.649788,0.0136745
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,none,9.7461e-10,1,1.86233e-09,1.55124e-10,0.435501,0.311181,0.178505,0.0135341
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,none,0.99978,7.47804e-07,0.000215809,3.63082e-07,0.28529,0.0134589,0.896717,0.00851693
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,none,0.934572,0.0653812,2.70989e-05,1.53493e-05,0.282424,0.272532,0.192259,0.063341
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,none,1,2.96172e-13,9.54896e-13,2.64106e-13,0.653608,0.0403122,0.459665,0.0193868
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,none,0.732723,0.266824,0.000110135,0.00015322,0.549643,0.206611,0.223905,0.0547307
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,none,1,4.80004e-12,1.70627e-11,2.98108e-12,0.622156,0.0337648,0.577839,0.026618
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,none,2.3705e-09,4.90227e-08,4.9053e-10,1,0.266335,0.16044,0.0831591,0.60556
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,none,0.993601,1.10601e-05,1.06e-05,3.07023e-05,0.627194,0.176161,0.192466,0.01813
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,none,0.053343,0.946467,2.37427e-05,6.21155e-06,0.127116,0.162299,0.163564,0.0266525
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,none,1,5.92999e-10,8.66475e-09,1.123e-09,0.459524,0.0292304,0.733123,0.0151198
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,none,2.66545e-10,4.45186e-10,1.73425e-11,1,0.432075,0.488768,0.048872,0.064112
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,none,1,1.70236e-12,3.54274e-12,1.11684e-12,0.684621,0.223156,0.0875227,0.0275671
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,none,1,3.11301e-13,9.50352e-13,2.71784e-13,0.454231,0.572373,0.0326841,0.0271337
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,none,1,8.39522e-12,1.02793e-11,3.77168e-12,0.469074,0.135334,0.318088,0.0430685
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,none,0.00104216,0.000262991,6.20833e-06,0.995823,0.185411,0.580635,0.0168291,0.117286
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,none,1,1.49252e-12,3.422e-12,1.07403e-12,0.690935,0.0780869,0.359694,0.0127527
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,none,7.10709e-07,0.999341,6.96382e-07,1.51308e-06,0.101411,0.496733,0.0119552,0.0158221
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,none,0.999997,1.87597e-08,2.72593e-06,6.22881e-09,0.486458,0.0270552,0.720105,0.0117658
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,none,7.33239e-11,1.62517e-10,8.63505e-12,1,0.161192,0.490609,0.0199092,0.251596
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,none,0.997819,0.00059899,7.44692e-06,3.8653e-06,0.554947,0.0937335,0.369027,0.0144958
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,none,0.99369,0.00606362,3.14539e-05,3.36878e-05,0.566282,0.107968,0.343333,0.0190919
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,none,0.00136025,0.683087,0.00336901,4.25657e-05,0.258983,0.0154395,0.874702,0.0116247
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,none,4.15631e-08,1.6556e-05,1.10666e-08,0.999983,0.390226,0.443735,0.0499033,0.0419034
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,none,1,2.9761e-12,6.67337e-12,2.93914e-12,0.84788,0.0490267,0.109833,0.0541173
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,none,1,9.90261e-13,2.62003e-12,8.26291e-13,0.791546,0.0903127,0.139795,0.062962
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,none,1,7.07358e-10,1.33668e-09,9.65249e-10,0.778608,0.0353274,0.261337,0.0577656
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,none,3.5643e-05,3.94149e-06,5.56273e-07,0.999954,0.474906,0.158614,0.126651,0.415886
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,none,1,6.1551e-14,1.42673e-13,4.67111e-14,0.752669,0.0636152,0.262798,0.065417
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,none,0.999671,7.37281e-06,1.2333e-06,0.000198352,0.7739,0.0992948,0.18676,0.0637296
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,none,0.611205,6.54016e-05,0.385086,0.000194857,0.576228,0.0225486,0.612994,0.0326107
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,none,2.52214e-07,1.31502e-05,3.09766e-08,0.999952,0.493384,0.289486,0.060695,0.20559
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,none,1,7.81716e-13,2.18899e-12,6.65006e-13,0.76616,0.0945212,0.18896,0.0455642
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,none,1,1.9596e-12,4.74622e-12,1.71912e-12,0.550411,0.464603,0.0277339,0.0418477
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,none,1,1.25572e-12,3.26273e-12,1.02338e-12,0.779318,0.0564364,0.227739,0.0379837
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,none,1.05709e-08,2.51964e-09,4.48459e-10,1,0.244563,0.16652,0.0237057,0.588469
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,none,1,7.90398e-09,9.72678e-09,3.78689e-09,0.756025,0.091647,0.207687,0.0680411
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,none,1.60869e-09,1,1.52365e-09,9.43186e-10,0.455174,0.194649,0.33394,0.102868
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,none,0.999915,1.73167e-06,7.4572e-05,7.94057e-06,0.665204,0.0567815,0.447939,0.0492243
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,none,1.10847e-10,6.43452e-10,1.52639e-11,1,0.167412,0.200718,0.0196854,0.529396
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,none,1,1.50108e-12,3.89075e-12,1.19241e-12,0.754012,0.0658473,0.305773,0.0497339
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,none,1,1.079e-08,7.18401e-10,1.09579e-10,0.682528,0.221801,0.153458,0.0563892
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,none,1,1.11439e-08,8.42356e-08,2.93673e-09,0.529219,0.0394209,0.610921,0.032453
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,none,1.25022e-09,1,1.65701e-09,9.59964e-08,0.253583,0.429215,0.0954102,0.167528
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,none,1,2.22172e-12,4.64463e-12,1.92919e-12,0.771588,0.0783188,0.266903,0.0496952
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,none,0.907858,0.0117992,0.000284322,0.0578966,0.488462,0.143533,0.473354,0.152786
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,none,1,4.5757e-13,1.37615e-12,3.92289e-13,0.462908,0.0150859,0.723445,0.028616
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,none,7.52651e-11,1.81882e-10,9.25198e-12,1,0.376008,0.234963,0.0839749,0.425863
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,none,1,4.21271e-10,1.63313e-10,4.79753e-11,0.717246,0.0515227,0.362024,0.0170369
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,none,1.07873e-09,1,1.31826e-10,5.02426e-11,0.409693,0.369026,0.102774,0.0351053
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,none,1,5.08988e-12,1.12164e-11,2.88023e-12,0.472987,0.0158868,0.758104,0.0153565
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,none,4.64216e-11,8.66408e-11,8.43732e-12,1,0.461623,0.317846,0.0707141,0.228795
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,none,1,1.40137e-13,3.60745e-13,1.08448e-13,0.728591,0.101263,0.249346,0.0333275
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,none,1.3376e-09,1,2.6676e-10,1.34604e-10,0.446093,0.252449,0.230532,0.217912
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,none,1,1.53468e-10,1.53071e-10,2.31592e-10,0.694417,0.0598001,0.417394,0.0324249
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,none,0.000277347,0.00130944,4.35208e-05,0.998325,0.483186,0.366886,0.0720719,0.176497
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,none,0.999974,2.60028e-05,1.29047e-07,6.07715e-08,0.748145,0.0435646,0.368914,0.0154251
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,none,1.00567e-09,1,9.43838e-10,1.37699e-10,0.4582,0.184058,0.458771,0.0534184
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,none,0.999999,4.20441e-07,1.99781e-07,4.95183e-09,0.491811,0.0345151,0.693921,0.0182331
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,none,1.0457e-09,1.41625e-09,1.17172e-10,1,0.203708,0.233287,0.11019,0.549531
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,none,0.272236,0.727691,4.18342e-05,1.63582e-05,0.637251,0.067406,0.440996,0.0193379
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,none,3.16266e-09,1,2.22574e-09,1.04848e-09,0.478438,0.086983,0.595018,0.0364932
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,none,1,1.17462e-07,2.12602e-09,3.86085e-10,0.594792,0.0279338,0.612533,0.0132347
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,none,1.77435e-08,0.999998,1.20919e-08,1.05601e-06,0.576602,0.248804,0.201001,0.093748
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,none,1,1.12643e-11,9.92296e-12,4.34106e-12,0.598151,0.246342,0.108887,0.0773707
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,none,5.85352e-09,1,2.77417e-08,2.28897e-09,0.20708,0.230123,0.362997,0.21774
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,none,1.0641e-08,1.72733e-08,1,3.04917e-10,0.168529,0.0419157,0.821331,0.0616534
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,none,6.30323e-11,2.26582e-10,9.9775e-12,1,0.0513094,0.043591,0.0189706,0.899526
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,none,0.99819,1.72858e-06,2.07538e-06,9.73912e-05,0.502858,0.227838,0.123123,0.163591
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,none,4.15537e-05,0.962594,0.00828659,0.0197733,0.234917,0.40698,0.180379,0.181944
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,none,4.39654e-05,0.00148224,0.98955,2.34246e-05,0.0781027,0.0554913,0.808216,0.0437885
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,none,4.45061e-11,1.48651e-10,1.5055e-11,1,0.115394,0.137484,0.105258,0.714704
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,none,0.994681,0.0002873,1.69116e-05,0.000856148,0.33262,0.518526,0.0427948,0.154038
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,none,2.41251e-10,1,9.9077e-10,7.36433e-10,0.154546,0.559312,0.0400333,0.20228
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,none,4.24196e-07,3.76936e-07,0.999996,2.42919e-08,0.124759,0.0187921,0.891966,0.0265318
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,none,1.32557e-07,1.09466e-06,1.51421e-06,0.999996,0.0994403,0.190079,0.0309482,0.698457
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,none,0.0188998,0.00124404,9.12319e-06,0.000216241,0.152836,0.529235,0.0337471,0.053222
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,none,7.19064e-08,0.999919,2.27964e-07,2.05708e-07,0.14966,0.635623,0.0238156,0.0323232
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,none,1.28969e-07,2.34329e-06,0.999997,3.57844e-09,0.0818051,0.05176,0.862012,0.0304215
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,none,3.70393e-11,7.32975e-11,7.03882e-12,1,0.130439,0.285326,0.0495746,0.619833
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,none,8.32673e-05,0.999908,3.92226e-07,4.41083e-06,0.672208,0.305802,0.0798524,0.0390546
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,none,3.48683e-10,1,6.41357e-10,1.93848e-10,0.0695286,0.530272,0.0415878,0.0891683
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,none,6.4352e-08,2.9248e-07,0.999999,1.40674e-09,0.134521,0.0282792,0.896825,0.0177586
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,none,0.000356263,0.513141,0.00783339,0.370708,0.159586,0.214024,0.231262,0.38722
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,none,1,1.57836e-12,3.68595e-12,1.12991e-12,0.528216,0.021947,0.683427,0.0394543
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,none,1,2.4392e-11,6.03866e-11,1.29265e-11,0.779242,0.024283,0.330258,0.0382832
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,none,1,1.53139e-10,5.33994e-10,3.19504e-11,0.361942,0.0130522,0.803811,0.0366656
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,none,1.6982e-10,2.49094e-10,2.93554e-11,1,0.227045,0.11134,0.0866717,0.636356
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,none,0.096206,0.406489,0.1227,0.000578821,0.403953,0.0430077,0.476268,0.0292787
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,none,0.00472,0.274738,3.29381e-05,0.000401271,0.645022,0.180313,0.225589,0.0541682
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,none,0.00209983,0.0048608,0.99295,6.69514e-05,0.384886,0.0430532,0.758822,0.0251282
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,none,0.00102755,0.0021047,2.3966e-05,0.00226314,0.683454,0.243659,0.095428,0.0807723
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,none,1,2.62777e-08,1.83067e-09,1.02723e-09,0.788796,0.0696444,0.205384,0.0438757
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,none,0.999506,0.00049273,6.48106e-07,2.05765e-07,0.690746,0.1041,0.25791,0.0398307
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,none,0.999558,7.21072e-06,0.000432592,5.02769e-07,0.306476,0.025902,0.754425,0.0565127
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,none,1,8.0796e-12,1.33629e-11,5.3438e-12,0.345049,0.274648,0.0831263,0.291839
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,none,3.65446e-06,0.999979,1.51852e-05,4.06597e-07,0.493596,0.11124,0.2036,0.0431088
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,none,3.30168e-05,0.0311013,1.34311e-05,4.33416e-05,0.438934,0.0933227,0.611786,0.0291793
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,none,4.0583e-09,8.23897e-10,1,5.85861e-11,0.334692,0.0187854,0.844964,0.00913177
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,none,6.85889e-10,2.76961e-08,2.91967e-10,1,0.597615,0.249817,0.110568,0.144005
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,none,1,1.15415e-07,8.63827e-08,2.78176e-09,0.400865,0.0196902,0.785794,0.0209268
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,none,0.0355558,0.402188,0.00159367,0.159286,0.632252,0.060113,0.49565,0.0311108
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,none,0.999813,5.68627e-06,0.000168246,1.02706e-06,0.317536,0.0247035,0.822483,0.0217842
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,none,2.49508e-10,1.46886e-09,3.25857e-11,1,0.579965,0.178835,0.268941,0.105406
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,none,0.996047,9.92591e-06,0.0035723,1.89667e-05,0.687572,0.0526875,0.355761,0.0902815
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,none,0.978096,0.00134663,0.0190943,5.41749e-05,0.584111,0.0666975,0.423583,0.162292
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,none,1,1.13599e-13,3.37454e-13,9.41788e-14,0.691389,0.065781,0.258881,0.164728
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,none,1,1.0968e-08,2.61748e-08,4.85583e-10,0.592417,0.239429,0.160062,0.109686
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,none,1,2.69968e-09,1.05478e-08,4.8205e-10,0.665829,0.0360231,0.489562,0.0925793
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,none,1,1.76428e-11,4.07107e-10,1.47554e-11,0.665771,0.112985,0.29446,0.147717
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,none,1,4.97755e-14,1.29001e-13,3.92876e-14,0.635501,0.0835139,0.351558,0.127025
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,none,1,6.02298e-14,1.90752e-13,5.25704e-14,0.614222,0.0846224,0.305826,0.160797
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,none,1,8.70326e-12,3.98525e-11,6.54742e-12,0.569811,0.311579,0.133627,0.111932
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,none,1,1.41431e-10,3.03038e-09,7.48425e-11,0.475106,0.354602,0.158384,0.169731
+human/crema/1002_WSI_HAP_XX,happy,,,actors,none,2.49969e-08,1,7.40419e-09,4.46216e-09,0.0983553,0.389376,0.0259328,0.46408
+human/crema/1027_ITH_HAP_XX,happy,,,actors,none,2.26891e-10,1,1.79244e-10,4.09697e-10,0.137575,0.47172,0.0498365,0.198087
+human/crema/1081_ITS_HAP_XX,happy,,,actors,none,2.69851e-10,1,4.72245e-10,1.24417e-10,0.0943694,0.183566,0.0954316,0.612999
+human/crema/1030_TSI_HAP_XX,happy,,,actors,none,3.49299e-05,0.898978,4.24344e-05,0.100758,0.100279,0.218691,0.0266371,0.645313
+human/crema/1011_IWL_HAP_XX,happy,,,actors,none,1.62872e-07,1,2.14594e-08,1.13953e-09,0.601711,0.262462,0.140644,0.135436
+human/crema/1082_ITH_HAP_XX,happy,,,actors,none,3.31622e-09,1,1.77128e-09,3.56123e-10,0.229527,0.735509,0.0252446,0.0625411
+human/crema/1083_IEO_HAP_HI,happy,,,actors,none,1.37573e-10,1,1.22485e-10,7.86218e-10,0.0861688,0.221309,0.0410564,0.705697
+human/crema/1055_DFA_HAP_XX,happy,,,actors,none,5.97115e-10,1,7.00695e-10,5.2066e-11,0.101099,0.46865,0.024263,0.365657
+human/crema/1008_IEO_HAP_MD,happy,,,actors,none,8.37992e-10,1,7.23324e-09,5.33666e-10,0.0474128,0.392563,0.0296355,0.0586054
+human/crema/1071_IOM_HAP_XX,happy,,,actors,none,5.89825e-08,1,7.89999e-08,6.49352e-09,0.674907,0.0609354,0.35618,0.106508
+human/crema/1025_ITH_SAD_XX,sad,,,actors,none,2.54332e-05,2.5812e-06,0.99993,3.44476e-06,0.470814,0.149317,0.524487,0.0703371
+human/crema/1065_TSI_SAD_XX,sad,,,actors,none,4.4163e-08,2.92247e-08,1,1.70402e-09,0.636276,0.079972,0.315297,0.0884505
+human/crema/1011_DFA_SAD_XX,sad,,,actors,none,0.000119059,8.33113e-07,0.999872,9.89413e-07,0.724793,0.0761294,0.269056,0.058646
+human/crema/1078_ITH_SAD_XX,sad,,,actors,none,2.37804e-09,3.01109e-10,1,3.60896e-11,0.548877,0.223164,0.337874,0.0829418
+human/crema/1012_IEO_SAD_HI,sad,,,actors,none,1.11832e-06,3.01909e-07,0.999945,2.12049e-06,0.444849,0.209187,0.247346,0.235437
+human/crema/1088_IEO_SAD_MD,sad,,,actors,none,5.34444e-06,1.55454e-06,0.99992,4.81977e-07,0.559953,0.0428371,0.505774,0.0620635
+human/crema/1015_TSI_SAD_XX,sad,,,actors,none,6.06769e-05,2.13941e-05,0.998569,8.73334e-06,0.522457,0.0671093,0.52712,0.0871222
+human/crema/1014_TAI_SAD_XX,sad,,,actors,none,0.00157356,0.000209666,0.98784,0.000110219,0.590836,0.0660899,0.361503,0.130774
+human/crema/1085_MTI_SAD_XX,sad,,,actors,none,0.000376734,5.40558e-05,0.948945,0.000154508,0.374162,0.0204392,0.74228,0.0728087
+human/crema/1030_IEO_SAD_LO,sad,,,actors,none,4.06828e-05,4.62545e-05,0.994894,1.92123e-05,0.802872,0.0622166,0.143982,0.0368272
+human/crema/1020_IOM_ANG_XX,angry,,,actors,none,1.00308e-10,1.04164e-10,2.35445e-11,1,0.42976,0.0746265,0.283882,0.431323
+human/crema/1010_ITS_ANG_XX,angry,,,actors,none,5.26129e-11,1.63381e-10,9.69805e-12,1,0.112796,0.124157,0.0306135,0.776493
+human/crema/1007_IOM_ANG_XX,angry,,,actors,none,2.77753e-11,5.70451e-11,5.61244e-12,1,0.133289,0.0475336,0.0823703,0.792774
+human/crema/1018_TIE_ANG_XX,angry,,,actors,none,2.48605e-11,7.04735e-11,5.98979e-12,1,0.0661045,0.0686251,0.033615,0.847038
+human/crema/1063_IEO_ANG_LO,angry,,,actors,none,3.18993e-06,0.000103525,4.42854e-06,0.999647,0.140376,0.57578,0.0392657,0.0677084
+human/crema/1064_IEO_ANG_LO,angry,,,actors,none,3.21344e-11,7.08965e-11,5.32351e-12,1,0.400121,0.134204,0.12694,0.478189
+human/crema/1014_DFA_ANG_XX,angry,,,actors,none,4.181e-11,1.06906e-10,4.96198e-12,1,0.0458242,0.0754677,0.017351,0.894252
+human/crema/1013_TIE_ANG_XX,angry,,,actors,none,3.38085e-11,9.99177e-11,5.70064e-12,1,0.0149886,0.0183257,0.00547322,0.962759
+human/crema/1079_IWW_ANG_XX,angry,,,actors,none,4.91595e-10,6.11864e-10,7.09327e-11,1,0.222072,0.141875,0.0768195,0.679956
+human/crema/1028_ITS_ANG_XX,angry,,,actors,none,4.98783e-11,1.77201e-10,9.82435e-12,1,0.150788,0.0890755,0.0682003,0.775666
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,none again,0.00137614,5.44022e-05,5.77131e-05,1.9587e-05,0.371838,0.114305,0.245042,0.0594468
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,none again,4.43469e-07,0.999999,1.0679e-07,3.19903e-09,0.0752013,0.194874,0.0268606,0.0598699
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,none again,0.00173303,1.07952e-05,0.998201,1.79101e-06,0.307084,0.0127606,0.850544,0.0175595
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,none again,2.32517e-07,2.87437e-07,4.08683e-08,0.999999,0.0824338,0.0597314,0.0719227,0.823888
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,none again,1,4.41737e-12,1.09713e-11,5.54144e-12,0.719297,0.0456192,0.373208,0.0243058
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,none again,4.60421e-10,1,6.07447e-10,1.11647e-10,0.32406,0.189271,0.455771,0.0207066
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,none again,0.00143711,3.95749e-07,7.1542e-07,7.73991e-07,0.308039,0.0235003,0.845872,0.0124581
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,none again,1.02584e-10,2.51147e-10,8.74726e-12,1,0.324316,0.425398,0.12956,0.146286
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,none again,1,2.32652e-10,7.71428e-11,5.51161e-11,0.776182,0.0669435,0.239911,0.02047
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,none again,1.65927e-09,1,3.0443e-10,2.79274e-11,0.295019,0.184608,0.360203,0.0521563
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,none again,0.00286087,2.16198e-05,0.995438,2.39039e-05,0.320208,0.0180807,0.799052,0.0300713
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,none again,7.05714e-06,5.36363e-07,6.56307e-08,0.99999,0.128394,0.400731,0.0261932,0.356489
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,none again,0.999995,4.57644e-06,4.18289e-08,7.16954e-09,0.654418,0.0965678,0.377941,0.0249125
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,none again,1.06513e-09,1,5.77682e-10,7.63042e-11,0.2232,0.438485,0.126678,0.0338013
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,none again,0.997184,3.58928e-05,0.000315093,8.39677e-06,0.231438,0.0185924,0.876532,0.0153173
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,none again,3.2574e-11,9.57305e-11,4.31362e-12,1,0.244574,0.438875,0.0583828,0.237364
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,none again,1,2.12126e-11,2.87704e-11,1.2956e-11,0.531361,0.01758,0.723365,0.0162473
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,none again,4.58258e-09,1,2.10782e-09,3.18528e-10,0.212034,0.243022,0.244244,0.0383095
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,none again,0.000761052,0.00046783,0.742462,0.000143722,0.233443,0.0286558,0.864597,0.0135108
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,none again,4.94204e-07,0.999999,1.84143e-08,6.51498e-08,0.148286,0.319946,0.0909364,0.102424
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,none again,0.999967,1.11124e-05,3.76837e-07,1.98514e-05,0.731095,0.254183,0.101497,0.0488521
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,none again,0.234129,0.168152,0.000684481,0.0124885,0.258945,0.508022,0.102974,0.0566023
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,none again,1,4.99778e-13,1.54355e-12,4.39437e-13,0.702278,0.063962,0.369613,0.057249
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,none again,8.85259e-05,0.0266808,1.85668e-05,0.517327,0.0730738,0.150987,0.0399961,0.768952
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,none again,1,5.12469e-10,5.4913e-10,4.2038e-09,0.727332,0.368598,0.0439181,0.0220875
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,none again,9.90931e-05,0.979573,3.83694e-06,0.00124847,0.388485,0.356967,0.146587,0.028335
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,none again,0.999783,7.46107e-07,1.14163e-06,0.000170658,0.593032,0.0508791,0.538441,0.017933
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,none again,2.40823e-07,2.81311e-06,5.86727e-08,0.999992,0.216391,0.537048,0.0524655,0.243718
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,none again,1,6.31152e-14,1.53671e-13,5.03782e-14,0.669592,0.223749,0.149568,0.0281662
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,none again,1.54358e-09,1,2.83758e-10,6.55598e-10,0.371186,0.674137,0.0245268,0.0314177
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,none again,1,3.96621e-14,1.12171e-13,3.42855e-14,0.604765,0.218496,0.216692,0.0363102
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,none again,0.00332272,0.975682,5.15029e-05,0.00381006,0.165224,0.580901,0.0224719,0.202317
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,none again,0.999924,1.03492e-05,3.82181e-07,6.51385e-05,0.633317,0.366965,0.0820667,0.0299614
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,none again,7.4149e-06,0.982141,4.21194e-06,1.18059e-05,0.343974,0.550017,0.0925183,0.0454296
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,none again,1,8.72386e-14,2.46615e-13,6.96079e-14,0.522087,0.0391792,0.674997,0.0190593
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,none again,2.61018e-09,3.69298e-08,5.72487e-10,1,0.117216,0.532918,0.0318909,0.234329
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,none again,1,5.42163e-12,2.05569e-11,6.18971e-12,0.473903,0.154729,0.429901,0.019031
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,none again,0.00131031,0.0210044,1.59021e-05,0.110506,0.340848,0.451364,0.130574,0.0413739
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,none again,0.611894,2.25115e-05,9.82069e-06,1.91204e-05,0.350283,0.0865471,0.672258,0.0144881
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,none again,1.08783e-07,3.01315e-05,5.27158e-08,0.999965,0.26144,0.538698,0.0948609,0.0817632
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,none again,0.999998,7.52935e-07,1.75697e-07,8.67938e-08,0.641203,0.0691981,0.464229,0.0503929
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,none again,0.63835,0.361551,6.81393e-05,1.13731e-05,0.686465,0.19328,0.194534,0.048193
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,none again,0.57996,0.419814,0.000193477,1.84429e-05,0.412527,0.0225677,0.702943,0.0180697
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,none again,4.54284e-07,0.000455702,2.05188e-07,0.999537,0.331772,0.276799,0.096316,0.419984
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,none again,1,9.58572e-13,2.43508e-12,7.52437e-13,0.43218,0.0535775,0.70015,0.0190945
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,none again,1.07157e-05,0.999529,8.72267e-05,1.1672e-06,0.203345,0.206893,0.465081,0.0348516
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,none again,0.999865,2.69712e-05,4.04044e-05,2.76976e-06,0.442356,0.0559574,0.667519,0.0233526
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,none again,1.06565e-09,1.09234e-08,1.00164e-10,1,0.276743,0.191119,0.132468,0.4023
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,none again,1,1.05472e-11,9.77788e-12,3.64795e-12,0.638284,0.23079,0.111676,0.0500642
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,none again,2.14998e-06,0.999998,6.2731e-08,7.90829e-09,0.152116,0.579437,0.0517783,0.0558465
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,none again,1,2.07776e-12,4.64102e-12,1.41736e-12,0.572537,0.0742257,0.443211,0.0441505
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,none again,0.904788,0.000683599,2.62511e-05,0.0332474,0.235138,0.466559,0.0354445,0.137631
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,none again,5.37321e-05,6.70223e-05,2.24497e-06,2.1097e-06,0.215637,0.144988,0.0246988,0.0458565
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,none again,3.91513e-10,1,4.25834e-10,1.22623e-10,0.123178,0.567429,0.0135692,0.0170413
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,none again,1,7.62555e-11,9.17577e-10,1.74695e-11,0.454437,0.0402199,0.711755,0.0202019
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,none again,1.41948e-10,1.42488e-09,2.10721e-11,1,0.0870391,0.216748,0.0636583,0.566251
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,none again,1,6.9323e-11,1.08749e-09,3.43246e-11,0.536255,0.0422003,0.649788,0.0136745
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,none again,9.7461e-10,1,1.86233e-09,1.55124e-10,0.435501,0.311181,0.178505,0.0135341
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,none again,0.99978,7.47804e-07,0.000215809,3.63082e-07,0.28529,0.0134589,0.896717,0.00851693
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,none again,0.934572,0.0653812,2.70989e-05,1.53493e-05,0.282424,0.272532,0.192259,0.063341
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,none again,1,2.96172e-13,9.54896e-13,2.64106e-13,0.653608,0.0403122,0.459665,0.0193868
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,none again,0.732723,0.266824,0.000110135,0.00015322,0.549643,0.206611,0.223905,0.0547307
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,none again,1,4.80004e-12,1.70627e-11,2.98108e-12,0.622156,0.0337648,0.577839,0.026618
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,none again,2.3705e-09,4.90227e-08,4.9053e-10,1,0.266335,0.16044,0.0831591,0.60556
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,none again,0.993601,1.10601e-05,1.06e-05,3.07023e-05,0.627194,0.176161,0.192466,0.01813
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,none again,0.053343,0.946467,2.37427e-05,6.21155e-06,0.127116,0.162299,0.163564,0.0266525
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,none again,1,5.92999e-10,8.66475e-09,1.123e-09,0.459524,0.0292304,0.733123,0.0151198
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,none again,2.66545e-10,4.45186e-10,1.73425e-11,1,0.432075,0.488768,0.048872,0.064112
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,none again,1,1.70236e-12,3.54274e-12,1.11684e-12,0.684621,0.223156,0.0875227,0.0275671
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,none again,1,3.11301e-13,9.50352e-13,2.71784e-13,0.454231,0.572373,0.0326841,0.0271337
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,none again,1,8.39522e-12,1.02793e-11,3.77168e-12,0.469074,0.135334,0.318088,0.0430685
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,none again,0.00104216,0.000262991,6.20833e-06,0.995823,0.185411,0.580635,0.0168291,0.117286
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,none again,1,1.49252e-12,3.422e-12,1.07403e-12,0.690935,0.0780869,0.359694,0.0127527
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,none again,7.10709e-07,0.999341,6.96382e-07,1.51308e-06,0.101411,0.496733,0.0119552,0.0158221
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,none again,0.999997,1.87597e-08,2.72593e-06,6.22881e-09,0.486458,0.0270552,0.720105,0.0117658
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,none again,7.33239e-11,1.62517e-10,8.63505e-12,1,0.161192,0.490609,0.0199092,0.251596
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,none again,0.997819,0.00059899,7.44692e-06,3.8653e-06,0.554947,0.0937335,0.369027,0.0144958
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,none again,0.99369,0.00606362,3.14539e-05,3.36878e-05,0.566282,0.107968,0.343333,0.0190919
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,none again,0.00136025,0.683087,0.00336901,4.25657e-05,0.258983,0.0154395,0.874701,0.0116247
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,none again,4.15631e-08,1.6556e-05,1.10666e-08,0.999983,0.390226,0.443735,0.0499033,0.0419034
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,none again,1,2.9761e-12,6.67337e-12,2.93914e-12,0.84788,0.0490267,0.109833,0.0541173
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,none again,1,9.90261e-13,2.62003e-12,8.26291e-13,0.791546,0.0903127,0.139795,0.062962
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,none again,1,7.07358e-10,1.33668e-09,9.65249e-10,0.778608,0.0353274,0.261337,0.0577656
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,none again,3.5643e-05,3.94149e-06,5.56273e-07,0.999954,0.474906,0.158614,0.126651,0.415886
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,none again,1,6.1551e-14,1.42673e-13,4.67111e-14,0.752669,0.0636152,0.262798,0.065417
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,none again,0.999671,7.37281e-06,1.2333e-06,0.000198352,0.7739,0.0992948,0.18676,0.0637296
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,none again,0.611205,6.54016e-05,0.385086,0.000194857,0.576228,0.0225486,0.612994,0.0326107
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,none again,2.52214e-07,1.31502e-05,3.09766e-08,0.999952,0.493384,0.289486,0.060695,0.20559
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,none again,1,7.81716e-13,2.18899e-12,6.65006e-13,0.76616,0.0945212,0.18896,0.0455642
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,none again,1,1.9596e-12,4.74622e-12,1.71912e-12,0.550411,0.464603,0.0277339,0.0418477
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,none again,1,1.25572e-12,3.26273e-12,1.02338e-12,0.779318,0.0564364,0.227739,0.0379837
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,none again,1.05709e-08,2.51964e-09,4.48459e-10,1,0.244563,0.16652,0.0237057,0.588469
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,none again,1,7.90398e-09,9.72678e-09,3.78689e-09,0.756025,0.091647,0.207687,0.0680411
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,none again,1.60869e-09,1,1.52365e-09,9.43186e-10,0.455174,0.194649,0.33394,0.102868
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,none again,0.999915,1.73167e-06,7.4572e-05,7.94057e-06,0.665204,0.0567815,0.447939,0.0492243
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,none again,1.10847e-10,6.43452e-10,1.52639e-11,1,0.167412,0.200718,0.0196854,0.529396
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,none again,1,1.50108e-12,3.89075e-12,1.19241e-12,0.754012,0.0658473,0.305773,0.0497339
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,none again,1,1.079e-08,7.18401e-10,1.09579e-10,0.682528,0.221801,0.153458,0.0563892
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,none again,1,1.11439e-08,8.42356e-08,2.93673e-09,0.529219,0.0394209,0.610921,0.032453
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,none again,1.25022e-09,1,1.65701e-09,9.59964e-08,0.253583,0.429215,0.0954102,0.167528
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,none again,1,2.22172e-12,4.64463e-12,1.92919e-12,0.771588,0.0783188,0.266903,0.0496952
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,none again,0.907858,0.0117992,0.000284322,0.0578966,0.488462,0.143533,0.473354,0.152786
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,none again,1,4.5757e-13,1.37615e-12,3.92289e-13,0.462908,0.0150859,0.723445,0.028616
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,none again,7.52651e-11,1.81882e-10,9.25198e-12,1,0.376008,0.234963,0.0839749,0.425863
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,none again,1,4.21271e-10,1.63313e-10,4.79753e-11,0.717246,0.0515227,0.362024,0.0170369
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,none again,1.07873e-09,1,1.31826e-10,5.02426e-11,0.409693,0.369026,0.102774,0.0351053
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,none again,1,5.08988e-12,1.12164e-11,2.88023e-12,0.472987,0.0158868,0.758104,0.0153565
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,none again,4.64216e-11,8.66408e-11,8.43732e-12,1,0.461623,0.317846,0.0707141,0.228795
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,none again,1,1.40137e-13,3.60745e-13,1.08448e-13,0.728591,0.101263,0.249346,0.0333275
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,none again,1.3376e-09,1,2.6676e-10,1.34604e-10,0.446093,0.252449,0.230532,0.217912
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,none again,1,1.53468e-10,1.53071e-10,2.31592e-10,0.694417,0.0598001,0.417394,0.0324249
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,none again,0.000277347,0.00130944,4.35208e-05,0.998325,0.483186,0.366886,0.0720719,0.176497
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,none again,0.999974,2.60028e-05,1.29047e-07,6.07715e-08,0.748145,0.0435646,0.368914,0.0154251
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,none again,1.00567e-09,1,9.43838e-10,1.37699e-10,0.4582,0.184058,0.458771,0.0534184
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,none again,0.999999,4.20441e-07,1.99781e-07,4.95183e-09,0.491811,0.0345151,0.693921,0.0182331
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,none again,1.0457e-09,1.41625e-09,1.17172e-10,1,0.203708,0.233287,0.11019,0.549531
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,none again,0.272236,0.727691,4.18342e-05,1.63582e-05,0.637251,0.067406,0.440996,0.0193379
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,none again,3.16266e-09,1,2.22574e-09,1.04848e-09,0.478438,0.086983,0.595018,0.0364932
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,none again,1,1.17462e-07,2.12602e-09,3.86085e-10,0.594792,0.0279338,0.612533,0.0132347
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,none again,1.77435e-08,0.999998,1.20919e-08,1.05601e-06,0.576602,0.248804,0.201001,0.093748
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,none again,1,1.12643e-11,9.92296e-12,4.34106e-12,0.598151,0.246342,0.108887,0.0773707
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,none again,5.85352e-09,1,2.77417e-08,2.28897e-09,0.20708,0.230123,0.362997,0.21774
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,none again,1.0641e-08,1.72733e-08,1,3.04917e-10,0.168529,0.0419157,0.821331,0.0616534
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,none again,6.30323e-11,2.26582e-10,9.9775e-12,1,0.0513094,0.043591,0.0189706,0.899526
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,none again,0.99819,1.72858e-06,2.07538e-06,9.73912e-05,0.502858,0.227838,0.123123,0.163591
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,none again,4.15537e-05,0.962594,0.00828659,0.0197733,0.234917,0.40698,0.180379,0.181944
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,none again,4.39654e-05,0.00148224,0.98955,2.34246e-05,0.0781027,0.0554913,0.808216,0.0437885
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,none again,4.45061e-11,1.48651e-10,1.5055e-11,1,0.115394,0.137484,0.105258,0.714704
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,none again,0.994681,0.0002873,1.69116e-05,0.000856148,0.33262,0.518526,0.0427948,0.154038
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,none again,2.41251e-10,1,9.9077e-10,7.36433e-10,0.154546,0.559312,0.0400333,0.20228
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,none again,4.24196e-07,3.76936e-07,0.999996,2.42919e-08,0.124759,0.0187921,0.891966,0.0265318
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,none again,1.32557e-07,1.09466e-06,1.51421e-06,0.999996,0.0994403,0.190079,0.0309482,0.698457
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,none again,0.0188998,0.00124404,9.12319e-06,0.000216241,0.152836,0.529235,0.0337471,0.053222
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,none again,7.19064e-08,0.999919,2.27964e-07,2.05708e-07,0.14966,0.635623,0.0238156,0.0323232
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,none again,1.28969e-07,2.34329e-06,0.999997,3.57844e-09,0.0818051,0.05176,0.862012,0.0304215
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,none again,3.70393e-11,7.32975e-11,7.03882e-12,1,0.130439,0.285326,0.0495746,0.619833
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,none again,8.32673e-05,0.999908,3.92226e-07,4.41083e-06,0.672208,0.305802,0.0798524,0.0390546
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,none again,3.48683e-10,1,6.41357e-10,1.93848e-10,0.0695284,0.53027,0.0415879,0.0891683
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,none again,6.4352e-08,2.9248e-07,0.999999,1.40674e-09,0.134521,0.0282794,0.896825,0.0177586
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,none again,0.000356263,0.513141,0.00783339,0.370708,0.159586,0.214024,0.231262,0.38722
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,none again,1,1.57836e-12,3.68595e-12,1.12991e-12,0.528216,0.021947,0.683427,0.0394543
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,none again,1,2.4392e-11,6.03866e-11,1.29265e-11,0.779242,0.024283,0.330258,0.0382832
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,none again,1,1.53139e-10,5.33994e-10,3.19504e-11,0.361942,0.0130522,0.803811,0.0366656
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,none again,1.6982e-10,2.49094e-10,2.93554e-11,1,0.227045,0.11134,0.0866717,0.636356
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,none again,0.096206,0.406489,0.1227,0.000578821,0.403953,0.0430077,0.476268,0.0292787
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,none again,0.00472,0.274738,3.29381e-05,0.000401271,0.645022,0.180313,0.225589,0.0541682
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,none again,0.00209983,0.0048608,0.99295,6.69514e-05,0.384886,0.0430532,0.758822,0.0251282
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,none again,0.00102755,0.0021047,2.3966e-05,0.00226314,0.683454,0.243659,0.095428,0.0807723
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,none again,1,2.62777e-08,1.83067e-09,1.02723e-09,0.788796,0.0696444,0.205384,0.0438757
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,none again,0.999506,0.00049273,6.48106e-07,2.05765e-07,0.690746,0.1041,0.25791,0.0398307
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,none again,0.999558,7.21072e-06,0.000432592,5.02769e-07,0.306476,0.025902,0.754425,0.0565127
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,none again,1,8.0796e-12,1.33629e-11,5.3438e-12,0.345049,0.274648,0.0831263,0.291839
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,none again,3.65446e-06,0.999979,1.51852e-05,4.06597e-07,0.493596,0.11124,0.2036,0.0431088
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,none again,3.30168e-05,0.0311013,1.34311e-05,4.33416e-05,0.438934,0.0933227,0.611786,0.0291793
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,none again,4.0583e-09,8.23897e-10,1,5.85861e-11,0.334692,0.0187854,0.844964,0.00913177
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,none again,6.85889e-10,2.76961e-08,2.91967e-10,1,0.597615,0.249817,0.110568,0.144005
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,none again,1,1.15415e-07,8.63827e-08,2.78176e-09,0.400865,0.0196902,0.785794,0.0209268
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,none again,0.0355558,0.402188,0.00159367,0.159286,0.632252,0.060113,0.49565,0.0311108
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,none again,0.999813,5.68627e-06,0.000168246,1.02706e-06,0.317536,0.0247035,0.822483,0.0217842
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,none again,2.49508e-10,1.46886e-09,3.25857e-11,1,0.579965,0.178835,0.268941,0.105406
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,none again,0.996047,9.92591e-06,0.0035723,1.89667e-05,0.687572,0.0526875,0.355761,0.0902815
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,none again,0.978096,0.00134663,0.0190943,5.41749e-05,0.584111,0.0666975,0.423583,0.162292
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,none again,1,1.13599e-13,3.37454e-13,9.41788e-14,0.691389,0.0657803,0.258881,0.164728
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,none again,1,1.0968e-08,2.61748e-08,4.85583e-10,0.592417,0.239429,0.160062,0.109686
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,none again,1,2.69968e-09,1.05478e-08,4.8205e-10,0.665829,0.0360231,0.489562,0.0925793
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,none again,1,1.76428e-11,4.07107e-10,1.47554e-11,0.665771,0.112985,0.29446,0.147717
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,none again,1,4.97755e-14,1.29001e-13,3.92876e-14,0.635501,0.0835139,0.351558,0.127025
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,none again,1,6.02298e-14,1.90752e-13,5.25704e-14,0.614223,0.0846221,0.305826,0.160797
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,none again,1,8.70326e-12,3.98525e-11,6.54742e-12,0.569811,0.311579,0.133627,0.111932
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,none again,1,1.41431e-10,3.03038e-09,7.48425e-11,0.475106,0.354602,0.158384,0.169731
+human/crema/1002_WSI_HAP_XX,happy,,,actors,none again,2.49969e-08,1,7.40419e-09,4.46216e-09,0.0983553,0.389376,0.0259328,0.464079
+human/crema/1027_ITH_HAP_XX,happy,,,actors,none again,2.26891e-10,1,1.79244e-10,4.09697e-10,0.137575,0.47172,0.0498365,0.198087
+human/crema/1081_ITS_HAP_XX,happy,,,actors,none again,2.69851e-10,1,4.72245e-10,1.24417e-10,0.0943694,0.183566,0.0954316,0.612999
+human/crema/1030_TSI_HAP_XX,happy,,,actors,none again,3.49299e-05,0.898978,4.24344e-05,0.100758,0.100279,0.218691,0.0266371,0.645313
+human/crema/1011_IWL_HAP_XX,happy,,,actors,none again,1.62872e-07,1,2.14594e-08,1.13953e-09,0.601711,0.262462,0.140644,0.135436
+human/crema/1082_ITH_HAP_XX,happy,,,actors,none again,3.31622e-09,1,1.77128e-09,3.56123e-10,0.229527,0.735509,0.0252446,0.0625411
+human/crema/1083_IEO_HAP_HI,happy,,,actors,none again,1.37573e-10,1,1.22485e-10,7.86218e-10,0.0861688,0.221309,0.0410564,0.705697
+human/crema/1055_DFA_HAP_XX,happy,,,actors,none again,5.97115e-10,1,7.00695e-10,5.2066e-11,0.101099,0.46865,0.024263,0.365657
+human/crema/1008_IEO_HAP_MD,happy,,,actors,none again,8.37992e-10,1,7.23324e-09,5.33666e-10,0.0474128,0.392563,0.0296355,0.0586054
+human/crema/1071_IOM_HAP_XX,happy,,,actors,none again,5.89825e-08,1,7.89999e-08,6.49352e-09,0.674907,0.0609354,0.35618,0.106508
+human/crema/1025_ITH_SAD_XX,sad,,,actors,none again,2.54332e-05,2.5812e-06,0.99993,3.44476e-06,0.470814,0.149317,0.524487,0.0703371
+human/crema/1065_TSI_SAD_XX,sad,,,actors,none again,4.4163e-08,2.92247e-08,1,1.70402e-09,0.636276,0.079972,0.315297,0.0884505
+human/crema/1011_DFA_SAD_XX,sad,,,actors,none again,0.000119059,8.33113e-07,0.999872,9.89413e-07,0.724793,0.0761294,0.269056,0.058646
+human/crema/1078_ITH_SAD_XX,sad,,,actors,none again,2.37804e-09,3.01109e-10,1,3.60896e-11,0.548877,0.223164,0.337874,0.0829418
+human/crema/1012_IEO_SAD_HI,sad,,,actors,none again,1.11832e-06,3.01909e-07,0.999945,2.12049e-06,0.444849,0.209187,0.247346,0.235437
+human/crema/1088_IEO_SAD_MD,sad,,,actors,none again,5.34444e-06,1.55454e-06,0.99992,4.81977e-07,0.559953,0.0428371,0.505774,0.0620635
+human/crema/1015_TSI_SAD_XX,sad,,,actors,none again,6.06769e-05,2.13941e-05,0.998569,8.73334e-06,0.522457,0.0671093,0.52712,0.0871222
+human/crema/1014_TAI_SAD_XX,sad,,,actors,none again,0.00157356,0.000209666,0.98784,0.000110219,0.590836,0.0660899,0.361503,0.130774
+human/crema/1085_MTI_SAD_XX,sad,,,actors,none again,0.000376734,5.40558e-05,0.948945,0.000154508,0.374162,0.0204392,0.74228,0.0728087
+human/crema/1030_IEO_SAD_LO,sad,,,actors,none again,4.06828e-05,4.62545e-05,0.994894,1.92123e-05,0.802872,0.0622166,0.143982,0.0368272
+human/crema/1020_IOM_ANG_XX,angry,,,actors,none again,1.00308e-10,1.04164e-10,2.35445e-11,1,0.42976,0.0746265,0.283882,0.431323
+human/crema/1010_ITS_ANG_XX,angry,,,actors,none again,5.26129e-11,1.63381e-10,9.69805e-12,1,0.112796,0.124157,0.0306135,0.776493
+human/crema/1007_IOM_ANG_XX,angry,,,actors,none again,2.77753e-11,5.70451e-11,5.61244e-12,1,0.133289,0.0475336,0.0823703,0.792774
+human/crema/1018_TIE_ANG_XX,angry,,,actors,none again,2.48605e-11,7.04735e-11,5.98979e-12,1,0.0661045,0.0686251,0.033615,0.847038
+human/crema/1063_IEO_ANG_LO,angry,,,actors,none again,3.18993e-06,0.000103525,4.42854e-06,0.999647,0.140376,0.57578,0.0392657,0.0677084
+human/crema/1064_IEO_ANG_LO,angry,,,actors,none again,3.21344e-11,7.08965e-11,5.32351e-12,1,0.400121,0.134204,0.12694,0.478189
+human/crema/1014_DFA_ANG_XX,angry,,,actors,none again,4.181e-11,1.06906e-10,4.96198e-12,1,0.0458242,0.0754677,0.017351,0.894252
+human/crema/1013_TIE_ANG_XX,angry,,,actors,none again,3.38085e-11,9.99177e-11,5.70064e-12,1,0.0149886,0.0183257,0.00547322,0.962759
+human/crema/1079_IWW_ANG_XX,angry,,,actors,none again,4.91595e-10,6.11864e-10,7.09327e-11,1,0.222072,0.141875,0.0768195,0.679956
+human/crema/1028_ITS_ANG_XX,angry,,,actors,none again,4.98783e-11,1.77201e-10,9.82435e-12,1,0.150788,0.0890755,0.0682003,0.775666
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,quieter,0.00137864,5.44126e-05,5.69331e-05,1.94092e-05,0.37824,0.114118,0.243942,0.0592677
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,quieter,4.25315e-07,0.999999,1.04663e-07,3.11832e-09,0.0752954,0.194903,0.0270797,0.0598347
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,quieter,0.00190327,1.14413e-05,0.998027,1.91922e-06,0.307553,0.0126891,0.850623,0.01759
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,quieter,2.47901e-07,3.03942e-07,4.35719e-08,0.999999,0.0847109,0.0598384,0.073464,0.822109
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,quieter,1,4.41872e-12,1.09714e-11,5.52696e-12,0.722872,0.0453426,0.369434,0.0238402
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,quieter,4.64447e-10,1,6.11301e-10,1.1065e-10,0.331165,0.190982,0.445894,0.0203596
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,quieter,0.00132755,3.90781e-07,6.90614e-07,7.60367e-07,0.31226,0.0227959,0.844577,0.0123859
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,quieter,1.03992e-10,2.56722e-10,8.87925e-12,1,0.326147,0.427635,0.126902,0.143724
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,quieter,1,2.31125e-10,7.66834e-11,5.46939e-11,0.781343,0.0663103,0.234508,0.0198318
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,quieter,1.65676e-09,1,3.0401e-10,2.7615e-11,0.297984,0.185598,0.352716,0.0521301
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,quieter,0.00280262,2.17382e-05,0.99544,2.37061e-05,0.32541,0.0177703,0.798392,0.0301319
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,quieter,7.09476e-06,5.38893e-07,6.57285e-08,0.99999,0.128696,0.400518,0.0261835,0.354279
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,quieter,0.999997,3.19916e-06,3.35912e-08,6.01694e-09,0.658069,0.0939806,0.377664,0.0244078
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,quieter,1.0632e-09,1,5.81819e-10,7.65057e-11,0.223157,0.431385,0.134558,0.0338852
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,quieter,0.99666,4.05076e-05,0.000360525,9.33071e-06,0.229449,0.0189558,0.876921,0.0153427
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,quieter,3.25971e-11,9.58547e-11,4.31093e-12,1,0.249194,0.43965,0.0575634,0.233283
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,quieter,1,2.1685e-11,2.9219e-11,1.31456e-11,0.532077,0.0176851,0.722018,0.0163256
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,quieter,4.61774e-09,1,2.11724e-09,3.19502e-10,0.213776,0.245121,0.239314,0.0379535
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,quieter,0.000776258,0.00045726,0.745651,0.000142061,0.232333,0.0279087,0.865917,0.0133294
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,quieter,4.61884e-07,0.999999,1.74281e-08,5.87456e-08,0.14804,0.319883,0.0909041,0.10268
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,quieter,0.999969,1.04674e-05,3.60753e-07,1.87106e-05,0.737639,0.250752,0.0984232,0.0485482
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,quieter,0.230385,0.166009,0.000666193,0.0117794,0.267573,0.516193,0.0952743,0.053173
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,quieter,1,5.05365e-13,1.56096e-12,4.44126e-13,0.712343,0.0641688,0.359121,0.0537518
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,quieter,8.8893e-05,0.0273731,1.85889e-05,0.509314,0.0727438,0.15031,0.0383256,0.771263
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,quieter,1,4.62705e-10,4.92085e-10,3.40828e-09,0.731527,0.373669,0.0420682,0.0210445
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,quieter,8.70987e-05,0.982185,3.45208e-06,0.00108322,0.389006,0.359927,0.140347,0.027158
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,quieter,0.999781,7.44182e-07,1.12802e-06,0.000171493,0.603591,0.0496143,0.526456,0.0174262
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,quieter,2.53492e-07,3.03037e-06,6.22113e-08,0.999992,0.219041,0.541787,0.0519898,0.236126
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,quieter,1,6.3159e-14,1.53708e-13,5.04079e-14,0.674026,0.222274,0.145707,0.0276705
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,quieter,1.55027e-09,1,2.83112e-10,6.55393e-10,0.373717,0.675972,0.0236842,0.0308669
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,quieter,1,3.96472e-14,1.12162e-13,3.4276e-14,0.614618,0.218242,0.208049,0.0360818
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,quieter,0.00294232,0.978082,4.71477e-05,0.00359634,0.164951,0.582231,0.0222771,0.20091
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,quieter,0.999927,1.03686e-05,3.7514e-07,6.16934e-05,0.640417,0.36488,0.0793315,0.0295312
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,quieter,7.38479e-06,0.982284,4.18804e-06,1.16881e-05,0.34267,0.559832,0.087525,0.0443744
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,quieter,1,8.66522e-14,2.45312e-13,6.92057e-14,0.526649,0.0375085,0.676156,0.0189507
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,quieter,2.51192e-09,3.48005e-08,5.49575e-10,1,0.119073,0.540783,0.0290476,0.231195
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,quieter,1,5.46634e-12,2.08929e-11,6.28764e-12,0.479121,0.156533,0.419668,0.0188643
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,quieter,0.00138207,0.0217227,1.66244e-05,0.120119,0.343242,0.452859,0.125369,0.0402874
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,quieter,0.603584,2.30043e-05,1.00345e-05,1.93878e-05,0.357452,0.0876229,0.664051,0.0144839
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,quieter,1.19008e-07,3.52055e-05,5.8877e-08,0.999959,0.265299,0.541342,0.0916091,0.0788551
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,quieter,0.999998,7.5734e-07,1.80428e-07,8.98027e-08,0.642869,0.0690849,0.462411,0.0497339
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,quieter,0.646785,0.353115,6.87944e-05,1.14337e-05,0.68847,0.193081,0.192895,0.0474008
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,quieter,0.648118,0.35167,0.000181856,1.71795e-05,0.419471,0.0223822,0.701512,0.0180843
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,quieter,4.63046e-07,0.000466659,2.09722e-07,0.999525,0.332799,0.277564,0.0977445,0.420603
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,quieter,1,9.61954e-13,2.44149e-12,7.5398e-13,0.441303,0.0532675,0.696039,0.0189896
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,quieter,8.1631e-06,0.999653,7.07968e-05,8.60887e-07,0.205887,0.205924,0.465674,0.0342361
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,quieter,0.999873,2.58432e-05,3.86582e-05,2.63182e-06,0.453507,0.0558075,0.661293,0.0236385
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,quieter,9.84593e-10,9.68516e-09,9.14024e-11,1,0.282877,0.192857,0.129267,0.401654
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,quieter,1,8.43852e-12,8.86375e-12,3.42978e-12,0.640121,0.230731,0.110575,0.0494643
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,quieter,1.56431e-06,0.999998,5.13364e-08,6.43012e-09,0.1527,0.588727,0.0491114,0.0535113
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,quieter,1,1.95901e-12,4.42151e-12,1.34749e-12,0.577223,0.0737467,0.440811,0.0426789
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,quieter,0.892534,0.000797895,2.90848e-05,0.038186,0.235642,0.472103,0.0352045,0.136522
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,quieter,5.68426e-05,7.21105e-05,2.41245e-06,2.21403e-06,0.218125,0.146474,0.0247998,0.0457237
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,quieter,3.93625e-10,1,4.24367e-10,1.21365e-10,0.124703,0.569298,0.0136254,0.016819
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,quieter,1,7.17949e-11,8.35352e-10,1.67123e-11,0.465974,0.0399197,0.706859,0.0199266
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,quieter,1.42133e-10,1.43265e-09,2.10871e-11,1,0.0865204,0.218082,0.0618076,0.567985
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,quieter,1,7.04565e-11,1.09893e-09,3.48128e-11,0.536686,0.0419655,0.649839,0.0135768
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,quieter,9.74032e-10,1,1.84693e-09,1.5293e-10,0.438752,0.320717,0.169327,0.0133624
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,quieter,0.99978,7.5601e-07,0.000215227,3.66467e-07,0.286264,0.0134415,0.896205,0.00844213
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,quieter,0.944152,0.0558054,2.47538e-05,1.39738e-05,0.283521,0.269631,0.196867,0.0622253
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,quieter,1,3.04455e-13,9.80776e-13,2.70998e-13,0.656336,0.0406798,0.453996,0.0192527
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,quieter,0.728005,0.271535,0.000111633,0.000155789,0.549886,0.201661,0.22792,0.0554015
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,quieter,1,4.82911e-12,1.71001e-11,2.99522e-12,0.624907,0.0335398,0.575766,0.0261524
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,quieter,2.36866e-09,4.89904e-08,4.89368e-10,1,0.26512,0.1601,0.0831899,0.606678
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,quieter,0.993906,1.06706e-05,1.02866e-05,2.99495e-05,0.632264,0.176084,0.189061,0.0179148
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,quieter,0.0509765,0.948836,2.31963e-05,6.09939e-06,0.131299,0.164848,0.155978,0.0270529
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,quieter,1,6.07632e-10,8.85567e-09,1.1601e-09,0.468722,0.0288362,0.729949,0.0151044
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,quieter,2.70453e-10,4.5465e-10,1.76415e-11,1,0.450052,0.491331,0.0440425,0.0617762
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,quieter,1,1.71889e-12,3.56204e-12,1.12542e-12,0.688128,0.22084,0.0867669,0.0272474
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,quieter,1,3.29158e-13,1.00052e-12,2.87023e-13,0.453571,0.574711,0.0322588,0.026836
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,quieter,1,8.17301e-12,9.96639e-12,3.63975e-12,0.475147,0.137004,0.312245,0.0428584
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,quieter,0.00105806,0.000272409,6.35103e-06,0.995685,0.185966,0.585092,0.0166586,0.115783
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,quieter,1,1.4894e-12,3.41569e-12,1.0718e-12,0.694839,0.0776522,0.355712,0.0124023
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,quieter,6.58151e-07,0.999419,6.49791e-07,1.3869e-06,0.100635,0.500034,0.0116901,0.0156534
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,quieter,0.999998,1.51027e-08,2.01748e-06,4.89354e-09,0.489265,0.0259105,0.722476,0.0108603
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,quieter,7.34899e-11,1.63079e-10,8.65958e-12,1,0.159912,0.490348,0.0187358,0.255431
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,quieter,0.997883,0.000575897,7.29162e-06,3.79728e-06,0.559212,0.0927346,0.367597,0.0140474
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,quieter,0.993827,0.00593207,3.09776e-05,3.26442e-05,0.567613,0.108549,0.340435,0.0188636
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,quieter,0.00134959,0.68371,0.00331916,4.21149e-05,0.258626,0.0153682,0.874989,0.0116322
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,quieter,4.66835e-08,1.93364e-05,1.26751e-08,0.99998,0.391888,0.44485,0.0489308,0.0409676
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,quieter,1,2.95379e-12,6.63175e-12,2.90685e-12,0.849227,0.0487953,0.108555,0.0533446
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,quieter,1,9.91538e-13,2.62443e-12,8.2737e-13,0.792386,0.0883614,0.141849,0.0613007
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,quieter,1,7.36431e-10,1.38845e-09,1.00338e-09,0.779372,0.0349698,0.26139,0.0571124
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,quieter,4.19343e-05,4.48255e-06,6.39381e-07,0.999947,0.476625,0.157574,0.126654,0.415108
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,quieter,1,6.11697e-14,1.41795e-13,4.64265e-14,0.755409,0.0633934,0.258684,0.0651954
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,quieter,0.999694,7.09128e-06,1.20411e-06,0.000184994,0.777513,0.0989521,0.181853,0.0631691
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,quieter,0.607897,6.5498e-05,0.388334,0.000194935,0.576431,0.02196,0.617483,0.031927
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,quieter,2.55097e-07,1.33256e-05,3.13059e-08,0.999951,0.491201,0.290177,0.0605294,0.206135
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,quieter,1,7.81831e-13,2.18919e-12,6.65038e-13,0.767327,0.0943508,0.187343,0.0454801
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,quieter,1,1.95821e-12,4.74368e-12,1.71807e-12,0.549093,0.464629,0.0276863,0.0418785
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,quieter,1,1.25349e-12,3.25719e-12,1.02145e-12,0.779701,0.0560417,0.227721,0.037817
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,quieter,1.04629e-08,2.49043e-09,4.45686e-10,1,0.244045,0.168263,0.02373,0.587405
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,quieter,1,7.28463e-09,9.23044e-09,3.5769e-09,0.757194,0.0909164,0.206743,0.067918
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,quieter,1.59286e-09,1,1.49754e-09,9.16572e-10,0.457357,0.194282,0.334572,0.102273
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,quieter,0.999934,1.43842e-06,5.83253e-05,6.22e-06,0.670792,0.0541214,0.445373,0.0472026
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,quieter,1.10928e-10,6.4076e-10,1.52785e-11,1,0.167327,0.201032,0.019343,0.529742
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,quieter,1,1.49998e-12,3.88814e-12,1.19183e-12,0.757028,0.0653699,0.302704,0.0497043
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,quieter,1,1.06649e-08,7.16622e-10,1.09959e-10,0.682227,0.222646,0.152644,0.0562076
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,quieter,1,1.1016e-08,8.3662e-08,2.91404e-09,0.52866,0.0400548,0.609604,0.0330956
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,quieter,1.26659e-09,1,1.67656e-09,9.92725e-08,0.25407,0.433577,0.0933181,0.164652
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,quieter,1,2.17199e-12,4.53517e-12,1.88786e-12,0.772255,0.0781991,0.266381,0.0490585
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,quieter,0.916893,0.0105655,0.000266095,0.0527142,0.49305,0.142995,0.471023,0.151063
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,quieter,1,4.58727e-13,1.37893e-12,3.93152e-13,0.462015,0.0150037,0.728062,0.028253
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,quieter,7.52165e-11,1.81486e-10,9.23599e-12,1,0.377093,0.232744,0.0809149,0.428409
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,quieter,1,3.32191e-10,1.37069e-10,4.01267e-11,0.721423,0.0508931,0.35901,0.016911
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,quieter,1.09342e-09,1,1.32257e-10,5.00465e-11,0.414847,0.371875,0.0971307,0.033718
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,quieter,1,3.65245e-12,8.12334e-12,2.09652e-12,0.473627,0.0159652,0.757999,0.0154184
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,quieter,4.64591e-11,8.67003e-11,8.42812e-12,1,0.46196,0.31665,0.0717352,0.229926
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,quieter,1,1.3799e-13,3.55232e-13,1.06749e-13,0.73419,0.102295,0.24026,0.0332759
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,quieter,1.30772e-09,1,2.61367e-10,1.30064e-10,0.447246,0.252412,0.228678,0.217227
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,quieter,1,1.49753e-10,1.49118e-10,2.23452e-10,0.694513,0.0587491,0.421916,0.0320712
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,quieter,0.000265539,0.00126758,4.25854e-05,0.998381,0.478712,0.370215,0.0713702,0.177091
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,quieter,0.999975,2.44788e-05,1.23742e-07,5.86726e-08,0.753898,0.0429788,0.361648,0.0153498
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,quieter,1.00505e-09,1,9.40868e-10,1.3751e-10,0.458967,0.184753,0.456965,0.053559
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,quieter,0.999999,3.99761e-07,1.91124e-07,4.69413e-09,0.494912,0.0344278,0.691146,0.0182426
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,quieter,1.0506e-09,1.42138e-09,1.18394e-10,1,0.201881,0.228868,0.108029,0.553838
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,quieter,0.299827,0.700099,4.27962e-05,1.69717e-05,0.639104,0.0675746,0.437761,0.0192233
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,quieter,3.12706e-09,1,2.18983e-09,1.02209e-09,0.478344,0.0863007,0.595803,0.0367838
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,quieter,1,1.1367e-07,2.06266e-09,3.72983e-10,0.599632,0.0271754,0.608865,0.0130244
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,quieter,1.68263e-08,0.999998,1.13897e-08,9.37484e-07,0.579751,0.250634,0.197211,0.0943227
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,quieter,1,1.11059e-11,9.81723e-12,4.27076e-12,0.58796,0.248888,0.107044,0.0779997
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,quieter,5.67141e-09,1,2.69188e-08,2.22349e-09,0.207132,0.229753,0.364273,0.217331
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,quieter,1.11179e-08,1.89154e-08,1,3.2333e-10,0.169114,0.0436877,0.819046,0.0617895
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,quieter,6.32204e-11,2.28359e-10,1.00158e-11,1,0.0508702,0.0426492,0.0186189,0.901181
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,quieter,0.997893,2.00976e-06,2.4243e-06,0.000119138,0.503776,0.228032,0.120807,0.162247
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,quieter,3.8641e-05,0.965678,0.00798008,0.0180847,0.233769,0.40563,0.182284,0.183287
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,quieter,4.24474e-05,0.0014633,0.990283,2.23755e-05,0.077221,0.0550162,0.808968,0.0439044
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,quieter,4.33413e-11,1.43927e-10,1.47243e-11,1,0.114717,0.13521,0.103002,0.719101
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,quieter,0.993817,0.00032258,1.87079e-05,0.000956371,0.328529,0.527422,0.0410838,0.150196
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,quieter,2.42316e-10,1,9.87294e-10,7.02946e-10,0.154794,0.56211,0.0393349,0.200386
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,quieter,4.6504e-07,4.22626e-07,0.999996,2.66702e-08,0.121461,0.0183162,0.894747,0.0257618
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,quieter,1.33754e-07,1.0966e-06,1.52941e-06,0.999996,0.10093,0.193012,0.0308587,0.69549
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,quieter,0.018296,0.00124157,9.06496e-06,0.000214663,0.152451,0.534249,0.0319422,0.050968
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,quieter,7.25016e-08,0.999917,2.31546e-07,2.07568e-07,0.148622,0.63782,0.0233444,0.0318651
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,quieter,1.30585e-07,2.40503e-06,0.999997,3.63092e-09,0.0807269,0.0511355,0.86387,0.0298977
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,quieter,3.7033e-11,7.33238e-11,7.02405e-12,1,0.130729,0.286464,0.0495869,0.61791
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,quieter,7.90135e-05,0.999913,3.76545e-07,4.06385e-06,0.670056,0.306973,0.0805575,0.0390385
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,quieter,3.51722e-10,1,6.47839e-10,1.94801e-10,0.0694007,0.536076,0.0404433,0.0866452
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,quieter,6.56331e-08,3.0216e-07,0.999999,1.44416e-09,0.134067,0.0284154,0.896978,0.0177172
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,quieter,0.000349711,0.525168,0.00766582,0.364622,0.158147,0.212527,0.231114,0.393914
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,quieter,1,1.5662e-12,3.66175e-12,1.1212e-12,0.52354,0.021602,0.689364,0.0387965
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,quieter,1,2.48734e-11,6.11517e-11,1.31746e-11,0.779097,0.0241093,0.331605,0.038052
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,quieter,1,1.94143e-10,6.57041e-10,3.75559e-11,0.363457,0.0129322,0.804051,0.0362385
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,quieter,1.69128e-10,2.47837e-10,2.92205e-11,1,0.228818,0.111143,0.0860235,0.638185
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,quieter,0.0991552,0.402111,0.115496,0.000582609,0.402755,0.0429823,0.47488,0.0292293
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,quieter,0.00478899,0.272147,3.29614e-05,0.000400598,0.648808,0.178278,0.223544,0.0531625
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,quieter,0.00225015,0.00531127,0.992343,7.14067e-05,0.385219,0.0427217,0.759075,0.0250114
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,quieter,0.00107407,0.00222779,2.52644e-05,0.00242953,0.683826,0.244946,0.0940795,0.0801251
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,quieter,1,2.72875e-08,1.85894e-09,1.03985e-09,0.78773,0.0697887,0.207144,0.0439309
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,quieter,0.999508,0.000491169,6.45752e-07,2.07265e-07,0.690148,0.104248,0.25606,0.0400662
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,quieter,0.999472,8.47338e-06,0.000517142,5.81114e-07,0.306991,0.025934,0.753897,0.056438
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,quieter,1,7.92244e-12,1.31454e-11,5.25114e-12,0.342603,0.274552,0.0830152,0.292877
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,quieter,3.57744e-06,0.99998,1.50843e-05,4.00644e-07,0.501445,0.112545,0.194857,0.0430821
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,quieter,3.39881e-05,0.0329805,1.3912e-05,4.47845e-05,0.441492,0.0939396,0.607885,0.0291707
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,quieter,3.98473e-09,8.13192e-10,1,5.73136e-11,0.337572,0.0182313,0.84596,0.00915549
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,quieter,6.9204e-10,2.8107e-08,2.94758e-10,1,0.598632,0.249992,0.110072,0.143435
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,quieter,1,1.11518e-07,8.40881e-08,2.7631e-09,0.403059,0.0195849,0.785256,0.0209251
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,quieter,0.0363233,0.400154,0.00159693,0.160588,0.634758,0.0591971,0.495246,0.0307232
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,quieter,0.99982,5.49692e-06,0.000162369,9.95404e-07,0.319917,0.0245744,0.822289,0.0218169
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,quieter,2.47521e-10,1.44275e-09,3.2185e-11,1,0.578732,0.178761,0.269656,0.105741
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,quieter,0.998342,8.80945e-06,0.00136028,1.30881e-05,0.689059,0.0509168,0.36105,0.0871581
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,quieter,0.986454,0.000762112,0.0120049,3.31589e-05,0.583154,0.0695513,0.414144,0.168709
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,quieter,1,1.11181e-13,3.3457e-13,9.32961e-14,0.694678,0.0651608,0.256103,0.162738
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,quieter,1,1.58086e-08,2.67468e-08,6.79035e-10,0.593484,0.237837,0.161628,0.110057
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,quieter,1,3.11799e-09,1.20042e-08,5.63228e-10,0.646155,0.0445259,0.480319,0.116394
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,quieter,1,1.60916e-11,2.55727e-10,1.23921e-11,0.662789,0.118058,0.286247,0.152147
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,quieter,1,5.07585e-14,1.35937e-13,4.05124e-14,0.650916,0.076902,0.359821,0.109837
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,quieter,1,6.98926e-14,2.27051e-13,6.19108e-14,0.614971,0.0826868,0.314404,0.156828
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,quieter,1,9.04214e-12,3.62601e-11,6.46005e-12,0.570084,0.311231,0.134099,0.111637
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,quieter,1,2.81352e-10,3.07367e-09,1.13102e-10,0.478372,0.352687,0.158567,0.168658
+human/crema/1002_WSI_HAP_XX,happy,,,actors,quieter,4.30364e-08,1,1.23146e-08,8.63841e-09,0.0996296,0.391019,0.0262999,0.461267
+human/crema/1027_ITH_HAP_XX,happy,,,actors,quieter,2.64924e-10,1,2.06359e-10,5.53471e-10,0.138659,0.469121,0.0506829,0.198728
+human/crema/1081_ITS_HAP_XX,happy,,,actors,quieter,2.69081e-10,1,4.7097e-10,1.24915e-10,0.0875823,0.178822,0.0821448,0.64069
+human/crema/1030_TSI_HAP_XX,happy,,,actors,quieter,3.74475e-05,0.890188,4.58769e-05,0.109531,0.100576,0.218757,0.0268315,0.644832
+human/crema/1011_IWL_HAP_XX,happy,,,actors,quieter,2.25947e-07,1,3.15076e-08,1.75607e-09,0.607273,0.258191,0.142888,0.132337
+human/crema/1082_ITH_HAP_XX,happy,,,actors,quieter,3.22495e-09,1,1.75051e-09,3.60836e-10,0.226985,0.733741,0.0258272,0.064298
+human/crema/1083_IEO_HAP_HI,happy,,,actors,quieter,1.37145e-10,1,1.23375e-10,7.84205e-10,0.0837945,0.216305,0.0393811,0.714161
+human/crema/1055_DFA_HAP_XX,happy,,,actors,quieter,5.9409e-10,1,7.02164e-10,5.20773e-11,0.102018,0.46884,0.0246166,0.363609
+human/crema/1008_IEO_HAP_MD,happy,,,actors,quieter,8.26031e-10,1,6.94071e-09,5.12797e-10,0.0473718,0.393632,0.0294223,0.0593857
+human/crema/1071_IOM_HAP_XX,happy,,,actors,quieter,6.75716e-08,1,8.66978e-08,7.2829e-09,0.674598,0.0614885,0.35447,0.10755
+human/crema/1025_ITH_SAD_XX,sad,,,actors,quieter,0.0022169,0.000163853,0.995049,0.000215131,0.466158,0.143458,0.53765,0.0688323
+human/crema/1065_TSI_SAD_XX,sad,,,actors,quieter,8.32563e-05,7.84748e-06,0.999888,8.67011e-07,0.632155,0.0744145,0.334101,0.0833764
+human/crema/1011_DFA_SAD_XX,sad,,,actors,quieter,0.364414,9.46107e-05,0.634656,0.000124329,0.724616,0.0772021,0.267086,0.0591961
+human/crema/1078_ITH_SAD_XX,sad,,,actors,quieter,4.1117e-09,4.58394e-10,1,5.61736e-11,0.548208,0.221149,0.341846,0.0820896
+human/crema/1012_IEO_SAD_HI,sad,,,actors,quieter,3.86877e-06,8.10617e-07,0.999821,8.48359e-06,0.443466,0.209758,0.247435,0.236526
+human/crema/1088_IEO_SAD_MD,sad,,,actors,quieter,0.0311964,0.000122094,0.966608,5.32789e-05,0.559151,0.0424844,0.508521,0.0616969
+human/crema/1015_TSI_SAD_XX,sad,,,actors,quieter,0.00187975,7.83057e-05,0.990357,6.71105e-05,0.511642,0.0636107,0.545917,0.0832639
+human/crema/1014_TAI_SAD_XX,sad,,,actors,quieter,0.0475038,0.00289673,0.92786,0.00099519,0.585699,0.0640369,0.378875,0.126471
+human/crema/1085_MTI_SAD_XX,sad,,,actors,quieter,0.00154463,6.73846e-05,0.95023,0.000283398,0.381709,0.0221799,0.73098,0.0779586
+human/crema/1030_IEO_SAD_LO,sad,,,actors,quieter,0.00363036,0.00234566,0.966951,0.000566735,0.80259,0.0625491,0.143756,0.0367305
+human/crema/1020_IOM_ANG_XX,angry,,,actors,quieter,1.03806e-10,1.07224e-10,2.45724e-11,1,0.424158,0.0754021,0.282194,0.436697
+human/crema/1010_ITS_ANG_XX,angry,,,actors,quieter,5.31107e-11,1.64582e-10,9.75219e-12,1,0.1112,0.122574,0.0304505,0.780392
+human/crema/1007_IOM_ANG_XX,angry,,,actors,quieter,2.80494e-11,5.70859e-11,5.61567e-12,1,0.136277,0.0477089,0.0855589,0.78774
+human/crema/1018_TIE_ANG_XX,angry,,,actors,quieter,2.48723e-11,7.02936e-11,5.97734e-12,1,0.0655339,0.0685315,0.0333713,0.847678
+human/crema/1063_IEO_ANG_LO,angry,,,actors,quieter,3.47258e-06,0.000130927,4.8844e-06,0.999614,0.140255,0.574748,0.0393594,0.0678599
+human/crema/1064_IEO_ANG_LO,angry,,,actors,quieter,3.21674e-11,7.11004e-11,5.35224e-12,1,0.42542,0.133924,0.128116,0.449938
+human/crema/1014_DFA_ANG_XX,angry,,,actors,quieter,4.18832e-11,1.06876e-10,4.9601e-12,1,0.0457804,0.0757398,0.0172691,0.894111
+human/crema/1013_TIE_ANG_XX,angry,,,actors,quieter,3.38254e-11,1.00012e-10,5.71288e-12,1,0.0150176,0.0183371,0.00547522,0.962731
+human/crema/1079_IWW_ANG_XX,angry,,,actors,quieter,4.54016e-10,5.79985e-10,6.6213e-11,1,0.220939,0.142195,0.0775159,0.681139
+human/crema/1028_ITS_ANG_XX,angry,,,actors,quieter,5.00855e-11,1.78334e-10,9.85013e-12,1,0.147575,0.0880363,0.0683043,0.779748
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,silence,0.000190072,6.46865e-06,2.83853e-05,2.94965e-06,0.390019,0.103601,0.364612,0.0451354
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,silence,2.5109e-09,1,6.56875e-09,3.94334e-10,0.0811758,0.215014,0.0362692,0.0551279
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,silence,1.34068e-08,1.31895e-09,1,1.45116e-10,0.290664,0.0110115,0.864222,0.0153469
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,silence,8.15026e-09,5.78045e-09,1.26597e-09,1,0.10843,0.0677874,0.112738,0.769677
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,silence,1,8.16112e-13,2.23659e-12,7.11549e-13,0.673471,0.0398651,0.457917,0.0206484
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,silence,1.24448e-09,1,2.42137e-09,4.80549e-10,0.365861,0.146578,0.496978,0.0161862
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,silence,6.9536e-06,1.07091e-07,4.41631e-07,3.0346e-07,0.301427,0.021428,0.850971,0.0115453
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,silence,2.05539e-10,2.4526e-10,2.19485e-11,1,0.33547,0.382222,0.162244,0.127851
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,silence,1,4.57235e-11,7.8508e-11,1.29314e-11,0.712481,0.0610835,0.332367,0.0169104
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,silence,7.11722e-10,1,6.52304e-10,5.35514e-11,0.301582,0.161084,0.440563,0.0390981
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,silence,0.0177899,2.02539e-05,0.981344,7.24483e-05,0.33921,0.0174725,0.802675,0.0262871
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,silence,3.18863e-07,7.90555e-08,8.3889e-09,0.999999,0.144234,0.441471,0.0281526,0.354049
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,silence,1,1.04533e-08,6.16283e-10,1.31284e-10,0.627069,0.0915815,0.410757,0.0216273
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,silence,2.23781e-09,1,4.10278e-09,4.03013e-10,0.267635,0.371799,0.182513,0.0281078
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,silence,1.11246e-05,2.74737e-07,0.999979,4.39019e-08,0.233023,0.0176319,0.878986,0.0135792
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,silence,3.10635e-11,7.19658e-11,4.62236e-12,1,0.266381,0.418875,0.0742903,0.24008
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,silence,1,7.36218e-10,1.19617e-09,8.18564e-10,0.488109,0.0189814,0.745756,0.0160766
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,silence,3.63922e-09,1,3.745e-09,5.19384e-10,0.225115,0.226057,0.302925,0.0260052
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,silence,0.000793751,0.000732027,0.644911,0.00018195,0.217866,0.0254001,0.877385,0.0122259
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,silence,0.00100557,0.998911,4.25612e-06,1.16221e-05,0.176787,0.333977,0.128642,0.0963517
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,silence,1,7.56503e-08,1.37414e-08,3.17989e-08,0.735589,0.220484,0.11195,0.0330895
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,silence,0.989231,0.00152875,0.000225794,0.00136607,0.30108,0.50247,0.11329,0.0463306
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,silence,1,8.51266e-14,2.05553e-13,6.07974e-14,0.672447,0.0511368,0.444479,0.0377919
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,silence,3.18472e-06,4.43741e-05,6.09061e-07,0.000334663,0.0836004,0.177802,0.0423426,0.733733
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,silence,1,2.45125e-09,3.99933e-09,2.24148e-08,0.715989,0.319236,0.0564811,0.0169698
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,silence,0.000824968,0.723216,4.38011e-05,0.00313814,0.390618,0.329794,0.181639,0.0262468
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,silence,0.999999,1.7769e-08,2.56676e-08,6.0837e-07,0.575024,0.0458099,0.563846,0.0142782
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,silence,9.3755e-06,5.86951e-05,2.30013e-06,0.999688,0.231308,0.51702,0.0574819,0.256625
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,silence,1,4.96758e-14,1.25067e-13,3.82079e-14,0.658403,0.163608,0.220831,0.0220949
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,silence,1.50927e-09,1,1.36413e-09,1.27248e-09,0.439151,0.607191,0.0367721,0.0363268
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,silence,1,3.86278e-14,1.01385e-13,3.17376e-14,0.596958,0.159902,0.297257,0.0286164
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,silence,0.0215463,0.124113,0.000785805,0.10795,0.200885,0.633921,0.0213903,0.162501
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,silence,1,1.46347e-08,3.77739e-09,2.78682e-08,0.638859,0.305942,0.0980436,0.0246046
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,silence,7.56561e-06,0.98577,5.0101e-06,8.33754e-06,0.421709,0.418641,0.149838,0.0403825
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,silence,1,1.02587e-12,2.83796e-12,8.6101e-13,0.536426,0.0373811,0.651415,0.0189366
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,silence,1.82462e-07,4.60483e-07,2.88143e-08,0.999998,0.1587,0.517854,0.048304,0.265221
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,silence,1,1.05762e-10,1.29082e-10,7.59347e-11,0.478059,0.139563,0.435928,0.0149463
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,silence,0.0200387,0.445585,0.00010932,0.0152298,0.392018,0.429067,0.14071,0.0366742
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,silence,0.999035,1.72284e-06,7.4834e-06,1.29568e-06,0.382995,0.0729578,0.667498,0.0138245
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,silence,5.39682e-08,2.2593e-06,9.86277e-09,0.999997,0.293871,0.484651,0.134245,0.0860228
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,silence,0.999997,7.85664e-07,1.2238e-06,1.25898e-07,0.624515,0.0446693,0.543874,0.0293688
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,silence,0.000150923,0.999848,8.42566e-07,1.01339e-07,0.669968,0.155701,0.244225,0.0302775
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,silence,0.000250783,0.0093985,0.990215,5.43694e-06,0.402079,0.0200547,0.7532,0.0151036
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,silence,2.44168e-06,0.00270111,1.43629e-06,0.997266,0.403794,0.273858,0.107198,0.298949
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,silence,1,4.06819e-10,2.39253e-09,9.70703e-11,0.357501,0.0396165,0.779601,0.0148009
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,silence,7.7116e-05,0.990172,0.00648223,1.85531e-05,0.214238,0.175149,0.534368,0.029403
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,silence,0.357386,0.00537582,0.0113357,0.00021916,0.377153,0.048693,0.722576,0.0202371
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,silence,4.10633e-08,8.27396e-07,7.63776e-09,0.999999,0.336898,0.194364,0.184259,0.31823
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,silence,0.999999,6.46573e-07,1.64387e-08,6.46189e-09,0.574755,0.20189,0.177648,0.0438712
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,silence,0.000138375,0.370659,0.000324637,8.06921e-05,0.182778,0.544974,0.0790346,0.0566505
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,silence,0.999994,9.54913e-08,5.60176e-06,6.00177e-08,0.499231,0.0627,0.545168,0.03297
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,silence,0.0031009,2.99172e-05,2.60419e-06,0.000379303,0.271342,0.425291,0.0550257,0.152757
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,silence,0.975285,0.0197001,0.000409568,0.000116487,0.267685,0.185205,0.062424,0.0358279
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,silence,5.41263e-10,1,7.91381e-10,9.43006e-11,0.22141,0.599061,0.025442,0.0187558
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,silence,0.999988,4.02462e-08,1.18362e-05,1.17403e-08,0.441951,0.0302772,0.75122,0.0167833
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,silence,1.07935e-06,0.00013927,2.04895e-06,0.999853,0.119388,0.243603,0.0928899,0.538504
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,silence,1,4.04397e-09,8.91525e-08,5.0355e-10,0.4804,0.0374704,0.70249,0.0116327
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,silence,1.39055e-07,0.999996,2.45365e-07,2.32239e-08,0.471909,0.282427,0.204959,0.0123324
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,silence,0.999992,6.06541e-08,7.37665e-06,2.05441e-08,0.265585,0.014084,0.898659,0.00877116
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,silence,0.996709,0.00328054,8.07314e-06,1.84024e-06,0.291736,0.250265,0.24636,0.0495268
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,silence,1,5.44605e-14,1.33292e-13,3.9951e-14,0.655099,0.034717,0.498418,0.0152233
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,silence,0.907252,0.0925319,7.6504e-05,6.21879e-05,0.581715,0.189126,0.249848,0.043053
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,silence,1,1.49975e-12,5.19702e-12,1.21416e-12,0.608256,0.0326742,0.591273,0.0238819
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,silence,1.40575e-07,3.99985e-07,2.44247e-08,0.999999,0.347474,0.202665,0.0877367,0.461398
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,silence,1,4.24677e-12,1.95385e-11,4.81725e-12,0.559071,0.146484,0.305691,0.014012
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,silence,0.999806,0.000192622,8.82678e-07,6.74519e-08,0.175437,0.180046,0.225453,0.0255273
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,silence,0.999997,1.55082e-08,2.4215e-06,1.81423e-08,0.444747,0.0279148,0.745535,0.0143903
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,silence,4.81758e-08,2.12634e-08,2.32806e-09,1,0.520084,0.438544,0.0661065,0.0559714
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,silence,1,4.56754e-12,1.04019e-11,2.78799e-12,0.636878,0.198116,0.147758,0.0251942
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,silence,1,1.25304e-12,3.32615e-12,1.11029e-12,0.46586,0.548418,0.0449944,0.0271519
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,silence,1,4.71898e-10,1.78317e-10,2.88871e-11,0.49722,0.11448,0.401469,0.031318
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,silence,0.000243866,5.76954e-05,3.50112e-06,0.999085,0.233683,0.61496,0.0183661,0.106027
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,silence,1,6.10629e-12,2.00031e-11,4.48549e-12,0.650974,0.0753107,0.394302,0.0103539
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,silence,7.02858e-10,1,1.57957e-09,2.64694e-10,0.141424,0.539998,0.0178706,0.0136237
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,silence,0.952214,3.4071e-06,0.0477789,2.02623e-06,0.494669,0.0274549,0.711844,0.0118545
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,silence,4.73436e-11,9.19948e-11,5.11582e-12,1,0.203882,0.545574,0.0189638,0.206902
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,silence,0.999999,2.33237e-07,9.03602e-08,6.9013e-09,0.538854,0.0873325,0.443817,0.0117914
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,silence,1,2.17177e-09,1.92352e-09,2.68807e-10,0.576845,0.11339,0.355537,0.0150085
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,silence,0.000441298,0.00386668,0.893719,4.53793e-05,0.273944,0.0154517,0.872376,0.0109113
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,silence,1.57024e-06,3.06934e-06,3.95453e-08,0.999995,0.446885,0.452358,0.06155,0.0358201
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,silence,1,5.04333e-13,1.53606e-12,4.37639e-13,0.836847,0.0444087,0.12837,0.0400701
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,silence,1,5.29893e-13,1.53429e-12,4.41428e-13,0.785895,0.0738355,0.169156,0.0484254
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,silence,1,2.22529e-09,7.25664e-09,2.20049e-09,0.734066,0.0274558,0.352785,0.042867
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,silence,0.951526,0.000272949,3.52842e-05,0.0480184,0.525211,0.13508,0.147436,0.300275
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,silence,1,2.83088e-10,1.5809e-09,2.07771e-10,0.686218,0.0462089,0.372111,0.0489822
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,silence,0.999979,2.25677e-06,3.30939e-07,1.18921e-05,0.74976,0.0781407,0.23228,0.0456029
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,silence,0.798034,1.37971e-05,0.200925,7.53788e-05,0.547063,0.0176298,0.646825,0.0299776
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,silence,0.000319881,0.00851453,2.87139e-05,0.96391,0.542378,0.267856,0.075955,0.166851
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,silence,1,3.80316e-13,1.13071e-12,3.20011e-13,0.731926,0.079196,0.250239,0.0397265
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,silence,1,3.43805e-11,2.59466e-11,1.6207e-11,0.614852,0.400442,0.0362725,0.0435749
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,silence,1,6.70534e-12,2.468e-11,5.48514e-12,0.712945,0.0455745,0.346713,0.0334893
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,silence,0.0014969,6.7935e-06,4.63159e-06,0.998459,0.334739,0.229964,0.033006,0.454826
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,silence,0.999981,1.36908e-06,1.71216e-05,4.39831e-07,0.715964,0.0681982,0.27048,0.0596796
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,silence,4.82779e-10,1,8.50245e-10,5.19882e-11,0.456596,0.140756,0.424003,0.068413
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,silence,0.00115017,1.00866e-06,0.998837,4.74893e-06,0.620627,0.0442642,0.507725,0.0461736
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,silence,7.02094e-11,4.03109e-10,9.99666e-12,1,0.224633,0.251616,0.0400172,0.526588
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,silence,1,2.97595e-11,2.04868e-10,1.66299e-11,0.722889,0.057246,0.333153,0.0356477
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,silence,0.999994,5.46241e-06,1.44458e-07,6.0835e-09,0.657406,0.142657,0.247503,0.0415685
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,silence,0.999988,6.22431e-08,2.56921e-06,4.57283e-08,0.534397,0.0325725,0.626732,0.0284542
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,silence,3.54276e-07,0.999949,5.73605e-06,1.90356e-05,0.326188,0.371469,0.138722,0.126688
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,silence,1,2.49852e-11,4.39289e-11,2.19442e-11,0.736338,0.0607555,0.338322,0.0299069
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,silence,0.995802,0.00023369,0.000144164,0.00215377,0.507534,0.0942221,0.519441,0.095759
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,silence,1,4.99429e-12,2.28085e-11,3.00193e-12,0.478752,0.0135403,0.741352,0.0235084
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,silence,5.97808e-11,1.19269e-10,7.49813e-12,1,0.434632,0.226213,0.0993928,0.326302
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,silence,0.999998,9.69685e-07,1.01112e-07,1.91093e-08,0.670657,0.0401821,0.45523,0.0131379
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,silence,1.19423e-09,1,1.55774e-10,4.70079e-11,0.421055,0.321312,0.181935,0.0346025
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,silence,1,1.30179e-10,1.15523e-09,9.46995e-11,0.463056,0.0153773,0.761818,0.0145946
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,silence,3.97012e-11,5.01661e-11,8.00108e-12,1,0.517006,0.269621,0.0954978,0.171279
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,silence,1,6.27724e-13,1.57076e-12,4.46701e-13,0.720984,0.0710627,0.289925,0.0258511
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,silence,9.05283e-10,1,4.90339e-10,1.67191e-10,0.460842,0.212246,0.251261,0.171197
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,silence,1,2.45512e-09,5.45892e-08,2.57601e-09,0.663509,0.0405952,0.487283,0.0285635
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,silence,0.00488512,0.00815352,0.000425533,0.975647,0.534251,0.297856,0.0807953,0.156105
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,silence,0.999968,2.05189e-05,1.73352e-06,1.50832e-06,0.699499,0.0362109,0.446987,0.014654
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,silence,4.33076e-10,1,7.11562e-10,4.47966e-11,0.435357,0.13882,0.524037,0.0375914
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,silence,0.107509,0.000470373,0.870882,0.000198857,0.468561,0.0266828,0.731965,0.0170965
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,silence,1.02587e-10,1.57214e-10,2.47297e-11,1,0.245536,0.223931,0.149627,0.472848
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,silence,0.980967,0.0185494,4.11334e-05,7.35916e-05,0.53675,0.0565802,0.58569,0.0176841
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,silence,2.0631e-07,0.999989,4.97146e-07,9.60877e-08,0.48104,0.0675387,0.617186,0.0270288
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,silence,0.999999,1.76743e-08,1.84802e-07,2.93125e-09,0.526235,0.0257628,0.68996,0.0130982
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,silence,0.000131978,0.017215,0.000130851,0.000424447,0.563492,0.203198,0.243917,0.0739191
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,silence,1,4.31156e-14,1.25768e-13,3.68908e-14,0.622404,0.204997,0.164368,0.0565129
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,silence,4.88135e-09,0.999999,2.73832e-07,3.87021e-09,0.19404,0.17678,0.413462,0.147606
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,silence,3.96347e-09,1.47506e-09,1,1.06725e-10,0.182946,0.0319648,0.840886,0.0465883
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,silence,4.54787e-11,1.14054e-10,6.92782e-12,1,0.0757064,0.066157,0.028311,0.867282
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,silence,1,7.59916e-11,2.12218e-10,5.53884e-10,0.566508,0.207509,0.149152,0.130174
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,silence,7.70263e-05,0.00385094,0.019496,0.00191895,0.270037,0.350378,0.20769,0.135227
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,silence,6.37895e-09,3.21808e-09,1,4.27766e-10,0.071414,0.0406971,0.842467,0.032882
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,silence,3.87228e-10,8.17399e-10,2.94218e-10,1,0.148154,0.150468,0.144689,0.615449
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,silence,0.999999,1.05176e-07,4.17635e-08,4.98169e-07,0.396236,0.472769,0.0492728,0.151657
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,silence,1.11332e-08,0.999999,1.77066e-07,3.19899e-07,0.161971,0.57859,0.0329928,0.164992
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,silence,4.12331e-09,7.30522e-10,1,1.56479e-10,0.130082,0.0166246,0.898406,0.0216533
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,silence,9.18423e-07,9.59442e-07,4.6754e-06,0.999958,0.113434,0.240876,0.0341345,0.638884
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,silence,0.000103312,0.000401619,1.68977e-06,0.000144786,0.181575,0.546358,0.0391167,0.0453803
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,silence,2.08984e-07,0.999914,1.57276e-06,3.89288e-07,0.217531,0.634519,0.0305389,0.028655
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,silence,5.07523e-09,6.29949e-09,1,9.09947e-11,0.0820101,0.037879,0.886122,0.0229347
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,silence,3.4099e-11,7.04374e-11,7.60541e-12,1,0.166892,0.278421,0.0603391,0.570105
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,silence,0.00158724,0.0417768,1.58041e-05,0.000490343,0.637082,0.288255,0.0958655,0.0291552
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,silence,2.63432e-10,1,1.34885e-09,1.51148e-10,0.0929808,0.557938,0.0495989,0.0780838
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,silence,3.40067e-09,1.04848e-09,1,5.35523e-11,0.153454,0.0249231,0.896364,0.0162635
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,silence,0.000600265,0.0137864,0.00982467,0.236266,0.182516,0.172819,0.287134,0.315595
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,silence,1,3.42962e-10,1.07406e-09,2.43903e-10,0.493456,0.014541,0.721635,0.0329591
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,silence,1,3.72821e-11,1.5747e-10,1.76376e-11,0.760457,0.0216325,0.349126,0.0311864
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,silence,0.97809,4.47746e-05,0.0217584,2.9329e-05,0.35937,0.009361,0.815858,0.0313273
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,silence,2.42188e-10,1.86543e-10,3.34479e-11,1,0.33146,0.106029,0.139726,0.536118
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,silence,0.00106663,0.00185348,0.372228,0.000105259,0.366402,0.0401467,0.629498,0.026339
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,silence,0.00240935,0.00235388,5.93666e-06,3.2721e-05,0.627436,0.14282,0.286283,0.0392554
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,silence,3.1187e-08,9.91158e-09,1,1.50362e-09,0.323654,0.0420792,0.79078,0.0259256
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,silence,0.000516999,8.96141e-05,4.3179e-05,0.000191978,0.698613,0.201269,0.104312,0.0580183
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,silence,1,1.50792e-10,4.65227e-10,6.08567e-11,0.728541,0.0502866,0.306564,0.0374679
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,silence,0.633904,0.366024,3.46372e-05,1.37274e-05,0.658771,0.073931,0.359724,0.0290084
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,silence,4.66518e-05,6.73752e-07,0.99995,1.38016e-07,0.306938,0.021555,0.784718,0.047764
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,silence,1,2.11574e-10,8.18255e-10,9.03992e-11,0.361237,0.284241,0.101474,0.270707
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,silence,0.00465479,0.552318,0.434406,0.000144185,0.443914,0.0761067,0.420996,0.0293274
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,silence,0.000156439,0.0564188,8.50338e-05,5.54223e-05,0.428926,0.0759047,0.641345,0.0250723
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,silence,2.49743e-09,3.10962e-10,1,3.89553e-11,0.335837,0.0165935,0.845958,0.00951799
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,silence,5.32244e-06,0.000208363,6.31704e-06,0.999712,0.597145,0.227642,0.115488,0.116539
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,silence,5.8892e-05,1.81285e-06,0.999918,1.16806e-06,0.338007,0.016769,0.8337,0.0173198
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,silence,0.00135375,0.0113945,0.00202639,0.031304,0.539316,0.0470773,0.602154,0.0229729
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,silence,1.81196e-08,2.3811e-09,1,1.81658e-10,0.29487,0.0198669,0.844777,0.0192503
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,silence,6.73456e-08,1.89833e-07,1.70983e-08,1,0.509197,0.148373,0.365191,0.0880526
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,silence,0.344156,0.000388929,0.364554,0.00108429,0.593678,0.0668429,0.471782,0.0988609
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,silence,0.492074,0.00377467,0.463413,0.000433479,0.512166,0.0844349,0.500982,0.150261
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,silence,1,8.5326e-14,2.08921e-13,6.41903e-14,0.645693,0.0519265,0.39985,0.107573
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,silence,0.999972,2.15055e-05,6.24137e-06,7.34667e-08,0.550826,0.265584,0.209935,0.111163
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,silence,1,2.27188e-08,9.59335e-08,1.26994e-09,0.590103,0.0321123,0.592786,0.0641094
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,silence,1,3.02196e-10,2.64694e-08,1.82485e-10,0.618658,0.11905,0.377748,0.127172
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,silence,1,1.45883e-10,8.01346e-10,4.6386e-11,0.58953,0.0762844,0.383949,0.122365
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,silence,1,7.03103e-14,2.16505e-13,5.8718e-14,0.535879,0.106209,0.353239,0.19617
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,silence,1,8.49483e-11,6.3042e-10,2.14489e-11,0.534437,0.298507,0.203949,0.116057
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,silence,1,1.03387e-09,1.41442e-07,6.52325e-10,0.443951,0.352913,0.221383,0.172541
+human/crema/1002_WSI_HAP_XX,happy,,,actors,silence,0.302335,0.663868,0.000403282,0.000463257,0.149965,0.469589,0.0462521,0.404599
+human/crema/1027_ITH_HAP_XX,happy,,,actors,silence,5.20513e-10,1,1.48788e-09,1.08665e-10,0.240587,0.502639,0.0992602,0.190787
+human/crema/1081_ITS_HAP_XX,happy,,,actors,silence,2.81675e-10,1,8.51519e-10,9.2584e-11,0.134426,0.230723,0.171018,0.486867
+human/crema/1030_TSI_HAP_XX,happy,,,actors,silence,2.16939e-09,1,1.23564e-09,3.9678e-08,0.142236,0.320914,0.0419375,0.552249
+human/crema/1011_IWL_HAP_XX,happy,,,actors,silence,0.0183479,0.981629,1.63419e-05,2.83547e-06,0.589874,0.269412,0.192339,0.127802
+human/crema/1082_ITH_HAP_XX,happy,,,actors,silence,1.3667e-09,1,8.85204e-10,1.4935e-10,0.263118,0.740751,0.0314615,0.0545221
+human/crema/1083_IEO_HAP_HI,happy,,,actors,silence,4.03532e-09,1,8.60897e-09,3.52398e-08,0.140332,0.248005,0.0952331,0.621701
+human/crema/1055_DFA_HAP_XX,happy,,,actors,silence,5.37791e-10,1,5.58386e-10,8.00897e-11,0.0895403,0.444382,0.0293542,0.453831
+human/crema/1008_IEO_HAP_MD,happy,,,actors,silence,1.01978e-09,1,9.87986e-09,1.58648e-09,0.0581904,0.457006,0.0401168,0.0675328
+human/crema/1071_IOM_HAP_XX,happy,,,actors,silence,0.000170517,0.999808,8.15706e-06,7.23728e-07,0.582085,0.0649062,0.484551,0.106079
+human/crema/1025_ITH_SAD_XX,sad,,,actors,silence,1.69799e-05,5.25823e-07,0.999978,3.89141e-07,0.427965,0.164562,0.560695,0.065633
+human/crema/1065_TSI_SAD_XX,sad,,,actors,silence,1.20636e-06,1.81421e-07,0.999998,1.57193e-08,0.588168,0.109527,0.327993,0.10883
+human/crema/1011_DFA_SAD_XX,sad,,,actors,silence,6.76098e-05,1.32717e-06,0.999926,5.23704e-07,0.645456,0.0916803,0.360912,0.0742274
+human/crema/1078_ITH_SAD_XX,sad,,,actors,silence,6.73883e-09,7.87006e-10,1,1.39175e-10,0.487428,0.224718,0.42488,0.0774965
+human/crema/1012_IEO_SAD_HI,sad,,,actors,silence,6.71216e-06,1.80965e-06,0.999736,6.15554e-06,0.423354,0.279456,0.253362,0.205793
+human/crema/1088_IEO_SAD_MD,sad,,,actors,silence,0.000107554,2.78389e-05,0.870849,2.695e-05,0.556362,0.0499813,0.497558,0.0576938
+human/crema/1015_TSI_SAD_XX,sad,,,actors,silence,7.37013e-05,4.0835e-05,0.985794,1.77122e-05,0.454497,0.0917487,0.561455,0.105583
+human/crema/1014_TAI_SAD_XX,sad,,,actors,silence,5.80784e-05,1.22631e-05,0.99974,0.000100881,0.537346,0.0722093,0.450837,0.118365
+human/crema/1085_MTI_SAD_XX,sad,,,actors,silence,0.00164179,0.000121985,0.585745,0.000880256,0.339623,0.0275925,0.759351,0.0677988
+human/crema/1030_IEO_SAD_LO,sad,,,actors,silence,4.54904e-05,3.99169e-05,0.981012,1.6878e-05,0.689804,0.0823746,0.275175,0.0624755
+human/crema/1020_IOM_ANG_XX,angry,,,actors,silence,6.68472e-11,2.64212e-11,1.05577e-11,1,0.458198,0.0846548,0.333388,0.330193
+human/crema/1010_ITS_ANG_XX,angry,,,actors,silence,8.18411e-11,3.16637e-10,2.09554e-11,1,0.184872,0.196375,0.063018,0.663253
+human/crema/1007_IOM_ANG_XX,angry,,,actors,silence,2.21158e-11,3.3312e-11,4.61867e-12,1,0.197105,0.0692721,0.139398,0.701246
+human/crema/1018_TIE_ANG_XX,angry,,,actors,silence,2.33017e-11,6.06042e-11,6.92163e-12,1,0.104532,0.0980671,0.0603604,0.794258
+human/crema/1063_IEO_ANG_LO,angry,,,actors,silence,4.77925e-08,1.43309e-07,4.42311e-08,0.999999,0.197778,0.581176,0.0660658,0.075344
+human/crema/1064_IEO_ANG_LO,angry,,,actors,silence,6.2532e-11,7.99108e-11,7.29836e-12,1,0.514811,0.138219,0.195473,0.303606
+human/crema/1014_DFA_ANG_XX,angry,,,actors,silence,3.39926e-11,6.55359e-11,4.60145e-12,1,0.0727918,0.105597,0.0322098,0.852578
+human/crema/1013_TIE_ANG_XX,angry,,,actors,silence,2.98704e-11,8.17942e-11,5.41134e-12,1,0.021965,0.0299147,0.00920754,0.947129
+human/crema/1079_IWW_ANG_XX,angry,,,actors,silence,1.14356e-07,2.39096e-08,3.83567e-09,1,0.28564,0.201473,0.116194,0.532278
+human/crema/1028_ITS_ANG_XX,angry,,,actors,silence,4.77755e-11,1.02593e-10,9.24547e-12,1,0.232324,0.140426,0.112554,0.640555
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,hiss,0.992826,6.15473e-05,6.92717e-05,3.08194e-05,0.458571,0.121671,0.292631,0.0646274
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,hiss,3.27725e-08,1,5.12746e-08,8.84825e-10,0.0910373,0.203963,0.0314627,0.0644214
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,hiss,0.00156713,7.06419e-06,0.99837,2.84648e-06,0.31295,0.0126879,0.846485,0.0157672
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,hiss,0.00310739,0.00051238,0.000652434,0.992752,0.129567,0.0941859,0.0988023,0.701267
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,hiss,1,9.03206e-12,1.34225e-11,3.66759e-12,0.67096,0.0448525,0.435335,0.0230618
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,hiss,3.60207e-09,1,7.83742e-09,2.88929e-10,0.326711,0.195944,0.436492,0.0244507
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,hiss,0.999999,7.49142e-08,2.50092e-07,2.04296e-08,0.32445,0.0258361,0.831074,0.0131561
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,hiss,4.29234e-09,2.26381e-08,6.44795e-10,1,0.363782,0.426729,0.149656,0.117526
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,hiss,1,2.04105e-12,4.04965e-12,1.34416e-12,0.752846,0.0632684,0.275139,0.0189237
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,hiss,4.7239e-09,1,2.95033e-09,1.48951e-10,0.34306,0.20231,0.286165,0.0588266
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,hiss,5.45028e-05,8.94827e-06,0.999221,1.39704e-06,0.350995,0.0177397,0.777668,0.0225514
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,hiss,0.000196522,4.70134e-05,1.65459e-05,0.998531,0.169704,0.435515,0.0361314,0.265497
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,hiss,1,8.1927e-10,4.09456e-10,5.10622e-11,0.64421,0.11956,0.322211,0.0253985
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,hiss,2.09665e-09,1,1.17613e-09,7.85267e-11,0.262349,0.397684,0.15905,0.036311
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,hiss,0.305596,0.000384872,0.127772,0.000469002,0.297444,0.0233929,0.835331,0.0152722
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,hiss,1.19715e-07,1.07165e-07,9.80112e-09,1,0.344429,0.423145,0.0890407,0.128633
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,hiss,1,8.17257e-09,3.13456e-08,2.06014e-09,0.585185,0.0209834,0.651349,0.0158536
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,hiss,1.57212e-08,1,9.68562e-09,5.4205e-10,0.254896,0.269821,0.194235,0.0407212
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,hiss,0.997007,5.08656e-05,0.00142091,3.33187e-05,0.285005,0.031994,0.834829,0.0152472
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,hiss,0.925686,0.051165,0.00173066,0.00022456,0.185462,0.330562,0.103345,0.0894699
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,hiss,0.999993,7.35402e-07,5.27022e-07,3.37631e-06,0.693216,0.290712,0.0975145,0.043624
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,hiss,0.965553,0.00846712,0.00194504,0.0093106,0.285852,0.537457,0.0751676,0.0456621
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,hiss,1,3.16958e-12,7.15056e-12,2.29524e-12,0.735767,0.0836427,0.274557,0.0448147
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,hiss,0.00148044,0.169328,0.000799846,0.727104,0.105906,0.195406,0.05344,0.698824
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,hiss,1,5.38689e-12,2.18058e-11,6.90503e-12,0.68322,0.410385,0.0380041,0.0186037
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,hiss,0.000115968,0.999843,1.22481e-06,8.21377e-06,0.412748,0.40361,0.109853,0.0293914
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,hiss,0.999999,6.17066e-08,5.85766e-08,4.55385e-07,0.64369,0.0645901,0.413279,0.0180142
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,hiss,3.43264e-06,9.76626e-05,1.28054e-06,0.999847,0.229439,0.543554,0.0554464,0.203951
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,hiss,1,6.12341e-13,1.68022e-12,5.04311e-13,0.649533,0.22746,0.168328,0.0285583
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,hiss,0.678667,0.240237,0.000211926,0.00242664,0.370087,0.623131,0.034178,0.0376909
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,hiss,1,7.02911e-14,2.01267e-13,5.78761e-14,0.617111,0.224783,0.18186,0.0310795
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,hiss,0.970205,0.00324717,0.000237453,0.0170425,0.202856,0.574107,0.033247,0.183413
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,hiss,0.997502,0.00247073,1.0228e-05,7.03024e-06,0.597421,0.379866,0.0825893,0.0238696
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,hiss,1.45697e-09,1,9.85578e-10,2.2775e-10,0.37048,0.457831,0.150754,0.0516839
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,hiss,1,3.40088e-11,1.40597e-10,1.30707e-11,0.613958,0.0601261,0.485002,0.0179796
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,hiss,5.185e-08,1.82338e-06,1.26103e-08,0.999998,0.158534,0.59571,0.0394897,0.145045
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,hiss,1,3.75933e-12,9.657e-12,2.81411e-12,0.512972,0.183817,0.33562,0.0197343
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,hiss,0.984193,0.00445764,2.75968e-05,0.00107242,0.394554,0.47744,0.102817,0.0377879
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,hiss,1,4.03682e-10,1.54389e-09,2.12595e-10,0.44949,0.106018,0.518639,0.0131598
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,hiss,9.1586e-05,0.0301067,6.73567e-05,0.968911,0.275998,0.507407,0.107919,0.0746877
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,hiss,0.999784,3.37687e-05,8.07744e-05,2.13511e-05,0.625323,0.0670857,0.475679,0.0418805
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,hiss,1,1.33587e-08,2.73196e-09,4.65682e-10,0.657784,0.186677,0.247167,0.0527466
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,hiss,0.976176,0.00280531,0.0113061,0.000415988,0.426467,0.0299927,0.635224,0.024652
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,hiss,0.153345,0.0385293,0.00154553,0.802928,0.421832,0.327409,0.117314,0.241489
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,hiss,1,1.25231e-11,1.12609e-10,9.23624e-12,0.470545,0.0507106,0.658458,0.0211956
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,hiss,8.30436e-07,0.999994,3.15918e-06,3.28647e-08,0.262129,0.276505,0.343276,0.037514
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,hiss,0.999998,2.71748e-07,8.88273e-07,1.89611e-07,0.475272,0.0546385,0.634567,0.0229583
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,hiss,1.12796e-06,2.25979e-05,5.49825e-07,0.999972,0.344947,0.27557,0.106557,0.291738
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,hiss,1,4.99114e-12,1.0326e-11,2.77689e-12,0.629505,0.255847,0.112338,0.0515565
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,hiss,5.6433e-08,1,2.02796e-08,4.32097e-10,0.191399,0.538339,0.0569406,0.0568964
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,hiss,1,6.67586e-12,3.47164e-11,4.3046e-12,0.559716,0.062548,0.487452,0.0361744
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,hiss,0.524814,0.465263,0.000607877,0.0033463,0.264416,0.463142,0.0513414,0.117301
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,hiss,0.962359,0.00219533,0.00167348,0.000142564,0.299423,0.15677,0.0333312,0.0464834
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,hiss,7.8147e-10,1,9.4387e-10,7.1701e-11,0.166681,0.605435,0.0178702,0.0161863
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,hiss,0.998158,1.05642e-05,0.00182396,2.10955e-06,0.527512,0.0405686,0.624474,0.0198105
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,hiss,2.01363e-08,8.17292e-08,3.72214e-09,1,0.13717,0.298682,0.0982388,0.410738
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,hiss,0.999999,8.06833e-08,1.11202e-06,2.66961e-08,0.543398,0.0405003,0.632582,0.0133185
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,hiss,0.000305015,0.998366,4.90288e-05,7.11981e-06,0.430957,0.345741,0.136374,0.0147807
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,hiss,0.99966,1.28681e-06,0.000328395,7.69244e-07,0.348679,0.0136194,0.85305,0.0105466
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,hiss,1,3.88898e-08,7.84834e-09,6.14162e-10,0.316084,0.262631,0.203343,0.0573204
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,hiss,1,3.205e-12,1.58215e-11,2.19128e-12,0.658707,0.0454997,0.428878,0.022685
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,hiss,0.0017426,0.998144,3.07872e-05,9.17569e-06,0.526237,0.279396,0.129089,0.0512959
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,hiss,1,1.00035e-09,1.26334e-08,2.84471e-10,0.669014,0.0526267,0.464593,0.0363114
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,hiss,0.000277129,0.0923748,0.000289911,0.905967,0.32598,0.223698,0.101649,0.474859
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,hiss,1,7.44274e-11,5.53834e-10,6.6275e-11,0.601327,0.223559,0.152627,0.019767
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,hiss,0.99445,0.005501,2.28342e-05,2.23241e-06,0.142341,0.182666,0.105373,0.0264815
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,hiss,0.999987,5.70148e-08,1.17329e-05,8.68977e-08,0.527989,0.0372533,0.638762,0.0163
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,hiss,8.0275e-07,1.41015e-06,4.19593e-08,0.999987,0.461081,0.448134,0.0498578,0.0659888
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,hiss,1,1.28714e-11,1.69201e-11,4.14853e-12,0.654154,0.245738,0.080365,0.0260796
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,hiss,1,1.34001e-10,8.39578e-11,1.2548e-11,0.488619,0.524166,0.040287,0.03278
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,hiss,1,5.03893e-09,2.16793e-09,8.92197e-11,0.515138,0.141405,0.248251,0.0385148
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,hiss,0.088087,0.00768573,7.00216e-05,0.645313,0.20299,0.573521,0.022674,0.105943
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,hiss,1,2.34376e-12,5.51343e-12,1.82591e-12,0.699108,0.107854,0.263572,0.0143782
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,hiss,1.74704e-09,1,2.19848e-09,1.70053e-10,0.133736,0.532346,0.0144824,0.016445
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,hiss,0.0618215,2.8991e-05,0.938084,1.05483e-05,0.567659,0.0352519,0.585888,0.0116733
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,hiss,7.13634e-11,1.49171e-10,7.33695e-12,1,0.227616,0.552969,0.0264379,0.141288
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,hiss,1,5.79258e-10,1.58382e-09,1.62345e-10,0.539549,0.112978,0.349047,0.0180891
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,hiss,1,4.67929e-09,6.64951e-09,1.98051e-09,0.607609,0.13394,0.238439,0.0220697
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,hiss,0.000326012,5.77131e-05,0.000946514,6.47322e-06,0.318965,0.0188987,0.825606,0.0122255
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,hiss,0.301072,0.696354,0.000169594,0.0015076,0.404759,0.452365,0.0603258,0.0433859
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,hiss,0.999999,3.77298e-07,3.13008e-07,6.01738e-08,0.836367,0.048836,0.146424,0.0473115
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,hiss,1,2.40307e-12,9.88163e-12,1.80742e-12,0.764517,0.109704,0.173136,0.0659788
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,hiss,0.999999,1.52041e-07,1.71313e-07,2.76553e-08,0.751314,0.0443371,0.286716,0.0612474
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,hiss,0.999998,9.83785e-08,1.29793e-07,1.45307e-06,0.55356,0.197913,0.167414,0.273289
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,hiss,1,9.5001e-12,7.84046e-11,6.45987e-12,0.754626,0.0573215,0.276265,0.049999
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,hiss,1,2.92377e-11,9.46072e-11,7.18658e-11,0.790483,0.0940057,0.177427,0.0505294
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,hiss,0.996064,6.27043e-05,0.0036711,9.46902e-06,0.60641,0.0206268,0.588767,0.0288837
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,hiss,3.61298e-08,1.16275e-08,1.80814e-09,1,0.562494,0.283716,0.0756773,0.160832
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,hiss,1,1.00037e-13,2.34518e-13,7.09492e-14,0.735764,0.0745084,0.256064,0.0408696
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,hiss,1,1.52196e-12,3.88061e-12,1.29992e-12,0.606184,0.384429,0.0464724,0.0494708
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,hiss,1,2.88423e-08,5.65082e-08,7.64997e-09,0.67805,0.0445076,0.402829,0.0367292
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,hiss,0.999246,4.90424e-06,4.59319e-06,0.000731524,0.434017,0.244438,0.0456204,0.312155
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,hiss,0.956113,0.0141313,0.0295127,0.000123922,0.749223,0.105874,0.213371,0.0598872
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,hiss,3.2068e-10,1,5.12778e-10,6.77291e-11,0.496199,0.170289,0.37875,0.0862672
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,hiss,0.991395,5.4967e-05,0.00853146,1.16892e-05,0.677318,0.0657193,0.413366,0.0545658
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,hiss,2.22498e-05,0.0272874,4.50607e-05,0.972581,0.279126,0.261129,0.0341729,0.37816
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,hiss,1,8.33795e-10,6.35551e-09,1.67805e-10,0.73533,0.0517025,0.357079,0.036193
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,hiss,1,6.92792e-11,7.02577e-11,1.08756e-11,0.68344,0.166177,0.214037,0.0414584
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,hiss,0.999992,2.23311e-07,4.70256e-06,6.27734e-08,0.510408,0.0340549,0.640269,0.0273591
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,hiss,6.1033e-09,1,6.63391e-09,8.68316e-09,0.353776,0.394986,0.133976,0.118048
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,hiss,1,1.17522e-12,3.10745e-12,9.67454e-13,0.748935,0.0886422,0.283298,0.0525735
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,hiss,0.998433,5.56953e-05,5.58588e-05,0.00128733,0.498778,0.125112,0.50259,0.123936
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,hiss,0.999999,1.70887e-08,6.34423e-07,1.15161e-08,0.463209,0.0156349,0.715675,0.0240682
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,hiss,5.019e-09,5.42045e-09,5.35238e-10,1,0.473278,0.251469,0.0882886,0.274566
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,hiss,1,3.17745e-11,4.79388e-11,1.48772e-11,0.70467,0.0560889,0.358142,0.0176758
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,hiss,3.64573e-09,1,2.81723e-10,4.61106e-11,0.433559,0.395037,0.0930862,0.0332081
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,hiss,1,8.25451e-12,2.48913e-11,5.7025e-12,0.523199,0.0185292,0.701262,0.0140356
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,hiss,6.73836e-11,1.2183e-10,1.66627e-11,1,0.486489,0.320649,0.0769019,0.169213
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,hiss,1,1.99304e-12,4.12059e-12,1.28826e-12,0.715995,0.0909685,0.280479,0.0317095
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,hiss,1.3023e-09,1,1.65472e-10,3.95113e-11,0.515791,0.230015,0.278066,0.130081
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,hiss,0.999999,4.19728e-08,6.79856e-07,2.75558e-08,0.677255,0.0550374,0.446269,0.0285921
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,hiss,0.00603976,0.000270321,0.000176738,0.993431,0.538248,0.371364,0.0869427,0.116361
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,hiss,1,1.38904e-11,5.35566e-11,5.44801e-12,0.72679,0.0463886,0.373593,0.0150495
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,hiss,1.37027e-09,1,1.16078e-09,1.00563e-10,0.474005,0.172062,0.452484,0.0423901
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,hiss,0.999904,6.01135e-07,9.4256e-05,2.12965e-07,0.54297,0.0338218,0.643728,0.0141128
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,hiss,9.17025e-06,3.50232e-06,8.03336e-07,0.999971,0.267237,0.300824,0.125427,0.364622
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,hiss,1,4.21317e-11,4.20794e-11,7.39548e-12,0.639575,0.0600948,0.452728,0.0184541
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,hiss,5.78484e-09,1,5.59225e-09,2.41073e-10,0.512932,0.0710064,0.565588,0.0265399
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,hiss,1,2.29949e-12,5.73194e-12,1.48944e-12,0.594146,0.0290132,0.601704,0.0121866
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,hiss,4.72332e-07,0.999945,7.66315e-07,1.70427e-06,0.593406,0.223929,0.219488,0.067602
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,hiss,0.999961,1.55946e-05,3.06197e-06,1.04657e-05,0.580576,0.268039,0.124692,0.0853519
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,hiss,1.3083e-09,1,1.00497e-08,6.69202e-10,0.268192,0.235111,0.364646,0.227014
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,hiss,4.78473e-07,8.49883e-07,0.999998,1.15209e-08,0.192319,0.052127,0.780049,0.0789015
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,hiss,5.69764e-11,1.18331e-10,1.45623e-11,1,0.0723246,0.073386,0.0269777,0.841808
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,hiss,0.999999,4.75842e-08,6.16433e-07,2.81561e-07,0.535925,0.228517,0.163946,0.156483
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,hiss,3.09058e-06,0.998205,0.00174728,9.86578e-06,0.320157,0.416813,0.200789,0.130141
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,hiss,9.88369e-06,0.000204607,0.99972,1.25632e-06,0.11636,0.0574436,0.80841,0.0516432
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,hiss,1.04515e-06,1.60847e-05,5.63586e-05,0.999892,0.158622,0.201498,0.153194,0.6053
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,hiss,0.999992,1.28e-06,1.13945e-06,1.90794e-06,0.371788,0.495184,0.061356,0.132947
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,hiss,4.08858e-10,1,2.11982e-09,1.98045e-10,0.194918,0.525944,0.0680745,0.19523
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,hiss,4.91348e-05,0.000123326,0.999702,6.85675e-07,0.139264,0.020508,0.883873,0.0260945
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,hiss,0.000602115,0.00269647,0.0310041,0.965376,0.164296,0.247999,0.0664583,0.585545
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,hiss,0.441049,0.0315893,0.000473871,0.00628051,0.190632,0.501447,0.0382207,0.0472225
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,hiss,4.32787e-10,1,1.26498e-09,1.1548e-10,0.191182,0.621479,0.0361189,0.028577
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,hiss,3.44977e-08,4.37277e-07,0.999999,6.78212e-10,0.103593,0.0726004,0.823203,0.04229
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,hiss,2.66874e-10,4.47639e-10,8.94356e-11,1,0.192772,0.370022,0.0925068,0.455005
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,hiss,6.12352e-09,1,2.249e-09,1.7571e-10,0.642586,0.319895,0.0882453,0.0399938
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,hiss,3.34238e-09,1,7.63577e-09,7.38272e-10,0.0967995,0.54295,0.05802,0.0801156
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,hiss,5.02915e-09,2.5095e-09,1,7.2401e-11,0.206688,0.0324796,0.865706,0.0196413
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,hiss,3.56053e-06,0.999013,0.000180634,0.000569903,0.183093,0.227754,0.262801,0.307477
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,hiss,1,2.62798e-09,4.85835e-09,1.51579e-09,0.490615,0.0154988,0.725219,0.02899
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,hiss,0.862416,0.00178643,0.000926047,0.000202617,0.742465,0.0279465,0.382079,0.0416575
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,hiss,0.999704,9.03082e-06,0.000279323,2.60541e-06,0.380304,0.0121572,0.794299,0.0295629
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,hiss,3.84868e-06,8.38736e-07,6.73466e-07,0.999992,0.264003,0.129847,0.0715963,0.566006
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,hiss,0.165239,0.00747739,0.0639837,0.000438414,0.458109,0.0443425,0.402504,0.026863
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,hiss,1.14628e-06,0.999999,5.06002e-08,2.44759e-08,0.678199,0.168288,0.202639,0.0427224
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,hiss,0.439851,0.000738672,0.558927,0.000267631,0.463715,0.0454294,0.683743,0.0269449
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,hiss,0.039595,0.0428015,0.000577974,0.0978908,0.722754,0.212489,0.108441,0.0586578
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,hiss,0.998955,0.00091314,8.79209e-05,2.18971e-05,0.780811,0.0664248,0.21706,0.0380064
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,hiss,0.999733,0.000258339,5.208e-06,1.34203e-06,0.704813,0.0910442,0.256794,0.034805
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,hiss,6.49056e-07,2.39271e-07,0.999997,1.70321e-08,0.376846,0.0244832,0.727284,0.0433425
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,hiss,1,3.28596e-10,3.43088e-09,4.88423e-10,0.425646,0.311797,0.103341,0.214566
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,hiss,0.00420348,0.906365,0.089068,4.89722e-05,0.565774,0.105146,0.201822,0.0407833
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,hiss,0.000140379,0.165756,0.000342922,4.60382e-05,0.458663,0.0817873,0.612816,0.0271214
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,hiss,2.20994e-09,6.38977e-10,1,2.71379e-11,0.366939,0.023722,0.811491,0.0102397
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,hiss,7.80873e-06,0.00206412,2.12236e-05,0.997869,0.649153,0.237676,0.144476,0.0867068
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,hiss,1,6.63655e-09,1.45288e-08,4.5986e-10,0.446022,0.0223377,0.741123,0.0234352
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,hiss,0.0496834,0.782592,0.00674562,0.00230135,0.593057,0.0489502,0.549266,0.0248873
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,hiss,0.970633,0.00365297,0.0190185,9.20682e-05,0.316243,0.0269322,0.809325,0.0200668
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,hiss,4.12408e-08,1.30639e-07,9.53919e-09,1,0.616551,0.161662,0.276462,0.0845622
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,hiss,0.0812994,0.0001141,0.907574,0.000235659,0.685367,0.0604186,0.322684,0.101571
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,hiss,0.983687,0.000166198,0.015448,3.4422e-05,0.570706,0.0786469,0.366283,0.198405
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,hiss,1,1.57315e-13,5.11823e-13,1.36361e-13,0.668035,0.0674317,0.294753,0.160532
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,hiss,1,5.42887e-09,4.36383e-08,4.1739e-10,0.616017,0.224405,0.160757,0.0999454
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,hiss,0.999777,6.44052e-06,0.000214203,7.06528e-07,0.603303,0.0630781,0.421881,0.179723
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,hiss,1,6.74665e-10,7.43106e-08,5.70076e-10,0.650588,0.128236,0.274248,0.155111
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,hiss,1,1.05786e-13,2.99875e-13,8.32881e-14,0.608516,0.089903,0.300196,0.169301
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,hiss,1,4.13038e-13,1.2137e-12,3.14756e-13,0.636298,0.0803673,0.331741,0.114132
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,hiss,1,1.13128e-10,2.85555e-09,9.11931e-11,0.61784,0.271209,0.142089,0.0990976
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,hiss,1,8.7843e-10,7.12477e-08,6.3502e-10,0.487364,0.350695,0.154323,0.159617
+human/crema/1002_WSI_HAP_XX,happy,,,actors,hiss,0.00337631,0.989802,0.000215902,6.90978e-05,0.123416,0.460062,0.032522,0.347943
+human/crema/1027_ITH_HAP_XX,happy,,,actors,hiss,0.000154692,0.995975,0.000210703,3.25178e-05,0.15657,0.48807,0.049252,0.195999
+human/crema/1081_ITS_HAP_XX,happy,,,actors,hiss,4.3735e-10,1,2.24789e-09,5.28461e-11,0.131139,0.230011,0.078791,0.621649
+human/crema/1030_TSI_HAP_XX,happy,,,actors,hiss,0.00049465,0.998139,0.000925605,8.6578e-05,0.188449,0.254217,0.0426257,0.549649
+human/crema/1011_IWL_HAP_XX,happy,,,actors,hiss,0.000121703,0.999806,3.71216e-05,6.31596e-07,0.619413,0.223895,0.130085,0.144311
+human/crema/1082_ITH_HAP_XX,happy,,,actors,hiss,0.0630662,0.253104,0.00230175,0.00294496,0.193868,0.739579,0.0273206,0.0655709
+human/crema/1083_IEO_HAP_HI,happy,,,actors,hiss,1.19845e-09,1,1.3644e-09,2.78825e-09,0.110749,0.326585,0.0540518,0.570458
+human/crema/1055_DFA_HAP_XX,happy,,,actors,hiss,3.04019e-05,0.999943,1.64113e-05,3.52165e-07,0.1443,0.518816,0.030265,0.268108
+human/crema/1008_IEO_HAP_MD,happy,,,actors,hiss,1.99466e-08,0.999999,1.82337e-07,1.02654e-08,0.0634388,0.454563,0.0313531,0.0591336
+human/crema/1071_IOM_HAP_XX,happy,,,actors,hiss,0.0008503,0.953463,0.00379482,5.66901e-05,0.640367,0.0767004,0.358898,0.122853
+human/crema/1025_ITH_SAD_XX,sad,,,actors,hiss,1.0878e-05,1.17492e-06,0.99997,1.29516e-06,0.50036,0.14866,0.492447,0.0705015
+human/crema/1065_TSI_SAD_XX,sad,,,actors,hiss,1.45278e-08,8.07448e-09,1,4.78668e-10,0.636472,0.0795806,0.30724,0.0920503
+human/crema/1011_DFA_SAD_XX,sad,,,actors,hiss,3.3351e-05,3.8435e-07,0.999963,3.7286e-07,0.725623,0.0777348,0.251348,0.061541
+human/crema/1078_ITH_SAD_XX,sad,,,actors,hiss,2.60766e-09,3.57416e-10,1,3.96352e-11,0.575362,0.227694,0.292225,0.0885071
+human/crema/1012_IEO_SAD_HI,sad,,,actors,hiss,2.6941e-08,5.96369e-09,1,1.75521e-09,0.560139,0.197575,0.246184,0.139241
+human/crema/1088_IEO_SAD_MD,sad,,,actors,hiss,4.42241e-07,1.57658e-07,0.999995,3.78605e-08,0.554015,0.0497765,0.496764,0.0701748
+human/crema/1015_TSI_SAD_XX,sad,,,actors,hiss,8.86505e-06,3.27763e-06,0.999888,6.67904e-07,0.578183,0.0756462,0.466405,0.0816744
+human/crema/1014_TAI_SAD_XX,sad,,,actors,hiss,0.00149118,0.000263488,0.977861,0.000166255,0.601283,0.0714166,0.355298,0.125855
+human/crema/1085_MTI_SAD_XX,sad,,,actors,hiss,9.63854e-05,2.67948e-05,0.979544,4.56091e-05,0.409877,0.0226525,0.706515,0.0750322
+human/crema/1030_IEO_SAD_LO,sad,,,actors,hiss,0.000111251,9.51737e-05,0.983122,5.93528e-05,0.805505,0.0582252,0.146784,0.0396496
+human/crema/1020_IOM_ANG_XX,angry,,,actors,hiss,8.31865e-05,3.69438e-06,4.98078e-06,0.999311,0.369714,0.0905033,0.239229,0.499785
+human/crema/1010_ITS_ANG_XX,angry,,,actors,hiss,0.000873641,0.00012294,3.93145e-05,0.998898,0.139277,0.185571,0.0348261,0.700353
+human/crema/1007_IOM_ANG_XX,angry,,,actors,hiss,4.45186e-09,5.47108e-09,8.54568e-10,1,0.189165,0.0500931,0.094265,0.727915
+human/crema/1018_TIE_ANG_XX,angry,,,actors,hiss,6.18269e-10,2.88387e-09,5.0938e-10,1,0.0682307,0.080809,0.0255695,0.843772
+human/crema/1063_IEO_ANG_LO,angry,,,actors,hiss,0.0105634,0.0298104,0.017499,0.477263,0.179201,0.594277,0.0364101,0.0647271
+human/crema/1064_IEO_ANG_LO,angry,,,actors,hiss,1.10914e-05,2.75042e-06,7.22489e-07,0.999972,0.420938,0.169608,0.131091,0.428822
+human/crema/1014_DFA_ANG_XX,angry,,,actors,hiss,1.04101e-09,1.78707e-09,1.754e-10,1,0.0704152,0.108985,0.0226535,0.848206
+human/crema/1013_TIE_ANG_XX,angry,,,actors,hiss,1.52197e-10,4.53687e-10,4.59613e-11,1,0.022535,0.028138,0.00731688,0.945561
+human/crema/1079_IWW_ANG_XX,angry,,,actors,hiss,5.74631e-08,1.01858e-08,3.07373e-09,1,0.203916,0.131462,0.0764346,0.712162
+human/crema/1028_ITS_ANG_XX,angry,,,actors,hiss,2.75098e-10,3.35268e-10,5.6745e-11,1,0.165349,0.100411,0.0639439,0.75656
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,phone,0.999985,7.993e-07,3.15192e-06,2.84982e-07,0.428095,0.131731,0.32194,0.0697277
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,phone,7.08237e-05,0.973049,2.89612e-05,3.06218e-05,0.119236,0.201173,0.0460948,0.0786424
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,phone,0.00129476,4.65738e-06,0.998558,2.36985e-06,0.337483,0.0128228,0.827154,0.0181921
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,phone,2.91075e-10,8.24531e-10,5.80761e-11,1,0.142323,0.0933124,0.15264,0.687621
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,phone,1,1.7881e-12,4.21171e-12,1.45996e-12,0.696261,0.0442159,0.406903,0.0230505
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,phone,7.48601e-10,1,9.01221e-10,1.065e-10,0.305537,0.166912,0.555272,0.0254745
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,phone,3.38063e-06,2.40786e-08,6.79368e-09,2.70822e-08,0.336189,0.0270564,0.822827,0.0145145
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,phone,7.7758e-11,4.47249e-10,1.48676e-11,1,0.333779,0.38997,0.166091,0.18786
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,phone,1,3.34989e-11,2.46545e-11,8.50262e-12,0.701527,0.0731229,0.337712,0.0224698
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,phone,2.87309e-09,1,4.84257e-09,7.85458e-10,0.320733,0.191797,0.382787,0.0722468
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,phone,3.86918e-08,6.46373e-09,1,1.14682e-09,0.310132,0.0230046,0.797085,0.0306865
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,phone,3.92983e-09,5.72015e-09,2.51706e-10,1,0.161556,0.327418,0.0436447,0.476427
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,phone,1,8.873e-10,1.41835e-10,5.02053e-11,0.636365,0.112535,0.373126,0.0302036
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,phone,1.21239e-08,1,1.24255e-08,2.81041e-09,0.276568,0.41886,0.159555,0.0411388
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,phone,0.0641549,6.19171e-05,0.000868753,7.53139e-05,0.275795,0.0207548,0.855479,0.0160634
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,phone,7.27271e-11,4.32476e-10,7.79792e-12,1,0.313217,0.412778,0.0991489,0.227292
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,phone,1,1.32083e-10,1.25423e-10,3.14557e-11,0.589849,0.0234464,0.639343,0.019315
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,phone,3.86506e-09,1,2.74741e-09,4.8381e-10,0.267948,0.242726,0.352407,0.0498292
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,phone,0.923818,9.63425e-05,0.00152717,3.00734e-05,0.273933,0.0339364,0.841758,0.0167513
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,phone,9.55689e-10,1,1.41261e-10,1.58816e-09,0.214869,0.351212,0.0990145,0.144009
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,phone,1,1.46395e-10,1.09346e-10,8.1076e-11,0.722777,0.249432,0.111869,0.0559209
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,phone,0.00607459,0.959675,0.000122058,0.000778935,0.310595,0.503319,0.107151,0.0582332
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,phone,1,2.605e-12,6.53325e-12,2.43595e-12,0.678182,0.066359,0.385228,0.0577298
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,phone,5.99667e-05,0.198149,2.54132e-05,0.0171714,0.114319,0.173568,0.0707472,0.721236
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,phone,1,4.0215e-09,1.19491e-09,7.01579e-09,0.708415,0.376783,0.0459953,0.0228521
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,phone,7.52426e-10,1,4.71844e-10,1.44376e-10,0.446718,0.336949,0.159334,0.0330973
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,phone,0.332419,0.00031722,1.86824e-05,0.0119267,0.599107,0.0570379,0.514495,0.0194456
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,phone,1.1556e-09,5.65249e-09,1.01642e-10,1,0.281175,0.533754,0.0643019,0.215654
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,phone,1,2.00577e-12,4.85621e-12,1.55007e-12,0.674975,0.228056,0.156535,0.0290135
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,phone,1.36474e-09,1,9.85939e-10,4.25429e-10,0.419505,0.57575,0.0583192,0.0537583
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,phone,1,1.25272e-10,9.34332e-11,3.01618e-11,0.615672,0.210843,0.239522,0.0392561
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,phone,0.000220529,0.999762,1.48564e-06,4.99786e-06,0.20528,0.542536,0.0398532,0.265642
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,phone,0.99688,0.00309457,2.30862e-06,1.47818e-05,0.625138,0.378093,0.0823486,0.0304573
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,phone,4.83236e-10,1,6.77181e-10,1.3947e-10,0.367382,0.521787,0.117823,0.0557495
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,phone,1,1.20539e-12,3.21949e-12,1.07213e-12,0.520597,0.0382269,0.672487,0.0182128
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,phone,0.000195115,0.0884848,3.8422e-05,0.910257,0.158589,0.550526,0.0506206,0.205679
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,phone,1,4.96825e-11,2.37353e-11,1.04951e-11,0.534193,0.16019,0.364814,0.0189319
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,phone,3.51806e-09,1,5.67191e-10,1.20126e-09,0.394291,0.474052,0.115394,0.0434798
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,phone,0.00653811,0.038409,2.33621e-05,7.68789e-05,0.397148,0.0835693,0.666784,0.0166105
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,phone,1.79156e-06,0.0344071,9.19517e-07,0.965521,0.315363,0.514258,0.128155,0.0754275
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,phone,1,4.68515e-11,9.37504e-11,1.19663e-11,0.678056,0.0704327,0.396384,0.0530029
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,phone,0.999685,0.000311393,2.68844e-06,5.38953e-07,0.698224,0.148105,0.256555,0.0504626
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,phone,1,3.60109e-08,7.026e-08,3.30255e-09,0.461537,0.0276362,0.641611,0.0221101
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,phone,9.87339e-08,0.999994,3.5636e-08,5.53439e-06,0.411581,0.273048,0.130298,0.356126
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,phone,1,1.27236e-13,3.77601e-13,1.10975e-13,0.472349,0.0523238,0.666852,0.0196112
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,phone,1.10716e-05,0.999011,2.18529e-05,1.13241e-06,0.252276,0.186272,0.538613,0.0395287
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,phone,0.716483,0.00407843,5.01001e-05,0.000164796,0.451303,0.0608615,0.64966,0.0275513
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,phone,1.61188e-10,7.56326e-10,2.02579e-11,1,0.401611,0.223442,0.169469,0.301586
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,phone,0.0202257,0.955313,8.0373e-05,4.44671e-05,0.633532,0.228134,0.166241,0.0557287
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,phone,2.15407e-07,1,1.35587e-07,2.79505e-09,0.206381,0.512009,0.102087,0.0698335
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,phone,0.0572415,4.87632e-06,0.00022115,2.2708e-06,0.522294,0.0690376,0.534789,0.0448792
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,phone,2.60138e-06,3.62217e-06,1.00662e-07,0.000349317,0.277251,0.511609,0.0693349,0.178129
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,phone,0.0128642,0.969699,5.14393e-05,0.000806983,0.299314,0.155558,0.034679,0.0485552
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,phone,5.13947e-10,1,4.15428e-10,9.46213e-11,0.190162,0.552058,0.0229149,0.0172452
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,phone,1,7.43114e-09,1.83811e-07,7.24482e-10,0.466185,0.0338856,0.719457,0.0192032
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,phone,9.79575e-11,1.01061e-09,2.00133e-11,1,0.126088,0.234914,0.104854,0.54459
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,phone,1,2.64556e-09,9.19358e-09,1.54001e-10,0.583198,0.043147,0.595661,0.014518
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,phone,5.49273e-10,1,7.92392e-10,7.36021e-11,0.484442,0.259323,0.230701,0.0147768
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,phone,0.999446,3.83891e-06,0.00053116,2.39465e-06,0.330986,0.0140715,0.866941,0.0101944
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,phone,1.29227e-05,0.999987,4.29046e-07,7.29961e-08,0.322176,0.24941,0.263021,0.0686296
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,phone,1,1.29489e-13,4.28718e-13,1.1976e-13,0.683672,0.0487312,0.412725,0.027842
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,phone,0.870872,0.127186,0.000305928,0.00123228,0.558632,0.225803,0.237166,0.0651893
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,phone,0.999973,5.71484e-07,2.20636e-05,3.17461e-06,0.652976,0.0449643,0.485639,0.0393023
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,phone,5.06538e-05,0.198604,3.89596e-05,0.801031,0.312371,0.212135,0.107353,0.531996
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,phone,1,9.33668e-10,3.55421e-10,2.93547e-10,0.575429,0.201387,0.21879,0.0234441
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,phone,0.962145,0.0378155,2.47984e-05,2.956e-06,0.19136,0.162113,0.203311,0.0287789
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,phone,1,1.80598e-11,8.88205e-11,2.16312e-11,0.458141,0.0351344,0.71825,0.0175635
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,phone,2.39597e-07,2.69267e-05,5.88451e-08,0.999952,0.461663,0.460832,0.067013,0.0692968
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,phone,0.999997,2.39702e-06,8.62608e-08,6.41855e-09,0.62417,0.260411,0.114292,0.0414622
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,phone,1,9.60916e-10,3.09336e-10,1.60672e-10,0.413593,0.540899,0.064784,0.0624085
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,phone,0.999156,0.00062076,1.57205e-05,1.88418e-06,0.495189,0.151561,0.360811,0.0500341
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,phone,5.05666e-07,5.15989e-07,3.20475e-08,0.999974,0.216947,0.541766,0.0419264,0.184298
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,phone,1,2.42846e-12,5.15166e-12,1.82423e-12,0.720713,0.0971322,0.278587,0.0168903
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,phone,7.24551e-10,1,5.79555e-10,1.92564e-10,0.12664,0.53096,0.0161091,0.0175245
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,phone,1,1.46364e-09,1.05871e-08,6.65642e-09,0.489826,0.03323,0.694327,0.0143931
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,phone,6.08716e-11,1.99071e-10,7.20788e-12,1,0.206163,0.516895,0.0346465,0.222992
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,phone,0.950718,0.047266,3.56931e-05,2.73569e-05,0.476447,0.127459,0.473137,0.0221967
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,phone,0.000820489,0.999158,2.65948e-06,7.29282e-07,0.546354,0.174681,0.268133,0.0251104
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,phone,0.985581,0.00454842,0.00950281,8.42889e-06,0.298715,0.0170274,0.843828,0.0123202
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,phone,4.75953e-09,3.30331e-07,6.03486e-10,1,0.387502,0.479394,0.0715208,0.0498568
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,phone,1,5.76727e-12,9.5724e-12,3.623e-12,0.834314,0.0405417,0.137552,0.0557419
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,phone,1,4.0402e-12,9.31262e-12,2.83458e-12,0.795754,0.0921041,0.146006,0.0660638
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,phone,1,1.22808e-09,7.60025e-10,3.49063e-10,0.778087,0.0325889,0.269995,0.0513675
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,phone,1,4.92763e-08,6.74336e-09,6.22496e-08,0.510826,0.141291,0.160848,0.385797
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,phone,1,6.36317e-12,2.76974e-11,5.39752e-12,0.755038,0.0584103,0.269426,0.0622239
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,phone,0.999998,1.78007e-07,8.419e-08,9.47004e-07,0.797336,0.0880293,0.175434,0.0537257
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,phone,0.0427637,0.000179933,0.94971,0.000101926,0.602032,0.0204857,0.586755,0.0331922
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,phone,9.16189e-06,0.000237764,1.2964e-06,0.999737,0.538664,0.270152,0.0775911,0.2
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,phone,1,1.16053e-12,3.09751e-12,9.79064e-13,0.750039,0.0895198,0.233072,0.0493669
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,phone,1,2.34407e-13,7.43819e-13,2.15873e-13,0.593589,0.433873,0.040914,0.0487363
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,phone,1,4.53045e-11,7.86465e-11,1.86348e-11,0.751124,0.059588,0.271508,0.0445174
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,phone,0.547756,6.55007e-05,4.90548e-05,0.45206,0.323527,0.209174,0.0337924,0.47244
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,phone,1,1.188e-08,3.36047e-09,7.44518e-10,0.763449,0.0853074,0.216022,0.0629893
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,phone,7.50392e-10,1,6.70313e-10,1.20471e-10,0.530546,0.169861,0.354758,0.0982639
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,phone,0.00149157,0.00043085,0.955266,0.000270817,0.688239,0.0661257,0.404346,0.0558262
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,phone,5.03818e-10,4.74853e-08,1.68973e-10,1,0.221292,0.215659,0.0303216,0.487938
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,phone,1,6.94141e-12,1.00987e-11,2.86775e-12,0.738812,0.0554708,0.359735,0.0427432
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,phone,1,5.48439e-11,3.75976e-11,9.87285e-12,0.703777,0.19159,0.175537,0.0487864
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,phone,1,7.5817e-09,1.29173e-07,8.50261e-10,0.523036,0.0334688,0.634563,0.0298117
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,phone,1.932e-09,1,5.75609e-09,4.83329e-09,0.331744,0.375116,0.154045,0.173495
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,phone,1,1.31726e-11,2.01372e-11,1.30471e-11,0.784348,0.0736705,0.241856,0.053446
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,phone,0.999321,1.26178e-05,2.2351e-05,0.000540264,0.499175,0.131337,0.497481,0.150494
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,phone,1,2.41895e-13,7.9178e-13,2.13758e-13,0.461724,0.0151013,0.732826,0.0276206
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,phone,1.21137e-10,2.66445e-10,1.3426e-11,1,0.445516,0.203872,0.109671,0.395284
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,phone,0.999986,1.48824e-06,1.51414e-07,1.89399e-08,0.733085,0.0607483,0.325569,0.0225716
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,phone,3.17371e-09,1,1.99025e-10,7.38028e-11,0.46376,0.365289,0.125796,0.0400104
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,phone,1,1.67679e-12,4.7081e-12,1.36224e-12,0.484664,0.0164266,0.745639,0.0157269
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,phone,5.96134e-11,6.82028e-11,9.4938e-12,1,0.549915,0.278192,0.100623,0.19348
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,phone,1,4.39302e-09,2.60006e-10,1.04641e-10,0.711229,0.100343,0.284027,0.0343215
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,phone,7.83498e-10,1,3.79535e-10,1.43496e-10,0.481623,0.205345,0.351256,0.180094
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,phone,0.999986,1.25406e-05,6.42233e-07,7.04648e-07,0.68407,0.0697332,0.425046,0.0370943
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,phone,3.29452e-05,0.999432,7.37774e-06,0.000459532,0.54096,0.33571,0.13635,0.141094
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,phone,1,3.75058e-10,9.95745e-11,3.58208e-11,0.715357,0.0466298,0.406138,0.0171151
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,phone,7.8912e-10,1,3.6396e-10,8.01883e-11,0.466256,0.14773,0.520148,0.0490248
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,phone,0.999999,5.72281e-08,4.37928e-07,8.75057e-09,0.485892,0.0300888,0.714063,0.0163615
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,phone,2.57998e-11,4.34875e-11,7.96256e-12,1,0.309205,0.229897,0.198305,0.424496
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,phone,0.0253803,0.974598,1.17157e-05,2.77092e-06,0.627669,0.0552296,0.485629,0.0185583
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,phone,8.46557e-10,1,5.38185e-10,7.13863e-11,0.514234,0.0706034,0.584971,0.0304499
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,phone,1,1.14598e-08,5.67533e-10,1.05506e-10,0.588855,0.0317708,0.607227,0.0136666
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,phone,1.71884e-08,1,1.2399e-08,5.38461e-08,0.60097,0.219292,0.239602,0.0773299
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,phone,1,8.06685e-11,4.03349e-11,1.48777e-11,0.622617,0.241654,0.1302,0.0810682
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,phone,7.31043e-08,0.999999,6.12786e-08,4.37072e-09,0.225975,0.207554,0.412794,0.235999
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,phone,6.82485e-08,1.88398e-07,1,1.7324e-09,0.156157,0.039314,0.826236,0.0718751
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,phone,3.26668e-11,8.4358e-11,6.38787e-12,1,0.0561446,0.0386862,0.0232386,0.900696
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,phone,1,6.02891e-11,1.0039e-10,8.78579e-11,0.557608,0.199075,0.171595,0.133821
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,phone,1.48545e-05,0.997894,0.000485305,5.76632e-05,0.251169,0.359994,0.248837,0.171415
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,phone,6.49355e-08,9.60347e-08,0.999998,9.37226e-09,0.0740884,0.0501994,0.826685,0.0420579
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,phone,5.21245e-05,0.157837,0.00279151,0.835371,0.135398,0.160227,0.153022,0.658255
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,phone,1,4.98184e-14,1.62032e-13,4.47172e-14,0.373861,0.44347,0.0826599,0.185428
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,phone,1.5363e-09,1,5.00134e-09,3.97553e-10,0.185229,0.476452,0.0866133,0.281114
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,phone,3.03368e-08,3.96831e-08,1,5.07626e-10,0.115034,0.0217081,0.895777,0.0259496
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,phone,0.515069,0.0778929,0.353299,0.00450152,0.134607,0.233727,0.050478,0.639546
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,phone,0.0619904,0.0156866,5.97014e-05,0.000602315,0.211005,0.507776,0.0451501,0.0565903
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,phone,4.09e-10,1,4.01982e-10,1.05685e-10,0.207439,0.618995,0.0362256,0.0351537
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,phone,1.78538e-09,1.42034e-09,1,3.27658e-11,0.0820552,0.05737,0.846695,0.0357326
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,phone,1.18838e-09,3.82927e-08,5.30778e-10,1,0.142549,0.27674,0.0653176,0.622059
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,phone,0.000224061,0.999769,4.22393e-07,4.75926e-06,0.672751,0.277706,0.108638,0.0398955
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,phone,4.8025e-10,1,1.00926e-09,1.83606e-10,0.0860184,0.534502,0.0578398,0.11316
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,phone,1.42608e-09,3.50031e-10,1,2.43338e-11,0.146198,0.0267654,0.900259,0.0169636
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,phone,0.000154637,0.868332,0.0159132,0.0187362,0.177939,0.189383,0.314291,0.346934
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,phone,1,3.64243e-12,9.54977e-12,3.17691e-12,0.534314,0.0166965,0.677789,0.0303083
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,phone,1,1.33712e-09,6.3682e-10,7.91354e-11,0.753734,0.0212031,0.377111,0.0417247
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,phone,0.999609,6.92102e-06,0.000300307,1.09083e-05,0.380619,0.011489,0.773501,0.0437229
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,phone,0.000119806,6.45614e-05,1.22207e-05,0.999782,0.301245,0.11315,0.112825,0.571917
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,phone,0.186953,0.0488532,0.60343,0.00229834,0.470025,0.0446534,0.463921,0.0331216
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,phone,0.978628,0.000464947,2.37324e-06,6.08254e-05,0.687455,0.168799,0.208382,0.0549013
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,phone,0.000133113,1.06884e-06,0.999856,6.09416e-06,0.405614,0.0418656,0.739991,0.0269714
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,phone,0.947515,0.0102372,0.000127127,0.00376141,0.699683,0.243636,0.0920007,0.0694909
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,phone,1,6.46218e-10,1.78261e-10,5.90404e-11,0.800545,0.0715154,0.181394,0.0438048
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,phone,0.97485,0.0251393,8.40004e-06,9.32936e-07,0.715999,0.118213,0.226475,0.0451377
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,phone,0.999809,1.17202e-05,0.000177514,2.50235e-07,0.394172,0.0292277,0.694976,0.0602879
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,phone,1,8.11669e-10,9.64887e-10,1.10076e-09,0.412641,0.287393,0.088599,0.265982
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,phone,0.41538,0.570454,0.0117636,0.000258434,0.564401,0.105678,0.228999,0.0475099
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,phone,0.000124503,0.0145241,5.36689e-05,4.06082e-05,0.448239,0.0946341,0.618262,0.0334979
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,phone,1.12403e-07,2.54635e-08,1,4.46213e-09,0.361222,0.0204552,0.827027,0.0103236
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,phone,4.4497e-07,4.42922e-05,3.19619e-07,0.999954,0.647117,0.222877,0.152947,0.107229
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,phone,0.999898,9.75582e-06,8.80314e-05,5.18829e-07,0.442,0.0229047,0.749494,0.0219611
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,phone,0.0822691,0.752858,0.00238552,0.0103417,0.611175,0.0542439,0.527017,0.0302497
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,phone,0.999922,6.87474e-07,7.46501e-05,6.47767e-07,0.317053,0.0295069,0.809888,0.0220337
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,phone,0.000339256,0.334037,0.000413684,0.662287,0.584552,0.149694,0.358256,0.0813537
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,phone,0.998002,2.30526e-05,0.0017631,3.47637e-05,0.65989,0.0560986,0.313513,0.137632
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,phone,0.9985,0.000828134,0.000546453,1.04241e-05,0.538407,0.0572717,0.365184,0.232803
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,phone,1,2.24112e-13,7.2472e-13,2.03954e-13,0.616301,0.0614057,0.320869,0.202599
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,phone,0.999975,6.83108e-06,1.19682e-05,5.41234e-07,0.587415,0.182666,0.181188,0.162332
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,phone,0.999997,6.37559e-07,2.01033e-06,1.46645e-07,0.60526,0.0341981,0.519072,0.13029
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,phone,1,1.03441e-11,1.02856e-10,9.81323e-12,0.627836,0.108006,0.282828,0.190964
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,phone,1,2.15638e-08,7.76665e-08,5.12434e-09,0.552279,0.102796,0.302039,0.232376
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,phone,1,1.3474e-13,4.32738e-13,1.1802e-13,0.53166,0.0937652,0.246359,0.275331
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,phone,1,5.99228e-12,3.64805e-11,4.27739e-12,0.571585,0.30647,0.13262,0.103378
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,phone,1,4.2187e-10,3.02355e-09,1.17261e-10,0.453763,0.337766,0.160183,0.197813
+human/crema/1002_WSI_HAP_XX,happy,,,actors,phone,0.00320572,0.000334324,0.000170827,0.990995,0.133269,0.319741,0.0405836,0.532037
+human/crema/1027_ITH_HAP_XX,happy,,,actors,phone,0.00342542,0.000676416,0.00656104,0.00157325,0.191431,0.40212,0.0680728,0.285077
+human/crema/1081_ITS_HAP_XX,happy,,,actors,phone,4.8461e-09,1,1.64645e-08,7.93882e-10,0.123735,0.173095,0.100238,0.675446
+human/crema/1030_TSI_HAP_XX,happy,,,actors,phone,4.947e-07,0.999999,1.75577e-08,3.5525e-08,0.132314,0.211045,0.0409956,0.646311
+human/crema/1011_IWL_HAP_XX,happy,,,actors,phone,0.999963,3.45183e-05,1.1963e-06,2.69391e-07,0.604103,0.227721,0.165554,0.155723
+human/crema/1082_ITH_HAP_XX,happy,,,actors,phone,1.86564e-05,0.999479,1.31988e-05,5.98432e-07,0.18174,0.744985,0.0285657,0.0774317
+human/crema/1083_IEO_HAP_HI,happy,,,actors,phone,3.24988e-07,0.999972,2.22581e-07,2.22645e-05,0.1619,0.211284,0.0778087,0.637626
+human/crema/1055_DFA_HAP_XX,happy,,,actors,phone,1.14951e-06,0.999992,6.07107e-07,6.46732e-07,0.132124,0.468701,0.0313803,0.409304
+human/crema/1008_IEO_HAP_MD,happy,,,actors,phone,6.59259e-10,1,4.0492e-09,1.62365e-10,0.0639525,0.46482,0.0336169,0.0746578
+human/crema/1071_IOM_HAP_XX,happy,,,actors,phone,0.173666,0.270359,0.132334,0.038594,0.639982,0.0605701,0.382544,0.137766
+human/crema/1025_ITH_SAD_XX,sad,,,actors,phone,0.579899,0.00056985,0.414778,0.000875737,0.530265,0.155314,0.43374,0.0968929
+human/crema/1065_TSI_SAD_XX,sad,,,actors,phone,0.999912,1.9272e-06,8.61542e-05,9.27581e-08,0.630453,0.0698054,0.281491,0.137562
+human/crema/1011_DFA_SAD_XX,sad,,,actors,phone,1,9.57449e-10,1.92796e-08,2.14701e-10,0.690655,0.0872159,0.284719,0.0789509
+human/crema/1078_ITH_SAD_XX,sad,,,actors,phone,0.0681887,8.48665e-05,0.93163,3.58922e-05,0.55942,0.185344,0.358332,0.108238
+human/crema/1012_IEO_SAD_HI,sad,,,actors,phone,4.34896e-05,6.16407e-06,0.991595,0.00760253,0.489254,0.186598,0.245278,0.231086
+human/crema/1088_IEO_SAD_MD,sad,,,actors,phone,0.000204875,0.000975331,0.0775629,0.000319321,0.666148,0.0272288,0.417753,0.040564
+human/crema/1015_TSI_SAD_XX,sad,,,actors,phone,0.99941,1.36488e-05,0.000575958,1.05885e-07,0.627145,0.0526989,0.378524,0.0973489
+human/crema/1014_TAI_SAD_XX,sad,,,actors,phone,1,9.5846e-10,1.63563e-08,2.5429e-10,0.577396,0.0579669,0.366446,0.158216
+human/crema/1085_MTI_SAD_XX,sad,,,actors,phone,0.999996,3.60624e-08,3.9548e-06,9.91684e-08,0.390833,0.0220762,0.70585,0.0892267
+human/crema/1030_IEO_SAD_LO,sad,,,actors,phone,0.575814,0.397735,0.0191762,0.00309865,0.793517,0.0533896,0.162072,0.0400822
+human/crema/1020_IOM_ANG_XX,angry,,,actors,phone,6.80651e-05,6.83572e-08,8.23627e-08,0.999932,0.327348,0.0748699,0.235709,0.566509
+human/crema/1010_ITS_ANG_XX,angry,,,actors,phone,1.84758e-07,1.25308e-05,5.20721e-08,0.999987,0.121691,0.153529,0.0410543,0.751257
+human/crema/1007_IOM_ANG_XX,angry,,,actors,phone,4.54273e-11,6.5597e-11,1.1377e-11,1,0.147018,0.0411749,0.10011,0.777367
+human/crema/1018_TIE_ANG_XX,angry,,,actors,phone,3.26937e-11,8.59005e-11,1.03265e-11,1,0.0745968,0.0615278,0.0406287,0.848473
+human/crema/1063_IEO_ANG_LO,angry,,,actors,phone,0.024472,0.00280542,0.00465891,0.950839,0.164381,0.56369,0.0503626,0.0871672
+human/crema/1064_IEO_ANG_LO,angry,,,actors,phone,9.09209e-08,2.56809e-09,1.03579e-09,1,0.378558,0.127168,0.128163,0.522194
+human/crema/1014_DFA_ANG_XX,angry,,,actors,phone,5.01559e-11,9.58282e-11,5.12328e-12,1,0.0609256,0.0800312,0.0239686,0.877512
+human/crema/1013_TIE_ANG_XX,angry,,,actors,phone,4.97982e-11,3.16601e-10,8.95825e-12,1,0.016656,0.0183532,0.00709535,0.960896
+human/crema/1079_IWW_ANG_XX,angry,,,actors,phone,1,3.97353e-09,4.85198e-09,1.33752e-09,0.208135,0.180321,0.077132,0.655351
+human/crema/1028_ITS_ANG_XX,angry,,,actors,phone,0.000157392,1.86637e-05,2.32953e-06,0.999788,0.116891,0.072727,0.0577652,0.818828
+by_voice/simran_02_neutral_1,neutral,simran_hi_conversation,2,ai,mp3,0.0412719,0.000231722,9.06708e-05,6.00155e-05,0.418647,0.11709,0.219557,0.0629368
+by_voice/simran_02_happy_1,happy,simran_hi_conversation,2,ai,mp3,1.17957e-07,1,2.21295e-08,1.805e-09,0.105864,0.209979,0.0394903,0.0647379
+by_voice/simran_02_sad_1,sad,simran_hi_conversation,2,ai,mp3,1.87594e-08,8.57415e-09,1,5.22118e-10,0.326839,0.011595,0.844247,0.0168631
+by_voice/simran_02_angry_1,angry,simran_hi_conversation,2,ai,mp3,2.20102e-09,6.07216e-09,3.39472e-10,1,0.0978159,0.0628208,0.095752,0.798363
+by_voice/simran_04_neutral_1,neutral,simran_hi_conversation,4,ai,mp3,1,2.32067e-12,5.54075e-12,2.0562e-12,0.719686,0.0401281,0.380684,0.0216766
+by_voice/simran_04_happy_1,happy,simran_hi_conversation,4,ai,mp3,1.60468e-09,1,1.48085e-09,3.32572e-10,0.357522,0.188647,0.450621,0.0260676
+by_voice/simran_04_sad_1,sad,simran_hi_conversation,4,ai,mp3,1.30494e-07,3.10322e-09,6.8401e-09,9.13e-09,0.332387,0.0244658,0.830919,0.0140152
+by_voice/simran_04_angry_1,angry,simran_hi_conversation,4,ai,mp3,1.09838e-10,3.73654e-10,8.8788e-12,1,0.343835,0.41457,0.147097,0.155041
+by_voice/simran_06_neutral_1,neutral,simran_hi_conversation,6,ai,mp3,0.999999,7.10728e-07,6.44985e-09,3.56632e-09,0.774405,0.0505605,0.271391,0.0191491
+by_voice/simran_06_happy_1,happy,simran_hi_conversation,6,ai,mp3,1.79575e-09,1,4.04723e-10,2.6117e-11,0.323032,0.190924,0.315463,0.0691822
+by_voice/simran_06_sad_1,sad,simran_hi_conversation,6,ai,mp3,4.91837e-06,6.60906e-07,0.999975,1.67646e-07,0.309766,0.0155465,0.813314,0.0318014
+by_voice/simran_06_angry_1,angry,simran_hi_conversation,6,ai,mp3,8.48996e-10,1.26705e-09,6.31845e-11,1,0.124795,0.255404,0.0299093,0.546618
+by_voice/simran_07_neutral_1,neutral,simran_hi_conversation,7,ai,mp3,1,9.05873e-09,5.79031e-10,2.35267e-10,0.656442,0.101023,0.361419,0.0268984
+by_voice/simran_07_happy_1,happy,simran_hi_conversation,7,ai,mp3,1.71855e-09,1,7.52159e-10,6.83542e-11,0.248868,0.48371,0.124279,0.0350379
+by_voice/simran_07_sad_1,sad,simran_hi_conversation,7,ai,mp3,0.71148,0.000847177,0.0285759,0.000366225,0.263271,0.0214364,0.857996,0.0185869
+by_voice/simran_07_angry_1,angry,simran_hi_conversation,7,ai,mp3,3.04023e-11,8.21529e-11,4.96207e-12,1,0.295205,0.422617,0.0824808,0.237442
+by_voice/simran_09_neutral_1,neutral,simran_hi_conversation,9,ai,mp3,1,6.96976e-10,5.91764e-10,2.47156e-10,0.603226,0.018755,0.641823,0.0154403
+by_voice/simran_09_happy_1,happy,simran_hi_conversation,9,ai,mp3,6.16802e-09,1,2.81999e-09,3.54757e-10,0.251913,0.271933,0.222327,0.0381056
+by_voice/simran_09_sad_1,sad,simran_hi_conversation,9,ai,mp3,0.00021982,0.000550219,0.0752574,0.000111458,0.216094,0.025177,0.880606,0.0123201
+by_voice/simran_09_angry_1,angry,simran_hi_conversation,9,ai,mp3,1.69454e-07,1,4.97233e-09,2.7052e-08,0.199827,0.360296,0.102547,0.0941277
+by_voice/kavya_02_neutral_1,neutral,kavya_hi_conversational,2,ai,mp3,0.999109,0.000350313,5.28645e-06,0.000467254,0.756819,0.206666,0.103025,0.0464338
+by_voice/kavya_02_happy_1,happy,kavya_hi_conversational,2,ai,mp3,0.0849606,0.903089,0.000386956,0.00334679,0.307734,0.483473,0.124076,0.0596447
+by_voice/kavya_02_sad_1,sad,kavya_hi_conversational,2,ai,mp3,1,2.95777e-12,6.85875e-12,2.59067e-12,0.711051,0.064105,0.344462,0.0533755
+by_voice/kavya_02_angry_1,angry,kavya_hi_conversational,2,ai,mp3,1.29825e-05,0.0149324,5.86106e-06,0.983153,0.0757854,0.117023,0.0415547,0.802329
+by_voice/kavya_04_neutral_1,neutral,kavya_hi_conversational,4,ai,mp3,1,7.48291e-09,4.09644e-09,9.68114e-08,0.724833,0.346541,0.0463337,0.0205525
+by_voice/kavya_04_happy_1,happy,kavya_hi_conversational,4,ai,mp3,9.55942e-05,0.932284,1.5055e-05,0.0138371,0.398719,0.39636,0.114172,0.0282285
+by_voice/kavya_04_sad_1,sad,kavya_hi_conversational,4,ai,mp3,0.999994,1.31708e-07,1.75253e-07,4.20783e-06,0.598734,0.0502752,0.53643,0.0181059
+by_voice/kavya_04_angry_1,angry,kavya_hi_conversational,4,ai,mp3,1.38001e-08,6.81455e-08,1.89847e-09,1,0.23876,0.470751,0.0602203,0.315237
+by_voice/kavya_06_neutral_1,neutral,kavya_hi_conversational,6,ai,mp3,1,1.01892e-13,2.87401e-13,8.8114e-14,0.695626,0.216968,0.128018,0.0251329
+by_voice/kavya_06_happy_1,happy,kavya_hi_conversational,6,ai,mp3,1.92266e-09,1,8.17771e-10,1.40303e-09,0.409401,0.663557,0.0247155,0.0316071
+by_voice/kavya_06_sad_1,sad,kavya_hi_conversational,6,ai,mp3,1,1.5611e-13,5.00029e-13,1.43835e-13,0.620079,0.166453,0.261795,0.0334145
+by_voice/kavya_06_angry_1,angry,kavya_hi_conversational,6,ai,mp3,2.61685e-05,0.999485,1.04065e-06,0.000417619,0.184901,0.542661,0.0247835,0.241882
+by_voice/kavya_07_neutral_1,neutral,kavya_hi_conversational,7,ai,mp3,0.935265,0.017145,3.77453e-05,0.0474196,0.60079,0.407669,0.0734591,0.0337648
+by_voice/kavya_07_happy_1,happy,kavya_hi_conversational,7,ai,mp3,3.31092e-10,1,3.01242e-10,9.56596e-11,0.379112,0.5446,0.0945711,0.053537
+by_voice/kavya_07_sad_1,sad,kavya_hi_conversational,7,ai,mp3,1,1.63354e-12,4.04014e-12,1.34731e-12,0.54642,0.0372754,0.65618,0.0211845
+by_voice/kavya_07_angry_1,angry,kavya_hi_conversational,7,ai,mp3,1.27796e-10,1.10735e-09,1.55431e-11,1,0.123169,0.574874,0.036141,0.234468
+by_voice/kavya_09_neutral_1,neutral,kavya_hi_conversational,9,ai,mp3,1,4.85275e-12,1.36723e-11,4.48876e-12,0.47299,0.168917,0.403406,0.019372
+by_voice/kavya_09_happy_1,happy,kavya_hi_conversational,9,ai,mp3,1.65204e-05,0.00115531,4.56718e-07,4.25285e-05,0.367991,0.501635,0.0992054,0.0339623
+by_voice/kavya_09_sad_1,sad,kavya_hi_conversational,9,ai,mp3,0.0118299,1.62592e-05,2.19013e-06,1.24016e-05,0.377334,0.0915229,0.641999,0.0153662
+by_voice/kavya_09_angry_1,angry,kavya_hi_conversational,9,ai,mp3,6.10178e-10,2.50071e-08,9.75361e-11,1,0.266952,0.546273,0.0952471,0.0933482
+by_voice/roopa_02_neutral_1,neutral,roopa_hi_conversational,2,ai,mp3,1,7.34187e-11,9.55982e-11,1.14736e-11,0.669091,0.0630183,0.434283,0.0552672
+by_voice/roopa_02_happy_1,happy,roopa_hi_conversational,2,ai,mp3,0.907507,0.0924575,1.74859e-05,1.13077e-05,0.737123,0.156349,0.198584,0.0456893
+by_voice/roopa_02_sad_1,sad,roopa_hi_conversational,2,ai,mp3,0.788449,0.211087,0.000441362,1.20964e-05,0.450768,0.0270781,0.661817,0.0249888
+by_voice/roopa_02_angry_1,angry,roopa_hi_conversational,2,ai,mp3,1.60552e-09,5.07766e-08,2.68754e-10,1,0.330345,0.199789,0.130869,0.498046
+by_voice/roopa_04_neutral_1,neutral,roopa_hi_conversational,4,ai,mp3,1,1.07186e-12,2.79513e-12,8.44321e-13,0.537858,0.0481882,0.618914,0.0197729
+by_voice/roopa_04_happy_1,happy,roopa_hi_conversational,4,ai,mp3,0.00613184,0.375032,0.0056438,0.000694665,0.290854,0.215774,0.463809,0.0454933
+by_voice/roopa_04_sad_1,sad,roopa_hi_conversational,4,ai,mp3,0.992999,5.51163e-05,0.000451733,4.74965e-05,0.511087,0.0595742,0.589182,0.0293775
+by_voice/roopa_04_angry_1,angry,roopa_hi_conversational,4,ai,mp3,8.24344e-11,2.2949e-10,8.15814e-12,1,0.314849,0.218052,0.13167,0.402728
+by_voice/roopa_06_neutral_1,neutral,roopa_hi_conversational,6,ai,mp3,0.999645,0.000352645,1.55049e-06,5.21982e-07,0.679599,0.219257,0.119923,0.0580763
+by_voice/roopa_06_happy_1,happy,roopa_hi_conversational,6,ai,mp3,3.16464e-05,0.999966,3.99195e-07,1.36607e-07,0.198519,0.59629,0.056926,0.0656692
+by_voice/roopa_06_sad_1,sad,roopa_hi_conversational,6,ai,mp3,0.41466,7.07829e-06,0.000511216,1.22218e-05,0.578041,0.0734221,0.463532,0.0499753
+by_voice/roopa_06_angry_1,angry,roopa_hi_conversational,6,ai,mp3,2.09668e-05,1.35823e-06,1.85607e-07,0.999955,0.22806,0.38602,0.0569269,0.194015
+by_voice/roopa_07_neutral_1,neutral,roopa_hi_conversational,7,ai,mp3,0.0283607,0.0450231,0.00014272,0.000859308,0.35396,0.162439,0.0489802,0.0474138
+by_voice/roopa_07_happy_1,happy,roopa_hi_conversational,7,ai,mp3,3.62792e-10,1,6.62422e-10,2.05504e-10,0.196073,0.577604,0.0293087,0.0203915
+by_voice/roopa_07_sad_1,sad,roopa_hi_conversational,7,ai,mp3,0.999997,5.71898e-08,2.58941e-06,7.13005e-09,0.484301,0.0382717,0.693575,0.0263162
+by_voice/roopa_07_angry_1,angry,roopa_hi_conversational,7,ai,mp3,7.01545e-11,3.32505e-10,9.93951e-12,1,0.099208,0.202496,0.063516,0.630178
+by_voice/roopa_09_neutral_1,neutral,roopa_hi_conversational,9,ai,mp3,0.995929,1.36126e-05,0.00404214,9.44549e-07,0.562055,0.0413828,0.63792,0.0154799
+by_voice/roopa_09_happy_1,happy,roopa_hi_conversational,9,ai,mp3,3.09108e-10,1,5.91991e-10,6.10832e-11,0.482507,0.282706,0.204343,0.0168536
+by_voice/roopa_09_sad_1,sad,roopa_hi_conversational,9,ai,mp3,0.00037621,1.95217e-06,0.999615,1.8533e-07,0.307133,0.0144324,0.882786,0.0097704
+by_voice/roopa_09_angry_1,angry,roopa_hi_conversational,9,ai,mp3,0.0310085,0.968918,4.33843e-05,1.95238e-05,0.339733,0.291984,0.176456,0.071267
+by_voice/sanchita_02_neutral_1,neutral,sanchita_hi_romantic,2,ai,mp3,1,5.72622e-13,1.74379e-12,5.19792e-13,0.678511,0.0425158,0.443488,0.0223565
+by_voice/sanchita_02_happy_1,happy,sanchita_hi_romantic,2,ai,mp3,0.0197245,0.980211,1.91372e-05,2.53707e-05,0.600106,0.183452,0.271407,0.0670379
+by_voice/sanchita_02_sad_1,sad,sanchita_hi_romantic,2,ai,mp3,1,1.60233e-11,7.23814e-11,1.10557e-11,0.618674,0.0298425,0.577576,0.0319313
+by_voice/sanchita_02_angry_1,angry,sanchita_hi_romantic,2,ai,mp3,7.11762e-10,9.53221e-09,1.1471e-10,1,0.339355,0.187045,0.105897,0.515936
+by_voice/sanchita_04_neutral_1,neutral,sanchita_hi_romantic,4,ai,mp3,0.999061,2.59101e-05,1.81741e-06,3.78586e-06,0.648623,0.174391,0.186368,0.0206887
+by_voice/sanchita_04_happy_1,happy,sanchita_hi_romantic,4,ai,mp3,0.000300959,0.999613,4.83394e-06,1.32038e-06,0.18244,0.164835,0.161561,0.0305557
+by_voice/sanchita_04_sad_1,sad,sanchita_hi_romantic,4,ai,mp3,0.999998,2.72516e-08,2.03468e-06,1.11021e-07,0.478046,0.0325503,0.703393,0.0163395
+by_voice/sanchita_04_angry_1,angry,sanchita_hi_romantic,4,ai,mp3,8.07924e-11,1.47486e-10,6.97478e-12,1,0.475486,0.472467,0.0531912,0.0664551
+by_voice/sanchita_06_neutral_1,neutral,sanchita_hi_romantic,6,ai,mp3,0.455582,0.544332,4.9658e-05,8.76611e-06,0.691769,0.208523,0.105562,0.0337241
+by_voice/sanchita_06_happy_1,happy,sanchita_hi_romantic,6,ai,mp3,1,2.52383e-10,7.23555e-11,4.25125e-11,0.483168,0.516632,0.0508235,0.0504705
+by_voice/sanchita_06_sad_1,sad,sanchita_hi_romantic,6,ai,mp3,0.998183,0.00181065,2.70213e-06,6.8534e-07,0.521391,0.132871,0.336749,0.0472284
+by_voice/sanchita_06_angry_1,angry,sanchita_hi_romantic,6,ai,mp3,2.49014e-06,1.22154e-06,3.06597e-08,0.999989,0.189043,0.51193,0.0268469,0.193086
+by_voice/sanchita_07_neutral_1,neutral,sanchita_hi_romantic,7,ai,mp3,1,3.73699e-12,8.01446e-12,2.28412e-12,0.710585,0.105547,0.274558,0.0190846
+by_voice/sanchita_07_happy_1,happy,sanchita_hi_romantic,7,ai,mp3,7.93731e-10,1,4.69501e-10,2.65171e-10,0.137544,0.549068,0.0140152,0.0160112
+by_voice/sanchita_07_sad_1,sad,sanchita_hi_romantic,7,ai,mp3,0.999995,9.86781e-08,3.17211e-06,1.09156e-06,0.542381,0.0275915,0.667145,0.0130655
+by_voice/sanchita_07_angry_1,angry,sanchita_hi_romantic,7,ai,mp3,1.12363e-10,2.17323e-10,1.24186e-11,1,0.209798,0.531014,0.0217696,0.222424
+by_voice/sanchita_09_neutral_1,neutral,sanchita_hi_romantic,9,ai,mp3,0.908477,0.0906377,3.67328e-05,1.69889e-05,0.570562,0.11171,0.370963,0.0205134
+by_voice/sanchita_09_happy_1,happy,sanchita_hi_romantic,9,ai,mp3,0.00662261,0.993215,1.45252e-05,1.22498e-05,0.636956,0.101041,0.307206,0.0200289
+by_voice/sanchita_09_sad_1,sad,sanchita_hi_romantic,9,ai,mp3,0.00230193,0.00550959,0.253495,0.000103405,0.308656,0.0165527,0.843903,0.0134052
+by_voice/sanchita_09_angry_1,angry,sanchita_hi_romantic,9,ai,mp3,3.83957e-06,0.0160529,2.03381e-06,0.983915,0.389131,0.484002,0.0685192,0.0537961
+by_voice/kabir_02_neutral_1,neutral,kabir_hi_conversational,2,ai,mp3,1,1.09991e-12,2.86027e-12,9.31283e-13,0.846777,0.0440532,0.122475,0.0535944
+by_voice/kabir_02_happy_1,happy,kabir_hi_conversational,2,ai,mp3,1,4.91126e-11,2.5455e-11,1.32453e-11,0.808819,0.106256,0.116412,0.0611006
+by_voice/kabir_02_sad_1,sad,kabir_hi_conversational,2,ai,mp3,1,5.98003e-08,7.20721e-08,1.57922e-07,0.783185,0.0321373,0.241032,0.06053
+by_voice/kabir_02_angry_1,angry,kabir_hi_conversational,2,ai,mp3,7.03079e-10,4.31592e-10,2.73437e-11,1,0.471781,0.159106,0.145488,0.4112
+by_voice/kabir_04_neutral_1,neutral,kabir_hi_conversational,4,ai,mp3,1,2.82987e-12,9.37578e-12,2.92837e-12,0.773747,0.0555734,0.245847,0.0559147
+by_voice/kabir_04_happy_1,happy,kabir_hi_conversational,4,ai,mp3,0.983563,0.000385498,7.66026e-06,0.0104412,0.790239,0.0976915,0.153796,0.0654566
+by_voice/kabir_04_sad_1,sad,kabir_hi_conversational,4,ai,mp3,0.0114828,1.82407e-05,0.986509,0.00014826,0.574548,0.0259598,0.606558,0.0410552
+by_voice/kabir_04_angry_1,angry,kabir_hi_conversational,4,ai,mp3,1.20587e-07,6.03524e-06,1.49815e-08,0.999992,0.44083,0.293501,0.0515174,0.259905
+by_voice/kabir_06_neutral_1,neutral,kabir_hi_conversational,6,ai,mp3,1,8.85331e-13,2.42631e-12,7.6327e-13,0.76585,0.101071,0.179913,0.0548773
+by_voice/kabir_06_happy_1,happy,kabir_hi_conversational,6,ai,mp3,1,1.44289e-08,4.8917e-10,7.51581e-10,0.590351,0.395888,0.0426108,0.0602352
+by_voice/kabir_06_sad_1,sad,kabir_hi_conversational,6,ai,mp3,1,1.95265e-12,6.33408e-12,2.1144e-12,0.783768,0.0562734,0.232774,0.0385678
+by_voice/kabir_06_angry_1,angry,kabir_hi_conversational,6,ai,mp3,4.73165e-10,2.08132e-10,3.09857e-11,1,0.285429,0.187495,0.0269104,0.515632
+by_voice/kabir_07_neutral_1,neutral,kabir_hi_conversational,7,ai,mp3,1,1.55386e-07,2.2108e-08,2.77187e-08,0.787979,0.0862944,0.17429,0.0589517
+by_voice/kabir_07_happy_1,happy,kabir_hi_conversational,7,ai,mp3,3.52849e-10,1,6.54809e-10,1.06903e-10,0.436808,0.223826,0.328949,0.106406
+by_voice/kabir_07_sad_1,sad,kabir_hi_conversational,7,ai,mp3,0.00830899,0.000280481,0.278539,0.708955,0.614369,0.0799198,0.478636,0.0616655
+by_voice/kabir_07_angry_1,angry,kabir_hi_conversational,7,ai,mp3,6.65183e-11,2.07279e-10,9.96632e-12,1,0.178466,0.229958,0.0185239,0.472751
+by_voice/kabir_09_neutral_1,neutral,kabir_hi_conversational,9,ai,mp3,1,8.82421e-13,2.53747e-12,7.67616e-13,0.773363,0.0580932,0.280698,0.0466653
+by_voice/kabir_09_happy_1,happy,kabir_hi_conversational,9,ai,mp3,0.000219355,0.999779,1.07728e-06,1.34049e-07,0.697927,0.217051,0.142707,0.0442735
+by_voice/kabir_09_sad_1,sad,kabir_hi_conversational,9,ai,mp3,0.999951,5.55247e-07,1.5525e-05,1.79792e-07,0.537093,0.0428394,0.601659,0.0376897
+by_voice/kabir_09_angry_1,angry,kabir_hi_conversational,9,ai,mp3,9.79878e-09,0.999998,2.01761e-08,1.31616e-06,0.254299,0.419877,0.0918145,0.192378
+by_voice/rahul_02_neutral_1,neutral,rahul_hi_conversational,2,ai,mp3,1,2.11075e-09,4.00621e-10,6.09332e-10,0.784065,0.0901546,0.221064,0.0575199
+by_voice/rahul_02_happy_1,happy,rahul_hi_conversational,2,ai,mp3,0.0207152,0.462736,0.000491779,0.507225,0.503044,0.141243,0.476556,0.146126
+by_voice/rahul_02_sad_1,sad,rahul_hi_conversational,2,ai,mp3,1,3.01413e-12,9.47862e-12,2.16688e-12,0.476404,0.0158193,0.710427,0.0313723
+by_voice/rahul_02_angry_1,angry,rahul_hi_conversational,2,ai,mp3,6.71525e-11,1.51562e-10,9.04936e-12,1,0.339523,0.196348,0.0872273,0.501822
+by_voice/rahul_04_neutral_1,neutral,rahul_hi_conversational,4,ai,mp3,0.993653,0.00189718,9.03219e-06,1.00896e-05,0.730338,0.0546587,0.338383,0.020717
+by_voice/rahul_04_happy_1,happy,rahul_hi_conversational,4,ai,mp3,1.24236e-09,1,1.3575e-10,1.23472e-10,0.431733,0.401538,0.103636,0.0446404
+by_voice/rahul_04_sad_1,sad,rahul_hi_conversational,4,ai,mp3,1,1.45031e-12,4.14837e-12,1.17601e-12,0.493715,0.0193929,0.733517,0.0168738
+by_voice/rahul_04_angry_1,angry,rahul_hi_conversational,4,ai,mp3,3.96425e-11,8.02526e-11,8.48613e-12,1,0.465606,0.322527,0.0789843,0.23045
+by_voice/rahul_06_neutral_1,neutral,rahul_hi_conversational,6,ai,mp3,1,5.19926e-12,6.34856e-12,2.47316e-12,0.712906,0.125346,0.252899,0.0425649
+by_voice/rahul_06_happy_1,happy,rahul_hi_conversational,6,ai,mp3,3.24592e-09,1,1.15264e-09,1.86515e-09,0.454854,0.284933,0.214247,0.211212
+by_voice/rahul_06_sad_1,sad,rahul_hi_conversational,6,ai,mp3,0.999775,1.62423e-05,3.95811e-06,3.76425e-05,0.696727,0.072542,0.388128,0.0386752
+by_voice/rahul_06_angry_1,angry,rahul_hi_conversational,6,ai,mp3,7.82127e-10,2.62531e-09,1.43733e-10,1,0.474525,0.384858,0.0680003,0.178129
+by_voice/rahul_07_neutral_1,neutral,rahul_hi_conversational,7,ai,mp3,0.875222,0.124687,2.82968e-05,5.36007e-05,0.7571,0.0400893,0.353187,0.0140555
+by_voice/rahul_07_happy_1,happy,rahul_hi_conversational,7,ai,mp3,1.23721e-09,1,1.07255e-09,2.13704e-10,0.456893,0.169577,0.486169,0.0465048
+by_voice/rahul_07_sad_1,sad,rahul_hi_conversational,7,ai,mp3,0.88279,0.0891227,0.021117,3.55839e-05,0.489159,0.0403545,0.689472,0.0197697
+by_voice/rahul_07_angry_1,angry,rahul_hi_conversational,7,ai,mp3,3.28611e-11,7.92577e-11,8.89626e-12,1,0.24752,0.254121,0.144999,0.480013
+by_voice/rahul_09_neutral_1,neutral,rahul_hi_conversational,9,ai,mp3,0.0252713,0.974647,2.64187e-05,1.90137e-05,0.658406,0.0691182,0.404372,0.0208696
+by_voice/rahul_09_happy_1,happy,rahul_hi_conversational,9,ai,mp3,1.09742e-08,0.999999,1.08977e-08,1.31283e-08,0.483595,0.0937189,0.573022,0.0339685
+by_voice/rahul_09_sad_1,sad,rahul_hi_conversational,9,ai,mp3,1,1.49076e-08,8.27417e-10,1.36043e-10,0.599571,0.028636,0.602173,0.0134726
+by_voice/rahul_09_angry_1,angry,rahul_hi_conversational,9,ai,mp3,1.60598e-07,0.99996,1.39373e-07,2.94409e-05,0.577249,0.257205,0.192165,0.0836767
+by_voice/ashok_02_neutral_1,neutral,ashok_hi_character,2,ai,mp3,1,1.23573e-09,2.0176e-10,1.55285e-10,0.659688,0.225855,0.132449,0.088988
+by_voice/ashok_02_happy_1,happy,ashok_hi_character,2,ai,mp3,7.01411e-08,0.999994,2.68319e-07,3.86848e-08,0.240786,0.203153,0.432718,0.220542
+by_voice/ashok_02_sad_1,sad,ashok_hi_character,2,ai,mp3,1.32732e-08,3.66238e-08,1,5.39891e-10,0.1804,0.0435692,0.809441,0.0821804
+by_voice/ashok_02_angry_1,angry,ashok_hi_character,2,ai,mp3,6.10172e-11,1.41774e-10,9.02485e-12,1,0.0551886,0.0409151,0.0237006,0.900603
+by_voice/ashok_04_neutral_1,neutral,ashok_hi_character,4,ai,mp3,1,1.95244e-10,7.60884e-10,1.30645e-09,0.522384,0.228761,0.161801,0.15561
+by_voice/ashok_04_happy_1,happy,ashok_hi_character,4,ai,mp3,6.11926e-05,0.97673,0.00305863,0.00360213,0.243841,0.403363,0.17852,0.208294
+by_voice/ashok_04_sad_1,sad,ashok_hi_character,4,ai,mp3,4.64844e-06,3.16864e-05,0.999731,9.56284e-07,0.079669,0.0550759,0.810699,0.0459134
+by_voice/ashok_04_angry_1,angry,ashok_hi_character,4,ai,mp3,3.82843e-11,9.12683e-11,1.17306e-11,1,0.112236,0.154821,0.0920656,0.719062
+by_voice/ashok_06_neutral_1,neutral,ashok_hi_character,6,ai,mp3,0.999919,5.20975e-06,8.39674e-07,6.76987e-05,0.354352,0.512685,0.0431149,0.170854
+by_voice/ashok_06_happy_1,happy,ashok_hi_character,6,ai,mp3,1.24359e-07,0.999888,7.10228e-06,0.000103912,0.1641,0.481806,0.0631108,0.282742
+by_voice/ashok_06_sad_1,sad,ashok_hi_character,6,ai,mp3,1.25904e-07,9.06521e-08,0.999999,5.32739e-09,0.121574,0.0166126,0.897351,0.0292922
+by_voice/ashok_06_angry_1,angry,ashok_hi_character,6,ai,mp3,0.000135607,2.91243e-05,0.000444292,0.999218,0.131949,0.214993,0.0439385,0.647428
+by_voice/ashok_07_neutral_1,neutral,ashok_hi_character,7,ai,mp3,0.000113655,0.000780495,1.6985e-06,3.19429e-05,0.179996,0.564263,0.0348737,0.0492531
+by_voice/ashok_07_happy_1,happy,ashok_hi_character,7,ai,mp3,2.61902e-09,1,3.4491e-09,8.18162e-09,0.208032,0.645738,0.0307703,0.0339886
+by_voice/ashok_07_sad_1,sad,ashok_hi_character,7,ai,mp3,5.85075e-07,3.64585e-05,0.999955,3.58958e-08,0.0812977,0.0525417,0.860596,0.0322426
+by_voice/ashok_07_angry_1,angry,ashok_hi_character,7,ai,mp3,3.44472e-11,6.53331e-11,7.28448e-12,1,0.113368,0.253597,0.048805,0.671455
+by_voice/ashok_09_neutral_1,neutral,ashok_hi_character,9,ai,mp3,0.0540086,0.945452,1.60025e-05,0.000417227,0.675337,0.318288,0.0796724,0.0359967
+by_voice/ashok_09_happy_1,happy,ashok_hi_character,9,ai,mp3,2.86236e-10,1,6.50858e-10,2.41819e-10,0.0746686,0.583423,0.0443703,0.0894099
+by_voice/ashok_09_sad_1,sad,ashok_hi_character,9,ai,mp3,5.63976e-09,1.4228e-09,1,1.04142e-10,0.147441,0.0257757,0.900409,0.01716
+by_voice/ashok_09_angry_1,angry,ashok_hi_character,9,ai,mp3,0.000169807,0.819207,0.00650041,0.167269,0.163939,0.190607,0.21258,0.481812
+by_voice/shubh_02_neutral_1,neutral,shubh_hi_stories_mixed,2,ai,mp3,1,1.22069e-11,2.2148e-11,6.51029e-12,0.509273,0.016869,0.697307,0.0402336
+by_voice/shubh_02_happy_1,happy,shubh_hi_stories_mixed,2,ai,mp3,1,8.25503e-12,1.61294e-11,3.44014e-12,0.769152,0.0235645,0.340608,0.0450198
+by_voice/shubh_02_sad_1,sad,shubh_hi_stories_mixed,2,ai,mp3,0.418819,0.000176686,0.580585,0.000185075,0.336255,0.0107641,0.803768,0.0422985
+by_voice/shubh_02_angry_1,angry,shubh_hi_stories_mixed,2,ai,mp3,8.97647e-11,1.18343e-10,1.1469e-11,1,0.161717,0.0736112,0.0533569,0.775461
+by_voice/shubh_04_neutral_1,neutral,shubh_hi_stories_mixed,4,ai,mp3,3.07974e-05,0.00026006,0.00261192,1.46732e-05,0.485797,0.0478207,0.458988,0.038706
+by_voice/shubh_04_happy_1,happy,shubh_hi_stories_mixed,4,ai,mp3,0.00735451,0.00102276,2.12974e-06,0.000705952,0.679902,0.19467,0.181574,0.0574645
+by_voice/shubh_04_sad_1,sad,shubh_hi_stories_mixed,4,ai,mp3,0.00101902,0.000118604,0.998839,1.54987e-05,0.37213,0.0473392,0.757843,0.0289987
+by_voice/shubh_04_angry_1,angry,shubh_hi_stories_mixed,4,ai,mp3,0.355035,0.00109132,0.000581834,0.31226,0.679524,0.259977,0.0888932,0.0829033
+by_voice/shubh_06_neutral_1,neutral,shubh_hi_stories_mixed,6,ai,mp3,0.997876,0.00212225,1.21488e-06,4.36757e-07,0.811248,0.0743725,0.158923,0.036489
+by_voice/shubh_06_happy_1,happy,shubh_hi_stories_mixed,6,ai,mp3,0.99998,2.02371e-05,7.91713e-08,1.17293e-08,0.714103,0.110064,0.224015,0.0421763
+by_voice/shubh_06_sad_1,sad,shubh_hi_stories_mixed,6,ai,mp3,0.090463,0.000184748,0.909244,3.94229e-05,0.375727,0.0303382,0.696217,0.0652813
+by_voice/shubh_06_angry_1,angry,shubh_hi_stories_mixed,6,ai,mp3,0.999996,1.29526e-07,5.15361e-08,7.48686e-07,0.296614,0.253209,0.0801693,0.362006
+by_voice/shubh_07_neutral_1,neutral,shubh_hi_stories_mixed,7,ai,mp3,4.87984e-06,0.999613,0.000213863,6.96463e-06,0.533529,0.101901,0.257684,0.0421241
+by_voice/shubh_07_happy_1,happy,shubh_hi_stories_mixed,7,ai,mp3,1.22607e-07,2.22884e-06,2.03287e-08,1.57128e-07,0.468134,0.110462,0.561208,0.0340821
+by_voice/shubh_07_sad_1,sad,shubh_hi_stories_mixed,7,ai,mp3,6.60167e-09,1.99812e-09,1,1.24455e-10,0.351949,0.0217344,0.825251,0.0111671
+by_voice/shubh_07_angry_1,angry,shubh_hi_stories_mixed,7,ai,mp3,1.70582e-10,3.039e-09,7.76314e-11,1,0.589486,0.248715,0.141656,0.145559
+by_voice/shubh_09_neutral_1,neutral,shubh_hi_stories_mixed,9,ai,mp3,0.180051,0.765324,0.0532436,7.1865e-05,0.406601,0.0205134,0.777129,0.0210295
+by_voice/shubh_09_happy_1,happy,shubh_hi_stories_mixed,9,ai,mp3,0.00142574,0.964517,0.000218099,0.0032374,0.660421,0.0541843,0.471495,0.0287079
+by_voice/shubh_09_sad_1,sad,shubh_hi_stories_mixed,9,ai,mp3,0.997663,3.44857e-05,0.00224227,4.89774e-06,0.284218,0.0231385,0.838484,0.0199177
+by_voice/shubh_09_angry_1,angry,shubh_hi_stories_mixed,9,ai,mp3,2.28303e-09,4.36674e-08,7.45772e-10,1,0.566403,0.180794,0.293844,0.116249
+human/crema/1051_TIE_NEU_XX,neutral,,,actors,mp3,0.0704773,0.000190922,0.927064,0.00027602,0.682225,0.0586613,0.334075,0.106253
+human/crema/1057_TAI_NEU_XX,neutral,,,actors,mp3,0.888405,0.000441342,0.110786,8.81795e-05,0.605539,0.070447,0.391221,0.160442
+human/crema/1080_IWW_NEU_XX,neutral,,,actors,mp3,1,4.1229e-13,1.29284e-12,3.76482e-13,0.706978,0.0651774,0.25057,0.150937
+human/crema/1006_TIE_NEU_XX,neutral,,,actors,mp3,1,1.18805e-07,4.69845e-08,7.06579e-09,0.594008,0.247151,0.162711,0.0943564
+human/crema/1062_TAI_NEU_XX,neutral,,,actors,mp3,0.999996,3.28672e-06,5.73235e-07,6.86907e-08,0.655307,0.0307447,0.506909,0.0934464
+human/crema/1051_ITH_NEU_XX,neutral,,,actors,mp3,1,3.098e-11,4.9504e-10,1.81484e-11,0.682935,0.110343,0.274907,0.139527
+human/crema/1025_IWW_NEU_XX,neutral,,,actors,mp3,1,3.97007e-10,1.38299e-08,2.14933e-10,0.648308,0.0816097,0.326609,0.120293
+human/crema/1021_MTI_NEU_XX,neutral,,,actors,mp3,1,5.51549e-14,1.82411e-13,4.7555e-14,0.581544,0.0871072,0.234216,0.236493
+human/crema/1013_DFA_NEU_XX,neutral,,,actors,mp3,1,6.99772e-12,4.23227e-11,6.13937e-12,0.575252,0.292541,0.153896,0.106717
+human/crema/1004_ITH_NEU_XX,neutral,,,actors,mp3,1,4.46776e-11,5.66603e-10,2.93367e-11,0.4793,0.359551,0.154353,0.162666
+human/crema/1002_WSI_HAP_XX,happy,,,actors,mp3,0.021537,0.973741,0.000179209,0.000600427,0.108128,0.358637,0.0281885,0.511679
+human/crema/1027_ITH_HAP_XX,happy,,,actors,mp3,1.28866e-05,0.999966,3.52564e-06,8.93885e-07,0.16717,0.450108,0.0591594,0.234612
+human/crema/1081_ITS_HAP_XX,happy,,,actors,mp3,2.65798e-10,1,2.03075e-09,7.80499e-11,0.108899,0.15719,0.0882871,0.696313
+human/crema/1030_TSI_HAP_XX,happy,,,actors,mp3,7.54558e-06,0.998519,2.08569e-06,0.00145981,0.0897338,0.20027,0.0240844,0.68728
+human/crema/1011_IWL_HAP_XX,happy,,,actors,mp3,0.996509,0.00261811,0.000103598,9.88415e-05,0.6085,0.241806,0.155168,0.14866
+human/crema/1082_ITH_HAP_XX,happy,,,actors,mp3,1.41393e-05,0.998895,2.26913e-05,8.29481e-06,0.230018,0.718282,0.0299141,0.084788
+human/crema/1083_IEO_HAP_HI,happy,,,actors,mp3,6.20201e-10,1,7.78233e-10,4.98407e-08,0.0969007,0.203263,0.0429841,0.719879
+human/crema/1055_DFA_HAP_XX,happy,,,actors,mp3,2.19763e-08,1,1.932e-09,8.59387e-11,0.105119,0.46625,0.0255903,0.414294
+human/crema/1008_IEO_HAP_MD,happy,,,actors,mp3,2.20661e-10,1,1.73677e-09,9.06299e-10,0.0607139,0.427449,0.0271705,0.0609628
+human/crema/1071_IOM_HAP_XX,happy,,,actors,mp3,0.769578,0.153747,0.0101991,0.0383608,0.682918,0.0678539,0.345724,0.109445
+human/crema/1025_ITH_SAD_XX,sad,,,actors,mp3,0.00264205,5.70727e-05,0.996623,0.00015168,0.525037,0.148076,0.464062,0.0781897
+human/crema/1065_TSI_SAD_XX,sad,,,actors,mp3,0.0803749,0.000214497,0.919206,0.000128697,0.719466,0.068637,0.199366,0.0782563
+human/crema/1011_DFA_SAD_XX,sad,,,actors,mp3,0.999995,1.15595e-08,4.83477e-06,5.18574e-09,0.73434,0.0858621,0.219962,0.0643592
+human/crema/1078_ITH_SAD_XX,sad,,,actors,mp3,2.86357e-07,1.36468e-08,1,3.92837e-09,0.585362,0.206474,0.317709,0.0979489
+human/crema/1012_IEO_SAD_HI,sad,,,actors,mp3,0.000155083,1.64417e-05,0.987164,0.0099643,0.526989,0.237569,0.214,0.162348
+human/crema/1088_IEO_SAD_MD,sad,,,actors,mp3,0.000282038,7.73908e-06,0.999345,1.98737e-05,0.651539,0.0349189,0.414322,0.0439204
+human/crema/1015_TSI_SAD_XX,sad,,,actors,mp3,0.64338,0.00145878,0.29805,0.00421564,0.575763,0.0761697,0.458744,0.0908196
+human/crema/1014_TAI_SAD_XX,sad,,,actors,mp3,0.0467256,0.015793,0.936736,0.000476426,0.733691,0.056771,0.187333,0.0916143
+human/crema/1085_MTI_SAD_XX,sad,,,actors,mp3,0.528323,0.000346942,0.371318,0.00628341,0.441887,0.0243308,0.661697,0.0835725
+human/crema/1030_IEO_SAD_LO,sad,,,actors,mp3,0.512825,0.135527,0.19561,0.0153031,0.794005,0.0719564,0.142041,0.0382332
+human/crema/1020_IOM_ANG_XX,angry,,,actors,mp3,3.16909e-10,7.1239e-11,2.95291e-11,1,0.347529,0.0694031,0.237881,0.547971
+human/crema/1010_ITS_ANG_XX,angry,,,actors,mp3,5.06594e-09,9.97936e-10,2.18206e-10,1,0.172442,0.193116,0.0452204,0.657754
+human/crema/1007_IOM_ANG_XX,angry,,,actors,mp3,3.30063e-10,2.95203e-10,4.07352e-11,1,0.178364,0.0557446,0.100383,0.737311
+human/crema/1018_TIE_ANG_XX,angry,,,actors,mp3,2.99713e-11,4.19633e-11,4.75711e-12,1,0.0606815,0.06408,0.0296483,0.864038
+human/crema/1063_IEO_ANG_LO,angry,,,actors,mp3,0.000169402,0.000154029,7.2607e-05,0.998551,0.203703,0.582884,0.0386979,0.0761988
+human/crema/1064_IEO_ANG_LO,angry,,,actors,mp3,1.94287e-10,8.29803e-11,2.06837e-11,1,0.400079,0.147752,0.126617,0.469815
+human/crema/1014_DFA_ANG_XX,angry,,,actors,mp3,1.77384e-10,4.49084e-10,1.55416e-11,1,0.0459968,0.0719947,0.0168404,0.898895
+human/crema/1013_TIE_ANG_XX,angry,,,actors,mp3,3.29692e-11,9.72536e-11,4.86703e-12,1,0.0160384,0.0181401,0.00560725,0.961716
+human/crema/1079_IWW_ANG_XX,angry,,,actors,mp3,3.70443e-07,6.09991e-08,1.56315e-08,1,0.189615,0.12253,0.0722013,0.734104
+human/crema/1028_ITS_ANG_XX,angry,,,actors,mp3,2.30506e-10,2.01326e-10,1.55308e-11,1,0.153167,0.0796766,0.0726541,0.782744

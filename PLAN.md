@@ -83,6 +83,11 @@ Added on 28 December, before running it. The stuck voice came from listening. No
 - **Part 4:** right 21 of 24 times, 7 of 8 for each kind, exact two-sided p = 0.0003. We guessed right for angry against neutral, and wrong for angry against happy, which was far better than half. One answer was "second" when typed, and the listener called it "not sure" before seeing any result. We count it as wrong. Our reading of it, "too weak to name", was itself wrong: the change is large when measured. Part 5 follows from that.
 - **Part 5:** the asked feeling was heard in 4 of 18 clips alone and 9 of 18 after the normal voice, as we guessed. Anger went from 2 of 6 to 5 of 6. In five voice and feeling pairs only the second half was right, in none only the first: exact p = 0.06, so this is a strong hint and not proof. All 12 neutral clips were called neutral. One clip was typed as happy with the note "little sad". We left it as typed.
 - **Part 6:** our listener named anger in 8 of 10 real angry clips, which passes the rule we set (7 or more). Over all 25 clips, 20 matched. So the 2 of 20 in part 2 is not just a strict listener.
+- **Part 7:** emotion2vec passes only the volume change. Out of 160 AI clips its answer moved in 21 with a second of silence, 16 with a faint hiss, 21 on a phone line and 20 as MP3. At least one of these moved it in 45 clips, and in 27 of those it had been over 90% sure. In one clip it went from 99.99% angry to 99.99% neutral because of the hiss. UTMOST passes volume (3), phone (8) and MP3 (7), and fails silence (9) and hiss (13). Both judges gave the same answers when asked twice.
+  - **Pairs:** UTMOST passes every change, at most 4 of 120 winners moved. emotion2vec moved in 5 to 14 of 120 and passes only volume, and phone when both clips are changed. The totals hardly move: emotion2vec picks angry over neutral in 38 to 40 of 40 pairs, whatever we change.
+  - **Real actors:** on a phone line emotion2vec named 3 of 10 sad clips. Without it, 10 of 10. Few clips, so an early sign.
+  - **Our guesses:** right that volume does not move emotion2vec. Wrong that the phone line breaks both judges, UTMOST passed with exactly 1 in 20. Pairs moved less than single answers, except for emotion2vec with the hiss (14 of 120 pairs, 16 of 160 clips).
+  - **Still open:** our listener has to say if the feeling really stays the same.
 
 ## Changes after this was written
 
@@ -90,3 +95,10 @@ Added on 28 December, before running it. The stuck voice came from listening. No
 
 - Part 3 uses the 58 plain clips, not all 74. The other 16 have emotional words, which are easy to remember.
 - The seed is 28. "Low" means a kappa under 0.4.
+
+28 December, part 8, after the script ran and before anyone listened:
+
+- Our limit for clicks and gaps was not fair. The AI clips have no room noise, so the short silence inside a normal "t" or "p" is deeper than in any actor clip. In all eight flagged clips where we have word times, the click or gap sat on or next to a sound like t, p, g or j.
+- So the listener hears 30 clips, not all 59 flagged ones: the five worst clicks, the five worst gaps, all five loud edges and 15 clips without a flag.
+
+28 December, part 7, after the judges and before the listening: ten changed clips are mixed with five pairs where the feeling really is different, so that "same" is not always the right answer.

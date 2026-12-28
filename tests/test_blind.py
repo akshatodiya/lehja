@@ -28,9 +28,12 @@ def run(script, args, folder, monkeypatch, seed=0):
     screen, played, typed = io.StringIO(), [], iter(TYPED * 200)
     shutil.copytree(ROOT / "data", folder / "data")
     for old in (folder / "data").glob("answers*.csv"):
-        if script != "listen_normal":  # this one picks its clips from the earlier answers
+        if script not in ("listen_normal", "listen_again"):  # these two pick their clips from the earlier answers
             old.unlink()
+        elif script == "listen_again":  # it needs earlier answers from the same person
+            old.write_text(old.read_text().replace("L1,", f"{args[0]},"))
     (folder / "data/answers_normal.csv").unlink(missing_ok=True)
+    (folder / "data/answers_again.csv").unlink(missing_ok=True)
     monkeypatch.chdir(folder)
     monkeypatch.setattr(sys, "argv", [script, *args])
     monkeypatch.setattr(builtins, "input", lambda prompt="": (screen.write(prompt + "\n"), next(typed))[1])
@@ -44,7 +47,7 @@ def run(script, args, folder, monkeypatch, seed=0):
 
 
 @pytest.mark.parametrize("script, args", [
-    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []),
+    ("listen", ["16"]), ("listen_same", []), ("listen_normal", []), ("listen_people", []), ("listen_faults", []), ("listen_again", []), ("listen_changed", []),
     ("listen_scenes", ["scenes"]), ("listen_scenes", ["pieces"]), ("listen_scenes", ["fixes"]), ("listen_scenes", ["voices"]),
 ])
 def test_other_answers_same_screen(script, args, tmp_path, monkeypatch):
