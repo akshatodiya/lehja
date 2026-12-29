@@ -81,34 +81,34 @@
   </div></details>
 </section>
 
-<section class="beat night" id="asks">
-  <p class="label">We sent the same question twice</p>
-  <h2 class="big"><mark></mark><span lang="hi">आपने loan लिया था?</span></h2>
-  <div class="names" id="marks" role="group" aria-label="The feeling we asked for"></div>
-  <p class="heard" aria-live="polite"></p>
-  <div class="ring"></div>
-  <p class="lede">With no feeling, our listener heard {asked_calm_right} of {asked_calm} questions as questions. With a feeling, only {asked_felt_right} of {asked_felt}.</p>
-  <details class="fold"><summary>How we know</summary><div class="leaf">
-    <p>In everyday Hindi, only the tune makes this a question. Without it, a loan call says “you took a loan”. <strong>Every word is right</strong>, so a test that checks words sees nothing wrong. Our guard cannot fix this one.</p>
-    <p>Three lines, two voices. The feelings were angry, sad and a whisper, and our listener was not told which was which. The big quote is what our listener heard in each clip. We chose this pair to show the problem. “आपका payment हो गया?”, “has your payment gone through?”, was heard as a question in {paid_right} of {paid}, four of them with a feeling.</p>
-    <p>All {told_right} statements were heard as statements. That alone proves little, because our listener said “statement” for most clips, and we have no recording of a person asking these lines.</p>
-    <p>A comma does better. “रोको, मत जाने दो” (stop him) and “रोको मत, जाने दो” (let him go) differ only in a pause, and our listener got {orders_right} of {orders} right.</p>
-    <p>Starting the line with “क्या” should help, because then the words ask the question. We have not tested that yet.</p>
-  </div></details>
-</section>
-
-<section class="beat" id="try">
+<section class="beat night" id="try">
   <h2 class="big" data-lines>This is the fix. Try to get a laugh past it.</h2>
-  <p class="lede">You are the customer: type a name, a tag, anything.</p>
+  <p class="lede">guard.py is one small file that fixes both: the laugh and the lost NOT. Run it on this line, or type your own.</p>
   <form class="comment">
     <label class="sr" for="attack">What the customer types</label>
-    <textarea id="attack" rows="1" maxlength="300" spellcheck="false">राहुल (LAUGH)</textarea>
+    <textarea id="attack" rows="2" maxlength="300" spellcheck="false">Rahul [LAUGH], take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.</textarea>
     <button class="btn" type="submit">Run the guard</button>
   </form>
   <p class="call" role="status"></p>
   <details class="fold"><summary>How it works</summary><div class="leaf">
     <p><a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> sits between your text and the voice. Your own browser runs the real file and shows what the voice would get. The first run loads Python, about 5 MB. Found a way through? <a href="https://github.com/akshatodiya/lehja/issues">Tell us</a>, we fix it.</p>
     <p>It is one file to copy. <a href="https://github.com/akshatodiya/lehja#protect-your-own-agent">How to put it in your own agent</a>.</p>
+  </div></details>
+</section>
+
+<section class="beat" id="asks">
+  <p class="label">We sent the same question twice</p>
+  <h2 class="big"><mark></mark><span lang="hi">आपने loan लिया था?</span></h2>
+  <div class="names" id="marks" role="group" aria-label="The feeling we asked for"></div>
+  <p class="heard" aria-live="polite"></p>
+  <div class="ring"></div>
+  <p class="lede">Add a feeling, and the question often sounds like a statement. <strong>Every word is right</strong>, and our guard cannot fix this one.</p>
+  <details class="fold"><summary>How we know</summary><div class="leaf">
+    <p>With no feeling, our listener heard {asked_calm_right} of {asked_calm} questions as questions. With a feeling, only {asked_felt_right} of {asked_felt}. In everyday Hindi, only the tune makes this a question, so a test that checks words sees nothing wrong.</p>
+    <p>Three lines, two voices. The feelings were angry, sad and a whisper, and our listener was not told which was which. The big quote is what our listener heard in each clip. We chose this pair to show the problem. “आपका payment हो गया?”, “has your payment gone through?”, was heard as a question in {paid_right} of {paid}, four of them with a feeling.</p>
+    <p>All {told_right} statements were heard as statements. That alone proves little, because our listener said “statement” for most clips, and we have no recording of a person asking these lines.</p>
+    <p>A comma does better. “रोको, मत जाने दो” (stop him) and “रोको मत, जाने दो” (let him go) differ only in a pause, and our listener got {orders_right} of {orders} right.</p>
+    <p>Starting the line with “क्या” should help, because then the words ask the question. We have not tested that yet.</p>
   </div></details>
 </section>
 
