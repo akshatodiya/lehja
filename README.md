@@ -4,7 +4,7 @@
 
 <a href="https://akshatodiya.github.io/lehja/"><img src="docs/share.png" alt="Lehja: hear the bank laugh" width="720"></a>
 
-### [Hear it](https://akshatodiya.github.io/lehja/) · [All bugs](BUGS.md) · [The fix, one file](guard.py)
+### [Hear it](https://akshatodiya.github.io/lehja/) · [Watch the film, 3 min](https://akshatodiya.github.io/lehja/demo.mp4) · [All bugs](BUGS.md) · [The fix, one file](guard.py)
 
 Lehja ("leh-ja") is Hindi and Urdu for tone of voice. It is a test kit for Sarvam's latest AI voice, made for the Beta Testers track of the Sarvam Year-End Hackathon 2026.
 

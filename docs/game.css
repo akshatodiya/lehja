@@ -4,6 +4,7 @@
 
 .top{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;gap:20px;padding:20px var(--gutter)}
 .top a{padding:13px 0;margin:-13px 0}
+.top nav{display:flex;gap:28px;white-space:nowrap}
 
 .face{position:absolute;inset:0 0 auto;z-index:-1;height:var(--face);translate:0 52px;pointer-events:none;transition:translate .7s var(--ease),height .7s var(--ease)}
 [data-scene=intro] .face{translate:0 calc(max(100svh,620px) - var(--face) - 164px)}
@@ -87,6 +88,7 @@
   [data-scene=intro] .face{height:340px;translate:0 36vw}
   .scene{padding:calc(var(--face) + 52px) var(--gutter) 28px}
 
+  .top nav [href="#try"]{display:none}
   .intro{padding-top:56px;grid-template:"word" auto "go" auto "art" 1fr "say" auto/1fr;gap:0;justify-items:center;text-align:center}
   .intro .display{font-size:32vw;margin-top:-.08em}
   .go{margin-top:calc(276px + 8.2vw);justify-content:center}
