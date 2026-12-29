@@ -1,6 +1,8 @@
 """Run with: uv run --with pytest --with numpy --with pandas --with praat-parselmouth pytest"""
 import csv
 import os
+import pathlib
+import re
 import subprocess
 import sys
 
@@ -95,3 +97,11 @@ def test_a_stuck_note_is_found(tmp_path):
     for name, wave, low, high in (("stuck", stuck, 2.5, 3), ("gliding", gliding, 0, 0.9)):
         parselmouth.Sound(wave, rate).save(str(tmp_path / f"{name}.wav"), "WAV")
         assert low <= longest_hold(tmp_path / f"{name}.wav") <= high
+
+
+def test_scripts_that_read_sound_with_librosa_stay_below_numpy_2_6():
+    """With numpy 2.6, uv picks an old numba that calls the removed row_stack, and librosa.load crashes."""
+    for script in pathlib.Path(".").glob("*/*.py"):
+        text = script.read_text()
+        if "# dependencies = " in text and re.search(r"librosa\.(load|resample)|from judges import .*podcast", text):
+            assert '"numpy<2.6"' in text, script

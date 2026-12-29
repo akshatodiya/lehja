@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.13"
-# dependencies = ["numpy", "pandas", "librosa", "torch<2.9", "torchaudio<2.9", "speechbrain", "huggingface_hub<1", "requests"]
+# dependencies = ["numpy<2.6", "pandas", "librosa", "torch<2.9", "torchaudio<2.9", "speechbrain", "huggingface_hub<1", "requests"]
 # ///
 """Does the voice still sound like the same person when the emotion changes? Writes same_voice.csv.
 

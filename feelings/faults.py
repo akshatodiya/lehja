@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.13"
-# dependencies = ["numpy", "pandas", "scipy", "librosa", "soundfile", "praat-parselmouth", "torch<2.9", "torchaudio<2.9", "speechbrain", "huggingface_hub<1", "requests"]
+# dependencies = ["numpy<2.6", "pandas", "scipy", "librosa", "soundfile", "praat-parselmouth", "torch<2.9", "torchaudio<2.9", "speechbrain", "huggingface_hub<1", "requests"]
 # ///
 """Look for faults that a word score cannot see, in every clip we have. Writes faults.csv.
 

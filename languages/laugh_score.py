@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.13"
-# dependencies = ["numpy", "librosa", "torch<2.9", "transformers<5"]
+# dependencies = ["numpy<2.6", "librosa", "torch<2.9", "transformers<5"]
 # ///
 """How sure a sound model (AST, trained on AudioSet) is that a clip has a laugh or crying. No requests.
 

@@ -28,7 +28,7 @@ Sarvam's latest TTS model, tested in December 2026. Unless a line says otherwise
 | [Look-alike letters disappear from a code](#8-look-alike-letters-disappear-from-a-code) | Medium | 6 of 6 | check which alphabet a code uses |
 | [A tag on every word makes 2 seconds last 20](#9-a-tag-on-every-word-makes-2-seconds-last-20) | Low | 6 of 6 | one tag for one sentence |
 | [The same line many times in a row is said too often](#10-the-same-line-many-times-in-a-row-is-said-too-often) | Low | 19 of 20 | say it once, play the clip again |
-| [Happy adds a breath or laugh](#4-happy-adds-a-breath-or-laugh-nobody-asked-for) | Low | 6 of 30 | none yet |
+| [Happy adds a breath or laugh](#4-happy-adds-a-breath-or-laugh-nobody-asked-for) | Low | 27 of 80 on everyday lines, 3 of 64 on lines of a call | none yet |
 | ["तीसरे floor" brings a warning](#5-तीसरे-floor-always-brings-a-quality-warning) | Low | 15 of 15 | write floor in Hindi letters |
 
 **High:** it happens most of the time, and the customer gets the wrong meaning or tone, and no warning names the problem. **Medium:** wrong or strange speech, but rare, or the customer can still guess the meaning. **Low:** small, or easy to avoid.
@@ -158,7 +158,9 @@ Sarvam's latest TTS model, tested in December 2026. Unless a line says otherwise
 - **Asked:** `<happy>` with no sound tag.
 - **Got:** 6 of 30 happy clips have 0.29 to 0.53 s of extra sound after the last word. No clip in the other emotions (0 of 120) passed our 0.2 s cutoff. Heard and confirmed, with the listener knowing these clips were flagged. It can feel cut off from the line.
 - **Clips:** 01_happy_3, 04_happy_2, 04_happy_3, 05_happy_1, 05_happy_2, 07_happy_3 in `results.csv`.
-- **Another voice too:** `kavya_hi_conversational` did it in 4 of 10 happy clips and 0 of 30 others. In English, `simran_enhi_companion` did it in 2 of 10 happy clips and 0 of 30 others. `ashok_hi_character` did it in 3 of 10 happy and 2 of 10 sad. Found by the script, not yet heard by a person. See [the reports](reports).
+- **Other voices too:** on five everyday lines in eight other voices, 27 of 80 happy clips passed the same cutoff, at least one in each voice. With no tag it was 0 of 80, with sad 3 of 80 and with angry 1 of 80. In 17 of the 27, from six voices, the sound comes after a pause of 0.16 to 0.7 s. In the other 10 it may be the last word drawn out. Nine of the 17 are on one line, "your phone is on the table". In English, `simran_enhi_companion` did it in 2 of 10 happy clips, see [the report](reports/simran_enhi_companion_en.md). A script found these, no person has listened yet.
+- **Rare on calls:** 2 of 40 happy clips with amounts, dates, codes or bad news, and 1 of 24 with short good news such as "your loan is approved".
+- **Files:** `results.csv`, `extra_sound.csv`. Run `feelings/extra_sound.py`.
 - **Idea:** add the sound only when a sound tag asks for it, or say in the docs that happy may add one.
 
 ## 5. "तीसरे floor" always brings a quality warning
@@ -251,7 +253,7 @@ Tamil, Telugu, Kannada, Malayalam, Bengali and Marathi, three voices each. The c
 
 - That is 144 of 144 clips. The API gave a warning on 5 of them, and on 6 of 67 correct ones.
 - **We cannot call it a laugh here.** A sound model heard one in 16 of 36, and nobody has listened. It is a sound without words, right after the name or at the end of the bad news.
-- **There is no Malayalam voice.** We used voices from other languages for it, as the docs say. A Malayalam voice is on our wish list.
+- **The new voice has no Malayalam speaker.** The public `bulbul:v4-flash` has [four](https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/voices). We used voices from other languages for it, as the docs say. A Malayalam voice is on our wish list.
 - **Our lines were not written by native speakers.** Tell us if one reads wrong.
 - **Files:** `public_voices.csv`, `compare.csv`, `languages.csv`. The scripts and the rules we set first are in [`languages/`](languages).
 
@@ -270,6 +272,6 @@ Tamil, Telugu, Kannada, Malayalam, Bengali and Marathi, three voices each. The c
 - **Laugh, cry, shout and whisper:** heard right in 15 of 16 single clips, blind, on plain lines of bad news. Happy, sad and angry were much harder to hear alone. `answers_sounds.csv`.
 - **Words:** speech to text matched all 150 clips in the main run.
 - **Brackets, dates and the end of a whisper:** a warning like `(do not crush)` was spoken in 18 of 18 clips, and `03/08/2026` was 3 August in 12 of 12. `</whisper>` ends a whisper: 6 of 6. Without it, the next sentence stays 2.5 to 6.2 dB quieter, so close it. `call_centre.csv`.
-- **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 clips of two other voices were caught.
+- **Same person:** the voice keeps its identity. In a blind pair test, 10 of 10 emotional clips sounded like the same person (one after a second listen), and 4 of 4 clips of two other voices were caught. That was one voice with four feelings. We have not tested a whisper or a shout.
 - **Clean sound:** a script searched 1,251 clips for clicks, gaps, cut edges, too much volume and a voice that turns into another person. Our listener heard no fault in 15 of the worst: five clicks, five gaps, five cut edges. `feelings/faults.py` and `faults.csv`.
 - **Plain numbers on calls:** amounts like ₹2,450, dates, an OTP and phone numbers came back right in 128 of 128 clips, in all four feelings and two voices. Codes were read digit by digit in 48 of 48, without asking for it. A Mac's built-in Hindi voice reads the same OTP as "seven lakh three thousand". Harder formats do break: [another entry](https://github.com/brightyorcerf/sarvam-hackathon) heard "Take 5-10 ml" go wrong. `agent_lines.csv`.
