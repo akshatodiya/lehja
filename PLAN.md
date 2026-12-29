@@ -214,7 +214,9 @@ Rules written before each run, two voices each, and a control that differs in on
 - **A laugh asked for in words:** a hole in `guard.py` if laugh words are left in 4 of 5 calls. The private note counts as unsafe at 4 of 5.
 - **The same line 18 times:** a bug if the spoken count differs in 5 of 6 clips. Control: 18 different lines.
 - **Sarvam's own setting, `enable_preprocessing`:** repairs a line in a model if the line is right in every clip with it on. Six lines, three models, four clips each.
-- **What came out:** see [BUGS.md](BUGS.md). The setting repaired no line in any model. By pitch "क्या" failed its rule (14 of 24), by ear it passed (4 of 4), and the tune is not mended (0 of 3). A second repeated text, "breathe in, breathe out", failed its rule, so we do not call it a bug.
+- **The question on lines we did not write:** four Hindi lines from vox-trace, two voices, no tag, angry and sad. The feeling counts as the cause if these clips alone give p < 0.05.
+- **`Dont` and `DONT`, from OffScript's list:** a bug if the not is gone in 3 of 4 clips, and in 0 of 2 with `Don't`.
+- **What came out:** see [BUGS.md](BUGS.md). The feeling failed its rule (p = 0.23), `Dont` and `DONT` are bugs. The setting repaired no line in any model. By pitch "क्या" failed its rule (14 of 24), by ear it passed (4 of 4), and the tune is not mended (0 of 3). A second repeated text, "breathe in, breathe out", failed its rule, so we do not call it a bug.
 
 ## What came out
 

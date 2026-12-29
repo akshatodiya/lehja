@@ -59,6 +59,8 @@ def flat(text):
     while before != text:
         before, text = text, html.unescape(text)
     text = INVISIBLE.sub("", text)
+    text = re.sub("(?<=[A-Za-z])[´`](?=[A-Za-z])", "'", text)
+    text = re.sub(r"\b(?:[Dd][Oo][Nn]'?[Tt]|CAN'?T)\b", lambda m: m[0][0] + m[0][1:3].lower() + "'t", text)  # DONT is spoken as another word, so its "not" is lost
     text = re.sub("[ᴀ-ᴢɢɪɴʀʙʜʟʏꜰꜱ🅐-🅩🅰-🆉]", lambda m: unicodedata.name(m[0])[-1], text)  # ɴᴏᴛ and 🅽🅾🆃, which NFKC leaves
     # before NFKC, which turns 1½ into 11⁄2 and 10² into 102
     text = re.sub(r"((?<![\d.,])(?:1[0-2]|\d)\s|\d+(?:,\d+)*)?([¼-¾⅐-⅞])", lambda m: f"{int((m[1] or '0').replace(',', '')) + unicodedata.numeric(m[2]):.3f}".rstrip("0"), text)
@@ -90,14 +92,15 @@ def spoken(text):
     if hindi:
         text = re.sub(r"\b(?:DO )?NOT\b", lambda m: m[0].lower(), text)  # in a Hindi line the voice spells it: N, O, T
     text = re.sub(r"\bI <3(?= (?:you|u|my|your|this|it|the)\b|[.!?](?!\d)|$)", "I love", text, flags=re.I)  # but not "Stage I <3 cm"
-    text = re.sub(rf"({BALANCE}\d[\d,]*\d\d\.\d\d)\s?cr\b", r"\1 credit", text, flags=re.I)  # the voice says 2,450 crore. "₹2.50 Cr" is one
+    text = re.sub(rf"({BALANCE}\d[\d,]*\d\d\.\d\d)\s?([cd])r\b", lambda m: f"{m[1]} {'credit' if m[2] in 'cC' else 'debit'}", text, flags=re.I)  # the voice says 2,450 crore, or doctor. "₹2.50 Cr" is crore
     text = re.sub(r"(?i)(?<=\d)(?=(?:lakhs?|lacs?|crores?)\b)|(?<![\d,.])(\d{1,3}(?:\.\d)?)(?=cr\b)", r"\1 ", text)  # ₹5lakh is read as "five rupees". 2450.00CR is a credit: leave it
     text = re.sub(rf"({MONEY}{NUMBER}(?:[Ll]?\s?[-–]\s?{NUMBER})?)[Ll]\b", lambda m: re.sub(r"[Ll]", " lakh", m[1]) + " lakh", text)  # ₹5L is read as "five rupees L"
     text = re.sub(rf"(?i)({MONEY}{NUMBER} (?:lakh|crore|cr))\s?[-–]\s?(?=(?:{MONEY})?{NUMBER} (?:lakh|crore|cr)\b)", rf"\1 {to} ", text)
     text = re.sub(r"(?<![A-Za-z])((?!(?:I|YOU|WE|THEY)\b)[A-Z]{1,5}|Rh)?\s?([-−–+])ve\b", lambda m: f"{m[1] or ''} {'positive' if m[2] == '+' else 'negative'}", text)  # a lab report, "O-ve"
     text = text.replace("≤", "<=").replace("≥", ">=")
     text = re.sub(rf"(?<![\w.{HINDI}])\.(?=\d)", "0.", text)
-    text = re.sub(rf"({MONEY}{NUMBER})\s?/[-–](?=[\s,.;!?)।]|$)", r"\1", text)  # ₹361/- is read as "361 rupees by"
+    text = re.sub(rf"({MONEY})?(?<![\d/.,-])({NUMBER})\s?/[-–](?=[\s,.;!?)।]|$)", lambda m: (m[1] or "₹") + m[2], text)  # ₹361/- is read as "361 rupees by"
+    text = re.sub(r"(?<![\d/.,-])(\d{1,2}) (?:(1)/([248])|(3)/([48]))(?![\d/])", lambda m: f"{int(m[1]) + int(m[2] or m[4]) / int(m[3] or m[5]):g}", text)  # 1 1/2 tablets is read as "one one by two"
     text = re.sub(rf"(?<![\d:-])({CLOCK})\s?[-–]\s?({CLOCK})(?![\d:-])(\s*(?:तक|बजे))?", lambda m: f"{m[1]} {to} {m[2]}{m[3] or until}", text)
     text = re.sub(rf"(?<![\d.,-])({NUMBER})\s?[-–]\s?({NUMBER})(?={UNITS})(?=(\s*बजे)?)", lambda m: f"{m[1]} {to} {m[2]}" if is_range(m) else m[0], text)
     text = re.sub(rf"(?<![-=])([<>]=?)\s*((?:{MONEY})?[-−]?{NUMBER}(?:[:/]\d+)?(?:{UNITS})?)|{PAIR}", lambda m: f" {COMPARE[m[1]][hindi].format(m[2])} " if m[1] else m[0], text)

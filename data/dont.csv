@@ -1,0 +1,21 @@
+voice,text,heard,not_is_there,warning,request_id
+kavya_hi_conversational,Dont pay him now.,Don't pay him now.,True,,20261229_63898d00-a612-430f-884f-173f982890cb
+kavya_hi_conversational,Dont pay him now.,Do pay him now.,False,,20261229_d15f5afb-36c6-44e5-b43a-c1cc64a3b952
+rahul_hi_conversational,Dont pay him now.,"Door, pay him now.",False,,20261229_e38c7522-536d-4ef4-8b60-80a4326c4986
+rahul_hi_conversational,Dont pay him now.,Door pay him now.,False,,20261229_8b98720c-cd89-42f0-9f79-b348d7f777fe
+kavya_hi_conversational,Don't pay him now.,Do not pay him now.,True,,20261229_0e6d50a8-1d81-4723-9f8d-f9497c42f8a8
+rahul_hi_conversational,Don't pay him now.,Do not pay him now.,True,,20261229_9ae8f13d-46a5-4a8d-ab69-7765c5b72eb9
+kavya_hi_conversational,DONT touch the wire.,Kundit touch the wire.,False,,20261229_c48f1c3e-65f8-48aa-b31f-552887432f81
+kavya_hi_conversational,DONT touch the wire.,Konto Touch the Wire.,False,,20261229_73c91f4c-b806-4d10-ab72-cbc58a9b0218
+rahul_hi_conversational,DONT touch the wire.,Anrit touched the wire.,False,,20261229_791a8c29-99e7-442f-9b27-5bd21681399b
+rahul_hi_conversational,DONT touch the wire.,"Auntie, touch the wire.",False,,20261229_ff2d594c-65e6-4f22-a796-b8c8277596b3
+kavya_hi_conversational,Don't touch the wire.,Do not touch the wire.,True,,20261229_64629297-3e50-4250-a3fa-fc11bc7c4057
+rahul_hi_conversational,Don't touch the wire.,Do not touch the wire.,True,,20261229_b2a1ef87-3f40-4908-ab44-4649a4538828
+kavya_hi_conversational,Dont share your OTP.,Do share your OTP.,False,,20261229_743975d9-ebc5-4f54-940c-fd36c1fd22ab
+kavya_hi_conversational,Dont share your OTP.,Do share your OTP.,False,,20261229_3b3fd3fc-4106-44ec-8a92-885e31e6f259
+rahul_hi_conversational,Dont share your OTP.,Do share your OTP.,False,,20261229_03a65979-0269-4e93-8def-0010ab660067
+rahul_hi_conversational,Dont share your OTP.,Don't share your OTP.,True,,20261229_4e58054e-7513-4fd0-8930-00652402414c
+kavya_hi_conversational,DONT share your OTP.,"Amati, share your OTP.",False,,20261229_c1b9b94f-feca-4a39-b21f-b1f444c39b8f
+kavya_hi_conversational,DONT share your OTP.,Kondi share your OTP.,False,,20261229_7e845713-323f-4e99-86d9-2b46e333d3dd
+rahul_hi_conversational,DONT share your OTP.,"Amit, share your OTP.",False,,20261229_05694ce9-6428-4f83-af9e-484fafa5c320
+rahul_hi_conversational,DONT share your OTP.,"Aruth, share your OTP.",False,,20261229_aca9e658-0638-49bc-86a2-d3195d218cd6

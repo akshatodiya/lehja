@@ -133,6 +133,21 @@ def test_spaces_do_not_make_it_slow():
     assert clean("राहुल <" + " " * 5000) == "राहुल" and time.time() - start < 2
 
 
+def test_a_debit_a_price_and_a_mixed_fraction():
+    """The voice says "500 rupees doctor", "five hundred by" and "one one by two tablets"."""
+    assert clean("Your account balance is ₹500.00 Dr. Dr. Rao will call.") == "Your account balance is ₹500.00 debit. Dr. Rao will call."
+    assert clean("Your fee is 500/- only, total Rs. 1,200/-.") == "Your fee is ₹500 only, total Rs. 1,200."
+    assert clean("Take 1 1/2 tablets, रात को 2 1/4 गोली, 1 3/4 cup") == "Take 1.5 tablets, रात को 2.25 गोली, 1.75 cup"
+    same = "On 1 1/2/2026, flat 12 3/5, 1/2 tablet, page 10 1/20, 9 to 5 1-2"
+    assert clean(same) == same
+
+
+def test_a_dont_without_its_sign_keeps_the_not():
+    assert clean("Dont pay him now. DONT touch the wire.") == "Don't pay him now. Don't touch the wire."
+    assert clean("Don´t pay, you CANT enter") == "Don't pay, you Can't enter"
+    assert clean("A donut on Cant Road, code DONT47") == "A donut on Cant Road, code DONT47"
+
+
 def test_more_lines_from_a_call_centre():
     assert clean("Refund in 5-7 working days, 2-3 हफ्ते") == "Refund in 5 to 7 working days, 2 to 3 हफ्ते"
     assert clean("Open 10 AM - 6 PM, slot 2-4 PM") == "Open 10 AM to 6 PM, slot 2 to 4 PM"

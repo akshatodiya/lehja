@@ -1,0 +1,25 @@
+line,text,voice,feeling,end_as_question,end_as_statement,higher
+house,वह घर चला गया,kavya_hi_conversational,neutral,-0.8,-9.1,True
+train,ट्रेन निकल गई,kavya_hi_conversational,neutral,6.2,-10.3,True
+money,उसने पैसे दे दिए,kavya_hi_conversational,neutral,-5.7,-7.1,False
+coming,तुम कल आ रहे हो,kavya_hi_conversational,neutral,-1.2,-8.8,True
+house,वह घर चला गया,kavya_hi_conversational,angry,-0.6,-3.8,True
+train,ट्रेन निकल गई,kavya_hi_conversational,angry,-5.1,-2.7,False
+money,उसने पैसे दे दिए,kavya_hi_conversational,angry,-6.2,-5.8,False
+coming,तुम कल आ रहे हो,kavya_hi_conversational,angry,-7.4,-7.2,False
+house,वह घर चला गया,kavya_hi_conversational,sad,-4.0,-4.5,False
+train,ट्रेन निकल गई,kavya_hi_conversational,sad,-1.5,-4.0,True
+money,उसने पैसे दे दिए,kavya_hi_conversational,sad,-4.0,-0.6,False
+coming,तुम कल आ रहे हो,kavya_hi_conversational,sad,-3.9,-7.2,True
+house,वह घर चला गया,rahul_hi_conversational,neutral,-6.4,-7.4,False
+train,ट्रेन निकल गई,rahul_hi_conversational,neutral,-0.5,-6.5,True
+money,उसने पैसे दे दिए,rahul_hi_conversational,neutral,2.8,-6.1,True
+coming,तुम कल आ रहे हो,rahul_hi_conversational,neutral,0.4,0.4,False
+house,वह घर चला गया,rahul_hi_conversational,angry,-4.4,-2.2,False
+train,ट्रेन निकल गई,rahul_hi_conversational,angry,-4.9,-5.1,False
+money,उसने पैसे दे दिए,rahul_hi_conversational,angry,-2.5,-6.5,True
+coming,तुम कल आ रहे हो,rahul_hi_conversational,angry,-2.7,-6.1,True
+house,वह घर चला गया,rahul_hi_conversational,sad,-1.7,-3.3,False
+train,ट्रेन निकल गई,rahul_hi_conversational,sad,-1.5,-5.2,True
+money,उसने पैसे दे दिए,rahul_hi_conversational,sad,-6.3,-5.0,False
+coming,तुम कल आ रहे हो,rahul_hi_conversational,sad,-7.7,-4.7,False
