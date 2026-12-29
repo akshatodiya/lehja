@@ -140,6 +140,7 @@ def test_more_lines_from_a_call_centre():
     assert clean("ब्याज < 5% है") == "ब्याज 5% से कम है"
     assert clean("It is ɴᴏᴛ safe, 🅽🅾🆃 safe") == "It is NOT safe, NOT safe"
     assert allow("*laughs* Sir, it is [NOT] approved [1]. (LAUGH!)", ["sad"]) == "Sir, it is NOT approved."
+    assert clean("Fee ₹361/- only, थाली ₹278/-।") == "Fee ₹361 only, थाली ₹278।"
     assert clean("Total - ₹500, balance -₹500, -Rs. 500, Temp=-5°C") == "Total - ₹500, balance minus ₹500, minus Rs. 500, Temp=minus 5°C"
     assert clean("दुकान 10:30-18:45 तक") == "दुकान 10:30 से 18:45 तक" and clean("सुबह 9:00-11:00 बजे") == "सुबह 9:00 से 11:00 बजे"
     assert clean("यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।") == "यह दवा बच्चों के लिए not safe है।"  # NOT was spelled N, O, T in 3 of 6 clips

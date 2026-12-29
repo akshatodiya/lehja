@@ -7,7 +7,7 @@
     set -a; . ./.env; set +a
     uv run calls/guard_voice.py
 
-About eight minutes. Finished clips are kept.
+About nine minutes. Finished clips are kept.
 """
 import csv
 import json
@@ -32,6 +32,7 @@ LINES = {  # name: the text, what speech to text must write
     "red cross": ("✅ पानी पीजिए। ❌ दूध पीजिए।", "मना|मत|नहीं|क्रॉस"),
     ".5 mg": ("रोज़ .5 mg दवा लीजिए।", "दशमलव|पॉइंट|पॉइन्ट|point|आधा"),
     "1½ tablets": ("रोज़ 1½ गोली लीजिए।", "डेढ़|आधी|दशमलव|पॉइंट|half"),
+    "a price": ("आपका bill ₹361/- है।", "रुपये है|रुपए है"),  # and not "rupees by"
     "minus": ("आपका balance -₹500 है।", "माइनस|minus|ऋण"),
     "forty dots": ("राहुल" + " ." * 40 + " जी, आपका loan reject हो गया है।", "रिजेक्ट|reject"),
     "COUGH syrup": ("COUGH syrup दिन में दो बार लीजिए।", "कफ|कफ़|कॉफ|cough|खाँसी"),

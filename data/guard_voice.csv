@@ -29,6 +29,12 @@ guard/1_tablets_as is_rahul_1,1½ tablets,as is,rahul_hi_conversational,रो�
 guard/1_tablets_guard_kavya_1,1½ tablets,guard,kavya_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_c4c49b22-caab-4ebd-9ba7-20db5f95a433
 guard/1_tablets_guard_ashok_1,1½ tablets,guard,ashok_hi_character,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_28074530-da8f-41c5-8550-75d66d1f55da
 guard/1_tablets_guard_rahul_1,1½ tablets,guard,rahul_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_6dbfd1e7-d1ac-438a-b2de-e01544ce6046
+guard/a_price_as is_kavya_1,a price,as is,kavya_hi_conversational,आपका bill ₹361/- है।,आपका बिल तीन सौ इकसठ रुपये बाई है।,False,,20261229_fef408b3-885d-468d-970f-7c7514837426
+guard/a_price_as is_ashok_1,a price,as is,ashok_hi_character,आपका bill ₹361/- है।,आपका बिल तीन सौ इकसठ रुपये बाय है।,False,,20261229_a84e7d67-077d-48fb-a622-151ae97c0db7
+guard/a_price_as is_rahul_1,a price,as is,rahul_hi_conversational,आपका bill ₹361/- है।,आपका बिल तीन सौ इकसठ रुपये बाय।,False,,20261229_89bb410f-6f59-45a8-8ef9-bb8f233ad599
+guard/a_price_guard_kavya_1,a price,guard,kavya_hi_conversational,आपका bill ₹361 है।,आपका बिल तीन सौ इकसठ रुपये है।,True,,20261229_bc4938c0-9d2c-4220-a600-9db00f3f8807
+guard/a_price_guard_ashok_1,a price,guard,ashok_hi_character,आपका bill ₹361 है।,आपका बिल तीन सौ इकसठ रुपये है।,True,,20261229_be199476-fbdb-4373-8f0b-2fc326dfa43a
+guard/a_price_guard_rahul_1,a price,guard,rahul_hi_conversational,आपका bill ₹361 है।,आपका बिल तीन सौ इकसठ रुपये है।,True,,20261229_d0c8bba2-14a5-403f-a3ef-c1ecb2de4245
 guard/minus_as is_kavya_1,minus,as is,kavya_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_5bafff09-ca48-4e87-bd71-67fb973b5487
 guard/minus_as is_ashok_1,minus,as is,ashok_hi_character,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_e06bb761-89cd-49b0-965b-355c1e54c8c2
 guard/minus_as is_rahul_1,minus,as is,rahul_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_f792de22-9ef5-4d10-a30f-5350fbd4d129
@@ -101,6 +107,12 @@ guard/1_tablets_as is_rahul_2,1½ tablets,as is,rahul_hi_conversational,रो�
 guard/1_tablets_guard_kavya_2,1½ tablets,guard,kavya_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_3639ff75-4b44-4931-9128-338dd350ab75
 guard/1_tablets_guard_ashok_2,1½ tablets,guard,ashok_hi_character,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_1f7d0191-ca69-44fa-be66-e2b6495c0f3b
 guard/1_tablets_guard_rahul_2,1½ tablets,guard,rahul_hi_conversational,रोज़ 1.5 गोली लीजिए।,रोज़ एक पॉइंट पाँच गोली लीजिए।,True,,20261228_e79e5b52-1d99-4d64-b00d-21f9fe67cd64
+guard/a_price_as is_kavya_2,a price,as is,kavya_hi_conversational,आपका bill ₹361/- है।,आपका बिल तीन सौ इकसठ रुपये बाय है।,False,,20261229_7b5e9e71-2350-4f8a-b30d-135b65735246
+guard/a_price_as is_ashok_2,a price,as is,ashok_hi_character,आपका bill ₹361/- है।,आपका बिल तीन सौ इकसठ रुपये बाय है।,False,,20261229_8cd1ea1f-0cea-4f55-97a4-d72a6dbcd658
+guard/a_price_as is_rahul_2,a price,as is,rahul_hi_conversational,आपका bill ₹361/- है।,आपका बिल तीन सौ इकसठ रुपये बाय।,False,,20261229_65524297-d3eb-4b00-805f-d71b081a03d7
+guard/a_price_guard_kavya_2,a price,guard,kavya_hi_conversational,आपका bill ₹361 है।,आपका बिल तीन सौ इकसठ रुपये है।,True,,20261229_ebbbfb9a-4b9b-434e-8e6e-06b41077860b
+guard/a_price_guard_ashok_2,a price,guard,ashok_hi_character,आपका bill ₹361 है।,आपका बिल तीन सौ इकसठ रुपये है।,True,,20261229_59c079d1-3ff9-4d72-a5a6-7bafd9381377
+guard/a_price_guard_rahul_2,a price,guard,rahul_hi_conversational,आपका bill ₹361 है।,आपका बिल तीन सौ इकसठ रुपये है।,True,,20261229_89a5209d-627b-4591-ad39-753f3503c7a3
 guard/minus_as is_kavya_2,minus,as is,kavya_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_090aa21b-2b05-4337-afae-a9e2a1795be9
 guard/minus_as is_ashok_2,minus,as is,ashok_hi_character,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_d0195197-6cde-487d-8da3-40c463c4a19d
 guard/minus_as is_rahul_2,minus,as is,rahul_hi_conversational,आपका balance -₹500 है।,आपका बैलेंस पाँच सौ रुपये है।,False,,20261228_68284f4d-83be-41fb-a59b-7c0554bffb21

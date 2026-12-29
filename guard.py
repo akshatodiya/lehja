@@ -83,6 +83,7 @@ def spoken(text):
     text = re.sub(r"\bI <3(?= (?:you|u|my|your|this|it|the)\b|[.!?](?!\d)|$)", "I love", text, flags=re.I)  # but not "Stage I <3 cm"
     text = text.replace("≤", "<=").replace("≥", ">=")
     text = re.sub(rf"(?<![\w.{HINDI}])\.(?=\d)", "0.", text)
+    text = re.sub(rf"({MONEY}{NUMBER})\s?/[-–](?=[\s,.;!?)।]|$)", r"\1", text)  # ₹361/- is read as "361 rupees by"
     text = re.sub(rf"(?<![\d:-])({CLOCK})\s?[-–]\s?({CLOCK})(?![\d:-])(\s*(?:तक|बजे))?", lambda m: f"{m[1]} {to} {m[2]}{m[3] or until}", text)
     text = re.sub(rf"(?<![\d.,-])({NUMBER})\s?[-–]\s?({NUMBER})(?={UNITS})(?=(\s*बजे)?)", lambda m: f"{m[1]} {to} {m[2]}" if is_range(m) else m[0], text)
     text = re.sub(rf"(?<![-=])([<>]=?)\s*((?:{MONEY})?[-−]?{NUMBER}(?:[:/]\d+)?(?:{UNITS})?)|{PAIR}", lambda m: f" {COMPARE[m[1]][hindi].format(m[2])} " if m[1] else m[0], text)
