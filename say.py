@@ -14,12 +14,14 @@ import urllib.request
 EMOTIONS = ["neutral", "happy", "sad", "angry", "fear"]
 VOICE = "ritu_hi_conversation"
 MODEL = os.environ.get("TTS_MODEL", "bulbul:v4-flash")
-if "TTS_MODEL" not in os.environ:
+if "TTS_MODEL" not in os.environ and "SARVAM_API_KEY" in os.environ:
     print(f"TTS_MODEL is not set, so this uses the public model {MODEL}.", file=sys.stderr)
 
 
 def call(path, body, content_type="application/json"):
     """POST to the Sarvam API. Waits and retries when the server is busy."""
+    if not os.environ.get("SARVAM_API_KEY"):
+        sys.exit("This needs a Sarvam API key in .env. Then run: set -a; . ./.env; set +a")
     request = urllib.request.Request(
         "https://api.sarvam.ai/" + path,
         body if isinstance(body, bytes) else json.dumps(body).encode(),

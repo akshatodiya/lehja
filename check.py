@@ -226,6 +226,7 @@ def main():
     args.add_argument("--against", metavar="NAME", help="gate against this earlier check: fail if a rule breaks more often than in it, or if a feeling got lost")
     args = args.parse_args()
     rows, voice = rows_for(args.name, args.language), speaker(args.voice)
+    print(f"Making {len(rows)} clips, about two minutes. Finished clips are kept.", flush=True)
     with ThreadPoolExecutor(3) as pool:
         rows = list(pool.map(lambda row: make(row, *voice), rows))
     if args.listen:

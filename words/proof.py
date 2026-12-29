@@ -1,7 +1,7 @@
 """One fresh example of every bug that repeats, with its request ID, so Sarvam can find it in its logs.
 
     set -a; . ./.env; set +a
-    python3 words/proof.py
+    uv run --with numpy words/proof.py
 
 Writes data/proof.csv. Two takes in one voice. About three minutes, bugs already in the file are
 kept. The stuck voice is not here: it happened once in 1,251 clips and did not come back in 12 more tries.

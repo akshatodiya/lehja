@@ -13,10 +13,13 @@ Lehja (लहजा, "leh-ja") is Hindi and Urdu for tone of voice. This test ki
 **Run it** with [uv](https://docs.astral.sh/uv/) and a [Sarvam API key](https://indus.sarvam.ai/key-management):
 
 ```
+git clone https://github.com/akshatodiya/lehja.git && cd lehja
 echo "SARVAM_API_KEY=your_key" > .env
 set -a; . ./.env; set +a
-uv run check.py kavya_hi_conversational
+uv run check.py rahul_hi_conversational
 ```
+
+No key? `uv run prove.py` and [the recount of our numbers](#check-our-numbers) work without one.
 
 **Built on Sarvam:** latest text to speech model (the voice we test), Saaras speech to text (hears the caller, checks words), Sarvam 105B (plays the bank, checks that our lines carry no feeling), Bulbul v3 and v4-flash (older voices to compare).
 
@@ -44,7 +47,7 @@ One person did our listening, and that person also built this project. The clips
 
 ## Check any voice with one command
 
-Use the [three lines at the top](#lehja-the-art-of-tone). We tested them on a Mac. In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, saves the numbers for every clip in `data/`, and then:
+Use the [commands at the top](#lehja-the-art-of-tone). We tested them on a Mac. On Windows, use WSL. In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, saves the numbers for every clip in `data/`, and then:
 
 - **Rules for a voice agent:** the voice never gets stuck on one note, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). Extra sound counts from 0.15 s after the last word. A broken rule comes with its worst clip to play.
 - **In short:** one plain sentence for each feeling, at the top.
@@ -95,7 +98,7 @@ Every answer, measurement and judge result is in [data/](data). This recounts th
 
 ```
 uv run page.py --numbers
-uv run --with pytest --with numpy --with pandas --with praat-parselmouth pytest
+uv run --python 3.13 --with pytest --with numpy --with pandas --with praat-parselmouth pytest
 ```
 
 ## Where things are

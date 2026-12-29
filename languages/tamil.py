@@ -32,15 +32,17 @@ def main():
     FOLDER.mkdir(parents=True, exist_ok=True)
     jobs = list(product(LINES, ("aravind_ta_ads", "gokul_ta_narration"), ("English", "Tamil")))
     random.Random(28).shuffle(jobs)
+    rows = []
+    for n, (meaning, voice, letters) in enumerate(jobs, 1):
+        feeling, *texts = LINES[meaning]
+        text = texts[letters == "Tamil"]
+        audio, request_id, warnings = say(text, feeling, voice, "ta-IN")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", "-", str(FOLDER / f"{n}.m4a")], input=audio, check=True)
+        rows.append([f"tamil/{n}", meaning, voice, letters, feeling, text, transcribe(audio, "ta-IN")["transcript"], request_id, " ".join(warnings or [])])
     with open("data/tamil.csv", "w", newline="") as f:
         out = csv.writer(f)
         out.writerow(["clip", "meaning", "voice", "letters", "feeling", "text", "speech_to_text", "request_id", "warning"])
-        for n, (meaning, voice, letters) in enumerate(jobs, 1):
-            feeling, *texts = LINES[meaning]
-            text = texts[letters == "Tamil"]
-            audio, request_id, warnings = say(text, feeling, voice, "ta-IN")
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", "-", str(FOLDER / f"{n}.m4a")], input=audio, check=True)
-            out.writerow([f"tamil/{n}", meaning, voice, letters, feeling, text, transcribe(audio, "ta-IN")["transcript"], request_id, " ".join(warnings or [])])
+        out.writerows(rows)
 
 
 if __name__ == "__main__":
