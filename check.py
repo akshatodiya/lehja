@@ -18,7 +18,7 @@ It says five plain lines in four feelings, two takes each, and writes reports/<v
 - Name: how many single clips does each judge name? Shown only so you can see them disagree.
 - Listen: a person hears 16 single clips, blind. Only this tells you if users will feel it.
 
-About three minutes for a new voice. Finished clips are kept.
+About three minutes for a new voice. Finished clips are kept, but a gate always makes new ones.
 """
 import argparse
 import csv
@@ -61,13 +61,13 @@ def speaker(path):
     return say_as_wav, hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest()
 
 
-def make(row, say, made_with):
+def make(row, say, made_with, fresh=False):
     from harness import longest_hold, measure, transcribe, word_errors
 
     wav = pathlib.Path(f"clips/{row['clip']}.wav")
     note = wav.with_suffix(".json")
     made = {"made_with": made_with, "text": row["text"]}  # another voice, model or line needs a new clip
-    if not note.exists() or made != {k: json.loads(note.read_text()).get(k, made[k]) for k in made}:
+    if fresh or not note.exists() or made != {k: json.loads(note.read_text()).get(k, made[k]) for k in made}:
         started = time.time()
         audio, request_id, warnings = say(row["text"], row["asked"], row["voice"], row["language"])
         heard = transcribe(audio, row["language"])
@@ -208,10 +208,14 @@ def listen(rows, listener):
 
 
 def gate(clips, old=None):
-    """Rules that break. With an earlier check: rules that break more often than then, and feelings that got lost."""
+    """Rules that break. With an earlier check: rules that break more often than then, and feelings that got lost.
+
+    A happy clip gets an extra sound by luck, so the same voice checked twice can differ. One or two more broken clips
+    than before do not stop a release. A stuck note is rare and always does.
+    """
     broken = lambda c: [int((badness > limit).sum()) for _, _, badness, limit in rules(c)]
     before = [0, 0, 0] if old is None else broken(old)
-    worse = [f"{rule}: broken in {now} clips, before {then}" for (rule, *_), now, then in zip(rules(clips), broken(clips), before) if now > then]
+    worse = [f"{rule}: broken in {now} clips, before {then}" for (rule, *_), now, then in zip(rules(clips), broken(clips), before) if now > then + (0 if old is None or "stuck" in rule else 2)]
     lost = [] if old is None else [f for f in FEELINGS[1:] if all(told_apart(old, f)) and not any(told_apart(clips, f))]
     return worse + [f"{f}: both judges could tell it from neutral before, now neither can" for f in lost]
 
@@ -223,19 +227,19 @@ def main():
     args.add_argument("--voice", metavar="FILE", help="a Python file that speaks with another voice")
     args.add_argument("--listen", metavar="NAME", help="a person listens, blind")
     args.add_argument("--gate", action="store_true", help="exit code 1 if a rule breaks")
-    args.add_argument("--against", metavar="NAME", help="gate against this earlier check: fail if a rule breaks more often than in it, or if a feeling got lost")
+    args.add_argument("--against", metavar="NAME", help="gate against this earlier check: fail if a rule breaks in three more clips than in it, if a note gets stuck more often, or if a feeling got lost")
     args = args.parse_args()
     rows, voice = rows_for(args.name, args.language), speaker(args.voice)
-    print(f"Making {len(rows)} clips, about two minutes. Finished clips are kept.", flush=True)
+    gated = bool(args.gate or args.against)  # needs new clips: the maker can change a voice behind the same name
+    print(f"Making {len(rows)} clips, about two minutes. {'A gate makes all of them new.' if gated else 'Finished clips are kept.'}", flush=True)
     with ThreadPoolExecutor(3) as pool:
-        rows = list(pool.map(lambda row: make(row, *voice), rows))
+        rows = list(pool.map(lambda row: make(row, *voice, gated), rows))
     if args.listen:
         listen(rows, args.listen)
     import pandas as pd
 
     old = pd.read_csv(f"data/check_{args.against}_{args.language[:2]}.csv") if args.against else None  # before a check with the same name replaces it
     clips = judge(rows)
-    gated = args.gate or args.against
     worse = gate(clips, old) if gated else []
     if not (worse and args.name == args.against):  # a failed check never becomes the one to beat, or a second try would pass
         clips.drop(columns=["line_options"]).to_csv(f"data/check_{args.name}_{args.language[:2]}.csv", index=False)
