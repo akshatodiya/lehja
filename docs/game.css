@@ -16,10 +16,11 @@
 .intro h1{display:contents}
 .intro .display{grid-area:word;align-self:start;justify-self:center;font-size:min(34vw,50svh);line-height:.95;margin-top:-.09em;animation:write .9s var(--ease) both}
 @keyframes write{from{clip-path:inset(0 100% 0 0)}}
-.art{grid-area:art;font-style:italic}
+.art{grid-area:art;font-style:italic;font-size:clamp(30px,3.1vw,48px)}
 .go{grid-area:go;display:flex;flex-wrap:wrap;gap:16px}
 .go .btn{min-height:68px;padding:16px 34px;font-size:22px}
-.say{grid-area:say;justify-self:end;max-width:19em}
+.go .quiet{border-color:transparent;text-decoration:underline 1px;text-underline-offset:6px}
+.say{grid-area:say;justify-self:end;max-width:17em;text-wrap:balance}
 .art,.say{animation:come .7s .4s both}
 
 .play{grid-template:"words sound side" minmax(150px,1fr) "choices choices choices" auto "score score next" auto/minmax(0,1fr) min(36vw,520px) minmax(0,1fr);gap:24px 48px;align-items:center}
@@ -81,7 +82,7 @@
 @media (min-width:901px) and (max-width:1159px){.go{flex-direction:column;gap:10px}.go .btn{min-height:56px;padding-block:10px}}
 @media (max-width:900px){
   .stage,.stage[data-scene=intro]{--face:clamp(90px,100svh - 484px,176px)}
-  .top .wide,.keys{display:none}
+  .keys{display:none}
   .face{translate:0 44px}
   [data-scene=intro] .face{height:340px;translate:0 36vw}
   .scene{padding:calc(var(--face) + 52px) var(--gutter) 28px}

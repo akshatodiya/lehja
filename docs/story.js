@@ -35,33 +35,37 @@ function choices(box, clips, name, label, lang, change) {
   box.append(...clips.map(clip => el("button", {type: "button", className: "btn quiet", textContent: label(clip), lang, onclick: () => pick(clip, true)})));
   return pick;
 }
-// The phone call: first the caller, then the bank answers by itself
+// A phone call: first the caller, then the bank answers by itself. The first screen shows one quote, the list below every word
 const withTags = text => text.split(/([<\[]\/?\w+[>\]])/).map((part, i) => i % 2 ? el("mark", {textContent: part}) : part);
-let onCall, answer;
-function dial(call, now) {
-  onCall = call;
-  [...$("#wants").children].forEach((b, i) => b.setAttribute("aria-pressed", EX.phone[i] === call));
-  const caller = player(call.caller, "the caller");
-  answer = player(call.bank, "the bank's answer");
-  const side = (who, label, {text, meaning}, sound) => el("div", {className: "side-" + who}, el("p", {className: "label", textContent: label}), sound,
-    el("p", {className: "words-said", lang: "hi"}, ...withTags(text)), el("p", {className: "soft", textContent: meaning}));
-  $(".talk").replaceChildren(side("caller", "The caller", call.caller, caller), side("bank", "The bank's AI", call.bank, answer),
-    el("p", {className: "log"}, el("span", {className: "label", textContent: "What the call log shows"}), el("span", {lang: "hi", textContent: call.log})));
-  if (now) caller.play();
+const answers = new WeakMap();
+let hush = null, talking;
+audio.addEventListener("play", () => { hush?.(); talking = root.querySelector(".player.on"); });
+audio.addEventListener("ended", () => answers.get(talking)?.play());
+function phone(spot, calls) {
+  const names = spot.querySelector(".names"), quote = spot.querySelector(".heard");
+  const side = (label, {text, meaning}, sound) => el("div", {}, el("p", {className: "label", textContent: label}), sound,
+    ...quote ? [] : [el("p", {className: "words-said", lang: "hi"}, ...withTags(text)), el("p", {className: "soft", textContent: meaning})]);
+  const dial = (call, now) => {
+    [...names.children].forEach((b, i) => b.setAttribute("aria-pressed", calls[i] === call));
+    const caller = player(call.caller, "the caller"), answer = player(call.bank, "the bank's answer");
+    answers.set(caller, answer);
+    quote?.replaceChildren(...withTags(call.bank.text.match(/^(\[\w+\] )?/)[0]), `“${call.bank.meaning.split(". ")[0]}.”`);
+    spot.querySelector(".talk").replaceChildren(side("The caller", call.caller, caller), side("The bank's AI", call.bank, answer));
+    spot.querySelector(".log [lang]").textContent = call.log;
+    if (now) caller.play();
+  };
+  names.append(...calls.map(call => el("button", {type: "button", className: "btn quiet", textContent: call.wants, onclick: () => dial(call, true)})));
+  dial(calls[0]);
+  return dial;
 }
-audio.addEventListener("ended", () => { if (audio.src.endsWith(onCall.caller.file)) answer.play(); });
-$("#wants").append(...EX.phone.map(call => el("button", {type: "button", className: "btn quiet", textContent: call.wants, onclick: () => dial(call, true)})));
-dial(EX.phone[0]);
-document.getElementById("ring").onclick = event => {
-  event.preventDefault();
-  dial(EX.phone[0], true);
-  $(".side-bank").scrollIntoView({block: "nearest"});  // on a phone, the bank's answer has to be on the screen when it laughs
-};
+const ring = phone($("#phone"), EX.phone.slice(0, 2));
+phone($("#calls"), EX.phone);
+document.getElementById("ring").onclick = () => ring(EX.phone[0], true);
 
 // The name: what the customer typed decides what the voice does
 choices($("#typed .names"), EX.typed, "the call", c => c.name, "hi", clip => {
-  $(".call mark").textContent = clip.name;
-  $(".call+p").textContent = `Rahul, your loan was rejected. ${clip.asks}`;
+  $("#typed .call mark").textContent = clip.name;
+  $("#typed .call+p").textContent = `Rahul, your loan was rejected. ${clip.asks}`;
 })(EX.typed[1]);
 
 // The real guard.py from the repo, run by Python in the browser. It loads with the first try
@@ -75,7 +79,7 @@ const loadGuard = () => python ??= (async () => {
 $("#try form").onsubmit = async event => {
   event.preventDefault();
   const typed = $("#attack").value, out = $("#try .call");
-  out.textContent = "Loading Python...";
+  out.textContent = python ? "" : "Loading Python, about 5 MB. Only the first time.";
   try {
     const safe = (await loadGuard())(typed);
     out.replaceChildren(el("span", {className: "label", textContent: "The voice gets "}), safe || "nothing at all");
@@ -85,7 +89,7 @@ $("#try form").onsubmit = async event => {
   }
 };
 
-choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $(".heard").textContent = `“${c.said}”`; })(EX.lost[0]);
+choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $("#lost .heard").textContent = `“${c.said}”`; })(EX.lost[0]);
 choices($("#marks"), EX.asked, "the line", c => c.label, "en", c => { $("#asks mark").textContent = c.tag; $("#asks .heard").textContent = `“${c.meaning}”`; })(EX.asked[0]);
 choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
 choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);
@@ -97,27 +101,6 @@ for (const [name, from, to, text] of [["asked-for", 0, 3, "about 3 seconds, as a
   span.style.cssText = `left:${100 * from / seconds}%;width:${100 * (to - from) / seconds}%`;
   $(".held .wave").append(span);
 }
-
-// The pinned part
-let hush = null;
-const findings = all(".finding"), marks = all(".mark"), links = all(".list a");
-function show(n) {
-  silence(); hush?.();
-  findings.forEach((f, i) => f.classList.toggle("now", i === n));
-  links.forEach((a, i) => i === n ? a.setAttribute("aria-current", "step") : a.removeAttribute("aria-current"));
-}
-const watch = new IntersectionObserver(seen => seen.forEach(e => e.isIntersecting && show(marks.indexOf(e.target))), {rootMargin: "-50% 0px"});
-marks.forEach(m => watch.observe(m));
-links.forEach((a, i) => a.onclick = event => {
-  event.preventDefault();
-  if (marks[i].offsetParent) marks[i].scrollIntoView();
-  findings[i].focus({preventScroll: true});
-});
-findings.forEach(f => f.tabIndex = -1);
-findings.forEach((f, i) => f.addEventListener("focusin", () => {
-  if (!f.classList.contains("now")) marks[i].scrollIntoView({behavior: "instant"});
-}));
-show(0);
 
 // Test 1
 all("[data-marks]").forEach(box => {
@@ -204,9 +187,16 @@ toggle.onclick = () => {
   if (hush) gains.forEach((g, i) => g.gain.setTargetAtTime(heard(i), context.currentTime, .008));
   else listen();
 };
-audio.addEventListener("play", () => hush?.());
-root.addEventListener("toggle", () => { silence(); hush?.(); }, true);
-new IntersectionObserver(([entry]) => entry.isIntersecting || hush?.()).observe($("#found"));
+new IntersectionObserver(([entry]) => entry.isIntersecting || hush?.()).observe(hiss);
+
+// A closed part goes silent. A link to a closed part opens it
+root.addEventListener("toggle", ({target}) => { if (!target.open && target.querySelector(".player.on")) { silence(); hush?.(); } }, true);
+function openLink() {
+  const part = location.hash.length > 1 && document.getElementById(location.hash.slice(1))?.closest("details");
+  if (part) { part.open = true; part.scrollIntoView(); }
+}
+addEventListener("hashchange", openLink);
+openLink();
 judge();
 
 function rows(box, list) {
