@@ -52,7 +52,11 @@ function dial(call, now) {
 audio.addEventListener("ended", () => { if (audio.src.endsWith(onCall.caller.file)) answer.play(); });
 $("#wants").append(...EX.phone.map(call => el("button", {type: "button", className: "btn quiet", textContent: call.wants, onclick: () => dial(call, true)})));
 dial(EX.phone[0]);
-document.getElementById("ring").onclick = () => dial(EX.phone[0], true);
+document.getElementById("ring").onclick = event => {
+  event.preventDefault();
+  dial(EX.phone[0], true);
+  $(".side-bank").scrollIntoView({block: "nearest"});  // on a phone, the bank's answer has to be on the screen when it laughs
+};
 
 // The name: what the customer typed decides what the voice does
 choices($("#typed .names"), EX.typed, "the call", c => c.name, "hi", clip => {
@@ -82,7 +86,7 @@ $("#try form").onsubmit = async event => {
 };
 
 choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $(".heard").textContent = `“${c.said}”`; })(EX.lost[0]);
-choices($("#marks"), EX.asked, "the line", c => c.label, "en", c => { $("#asks mark").textContent = c.mark; $("#asks .heard").textContent = `“${c.meaning}”`; })(EX.asked[0]);
+choices($("#marks"), EX.asked, "the line", c => c.label, "en", c => { $("#asks mark").textContent = c.tag; $("#asks .heard").textContent = `“${c.meaning}”`; })(EX.asked[0]);
 choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
 choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);
 

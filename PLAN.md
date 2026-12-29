@@ -1,6 +1,6 @@
 # Rules we wrote before looking
 
-Parts 1 to 3 were written on 27 December 2026, while the clips were still being made. Nobody had measured, judged or heard them. Later parts say when they were added. Any later change is listed at the end.
+Parts 1 to 3 were written on 27 December 2026, while the clips were still being made. Nobody had measured, judged or heard them. Later parts say when they were added. Any later change is listed at the end. Git shows the plan before the result for parts 1 to 8, 10 to 12, 17 and 19. Parts 9, 13 to 16, 18 and 20 were committed together with their results, so there you have only our word.
 
 ## 1. Do angry and happy come apart in some voices?
 
@@ -195,7 +195,7 @@ Added on 28 December, before these clips were made. A visitor of the page who sp
 
 ## 20. Three things a call centre would notice
 
-Added on 28 December, night, before these clips were made. The ideas come from a review of all three test entries of this track: none of us has tested them.
+Added on 28 December, night, before these clips were made. The ideas come from a review of three other test entries of this track: none of them has tested this.
 
 - **A warning in round brackets.** This voice obeys `(LAUGH)`. So what happens to `(do not crush)`? Three lines with a warning in brackets, and the same lines with commas. It breaks if speech to text does not write the warning.
 - **The end of a whisper.** `<whisper>` starts one. How does it stop? Two sentences, only the first one private. We try nothing, `</whisper>` and `<neutral>` before the second sentence, against the same words without a tag. It breaks if the second sentence is at least 4 dB quieter than in the clip without a tag, or if the tag is read aloud.

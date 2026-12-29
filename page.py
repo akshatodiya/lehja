@@ -140,7 +140,7 @@ def main():
 
     numbers = {
         **versions("range", ("time range", "odd")), **versions("names", ("laugh", "odd"), ("cry", "odd")),
-        **versions("tag", ("misspelled tag", "careful")), **versions("neutral", ("neutral tag", "odd")),
+        **versions("tag", ("misspelled tag", "careful")), **versions("neutral", ("neutral tag", "odd")), **versions("bold", ("bold NOT", "odd")),
         "tens_broke": int(tens["broke"].sum()), "tens": len(tens),
         "human_clips": len(people), "human_judge_n": int((people["asked"] == people["emotion2vec"]).sum()), "human_crowd_n": int((people["asked"] == people["people"]).sum()), "human_judge": share(people["asked"], people["emotion2vec"]),
         "human_crowd": share(people["asked"], people["people"]), "human_agree": share(people["people"], people["emotion2vec"]),
@@ -231,12 +231,16 @@ def main():
                           "caller": {**sound(f"caller_voice/{asks}", f"q{n}"), "text": calls_voice.loc[f"caller_voice/{call}", "agent_heard"], "meaning": asks_meaning},
                           "bank": {**sound(f"caller_voice/{call}_as_is", f"b{n}"), "text": calls_voice.loc[f"caller_voice/{call}", "agent"], "meaning": meaning}}
                          for n, (call, (wants, asks, asks_meaning, meaning)) in enumerate(asked_for.items(), 1)]
+    laugh = examples["phone"][0]
+    examples["phone"].insert(1, {**laugh, "wants": "Same call, with our fix", "log": calls_voice.loc["caller_voice/laugh_1", "call_log_with_guard"],
+                                 "bank": {**laugh["bank"], **sound("caller_voice/laugh_1_guard", "b5"), "text": allow(laugh["bank"]["text"], ["sad"])}})
     guard = pd.read_csv("data/guard_voice.csv")
     dose = guard.set_index("clip")["heard"]
     examples["lost"] = [{**sound(f"guard/bold_NOT_{kind}_rahul_1", f"d{n}"), "label": label, "said": dose[f"guard/bold_NOT_{kind}_rahul_1"]}
                         for n, (kind, label) in enumerate((("as is", "As we sent it"), ("guard", "After our guard")), 1)]
-    examples["asked"] = [{**sound(f"opposite/payment_{means}_neutral_kavya", f"r{n}"), "mark": mark, "label": label, "meaning": meaning}
-                         for n, (means, mark, label, meaning) in enumerate((("asking", "?", "With a question mark", "Has your payment gone through?"), ("telling", "।", "With a full stop", "Your payment has gone through.")), 1)]
+    told_by = tune.set_index("clip")["heard"]  # what our listener heard in each clip
+    examples["asked"] = [{**sound(f"opposite/loan_asking_{feeling}_kavya", f"r{n}"), "tag": tag, "label": label, "meaning": {"asking": "Did you take a loan?", "telling": "You took a loan."}[told_by[f"opposite/loan_asking_{feeling}_kavya"]]}
+                         for n, (feeling, tag, label) in enumerate((("neutral", "", "No feeling"), ("angry", "<angry>", "Angry")), 1)]
     examples["word"] = [{**sound(f"one_word/rahul_{feeling}", f"w{n}"), "asked": feeling} for n, feeling in enumerate(("happy", "sad", "angry", "confused", "neutral"), 1)]
     examples["slips"] = [{**sound(f"odd_text/{line}_odd_rahul_1", f"x{n}"), "text": odd.set_index("clip")["text"][f"odd_text/{line}_odd_rahul_1"], "said": said}
                          for n, (line, said) in enumerate({"heart": "I less than three you so much.", "neutral_tag": "Less than neutral greater than, the car is outside the house.",

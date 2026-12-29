@@ -74,7 +74,7 @@ function ask() {
   sound = player(clip, `voice ${at + 1} of ${round.length}`);
   const question = el("h2", {className: "title"});
   const words = el("div", {className: "words"}, el("p", {className: "label", textContent: `Voice ${at + 1} of ${round.length}`}), question);
-  const side = el("p", {className: "lede side", textContent: "We asked an AI voice to speak with a feeling. Which one? Listen to the tone, not the words. You don't need to know Hindi."});
+  const side = el("p", {className: "lede side", textContent: "We asked an AI voice to speak with a feeling. Which one? Listen to the tone, not the words. You don't need to know the language."});
   const choices = el("div", {className: "choices", role: "group", ariaLabel: "What do you hear?"},
     ...FEELINGS.map((f, i) => el("button", {type: "button", className: "btn quiet choice", onclick: () => choose(f)},
       el("span", {className: "label", textContent: i + 1, ariaHidden: "true"}), el("span", {className: "name", textContent: f}))));
