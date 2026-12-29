@@ -9,7 +9,7 @@ Lehja (लहजा, "leh-ja") is Hindi and Urdu for tone of voice. This test ki
 3. **A bank balance of ₹2,450 becomes 2,450 crore.** In "₹2,450.00 Cr" the Cr means credit, and the voice says crore: 13 of 13 clips, and 4 of 4 with the public voices. The other way round, ₹5lakh without a space becomes five rupees, 4 of 4. Sarvam's own text setting, `enable_preprocessing`, repairs neither, and not the bold NOT. Sarvam [says why it matters](https://www.sarvam.ai/blogs/bulbul-v3): "A wrong digit breaks payment systems."
 4. **A question often sounds like a statement, most of all with a feeling.** Our listener heard a question in 1 of 9 with angry, sad or a whisper, and in 2 of 3 without. That is too few to say that the feeling causes it. "Has your payment gone through?" was never heard as one: 0 of 5, four of them with a feeling. Start the line with "क्या" and it holds: heard as a question in 4 of 4.
 
-[`guard.py`](guard.py) fixes the first three. [All bugs](BUGS.md).
+[`guard.py`](guard.py) fixes the first three. [All bugs](BUGS.md). Sarvam's own [test list of 959 lines](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark) has no line with a bold NOT or a credit balance, so here are [21 rows to add](data/robustness_rows.csv), in its format.
 
 **Run it** with [uv](https://docs.astral.sh/uv/) and a [Sarvam API key](https://indus.sarvam.ai/key-management):
 

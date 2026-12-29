@@ -92,7 +92,8 @@ def spoken(text):
     text = re.sub(r"\bI <3(?= (?:you|u|my|your|this|it|the)\b|[.!?](?!\d)|$)", "I love", text, flags=re.I)  # but not "Stage I <3 cm"
     text = re.sub(rf"({BALANCE}\d[\d,]*\d\d\.\d\d)\s?cr\b", r"\1 credit", text, flags=re.I)  # the voice says 2,450 crore. "₹2.50 Cr" is one
     text = re.sub(r"(?i)(?<=\d)(?=(?:lakhs?|lacs?|crores?)\b)|(?<![\d,.])(\d{1,3}(?:\.\d)?)(?=cr\b)", r"\1 ", text)  # ₹5lakh is read as "five rupees". 2450.00CR is a credit: leave it
-    text = re.sub(rf"({MONEY}{NUMBER})[Ll]\b", r"\1 lakh", text)  # ₹5L is read as "five rupees L"
+    text = re.sub(rf"({MONEY}{NUMBER}(?:[Ll]?\s?[-–]\s?{NUMBER})?)[Ll]\b", lambda m: re.sub(r"[Ll]", " lakh", m[1]) + " lakh", text)  # ₹5L is read as "five rupees L"
+    text = re.sub(rf"(?i)({MONEY}{NUMBER} (?:lakh|crore|cr))\s?[-–]\s?(?=(?:{MONEY})?{NUMBER} (?:lakh|crore|cr)\b)", rf"\1 {to} ", text)
     text = re.sub(r"(?<![A-Za-z])((?!(?:I|YOU|WE|THEY)\b)[A-Z]{1,5}|Rh)?\s?([-−–+])ve\b", lambda m: f"{m[1] or ''} {'positive' if m[2] == '+' else 'negative'}", text)  # a lab report, "O-ve"
     text = text.replace("≤", "<=").replace("≥", ">=")
     text = re.sub(rf"(?<![\w.{HINDI}])\.(?=\d)", "0.", text)

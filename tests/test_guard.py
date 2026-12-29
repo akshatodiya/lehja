@@ -151,6 +151,7 @@ def test_five_lakh_does_not_become_five_rupees():
     """The voice says "five rupees" for ₹5lakh and ₹5crore, and "five rupees L" for ₹5L."""
     assert clean("आपको ₹5lakh तक का loan") == clean("आपको ₹5L तक का loan") == "आपको ₹5 lakh तक का loan"
     assert clean("₹2.5L, ₹5crore, ₹1.5Cr, Rs. 3Lakhs") == "₹2.5 lakh, ₹5 crore, ₹1.5 Cr, Rs. 3 Lakhs"
+    assert clean("subsidy ₹1.5L–₹2.25L, ₹5L-10L, ₹5-10L, ₹2Cr-₹3Cr") == "subsidy ₹1.5 lakh to ₹2.25 lakh, ₹5 lakh to 10 lakh, ₹5 to 10 lakh, ₹2 Cr to ₹3 Cr"
     same = "₹60/L, 2.5L पानी, T-shirt ₹499 L, ₹5 lakh, ₹50K, 5Crore Street, code 5CRX"
     assert clean(same) == same.replace("5Crore", "5 Crore")
 

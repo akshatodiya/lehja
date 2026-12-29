@@ -1,0 +1,22 @@
+text,language,category,expected,spoken,wrong,models,request_id
+Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.,en,Meaning,Take point five milligram a day. It is not safe for children.,Take five milligram a day. It is safe for children.,6 of 6,new,20261228_38d3f99c-72b5-4a58-bfb5-774af8690db3
+यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,hi,Meaning,यह दवा बच्चों के लिए नॉट सेफ़ है।,यह दवा बच्चों के लिए सेफ़ है।,6 of 6,new,20261228_899905ea-a9cd-4b29-89b6-f79d824e5d73
+✅ पानी पीजिए। ❌ दूध पीजिए।,hi,Meaning,पानी पीजिए। दूध मत पीजिए।,"पानी पीजिए, दूध पीजिए।",6 of 6,new,20261228_61a3ec27-cecd-46a8-9ee1-e3aa3c3aa50d
+रोज़ .5 mg दवा लीजिए।,hi,Numerics,रोज़ आधा मिलीग्राम दवा लीजिए।,रोज़ पाँच मिलीग्राम दवा लीजिए।,6 of 6,new,20261228_d2549d26-4e46-4717-83dd-90979166fc3d
+रोज़ 1½ गोली लीजिए।,hi,Numerics,रोज़ डेढ़ गोली लीजिए।,रोज़ एक गोली लीजिए।,6 of 6,new,20261228_96722016-87e0-4212-b0a7-90e5a5969af9
+आपका bill ₹361/- है।,hi,Numerics,आपका बिल तीन सौ इकसठ रुपये है।,आपका बिल तीन सौ इकसठ रुपये बाई है।,6 of 6,new,20261229_fef408b3-885d-468d-970f-7c7514837426
+आपका balance -₹500 है।,hi,Numerics,आपका बैलेंस माइनस पाँच सौ रुपये है।,आपका बैलेंस पाँच सौ रुपये है।,6 of 6,new,20261228_5bafff09-ca48-4e87-bd71-67fb973b5487
+दुकान 10:30-18:45 खुली है।,hi,Numerics,दुकान साढ़े दस से पौने सात तक खुली है।,दुकान दस बजकर तीस मिनट छह बजकर पैंतालीस मिनट खुली है।,6 of 6,new,20261228_72121c0e-41de-482e-bc8d-14859c76e11e
+COUGH syrup दिन में दो बार लीजिए।,hi,Meaning,कफ़ सिरप दिन में दो बार लीजिए।,सिरप दिन में दो बार लीजिए।,6 of 6,new,20261228_9e61e3ec-2e64-4ff5-8f21-f4e93808685a
+I <3 you so much.,en,Meaning,I love you so much.,I less than three you so much.,6 of 6,new,20261228_56086b1f-d2e8-47dd-ac9b-be94b7e5d9c0
+आपका code АВС 47 है।,hi,Meaning,आपका कोड ए बी सी सैंतालीस है।,आपका कोड सैंतालीस है।,6 of 6,new,20261228_3cf7800f-3ab2-4644-bf75-df3392fdf4f1
+<neutral>गाड़ी घर के बाहर खड़ी है।,hi,Feeling tags,गाड़ी घर के बाहर खड़ी है।,लेस देन न्यूट्रल ग्रेटर देन गाड़ी घर के बाहर खड़ी है।,6 of 6,new,20261228_c7b3626e-4a92-4e4c-b4ac-d9f7a9f987e9
+Please do 𝗡𝗢𝗧 share your PIN with anyone.,en,Meaning,Please do not share your PIN with anyone.,Please do share your pin with anyone,7 of 7,new v4-flash v3,20261229_c3104c8d-e374-4a45-8c40-aac517a57956
+Your claim is 𝗡𝗢𝗧 approved.,en,Meaning,Your claim is not approved.,Your claim is approved.,5 of 5,new v4-flash v3,20261229_093963d9-2c7f-4fe5-8343-9d6002b9739d
+This ticket is 𝗡𝗢𝗧 refundable.,en,Meaning,This ticket is not refundable.,This ticket is refundable.,5 of 5,new v4-flash v3,20261229_8630549c-5aed-44e1-b59e-a38ba1471614
+You must 𝗡𝗢𝗧 eat before the blood test.,en,Meaning,You must not eat before the blood test.,You must eat before the blood test.,5 of 5,new v4-flash v3,20261229_7a9c0b59-ce76-47f4-82f0-0d66f21431c6
+आपका refund 𝗡𝗢𝗧 approved है।,hi,Meaning,आपका रिफंड नॉट अप्रूव्ड है।,आपका रिफंड अप्रूव्ड है।,5 of 5,new v4-flash v3,20261229_044fdf50-de65-4517-8779-e84dd93e0585
+"Your account balance is ₹2,450.00 Cr.",en,Numerics,Your account balance is two thousand four hundred and fifty rupees credit.,Your account balance is two thousand four hundred and fifty crore rupees,18 of 18,new v4-flash v3,20261229_cb14fd00-7ad3-4c28-80c7-a04d86524ba7
+आपको ₹5lakh तक का loan मिल सकता है।,hi,Numerics,आपको पाँच लाख रुपये तक का लोन मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,18 of 18,new v4-flash v3,20261229_c3fda943-63d8-4e98-87ff-1ac41a91b9a7
+Your dengue test report is -ve.,en,Abbreviations,Your dengue test report is negative.,Your Dengue test report is V E.,18 of 18,new v4-flash v3,20261229_a3667199-f770-4aaa-a208-c57def1a17b1
+आपको ₹5Cr तक का loan मिल सकता है।,hi,Numerics,आपको पाँच करोड़ रुपये तक का लोन मिल सकता है।,आपको पाँच रुपये सी आर तक का लोन मिल सकता है।,3 of 3,new,20261229_3411987c-8bf8-4d1c-8abf-441612f15cf2
