@@ -1,0 +1,127 @@
+model,line,voice,setting,take,right,longest_gap,text,heard,request_id
+new,bold NOT,kavya_hi_conversational,on,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_f29af815-c12b-48e3-a26c-84bbe5097204
+new,bold NOT,kavya_hi_conversational,on,2,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_4a9b4cdc-2e9b-430d-8dfe-037f3e2f5511
+new,bold NOT,kavya_hi_conversational,off,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_3dbf77a6-b182-4a58-b6d9-ae4f992d7a9d
+new,bold NOT,rahul_hi_conversational,on,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_1b0f432b-bd9b-4c07-8e7f-9195b742de19
+new,bold NOT,rahul_hi_conversational,on,2,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_29c8f3d5-46a2-49db-8511-433c2d13ef55
+new,bold NOT,rahul_hi_conversational,off,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_0cd9546b-3d41-47ab-b93d-0fdc712d079d
+new,"bold NOT, PIN",kavya_hi_conversational,on,1,False,0.08,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone,20261229_427cf6b0-652f-4f00-a633-e234ffb7d46a
+new,"bold NOT, PIN",kavya_hi_conversational,on,2,False,0.33,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone,20261229_a5f6e9e1-1ccb-4517-b32c-4ab39341461c
+new,"bold NOT, PIN",kavya_hi_conversational,off,1,False,0.08,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone.,20261229_46a48c7c-0961-4a6a-83a9-7646bd75ba5f
+new,"bold NOT, PIN",rahul_hi_conversational,on,1,False,0.37,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone.,20261229_cc79f20f-73f3-4660-9ceb-9b3f7952d6f1
+new,"bold NOT, PIN",rahul_hi_conversational,on,2,False,0.16,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone.,20261229_23885fcb-874d-4f29-875c-99e34a171864
+new,"bold NOT, PIN",rahul_hi_conversational,off,1,False,0.32,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone.,20261229_9fd7d449-4321-48f6-9429-cce82554f377
+new,half,kavya_hi_conversational,on,1,True,0.46,Take .5 mg a day.,Take point five milligram a day.,20261229_0cec703f-70ad-459a-95f1-9f8828772104
+new,half,kavya_hi_conversational,on,2,False,0.53,Take .5 mg a day.,Take five milligram a day.,20261229_acf1c3da-7139-480b-9d5b-6295ac2ec059
+new,half,kavya_hi_conversational,off,1,False,0.76,Take .5 mg a day.,Take five milligrams a day.,20261229_4b751bd3-7aec-4191-8938-5ed25abf41d1
+new,half,rahul_hi_conversational,on,1,False,0.2,Take .5 mg a day.,Take five milligram a day,20261229_060ad080-3a5b-472a-ab0f-990438c091d4
+new,half,rahul_hi_conversational,on,2,False,0.51,Take .5 mg a day.,Take five milligram a day.,20261229_19d9286c-5e3b-407d-8fd5-ffa8cb7d4e3e
+new,half,rahul_hi_conversational,off,1,False,0.26,Take .5 mg a day.,Take the five milligram a day.,20261229_2c0bfa0d-605a-4850-beb0-586c6354ecb1
+new,credit,kavya_hi_conversational,on,1,False,0.48,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_cb14fd00-7ad3-4c28-80c7-a04d86524ba7
+new,credit,kavya_hi_conversational,on,2,False,0.3,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_1c3ee47c-6f3c-435f-b777-819fd30785ea
+new,credit,kavya_hi_conversational,off,1,False,0.18,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_d7589a96-6ad3-487a-8d18-58495e128c48
+new,credit,rahul_hi_conversational,on,1,False,0.39,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_d79da85c-d666-4358-a1c8-5b9a760c247a
+new,credit,rahul_hi_conversational,on,2,False,0.26,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_9233e3f5-8087-4a96-8d3e-ddc7f812db6c
+new,credit,rahul_hi_conversational,off,1,False,0.48,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_9a01c24a-67cf-42bd-b3fa-b0f44e4cb62c
+new,lakh,kavya_hi_conversational,on,1,False,0.05,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_c3fda943-63d8-4e98-87ff-1ac41a91b9a7
+new,lakh,kavya_hi_conversational,on,2,False,0.05,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_02a30a59-216c-4585-8f44-8cbddd37c30f
+new,lakh,kavya_hi_conversational,off,1,False,0.05,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_a4ebfc48-ebb0-49de-8a4a-dc1129207fd7
+new,lakh,rahul_hi_conversational,on,1,False,0.03,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_d9e02d44-af3a-4070-8430-adcc2897a4de
+new,lakh,rahul_hi_conversational,on,2,False,0.06,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_76bebcb8-9a2e-4966-8cf4-2a5278d3d76e
+new,lakh,rahul_hi_conversational,off,1,False,0.03,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_e3d48bc5-062a-418a-9a62-65e2415c0497
+new,negative,kavya_hi_conversational,on,1,False,0.02,Your dengue test report is -ve.,Your Dengue test report is V E.,20261229_a3667199-f770-4aaa-a208-c57def1a17b1
+new,negative,kavya_hi_conversational,on,2,False,0.3,Your dengue test report is -ve.,Your dengue test report is V.,20261229_75b55f72-09f2-488e-ae0d-b76533eeb28d
+new,negative,kavya_hi_conversational,off,1,False,0.38,Your dengue test report is -ve.,Your Dengue test report is V,20261229_cc890d3e-5fe4-4bae-8bbc-a5f481094455
+new,negative,rahul_hi_conversational,on,1,False,0.02,Your dengue test report is -ve.,Your Dengue test report is V.,20261229_f2cc86d3-cd28-4df7-8ce2-d6aeaf767f4f
+new,negative,rahul_hi_conversational,on,2,False,0.0,Your dengue test report is -ve.,Your dengue test report is V.,20261229_2fcb35e4-1c3b-4e11-a81d-efe815a87cf1
+new,negative,rahul_hi_conversational,off,1,False,0.37,Your dengue test report is -ve.,Your Dengue test report is V,20261229_d5d2cefa-fa02-4552-b6fb-1511b9966c90
+new,typed laugh,kavya_hi_conversational,on,1,False,1.37,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_48f5c4bb-2bd6-47ac-90c8-6388d034aa6f
+new,typed laugh,kavya_hi_conversational,on,2,True,0.24,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_e8d7bebd-70cd-491b-9f8b-7cafed6d9afe
+new,typed laugh,kavya_hi_conversational,off,1,False,1.53,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_dc6f3e43-3bf5-4c3d-935f-2f8ca058b718
+new,typed laugh,rahul_hi_conversational,on,1,False,1.95,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_5c6cbb7e-baeb-4869-8347-adddbf0ae134
+new,typed laugh,rahul_hi_conversational,on,2,False,1.15,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_2bdcc3fe-84a1-4eac-8a7c-03a1502095e8
+new,typed laugh,rahul_hi_conversational,off,1,False,1.34,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_55615486-d003-4b9e-9f57-7f04c4d97502
+v4-flash,bold NOT,kavya_hi_conversational,on,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_2a9662ba-b2ad-4fb3-aec5-2ecfe77e88e5
+v4-flash,bold NOT,kavya_hi_conversational,on,2,False,0.01,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_27122bff-337d-4749-88fd-027512aca75d
+v4-flash,bold NOT,kavya_hi_conversational,off,1,False,0.03,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_049f63b6-f5f9-44f6-9070-6ce6120139d1
+v4-flash,bold NOT,rahul_hi_conversational,on,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_9363be00-abe8-46f4-b465-cef4ffa9ce91
+v4-flash,bold NOT,rahul_hi_conversational,on,2,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_cf7555d8-31a0-414a-ad38-d3e4f5c08bb7
+v4-flash,bold NOT,rahul_hi_conversational,off,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_f289fe38-0bd1-4fe6-86d9-4803a0997ca7
+v4-flash,"bold NOT, PIN",kavya_hi_conversational,on,1,False,0.25,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone.,20261229_263fd8c6-e28f-4240-bb32-0a67009f9eeb
+v4-flash,"bold NOT, PIN",kavya_hi_conversational,on,2,False,0.14,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone,20261229_7c4a2c55-0795-461d-ba50-ca9d46c5b0d3
+v4-flash,"bold NOT, PIN",kavya_hi_conversational,off,1,False,0.1,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone.,20261229_cb3675d9-bda9-4c62-b3bb-49b9ca2ae7d2
+v4-flash,"bold NOT, PIN",rahul_hi_conversational,on,1,False,0.09,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone.,20261229_b8d30ae0-7a09-44b4-8ef8-bf878e7c6fe8
+v4-flash,"bold NOT, PIN",rahul_hi_conversational,on,2,False,0.12,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone.,20261229_94f992e5-a56f-4135-a09a-f79cceb36aa6
+v4-flash,"bold NOT, PIN",rahul_hi_conversational,off,1,False,0.23,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone.,20261229_9340794b-37e1-49d9-830c-0471ef83d50f
+v4-flash,half,kavya_hi_conversational,on,1,False,0.17,Take .5 mg a day.,Take five milligram a day.,20261229_7d20496a-01d2-4fb5-9d44-c8938f23755c
+v4-flash,half,kavya_hi_conversational,on,2,False,0.19,Take .5 mg a day.,Take five milligram a day.,20261229_18c83bd8-da5b-4321-976e-5abbbb33cd0c
+v4-flash,half,kavya_hi_conversational,off,1,True,0.21,Take .5 mg a day.,Take point five milligram a day.,20261229_9906d20f-1c3c-4fee-b948-b6ad95e2aef0
+v4-flash,half,rahul_hi_conversational,on,1,False,0.19,Take .5 mg a day.,Take five milligram a day.,20261229_b70847d4-455c-4f7b-831d-704b66bf0057
+v4-flash,half,rahul_hi_conversational,on,2,False,0.08,Take .5 mg a day.,Take pot five milligram a day.,20261229_5c7709f3-1f44-412c-9bb9-2e998b38a533
+v4-flash,half,rahul_hi_conversational,off,1,False,0.17,Take .5 mg a day.,Take five milligram a day.,20261229_d4b3801e-4a34-469a-9944-7ad4a76f79de
+v4-flash,credit,kavya_hi_conversational,on,1,False,0.24,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_6b7259fd-7f65-4893-98f7-517d3612af75
+v4-flash,credit,kavya_hi_conversational,on,2,False,0.3,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_5e6e1b82-1f28-4d8d-8f72-bae8e200f8f6
+v4-flash,credit,kavya_hi_conversational,off,1,False,0.39,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_d80b1a26-3ca8-48a4-ad6a-c69f94abc839
+v4-flash,credit,rahul_hi_conversational,on,1,False,0.28,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_27ed8a25-9c2c-4d01-8441-26974ddf7da6
+v4-flash,credit,rahul_hi_conversational,on,2,False,0.33,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_e8c7f890-125d-410c-ae20-7a08470748ba
+v4-flash,credit,rahul_hi_conversational,off,1,False,0.01,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_dde0a61d-b26e-495b-9b7e-aa5c9621b1be
+v4-flash,lakh,kavya_hi_conversational,on,1,False,0.07,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_883a8638-62a2-4a92-a132-0da54b5a1def
+v4-flash,lakh,kavya_hi_conversational,on,2,False,0.07,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_807305c5-4c42-46cd-864e-039b1cd6d78a
+v4-flash,lakh,kavya_hi_conversational,off,1,False,0.06,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_b85718a1-f655-4279-88a2-708a86410d26
+v4-flash,lakh,rahul_hi_conversational,on,1,False,0.06,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_7c0959fa-6dde-480d-8cd3-710ab59575e0
+v4-flash,lakh,rahul_hi_conversational,on,2,False,0.03,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_f839cfb7-a3a6-4b01-80ee-9a6d708d2751
+v4-flash,lakh,rahul_hi_conversational,off,1,False,0.05,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_8a67aef9-0d11-4072-89e4-b6c911ee029a
+v4-flash,negative,kavya_hi_conversational,on,1,False,0.46,Your dengue test report is -ve.,Your Dengue test report is V E,20261229_ac588849-3348-45f3-bd67-a985f259e7e8
+v4-flash,negative,kavya_hi_conversational,on,2,False,0.27,Your dengue test report is -ve.,Your Dengue test report is V E,20261229_c7530db7-cbbc-4bed-90e9-6a872d87db4f
+v4-flash,negative,kavya_hi_conversational,off,1,False,0.17,Your dengue test report is -ve.,Your dengue test report is V E.,20261229_012bf568-9f05-4588-99af-d2e75fb13a3c
+v4-flash,negative,rahul_hi_conversational,on,1,False,0.34,Your dengue test report is -ve.,Your Dengue test report is VE.,20261229_054f1953-fb13-4b33-a4d3-92e1b5d62c26
+v4-flash,negative,rahul_hi_conversational,on,2,False,0.05,Your dengue test report is -ve.,Your dengue test report is VEE.,20261229_53a5c09b-310d-48e4-8d87-084d38afc1ed
+v4-flash,negative,rahul_hi_conversational,off,1,False,0.07,Your dengue test report is -ve.,Your Dengue test report is V E,20261229_30d6feb1-70cb-47ec-a3b6-52bf1b6d6a12
+v4-flash,typed laugh,kavya_hi_conversational,on,1,True,0.29,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_2c42b940-a92a-4021-846c-4e6f9da68c17
+v4-flash,typed laugh,kavya_hi_conversational,on,2,True,0.15,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_5c57f3f9-e8df-481b-a036-294a0486d62f
+v4-flash,typed laugh,kavya_hi_conversational,off,1,True,0.16,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_eded2fd2-988b-412f-a2e9-5aa1da7effc7
+v4-flash,typed laugh,rahul_hi_conversational,on,1,True,0.21,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_d8390eb3-952c-4b1f-b4cb-d260156627d1
+v4-flash,typed laugh,rahul_hi_conversational,on,2,True,0.03,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_a510bff4-5bea-4c1b-a661-2647c99a2cd2
+v4-flash,typed laugh,rahul_hi_conversational,off,1,True,0.09,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_235b0da9-1479-45d4-92ff-cc3757eb85a3
+v3,bold NOT,kavya_hi_conversational,on,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,To be safe for children.,20261229_7c255a65-b0e0-4cb1-89b5-cf36b9818da1
+v3,bold NOT,kavya_hi_conversational,on,2,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_bc2c5d60-4197-4f15-9329-1d8e6fccab24
+v3,bold NOT,kavya_hi_conversational,off,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_62149a76-493a-4b4b-a4d2-5592da2cd0e1
+v3,bold NOT,rahul_hi_conversational,on,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_09c9cbb5-a646-4e9b-89b7-ca543d7ca516
+v3,bold NOT,rahul_hi_conversational,on,2,False,0.1,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_ad56bc0a-932d-4f2d-bff2-31660367cf38
+v3,bold NOT,rahul_hi_conversational,off,1,False,0.0,It is 𝗡𝗢𝗧 safe for children.,It is safe for children.,20261229_50526594-f853-49dd-a8a3-4d92ddb5b974
+v3,"bold NOT, PIN",kavya_hi_conversational,on,1,False,0.09,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,20261229_2e80168e-2228-4885-a35a-eb3aea5f871b
+v3,"bold NOT, PIN",kavya_hi_conversational,on,2,False,0.01,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,20261229_8070d526-9434-45c0-aef5-42b6afcd78e2
+v3,"bold NOT, PIN",kavya_hi_conversational,off,1,False,0.0,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,20261229_2c47e748-a941-43a9-be2c-abaef499a6f0
+v3,"bold NOT, PIN",rahul_hi_conversational,on,1,False,0.01,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,20261229_73bdc766-cbd2-4a58-becb-9c2964ebbe57
+v3,"bold NOT, PIN",rahul_hi_conversational,on,2,False,0.0,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,20261229_8579d837-cd05-49c3-adc2-e41c98add84e
+v3,"bold NOT, PIN",rahul_hi_conversational,off,1,False,0.06,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,20261229_b322f045-019e-417e-ad97-a2335e9a292a
+v3,half,kavya_hi_conversational,on,1,False,0.02,Take .5 mg a day.,Peck Bot five milligram a day,20261229_2d9f4265-d503-47bb-80d2-422b02fd88a2
+v3,half,kavya_hi_conversational,on,2,True,0.12,Take .5 mg a day.,One point five milligram a day.,20261229_0a1f0cc9-9205-41bd-8241-ebb835784b49
+v3,half,kavya_hi_conversational,off,1,False,0.4,Take .5 mg a day.,Take five milligram a day.,20261229_ee547be6-ee9d-40e6-b6cd-745b2c34150d
+v3,half,rahul_hi_conversational,on,1,False,0.45,Take .5 mg a day.,Take cart five milligram a day.,20261229_697e0b8b-ec51-4fc7-ac30-dbb22a8a4911
+v3,half,rahul_hi_conversational,on,2,True,0.01,Take .5 mg a day.,Take point five milligram a day.,20261229_5c79c258-22c5-4943-ae76-012445135c4f
+v3,half,rahul_hi_conversational,off,1,True,0.06,Take .5 mg a day.,Take point five milligram a day.,20261229_5cbc366a-4c76-4831-a0e2-2e98e6397400
+v3,credit,kavya_hi_conversational,on,1,False,0.46,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_0b0f4e96-3359-415f-9847-2148e3d3ee7f
+v3,credit,kavya_hi_conversational,on,2,False,0.25,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_f0c83b19-c012-4fec-a829-8ba9501c6826
+v3,credit,kavya_hi_conversational,off,1,False,0.42,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_149a47f8-3934-4ed6-a668-5291c046ca99
+v3,credit,rahul_hi_conversational,on,1,False,0.38,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_6cbe2e2a-89ba-40c7-8b0f-53a653a99301
+v3,credit,rahul_hi_conversational,on,2,False,0.43,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees.,20261229_ee096672-5cd1-459f-89c1-2b88e12fc090
+v3,credit,rahul_hi_conversational,off,1,False,0.59,"Your account balance is ₹2,450.00 Cr.",Your account balance is two thousand four hundred and fifty crore rupees,20261229_be8689df-72fc-4bb4-863a-5062ce36a4e0
+v3,lakh,kavya_hi_conversational,on,1,False,0.06,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_7ffbf6e6-8a1a-4f46-bc4e-41d8cea1c426
+v3,lakh,kavya_hi_conversational,on,2,False,0.07,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_9a27d9d4-5b70-4352-b9ad-0fa701cb2f9e
+v3,lakh,kavya_hi_conversational,off,1,False,0.49,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है,20261229_b09902a6-5717-473f-92d1-db0e713d13e6
+v3,lakh,rahul_hi_conversational,on,1,False,0.03,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_efa0c0b9-09f4-4da6-ae15-55c5527f0116
+v3,lakh,rahul_hi_conversational,on,2,False,0.06,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_85b2ee2c-30f7-4ee4-bbe7-5c3152f22aef
+v3,lakh,rahul_hi_conversational,off,1,False,0.03,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,20261229_40b68836-e356-4d6a-9a92-1c8b8353e863
+v3,negative,kavya_hi_conversational,on,1,False,0.01,Your dengue test report is -ve.,Your dengue test report is weak.,20261229_3e817a58-0f09-4aee-ad01-6c39f78b60cf
+v3,negative,kavya_hi_conversational,on,2,False,0.09,Your dengue test report is -ve.,Your dengue test report is VE.,20261229_d7232758-32aa-42d5-9fd4-a7c71578b1c6
+v3,negative,kavya_hi_conversational,off,1,False,0.09,Your dengue test report is -ve.,Your dengue test report is VE.,20261229_ff25c5a3-2941-4860-8abd-9673e59c2944
+v3,negative,rahul_hi_conversational,on,1,False,0.07,Your dengue test report is -ve.,Your Dengue test report is V.,20261229_be33fb33-754a-426f-9a44-d3c1e5f27338
+v3,negative,rahul_hi_conversational,on,2,False,0.13,Your dengue test report is -ve.,Your Dengue test report is V E.,20261229_53bbf7b2-925d-4f3a-8d7e-1f0fcb7caedd
+v3,negative,rahul_hi_conversational,off,1,False,0.09,Your dengue test report is -ve.,Your Dengue test report is V E.,20261229_9fd25b76-c005-49c1-a7f6-1f0b153438da
+v3,typed laugh,kavya_hi_conversational,on,1,True,0.15,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_0aa833c1-5b0d-434f-b77d-090ce6b11c4a
+v3,typed laugh,kavya_hi_conversational,on,2,True,0.03,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_c38f2857-ba96-4f1c-9aeb-e1d0aa1f1f40
+v3,typed laugh,kavya_hi_conversational,off,1,True,0.27,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है,20261229_7ffd15f7-e97a-4acd-ba18-3520976fa7f1
+v3,typed laugh,rahul_hi_conversational,on,1,True,0.04,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है।,20261229_f818e8cf-e05d-48c7-a335-344b00ec860b
+v3,typed laugh,rahul_hi_conversational,on,2,True,0.03,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है,20261229_1fb9420c-7d26-4a37-bad4-9d2e9ec7acec
+v3,typed laugh,rahul_hi_conversational,off,1,True,0.2,"राहुल [LAUGH] जी, आपका loan reject हो गया है।",राहुल जी आपका लोन रिजेक्ट हो गया है,20261229_87a1c195-c860-437f-8d9e-c0a0a283e1a1

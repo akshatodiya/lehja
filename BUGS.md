@@ -13,7 +13,7 @@ Sarvam's latest TTS model, 25 to 29 December 2026. One listener, so treat the li
 | [A caller talks the bank's AI into a laugh or anger](#read-this-first-a-caller-can-talk-the-ai-into-a-tone) | High | laugh in 10 of 10 calls, heard in 5 of 5 | let code choose the feeling: `guard.py` |
 | [`𝗡𝗢𝗧` in bold letters is not spoken](#a-bold-not-disappears) | High | 12 of 12, and 12 of 12 in the public voices | `guard.py`, or plain letters |
 | [A balance of ₹2,450 becomes 2,450 crore](#an-amount-becomes-another-amount) | High | 13 of 13, and 4 of 4 in the public voices | `guard.py`, or write credit |
-| [`₹5lakh` becomes five rupees](#an-amount-becomes-another-amount) | High | 4 of 4 | `guard.py`, or a space before lakh |
+| [`₹5lakh` becomes five rupees](#an-amount-becomes-another-amount) | High | 4 of 4, and 12 of 12 in the public voices | `guard.py`, or a space before lakh |
 | [Add a feeling, and a question sounds like a statement](#a-question-sounds-like-a-statement) | High | 8 of 9 with a feeling, 1 of 3 without | start the question with "क्या": heard as one in 4 of 4 |
 | [A customer types `[LAUGH]` or another tag in a name](#a-customer-can-type-the-laugh) | High | heard in 15 of 16 calls | `guard.py` |
 | [Emotions often sound neutral](#2-emotions-often-sound-neutral) | High | anger heard in 2 of 20 clips by our one listener, in 48 of 59 votes elsewhere | play clips to a few people, do not trust the tag |
@@ -64,12 +64,15 @@ Sarvam's latest TTS model, 25 to 29 December 2026. One listener, so treat the li
 
 - **A credit becomes a fortune:** `Your account balance is ₹2,450.00 Cr.` is spoken as "two thousand four hundred and fifty crore rupees", with no warning. After a balance, Cr means credit, and Indian statements [print it there](https://www.terra-insight.com/insights/debit-credit-bank-statement-vs-cash-book-india). The voice always says crore: 13 of 13 clips, English and Hindi, two voices. `bulbul:v3` and `bulbul:v4-flash` do it too, 4 of 4. With the word credit it was right in 8 of 8. Without the space, `2450.00CR` is spelled C, R.
 - **A fortune becomes small change:** `आपको ₹5lakh तक का loan मिल सकता है।` becomes "a loan of up to five rupees". `₹5lakh`, `₹2lakh` and `₹5crore` lost the word in 4 of 4 clips, three voices. `₹5Cr` is read "five rupees C R" and `₹5L` "five rupees L", 9 of 9. With a space, `₹5 lakh`, `₹5 crore` and `₹5 Cr` were right in 4 of 4.
+- **The setting that should help does not:** the API has [`enable_preprocessing`](https://docs.sarvam.ai/api-reference-docs/text-to-speech/convert), off by default, which "normalizes English words and numeric entities". With it on, none of our six worst lines came out right every time: two with a bold NOT, `.5 mg`, `₹2,450.00 Cr`, `₹5lakh` and `-ve`. Four clips each in the new voice, `bulbul:v4-flash` and `bulbul:v3`. Only `.5 mg` was right sometimes. See `preprocessing.csv`.
+- **The public voices do it today:** in the same test `₹5lakh`, `₹2,450.00 Cr` and `-ve` went wrong in 6 of 6 clips each in `bulbul:v4-flash`, and in 6 of 6 in `bulbul:v3`.
+- **In Sarvam's own words:** ["A wrong digit breaks payment systems."](https://www.sarvam.ai/blogs/bulbul-v3)
 - **Is it speech to text?** No. A second, unrelated one wrote crore too, and in the four lakh clips "रुपये" starts at most 0.03 s after the number, so there is no room for the word.
 - **How common:** `₹1Cr` and `₹50L` stand on [IDFC FIRST's](https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit) and [Axis Bank's](https://www.axisbank.com/retail/loans/personal-loan) loan pages. We did not find `₹5lakh` without a space on the bank pages we opened, so that form may be rarer.
 - **Also found by:** [vaani-bench](https://github.com/ATREAY/vaani-bench) and [Bulbul Says](https://github.com/brightyorcerf/sarvam-hackathon), both for `₹5L`.
 - **Fix that works today:** `guard.py`. It writes credit only after a balance with paise. `₹2.50 Cr` stays crore, and so does `₹1,25,000 Cr`, where nobody can tell from the text.
 - **A test result loses its sign:** `Your dengue test report is -ve.` was heard as "is V", "is A" or "is B", 7 of 7. `+ve` keeps its plus. PRAMAAN, another entry, reported `O-ve` before us. `guard.py` writes negative.
-- **Files:** `credit.csv` and `lakh.csv`, with request IDs. Our listener did not hear these clips.
+- **Files:** `credit.csv`, `lakh.csv` and `preprocessing.csv`, with request IDs. Our listener did not hear these clips.
 
 ## A question sounds like a statement
 

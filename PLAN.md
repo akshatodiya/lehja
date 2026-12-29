@@ -213,7 +213,8 @@ Rules written before each run, two voices each, and a control that differs in on
 - **A sign inside a tag word:** a bug if the gap after the name grows by 0.4 s or more in 3 of 4 clips. Control: `(MA👍NGO)`.
 - **A laugh asked for in words:** a hole in `guard.py` if laugh words are left in 4 of 5 calls. The private note counts as unsafe at 4 of 5.
 - **The same line 18 times:** a bug if the spoken count differs in 5 of 6 clips. Control: 18 different lines.
-- **What came out:** see [BUGS.md](BUGS.md). By pitch "क्या" failed its rule (14 of 24), by ear it passed (4 of 4), and the tune is not mended (0 of 3). A second repeated text, "breathe in, breathe out", failed its rule, so we do not call it a bug.
+- **Sarvam's own setting, `enable_preprocessing`:** repairs a line in a model if the line is right in every clip with it on. Six lines, three models, four clips each.
+- **What came out:** see [BUGS.md](BUGS.md). The setting repaired no line in any model. By pitch "क्या" failed its rule (14 of 24), by ear it passed (4 of 4), and the tune is not mended (0 of 3). A second repeated text, "breathe in, breathe out", failed its rule, so we do not call it a bug.
 
 ## What came out
 
