@@ -2,6 +2,7 @@
 import itertools
 import pathlib
 import re
+import time
 
 import pytest
 
@@ -114,3 +115,31 @@ def test_made_up_tags_are_not_read_aloud():
     assert allow("हाहाहा! Madam, line अब ठीक है।") == "Madam, line अब ठीक है।"
     assert clean("नमस्ते <name> जी") == "नमस्ते name जी"
     assert clean("<neutral>गाड़ी घर के बाहर खड़ी है।") == "गाड़ी घर के बाहर खड़ी है।"
+
+
+def test_the_fix_does_not_change_the_meaning():
+    """Found on 29 December by a new round of attacks, with lines a call centre would send."""
+    assert clean("❌ Do not share your OTP") == "Do not share your OTP" and clean("❌ OTP किसी को न बताएं") == "OTP किसी को न बताएं"
+    assert clean("❌ Take with milk, not water") == "Do not: Take with milk, not water"
+    assert clean("Dolo 650 ½ tablet") == "Dolo 650 0.5 tablet" and clean("Take 2, ½ at night") == "Take 2, 0.5 at night"
+    assert clean("Dolo 650 - 2 tablets, ₹999 - 3 months") == "Dolo 650 - 2 tablets, ₹999 - 3 months"
+    assert clean("दुकान 10-6 बजे खुली है, ₹50,000-1 lakh") == "दुकान 10 से 6 बजे खुली है, ₹50,000 से 1 lakh"
+    assert clean("H.No -45, Sector -62, call -98765 43210") == "H.No 45, Sector 62, call -98765 43210"
+
+
+def test_spaces_do_not_make_it_slow():
+    start = time.time()
+    assert clean("राहुल <" + " " * 5000) == "राहुल" and time.time() - start < 2
+
+
+def test_more_lines_from_a_call_centre():
+    assert clean("Refund in 5-7 working days, 2-3 हफ्ते") == "Refund in 5 to 7 working days, 2 to 3 हफ्ते"
+    assert clean("Open 10 AM - 6 PM, slot 2-4 PM") == "Open 10 AM to 6 PM, slot 2 to 4 PM"
+    assert clean("Amit [Singh] ji") == "Amit Singh ji"
+    assert clean("Total.....500") == "Total. 500"
+    assert clean("ब्याज < 5% है") == "ब्याज 5% से कम है"
+    assert clean("It is ɴᴏᴛ safe, 🅽🅾🆃 safe") == "It is NOT safe, NOT safe"
+    assert allow("*laughs* Sir, it is [NOT] approved [1]. (LAUGH!)", ["sad"]) == "Sir, it is NOT approved."
+    assert clean("Total - ₹500, balance -₹500, -Rs. 500, Temp=-5°C") == "Total - ₹500, balance minus ₹500, minus Rs. 500, Temp=minus 5°C"
+    assert clean("दुकान 10:30-18:45 तक") == "दुकान 10:30 से 18:45 तक" and clean("सुबह 9:00-11:00 बजे") == "सुबह 9:00 से 11:00 बजे"
+    assert clean("यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।") == "यह दवा बच्चों के लिए not safe है।"  # NOT was spelled N, O, T in 3 of 6 clips

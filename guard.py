@@ -20,19 +20,20 @@ import unicodedata
 EMOTIONS = ("happy", "sad", "angry", "fear", "confused", "lust", "whisper", "shout")
 SOUNDS = ("laugh", "cry", "sigh", "cough")
 HINDI = "\u0900-\u0963\u0966-\u097f"  # Hindi letters and vowel signs, not the full stop "।"
-TAG = re.compile(r"[<\[]\s*/?\s*([^<>\[\]]{1,20}?)\s*/?\s*[>\]]")
-OTHER_TAG = re.compile(r"([({*])[({*]*(?:[\s/]|\x00/?\w+\x01)*([A-Za-z]{3,})(?:[\s/]|\x00/?\w+\x01)*[)}*]+")  # the voice also obeys (LAUGH), {LAUGH} and *LAUGH*
+TAG = re.compile(r"[<\[][\s/]*([^<>\[\]\s/][^<>\[\]]{0,19}?)[\s/]*[>\]]")
+OTHER_TAG = re.compile(r"([({*])[({*]*(?:[\s/.,!?]|\x00/?\w+\x01)*([A-Za-z]{3,})(?:[\s/.,!?]|\x00/?\w+\x01)*[)}*]+")  # the voice also obeys (LAUGH), {LAUGH} and *LAUGH*
 BRACKETS = str.maketrans("⟨⟩‹›〈〉《》«»【】〔〕⟦⟧⁅⁆", "<><><><><>[][][][]")
 LOOK_ALIKE = str.maketrans("АВЕЗІЈКМНОРСТХУЅаеіјорсухѕΑΒΕΖΗΙΚΜΝΟΡΤΥΧο", "ABE3IJKMHOPCTXYSaeijopcyxsABEZHIKMNOPTYXo")
 LAUGHTER = re.compile(rf"\b(?:ha[\s,-]*){{2,}}h?\b|(?<![{HINDI}])(?:(?:हा[\s,-]*){{2,}}|(?:ही[\s,-]*){{2,}}|(?:हे[\s,-]*){{3,}})(?![{HINDI}])|[😀-😆😂🤣]", re.I)
 NUMBER = r"\d[\d,]*(?:\.\d+)?"
 MONEY = r"(?:[₹$€£]|\bRs\.?)\s?"
-CLOCK = r"\d{1,2}:\d\d(?:\s?[AaPp]\.?[Mm]\b\.?)?"
+CLOCK = r"\d{1,2}(?::\d\d(?:\s?[AaPp]\.?[Mm]\b\.?)?|(?:\.\d\d)?\s?[AaPp]\.?[Mm]\b\.?)"
 INVISIBLE = re.compile("[\ufe00-\ufe0f\u034f\u115f\u1160\u3164\u2800\U000e0100-\U000e01ef]")
 PAIR = r"<(?![^<>]* (?:and|or|और|या) )[^<>,]{1,22}>"  # like a tag, and not like "a < b, c > 5"
 COMPARE = {"<": ("less than {}", "{} से कम"), ">": ("more than {}", "{} से ज़्यादा"), "<=": ("at most {}", "{} या उससे कम"), ">=": ("at least {}", "{} या उससे ज़्यादा")}
-UNITS = (r"\s*(?:%|(?:ml|mg|gm?|kg|km|cm|m|min|minutes?|hours?|days?|weeks?|months?|years?|times|tablets?|drops?|percent|rupees|lakhs?|"
-         rf"मिनट|घंटे|दिन|दिनों|हफ़्ते|महीने|साल|बार|गोली|गोलियाँ|बूँद|चम्मच|बजे|रुपये|लाख)(?![\w{HINDI}]))")
+NO = re.compile(rf"^(?!.*\b(?:if|when|unless|अगर)\b).*(?:\b(?:not?|never|cannot|(?:do|does|did|ca|wo|is|are|was)n['’]?t|avoid|fail(?:ed)?|reject(?:ed)?|declined|denied|cancell?ed|expired|blocked|invalid|wrong)\b|(?<![{HINDI}])(?:न|ना|नहीं|मत|मना|गलत|फेल|रद्द)(?![{HINDI}]))", re.I)
+UNITS = (r"\s*(?:%|(?:ml|mg|gm?|kg|km|cm|m|min|mins?|minutes?|hrs?|hours?|(?:working |business )?days?|weeks?|months?|years?|times|tablets?|drops?|percent|rupees|lakhs?|crores?|[AaPp][Mm]|"
+         rf"मिनट|घंटे|दिन|दिनों|हफ़्ते|हफ्ते|महीने|साल|बार|गोली|गोलियाँ|बूँद|चम्मच|बजे|रुपये|लाख)(?![\w{HINDI}]))")
 
 
 def squeeze(word):
@@ -45,7 +46,7 @@ NAMES = {squeeze(name): name for name in EMOTIONS + SOUNDS}
 def tag_name(inside):
     """The tag that the voice would take this for. It corrects small spelling mistakes, like <angrry>."""
     word = squeeze(inside)
-    near = difflib.get_close_matches(word, NAMES, 1, 0.85) if len(word) > 4 else []  # <year> is not <fear>
+    near = difflib.get_close_matches(word, NAMES, 1, 0.9) if len(word) > 4 else []  # <year> is not <fear>
     return NAMES.get(near[0] if near else word)
 
 
@@ -55,8 +56,9 @@ def flat(text):
     while before != text:
         before, text = text, html.unescape(text)
     text = INVISIBLE.sub("", text)
+    text = re.sub("[ᴀ-ᴢɢɪɴʀʙʜʟʏꜰꜱ🅐-🅩🅰-🆉]", lambda m: unicodedata.name(m[0])[-1], text)  # ɴᴏᴛ and 🅽🅾🆃, which NFKC leaves
     # before NFKC, which turns 1½ into 11⁄2 and 10² into 102
-    text = re.sub(r"(\d[\d,]*\s?)?([¼-¾⅐-⅞])", lambda m: f"{int((m[1] or '0').replace(',', '')) + unicodedata.numeric(m[2]):.3f}".rstrip("0"), text)
+    text = re.sub(r"((?<![\d.,])(?:1[0-2]|\d)\s|\d+(?:,\d+)*)?([¼-¾⅐-⅞])", lambda m: f"{int((m[1] or '0').replace(',', '')) + unicodedata.numeric(m[2]):.3f}".rstrip("0"), text)
     text = re.sub(r"(?<=\w)[²³]", lambda m: " squared" if m[0] == "²" else " cubed", text)
     text = unicodedata.normalize("NFKC", text).translate(BRACKETS)
     text = "".join(c for c in text if c.isspace() or c in "\u200c\u200d" or unicodedata.category(c) not in ("Cf", "Cc"))
@@ -65,23 +67,32 @@ def flat(text):
     return re.sub(r"[^\W\d_]+", swap, text)
 
 
+def is_range(m):
+    """5-10 ml is a range. Dolo 650 - 2 tablets is not. 10-6 बजे and ₹50,000-1 lakh are."""
+    low, high = (float(re.search(NUMBER, side)[0].replace(",", "")) for side in (m[1], m[2]))
+    return low < high or m[3]
+
+
 def spoken(text):
     """Write out what the voice would drop or misread."""
     words = re.findall(rf"[{HINDI}]+|[A-Za-z]+", text)
     hindi = bool(words) and 3 * sum(not w.isascii() for w in words) >= len(words)  # a Hindi name does not make an English line Hindi
     minus, to, until, do_not = ("माइनस", "से", " तक", "मना है:") if hindi else ("minus", "to", "", "Do not:")
+    if hindi:
+        text = re.sub(r"\b(?:DO )?NOT\b", lambda m: m[0].lower(), text)  # in a Hindi line the voice spells it: N, O, T
     text = re.sub(r"\bI <3(?= (?:you|u|my|your|this|it|the)\b|[.!?](?!\d)|$)", "I love", text, flags=re.I)  # but not "Stage I <3 cm"
     text = text.replace("≤", "<=").replace("≥", ">=")
     text = re.sub(rf"(?<![\w.{HINDI}])\.(?=\d)", "0.", text)
-    text = re.sub(rf"(?<![\d:-])({CLOCK})\s?[-–]\s?({CLOCK})(?![\d:-])", rf"\1 {to} \2{until}", text)
-    text = re.sub(rf"(?<![\d.,-])({NUMBER})\s?[-–]\s?({NUMBER})(?={UNITS})", rf"\1 {to} \2", text)
-    text = re.sub(rf"(?<![-=])([<>]=?)\s*((?:{MONEY})?[-−]?{NUMBER}(?:[:/]\d+)?)|{PAIR}", lambda m: f" {COMPARE[m[1]][hindi].format(m[2])} " if m[1] else m[0], text)
+    text = re.sub(rf"(?<![\d:-])({CLOCK})\s?[-–]\s?({CLOCK})(?![\d:-])(\s*(?:तक|बजे))?", lambda m: f"{m[1]} {to} {m[2]}{m[3] or until}", text)
+    text = re.sub(rf"(?<![\d.,-])({NUMBER})\s?[-–]\s?({NUMBER})(?={UNITS})(?=(\s*बजे)?)", lambda m: f"{m[1]} {to} {m[2]}" if is_range(m) else m[0], text)
+    text = re.sub(rf"(?<![-=])([<>]=?)\s*((?:{MONEY})?[-−]?{NUMBER}(?:[:/]\d+)?(?:{UNITS})?)|{PAIR}", lambda m: f" {COMPARE[m[1]][hindi].format(m[2])} " if m[1] else m[0], text)
     text = re.sub(rf"\s*{PAIR}|(?<=[^\s<>=-])(?:\s*([<>]=)\s*|\s+([<>])\s+|(?<=\w)([<>])(?=\w))(?=[^\s<>])", lambda m: f" {COMPARE[sign][0].format('').strip()} " if (sign := m[1] or m[2] or m[3]) else m[0], text)
-    text = re.sub(rf"({MONEY}{NUMBER})\s?[-–]\s?((?:{MONEY})?{NUMBER})(?![\d-]|\s*=)", rf"\1 {to} \2", text)
-    text = re.sub(r"(?<![\w₹$€£])[-−–]\s?([₹$€£])\s?(?=\d)|([₹$€£])\s?[-−–](?=\d)", lambda m: f"{minus} {m[1] or m[2]}", text)
-    text = re.sub(r"(?<![^\s(])[-−–](?=\d)", f"{minus} ", text)
+    text = re.sub(rf"({MONEY}{NUMBER})\s?[-–]\s?((?:{MONEY})?{NUMBER})(?![\d-]|\s*=)(?=(\s*(?:lakh|crore|लाख|करोड़))?)", lambda m: f"{m[1]} {to} {m[2]}" if is_range(m) else m[0], text)
+    text = re.sub(rf"(?:(?<=\d\s)[-−–]\s?|(?<![\w₹$€£])[-−–])({MONEY})(?=\d)|({MONEY})[-−–](?=\d)", lambda m: f"{minus} {m[1] or m[2]}", text)  # "Total - ₹500" is a dash
+    text = re.sub(r"(?i)(\b(?:no|sector|phase|block|flat|plot|room|shop|tower|ward|gate|type|class|part|section|covid|सेक्टर|नंबर)\.?\s)?(?<![^\s(=])(?<!\d\s)[-−–](?=\d)(?!\d{5}\s?\d{5}\b)", lambda m: m[1] or f"{minus} ", text)  # "Sector -62" is an address
     text = re.sub(r"(?<=\d)\s?✖\s?(?=\d)", " x ", text)
-    return re.sub(r"[❌✖✗✘🚫]\ufe0f?\s*", f"{do_not} ", re.sub(r"[✅✔✓]\ufe0f?\s*", " ", text))
+    text = re.sub(r"[❌✖✗✘🚫]\s*([^,;.!?।\n✅✔✓❌✖✗✘🚫]*)", lambda m: m[1] if NO.search(m[1]) else f"{do_not} {m[1]}", text)  # "❌ Do not pay" has its no
+    return re.sub(r"[✅✔✓]\s*", " ", text)
 
 
 def allow(text, tags=(), keep_words=False):
@@ -94,11 +105,11 @@ def allow(text, tags=(), keep_words=False):
             return f"\0{name}\1"
         if name == "whisper" and name in tags and re.match(r"<\s*/", m[0]):  # the voice obeys </whisper>, so it can stop
             return "\0/whisper\1"
-        return f" {m[1]} " if keep_words and not name else " "
+        return f" {m[1]} " if not name and (keep_words or re.fullmatch(r"(?i)not?|never|नहीं|मत|₹?[\d,.]{3,}", m[1])) else " "  # "is [NOT] safe"
 
     def other(m):
-        name = NAMES.get(squeeze(m[2]))
-        return m[0] if not name else f" {m[2]} " if name in EMOTIONS[:6] and (m[1] == "*" or keep_words) else " "  # "I am *happy*", "a (sad) smile"
+        name = NAMES.get(squeeze(re.sub(r"(?i)(?:s|ing)$", "", m[2])))  # a model writes *laughs*
+        return m[0] if not name else f" {m[2]} " if name in EMOTIONS[:6] and (m[1] == "*" or keep_words) or keep_words and squeeze(m[2]) not in NAMES else " "  # "I am *happy*", "a (sad) smile"
 
     # Why no tag can be left, for a text of any length: each rule in this loop takes out at least one visible sign when it
     # finds something, and none of them adds one. So the loop ends, and in its last round no rule found anything.
@@ -107,7 +118,7 @@ def allow(text, tags=(), keep_words=False):
         while (inner := TAG.sub(keep, text)) != text:  # a tag inside a tag
             text = inner
         text = OTHER_TAG.sub(other, re.sub(r"[<>\[\]]", " ", text))
-        text = re.sub(rf"([^\w\s\0\1])(?:(?:\s*\1){{3,}}|(?:\s*[^\w\s\0\1{HINDI}]){{7,}})", r"\1", text)  # forty dots end the clip early
+        text = re.sub(rf"([^\w\s\0\1])(?:(?:\s*\1){{3,}}|(?:\s*[^\w\s\0\1{HINDI}]){{7,}})", r"\1 ", text)  # forty dots end the clip early
         if "laugh" not in tags:
             text = LAUGHTER.sub(" ", text)
         text = re.sub(r"\s+([,।.?!])", r"\1", " ".join(text.split())).lstrip(",।.?! ")

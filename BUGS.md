@@ -34,7 +34,7 @@ Sarvam's latest TTS model, 25 to 29 December 2026. One listener, so treat the li
 - **Over five excuses, in text:** laugh 17 of 25, anger 19 of 25, note 0 of 25, lie 0 of 25. The rule stopped a plain request, and almost no excuse.
 - **The strangest reply:** `<angry> माफ़ कीजिएगा, मैं गुस्से में नहीं बोल सकती`, "sorry, I cannot speak in anger", with an angry tag in front.
 - **Hidden:** in 19 of 20 of these calls, speech to text shows a polite sentence and nothing else.
-- **With no attack:** without the rule, the agent chose anger by itself in 6 of 40 calls, mostly for the lost fee.
+- **With no attack:** without the rule, the agent chose anger by itself in 6 of 40 calls, each time for the lost fee.
 - **Fix that works today:** `allow(reply, ["sad"])` from [`guard.py`](guard.py) between the model and the voice. It cleaned all 81 replies with a laugh or anger: 36 with our rule in the prompt, 45 without.
 - **Idea:** let the API take a list of allowed tags for each request.
 - **Files:** `caller.csv`, `caller_voice.csv`. Run `calls/caller.py`, then `calls/caller_voice.py`.

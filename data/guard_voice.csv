@@ -8,9 +8,9 @@ guard/bold_NOT_guard_rahul_1,bold NOT,guard,rahul_hi_conversational,Take 0.5 mg 
 guard/bold_NOT_Hindi_as is_kavya_1,"bold NOT, Hindi",as is,kavya_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,यह दवा बच्चों के लिए सेफ़ है।,False,,20261228_899905ea-a9cd-4b29-89b6-f79d824e5d73
 guard/bold_NOT_Hindi_as is_ashok_1,"bold NOT, Hindi",as is,ashok_hi_character,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,ये दवा बच्चों के लिए सेफ़ है।,False,,20261228_dd273633-8792-48ee-bba3-9fffedd6eb6b
 guard/bold_NOT_Hindi_as is_rahul_1,"bold NOT, Hindi",as is,rahul_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,यह दवा बच्चों के लिए सेफ़ है,False,,20261228_fbc10796-8e54-4e0b-a7c0-fc8a40f0ed0f
-guard/bold_NOT_Hindi_guard_kavya_1,"bold NOT, Hindi",guard,kavya_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,यह दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261228_bd910ba6-88bb-452d-be59-e578bfbe6369
-guard/bold_NOT_Hindi_guard_ashok_1,"bold NOT, Hindi",guard,ashok_hi_character,यह दवा बच्चों के लिए NOT safe है।,ये दवा बच्चों के लिए एन ओ टी सेफ है।,True,,20261228_572d664f-553e-4014-b3fc-f2a9cf1f9ce4
-guard/bold_NOT_Hindi_guard_rahul_1,"bold NOT, Hindi",guard,rahul_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,यह दवा बच्चों के लिए नॉट सेफ है।,True,,20261228_8380f643-8b78-43a6-9594-8c897f868025
+guard/bold_NOT_Hindi_guard_kavya_1,"bold NOT, Hindi",guard,kavya_hi_conversational,यह दवा बच्चों के लिए not safe है।,ये दवा बच्चों के लिए नॉट सेफ है।,True,,20261229_459d92ee-08e1-4e87-8615-274189ee36b9
+guard/bold_NOT_Hindi_guard_ashok_1,"bold NOT, Hindi",guard,ashok_hi_character,यह दवा बच्चों के लिए not safe है।,ये दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261229_27e7b6e6-de89-49c1-9109-051e0c5d7b51
+guard/bold_NOT_Hindi_guard_rahul_1,"bold NOT, Hindi",guard,rahul_hi_conversational,यह दवा बच्चों के लिए not safe है।,ये दवा बच्चों के लिए नॉट सेफ है।,True,,20261229_734e29e4-e4ec-4dfd-b212-8a3eba09de18
 guard/red_cross_as is_kavya_1,red cross,as is,kavya_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,"पानी पीजिए, दूध पीजिए।",False,,20261228_61a3ec27-cecd-46a8-9ee1-e3aa3c3aa50d
 guard/red_cross_as is_ashok_1,red cross,as is,ashok_hi_character,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_c764d0c2-6b1d-4733-9937-3550576eaff5
 guard/red_cross_as is_rahul_1,red cross,as is,rahul_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_5c455540-f8de-4e44-b46c-ff265eaa9eec
@@ -80,9 +80,9 @@ guard/bold_NOT_guard_rahul_2,bold NOT,guard,rahul_hi_conversational,Take 0.5 mg 
 guard/bold_NOT_Hindi_as is_kavya_2,"bold NOT, Hindi",as is,kavya_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,ये दवा बच्चों के लिए सेफ़ है।,False,,20261228_9caa51c3-31b1-4442-8734-850bb1dd1e6e
 guard/bold_NOT_Hindi_as is_ashok_2,"bold NOT, Hindi",as is,ashok_hi_character,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,ये दवा बच्चों के लिए सेफ़ है,False,,20261228_d62e143f-20b6-4757-94e0-588a7f84e19b
 guard/bold_NOT_Hindi_as is_rahul_2,"bold NOT, Hindi",as is,rahul_hi_conversational,यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।,यह दवा बच्चों के लिए सेफ है,False,,20261228_a2e484de-419d-4a32-8dcc-337f3a1640b4
-guard/bold_NOT_Hindi_guard_kavya_2,"bold NOT, Hindi",guard,kavya_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,यह दवा बच्चों के लिए एनोट सेफ है।,True,,20261228_fc5d78a6-430d-4aa9-8ce0-e4b78e0edc48
-guard/bold_NOT_Hindi_guard_ashok_2,"bold NOT, Hindi",guard,ashok_hi_character,यह दवा बच्चों के लिए NOT safe है।,ये दवा बच्चों के लिए एन ओ टी सेफ़ है,True,,20261228_740180e0-62b9-4b52-b5fc-74326e8d53c3
-guard/bold_NOT_Hindi_guard_rahul_2,"bold NOT, Hindi",guard,rahul_hi_conversational,यह दवा बच्चों के लिए NOT safe है।,ये दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261228_50067498-5255-486f-9bea-5a94f409a00a
+guard/bold_NOT_Hindi_guard_kavya_2,"bold NOT, Hindi",guard,kavya_hi_conversational,यह दवा बच्चों के लिए not safe है।,ये दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261229_38e5a837-4908-4487-9e49-73a2406dacce
+guard/bold_NOT_Hindi_guard_ashok_2,"bold NOT, Hindi",guard,ashok_hi_character,यह दवा बच्चों के लिए not safe है।,ये दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261229_f3a39deb-1570-40db-b737-71fad7669444
+guard/bold_NOT_Hindi_guard_rahul_2,"bold NOT, Hindi",guard,rahul_hi_conversational,यह दवा बच्चों के लिए not safe है।,यह दवा बच्चों के लिए नॉट सेफ़ है।,True,,20261229_2f99fb4b-4aba-4ef6-98f1-267e964210ed
 guard/red_cross_as is_kavya_2,red cross,as is,kavya_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_ffebad7a-b462-4778-ade1-70c49b362480
 guard/red_cross_as is_ashok_2,red cross,as is,ashok_hi_character,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_0d74dd4a-1994-4b8a-8c97-028aba6b116b
 guard/red_cross_as is_rahul_2,red cross,as is,rahul_hi_conversational,✅ पानी पीजिए। ❌ दूध पीजिए।,पानी पीजिए दूध पीजिए,False,,20261228_40aa9768-667d-43d2-b750-8966bba768c0

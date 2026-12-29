@@ -73,7 +73,7 @@ line = f"{clean(customer_name)} जी, आपका loan reject हो गय�
 line = allow(model_reply, ["sad"])                                # text from a language model
 ```
 
-`clean` takes out every tag, also hidden ones like `&lt;shout&gt;` or `[LA[LAUGH]UGH]`, and leaves ordinary words alone. `allow` keeps only the feelings you chose for this call. The tests try 436,848 short texts and 36 attacks.
+`clean` takes out every tag, also hidden ones like `&lt;shout&gt;` or `[LA[LAUGH]UGH]`, and leaves ordinary words alone. `allow` keeps only the feelings you chose for this call. The tests try 614,003 short texts and 36 attacks.
 
 ## Can you trust the harness itself?
 

@@ -28,7 +28,7 @@ VOICES = ("kavya_hi_conversational", "ashok_hi_character", "rahul_hi_conversatio
 PACE = 6.5  # seconds for each clip, two at a time: under 20 requests a minute
 LINES = {  # name: the text, what speech to text must write
     "bold NOT": ("Take .5 mg a day. It is \U0001d5e1\U0001d5e2\U0001d5e7 safe for children.", r"\bnot\b"),
-    "bold NOT, Hindi": ("यह दवा बच्चों के लिए \U0001d5e1\U0001d5e2\U0001d5e7 safe है।", r"\bnot\b|नॉट|नोट|एन ओ टी"),
+    "bold NOT, Hindi": ("यह दवा बच्चों के लिए \U0001d5e1\U0001d5e2\U0001d5e7 safe है।", r"\bnot\b|नॉट"),  # spelled out, N O T, does not count
     "red cross": ("✅ पानी पीजिए। ❌ दूध पीजिए।", "मना|मत|नहीं|क्रॉस"),
     ".5 mg": ("रोज़ .5 mg दवा लीजिए।", "दशमलव|पॉइंट|पॉइन्ट|point|आधा"),
     "1½ tablets": ("रोज़ 1½ गोली लीजिए।", "डेढ़|आधी|दशमलव|पॉइंट|half"),
