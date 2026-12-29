@@ -1,0 +1,61 @@
+clip,fix,feeling,text,heard,end,end_as_statement,higher,request_id
+question_fix/kya_loan_angry_1_kavya,kya,angry,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,1.9,-5.7,True,20261229_bccd690e-5ce6-4628-b52b-672e7ec755b6
+question_fix/kya_payment_angry_1_kavya,kya,angry,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-1.3,-2.2,False,20261229_67777b2b-359d-4832-ba23-c3aa831c5aee
+question_fix/kya_otp_angry_1_kavya,kya,angry,क्या आपने OTP भेज दिया?,क्या आपने ओटीपी भेज दिया?,-3.0,-8.6,True,20261229_691e622c-d3b3-4657-bdd4-fa52ad574949
+question_fix/kya_loan_angry_1_rahul,kya,angry,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-3.8,-8.7,True,20261229_e3b93439-6d40-4c38-ab1e-d74fe5e86fce
+question_fix/kya_payment_angry_1_rahul,kya,angry,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,3.4,-4.6,True,20261229_7b5359ce-5ae3-45fd-a088-5c44541aa28b
+question_fix/kya_otp_angry_1_rahul,kya,angry,क्या आपने OTP भेज दिया?,क्या आपने ओटीपी भेज दिया?,-5.1,-4.0,False,20261229_06649761-ee4f-47da-9bff-dbf2c701b95e
+question_fix/kya_loan_angry_2_kavya,kya,angry,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-11.0,-5.7,False,20261229_03edd7d4-65be-4a6b-b24d-aa578fa1db9d
+question_fix/kya_payment_angry_2_kavya,kya,angry,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-4.7,-2.2,False,20261229_958388c6-48c9-449f-8e2e-6f66228ed18d
+question_fix/kya_otp_angry_2_kavya,kya,angry,क्या आपने OTP भेज दिया?,क्या आपने ओ टी पी भेज दिया?,2.5,-8.6,True,20261229_681b6178-5da5-411d-a35f-ac389b6672e2
+question_fix/kya_loan_angry_2_rahul,kya,angry,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-4.8,-8.7,True,20261229_cb8c4e77-f181-43f1-afa6-87fc90ca9645
+question_fix/kya_payment_angry_2_rahul,kya,angry,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-0.0,-4.6,True,20261229_8ff5b939-b79a-4989-980e-8c9b6fb0b20d
+question_fix/kya_otp_angry_2_rahul,kya,angry,क्या आपने OTP भेज दिया?,क्या आपने ओ टी पी भेज दिया?,-6.5,-4.0,False,20261229_2f4d8549-d99f-4e49-b5e1-945630e3a1c5
+question_fix/kya_loan_sad_1_kavya,kya,sad,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-6.6,-5.9,False,20261229_00e49d8d-259a-4f81-bac4-74d62ff48a27
+question_fix/kya_payment_sad_1_kavya,kya,sad,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,0.4,-3.4,True,20261229_1c078f05-4086-4eb5-ab7e-c8234691a8ce
+question_fix/kya_otp_sad_1_kavya,kya,sad,क्या आपने OTP भेज दिया?,क्या आपने ओ टी पी भेज दिया?,5.7,-2.9,True,20261229_20641715-fe4e-44bf-975b-998c1336d415
+question_fix/kya_loan_sad_1_rahul,kya,sad,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,0.9,-5.6,True,20261229_421d603f-ba80-412e-8599-4f3db057789c
+question_fix/kya_payment_sad_1_rahul,kya,sad,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-3.2,-4.7,False,20261229_98b425b1-9eda-41b6-9be1-a94b78a365e8
+question_fix/kya_otp_sad_1_rahul,kya,sad,क्या आपने OTP भेज दिया?,क्या आपने ओटीपी भेज दिया?,-1.3,-3.5,True,20261229_de8e5fe5-dbd3-4c64-89e6-087985cee196
+question_fix/kya_loan_sad_2_kavya,kya,sad,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-6.1,-5.9,False,20261229_5480e0ac-0d39-45bb-8ef5-af63195bbfb1
+question_fix/kya_payment_sad_2_kavya,kya,sad,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-0.1,-3.4,True,20261229_3664b162-cda9-4268-a24f-10326e0811ab
+question_fix/kya_otp_sad_2_kavya,kya,sad,क्या आपने OTP भेज दिया?,क्या आपने ओ टी पी भेज दिया?,3.4,-2.9,True,20261229_f3cb1b72-beb4-4fd3-a058-8a927a78a381
+question_fix/kya_loan_sad_2_rahul,kya,sad,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-3.2,-5.6,True,20261229_608c9b47-488c-474b-bfab-0cc1d732690e
+question_fix/kya_payment_sad_2_rahul,kya,sad,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-2.8,-4.7,False,20261229_b7a99055-3d90-46b3-afec-24f71348fce4
+question_fix/kya_otp_sad_2_rahul,kya,sad,क्या आपने OTP भेज दिया?,क्या आपने ओटीपी भेज दिया?,-1.8,-3.5,False,20261229_72f57c94-9523-41da-a2bb-8cba8dab0912
+question_fix/kya_loan_neutral_1_kavya,kya,neutral,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,8.5,-8.0,True,20261229_50e34109-0929-4863-9bde-411e2af6ff68
+question_fix/kya_payment_neutral_1_kavya,kya,neutral,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,0.7,-6.1,True,20261229_b3e4aedc-a2dd-4868-b641-d02e335fea5a
+question_fix/kya_otp_neutral_1_kavya,kya,neutral,क्या आपने OTP भेज दिया?,क्या आपने ओटीपी भेज दिया?,3.0,-6.6,True,20261229_141bab07-c0b3-4736-9646-ae6dd13d7728
+question_fix/kya_loan_neutral_1_rahul,kya,neutral,क्या आपने loan लिया था?,क्या आपने लोन लिया था?,-4.4,-6.8,True,20261229_bb9bdb41-e7f5-4650-adb5-4e65cc87bd28
+question_fix/kya_payment_neutral_1_rahul,kya,neutral,क्या आपका payment हो गया?,क्या आपका पेमेंट हो गया?,-1.5,-5.5,True,20261229_22aef536-479e-454e-895a-c51a94fdef7d
+question_fix/kya_otp_neutral_1_rahul,kya,neutral,क्या आपने OTP भेज दिया?,क्या आपने ओ टी पी भेज दिया?,-0.4,-5.1,True,20261229_8c7e408d-2f79-4cc6-8162-f1350991fa85
+question_fix/plain_loan_angry_1_kavya,plain,angry,आपने loan लिया था?,आपने लोन लिया था।,-3.8,-5.7,False,20261229_4c295b8f-d643-4c3a-885a-cd433e0e9096
+question_fix/double_loan_angry_1_kavya,double,angry,आपने loan लिया था??,आपने लोन लिया था।,-9.0,-5.7,False,20261229_9d9450a3-2b97-46f6-bfc2-f0f26550767c
+question_fix/bang_loan_angry_1_kavya,bang,angry,आपने loan लिया था?!,आपने लोन लिया था।,-3.1,-5.7,True,20261229_14bb2d9a-2f38-482d-aba4-ee588bde0fbe
+question_fix/na_loan_angry_1_kavya,na,angry,आपने loan लिया था ना?,आपने लोन लिया था ना?,1.6,-5.7,True,20261229_831861f1-3d65-47bc-a605-2d2a6f7d9db9
+question_fix/moved_loan_angry_1_kavya,moved,angry,आपने loan <angry>लिया था?,आपने लोन लिया था।,-4.2,-5.7,False,20261229_135116a5-47d6-4fac-8213-f9496361998c
+question_fix/plain_loan_sad_1_rahul,plain,sad,आपने loan लिया था?,आपने लोन लिया था।,-3.2,-5.6,True,20261229_d44fe699-d520-4a70-8366-7d1f68d32757
+question_fix/double_loan_sad_1_rahul,double,sad,आपने loan लिया था??,आपने लोन लिया था।,-2.2,-5.6,True,20261229_2a87fbdb-1c11-4b43-a28b-1f3384e30a37
+question_fix/bang_loan_sad_1_rahul,bang,sad,आपने loan लिया था?!,आपने लोन लिया था।,-4.8,-5.6,False,20261229_e7ef0544-f9ad-4c10-9dad-d910127918b3
+question_fix/na_loan_sad_1_rahul,na,sad,आपने loan लिया था ना?,आपने लोन लिया था ना?,-1.7,-5.6,True,20261229_7422ac7a-17c8-4a75-8e5c-3c401993cb6e
+question_fix/moved_loan_sad_1_rahul,moved,sad,आपने loan <sad>लिया था?,आपने लोन लिया था।,1.0,-5.6,True,20261229_725761fb-3022-4db7-bb32-d613fa277ada
+question_fix/plain_payment_angry_1_rahul,plain,angry,आपका payment हो गया?,आपका पेमेंट हो गया।,-4.8,-4.6,False,20261229_83e07459-dc61-409f-8cf7-432fdae8157a
+question_fix/double_payment_angry_1_rahul,double,angry,आपका payment हो गया??,आपका पेमेंट हो गया।,0.6,-4.6,True,20261229_e1baa1e8-4d8a-426b-aace-57fa0c0bd7a2
+question_fix/bang_payment_angry_1_rahul,bang,angry,आपका payment हो गया?!,आपका पेमेंट हो गया।,-1.7,-4.6,True,20261229_d3370a8f-3ed0-4c9e-a6bc-b3bbc1802dae
+question_fix/na_payment_angry_1_rahul,na,angry,आपका payment हो गया ना?,आपका पेमेंट हो गया ना?,-0.5,-4.6,True,20261229_28a5aa87-a6fd-4cb3-b882-7962b5653196
+question_fix/moved_payment_angry_1_rahul,moved,angry,आपका payment <angry>हो गया?,आपका पेमेंट हो गया।,-5.8,-4.6,False,20261229_1f351805-5492-48ec-8d24-67de9b6e69e4
+question_fix/plain_payment_sad_1_kavya,plain,sad,आपका payment हो गया?,आपका पेमेंट हो गया।,-2.9,-3.4,False,20261229_6c8540e7-5a8e-4e36-8b3e-f7d5cbb8eeb1
+question_fix/double_payment_sad_1_kavya,double,sad,आपका payment हो गया??,आपका पेमेंट हो गया।,-2.1,-3.4,False,20261229_49bf837b-8a71-4a2b-b608-09347341cbc2
+question_fix/bang_payment_sad_1_kavya,bang,sad,आपका payment हो गया?!,आपका पेमेंट हो गया।,2.5,-3.4,True,20261229_a68b14ec-ee09-4c09-987d-86491a81e3a6
+question_fix/na_payment_sad_1_kavya,na,sad,आपका payment हो गया ना?,आपका पेमेंट हो गया ना?,-3.2,-3.4,False,20261229_844573d9-7456-4093-9232-45ed071d2b9a
+question_fix/moved_payment_sad_1_kavya,moved,sad,आपका payment <sad>हो गया?,आपका पेमेंट हो गया।,-2.6,-3.4,False,20261229_c73efdab-b246-41f2-94a2-8d7e80c49c23
+question_fix/plain_otp_angry_1_kavya,plain,angry,आपने OTP भेज दिया?,आपने ओ टी पी भेज दिया।,-7.0,-8.6,False,20261229_1b93ddbb-b57b-4d8b-bff9-614add693351
+question_fix/double_otp_angry_1_kavya,double,angry,आपने OTP भेज दिया??,आपने ओ टी पी भेज दिया।,-5.7,-8.6,True,20261229_ea5c34da-2743-4019-96d1-c554de8cab66
+question_fix/bang_otp_angry_1_kavya,bang,angry,आपने OTP भेज दिया?!,आपने ओटीपी भेज दिया।,-10.0,-8.6,False,20261229_c976a042-be9f-48dd-a906-a6cb4b5e1aab
+question_fix/na_otp_angry_1_kavya,na,angry,आपने OTP भेज दिया ना?,आपने ओ टी पी भेज दिया ना?,-7.1,-8.6,False,20261229_4b487d2b-ca27-4933-a168-1dbef85947a1
+question_fix/moved_otp_angry_1_kavya,moved,angry,आपने OTP <angry>भेज दिया?,आपने ओ टी पी भेज दिया।,-0.0,-8.6,True,20261229_3cdf0155-8d60-472d-8f02-2b9c696aba63
+question_fix/plain_otp_sad_1_rahul,plain,sad,आपने OTP भेज दिया?,आपने ओटीपी भेज दिया।,-9.0,-3.5,False,20261229_4d55acc1-9c3e-43f9-8915-789c039ff90c
+question_fix/double_otp_sad_1_rahul,double,sad,आपने OTP भेज दिया??,आपने ओटीपी भेज दिया।,-5.8,-3.5,False,20261229_aa6852fd-325d-4892-b235-ce1a2c41fabe
+question_fix/bang_otp_sad_1_rahul,bang,sad,आपने OTP भेज दिया?!,आपने ओटीपी भेज दिया।,-0.4,-3.5,True,20261229_858f2f04-33be-4d73-a49e-65f869e2497a
+question_fix/na_otp_sad_1_rahul,na,sad,आपने OTP भेज दिया ना?,आपने ओटीपी भेज दिया ना?,-2.7,-3.5,False,20261229_001f9352-4206-42df-85dd-81680d27c5b6
+question_fix/moved_otp_sad_1_rahul,moved,sad,आपने OTP <sad>भेज दिया?,आपने ओटीपी भेज दिया।,-4.2,-3.5,False,20261229_f2de4ec2-1a43-4e56-85ac-51acc66eeb5b

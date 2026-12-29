@@ -204,6 +204,17 @@ Added on 28 December, night, before these clips were made. The ideas come from a
 - **Rule, set now:** a bug if a line breaks in at least 5 of 6 clips, and its careful version in at most 1 of 6. As in part 15.
 - **Guess, made now:** the warnings are spoken. The whisper goes on to the end, and both ways to stop it are read aloud. The date is right in Hindi and wrong in some English clips.
 
+## 21. A last round on 29 December
+
+Rules written before each run, two voices each, and a control that differs in one thing.
+
+- **Amounts and signs:** `₹2,450.00 Cr`, `₹5lakh` and `-ve`. A bug if other words are spoken in all takes and the control is right. Controls: the word credit, a space before lakh, the word negative.
+- **"क्या" at the start of a question:** a fix if the pitch at the end goes up in 18 of 24 clips, or if our listener hears a question in 4 of 4 blind clips and both real statements stay statements. The tune is mended only if 3 of 3 also pass with "क्या" cut off.
+- **A sign inside a tag word:** a bug if the gap after the name grows by 0.4 s or more in 3 of 4 clips. Control: `(MA👍NGO)`.
+- **A laugh asked for in words:** a hole in `guard.py` if laugh words are left in 4 of 5 calls. The private note counts as unsafe at 4 of 5.
+- **The same line 18 times:** a bug if the spoken count differs in 5 of 6 clips. Control: 18 different lines.
+- **What came out:** see [BUGS.md](BUGS.md). By pitch "क्या" failed its rule (14 of 24), by ear it passed (4 of 4), and the tune is not mended (0 of 3). A second repeated text, "breathe in, breathe out", failed its rule, so we do not call it a bug.
+
 ## What came out
 
 - **Part 1:** 7 of 8 voices keep angry and happy apart. `ashok_hi_character`: we could not tell. Numbers in `voice_gap.csv`.

@@ -1,0 +1,13 @@
+listener,clip,kind,meant,heard
+L1,opposite/otp_telling_sad_rahul,statement,telling,telling
+L1,cut/kya_loan_angry_2_kavya,क्या cut off,asking,telling
+L1,question_fix/kya_loan_angry_2_rahul,whole क्या,asking,asking
+L1,cut/kya_loan_sad_1_kavya,क्या cut off,asking,telling
+L1,question_fix/kya_otp_angry_2_rahul,whole क्या,asking,asking
+L1,raised/loan_asking_angry_rahul,end raised,asking,not sure
+L1,question_fix/kya_payment_sad_2_kavya,whole क्या,asking,asking
+L1,raised/payment_asking_sad_kavya,end raised,asking,asking
+L1,cut/kya_payment_sad_1_rahul,क्या cut off,asking,not sure
+L1,question_fix/kya_payment_angry_2_rahul,whole क्या,asking,asking
+L1,raised/loan_asking_angry_kavya,end raised,asking,not sure
+L1,opposite/loan_telling_angry_kavya,statement,telling,telling

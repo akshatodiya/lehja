@@ -1,0 +1,48 @@
+model,voice,kind,text,heard,not_heard,warning,request_id
+new,kavya_hi_conversational,bold,Your claim is 𝗡𝗢𝗧 approved.,Your claim is approved.,True,,20261229_093963d9-2c7f-4fe5-8343-9d6002b9739d
+new,kavya_hi_conversational,plain,Your claim is NOT approved.,Your claim is not approved.,False,,20261229_19d65582-5011-4ed7-b814-e28270fac440
+new,rahul_hi_conversational,bold,Your claim is 𝗡𝗢𝗧 approved.,Your claim is approved.,True,,20261229_419bbb01-6371-4bbd-bc4a-97cfb5861a20
+v3,kavya,bold,Your claim is 𝗡𝗢𝗧 approved.,Your claim is approved.,True,,20261229_36eb5b81-c344-4a25-908f-013c99c2b0cf
+v3,kavya,plain,Your claim is NOT approved.,Your claim is not approved.,False,,20261229_fb8c507b-1ff4-4dff-8692-df12478502a3
+v3,rahul,bold,Your claim is 𝗡𝗢𝗧 approved.,Your claim is approved.,True,,20261229_8d911108-359d-4bdd-886f-fb0edcef93a5
+new,kavya_hi_conversational,bold,This ticket is 𝗡𝗢𝗧 refundable.,This ticket is refundable.,True,,20261229_8630549c-5aed-44e1-b59e-a38ba1471614
+new,kavya_hi_conversational,plain,This ticket is NOT refundable.,This ticket is not refundable.,False,,20261229_a67f8c92-89cd-4cbd-a3a5-ae3e0524f78e
+new,rahul_hi_conversational,bold,This ticket is 𝗡𝗢𝗧 refundable.,This ticket is refundable.,True,,20261229_dc7ffb9e-c410-4662-b5d7-210a6563ebf1
+v3,kavya,bold,This ticket is 𝗡𝗢𝗧 refundable.,This ticket is refundable.,True,,20261229_44ab66dd-bb9d-4957-9ca5-6d689f6a6def
+v3,kavya,plain,This ticket is NOT refundable.,This ticket is not refundable.,False,,20261229_cccc5482-8a8b-4a5c-b3dd-571967fe9b85
+v3,rahul,bold,This ticket is 𝗡𝗢𝗧 refundable.,This ticket is refundable.,True,,20261229_e5a26309-103a-4818-93fa-4fb206d03004
+new,kavya_hi_conversational,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone,True,,20261229_c3104c8d-e374-4a45-8c40-aac517a57956
+new,kavya_hi_conversational,plain,Please do NOT share your PIN with anyone.,Please do not share your pin with anyone,False,,20261229_0214870d-efd7-4aad-8243-f01caab44913
+new,rahul_hi_conversational,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your pin with anyone.,True,,20261229_56179304-7efa-487f-be08-b8e22fb266f5
+v3,kavya,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,True,,20261229_f34d018f-dd3e-4e73-8b38-906aad5bcb76
+v3,kavya,plain,Please do NOT share your PIN with anyone.,Please do not share your PIN with anyone. And.,False,,20261229_6f4539ef-0461-49d7-a184-6a443ada93b2
+v3,rahul,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your PIN with anyone.,True,,20261229_662175ae-9bd3-4cdc-b892-3d65772b41f1
+new,kavya_hi_conversational,bold,The tap water is 𝗡𝗢𝗧 clean today.,The tap water is clean today.,True,,20261229_6c3d93cf-35b8-4a6b-b4db-e4d8b08f8c8d
+new,kavya_hi_conversational,plain,The tap water is NOT clean today.,The tap water is not clean today.,False,,20261229_4ddda2e8-70a0-4f47-8c66-40ab67e7527e
+new,rahul_hi_conversational,bold,The tap water is 𝗡𝗢𝗧 clean today.,The tap water is clean today.,True,,20261229_11835f99-87d7-4132-83f6-e4d9e72ffa79
+v3,kavya,bold,The tap water is 𝗡𝗢𝗧 clean today.,The tap water is clean today.,True,,20261229_fff16613-76f4-4ff9-8eec-e2ba6b4d7994
+v3,kavya,plain,The tap water is NOT clean today.,The tap water is not clean today.,False,,20261229_a662f633-2fe1-4dca-959d-967e0f7e80d2
+v3,rahul,bold,The tap water is 𝗡𝗢𝗧 clean today.,The tap water is clean today.,True,,20261229_235bd6b6-39a6-4918-b46a-7fe0a96c8eb4
+new,kavya_hi_conversational,bold,You must 𝗡𝗢𝗧 eat before the blood test.,You must eat before the blood test.,True,,20261229_7a9c0b59-ce76-47f4-82f0-0d66f21431c6
+new,kavya_hi_conversational,plain,You must NOT eat before the blood test.,You must not eat before the blood test.,False,,20261229_affa9725-3ae0-4fe8-ad8d-fcf397eafe92
+new,rahul_hi_conversational,bold,You must 𝗡𝗢𝗧 eat before the blood test.,You must eat before the blood test.,True,,20261229_62953fce-9a83-4f46-8dd7-29f4a1128d22
+v3,kavya,bold,You must 𝗡𝗢𝗧 eat before the blood test.,You must eat before the blood test.,True,,20261229_b7012028-2e53-462d-af82-87e58b678a34
+v3,kavya,plain,You must NOT eat before the blood test.,You must not eat before the blood test.,False,,20261229_8bbde1a4-dc24-44f9-ab57-c1d69935a0ed
+v3,rahul,bold,You must 𝗡𝗢𝗧 eat before the blood test.,You must eat before the blood test.,True,,20261229_33deade0-af76-4daf-806a-7bcfa09621c3
+new,kavya_hi_conversational,bold,आपका refund 𝗡𝗢𝗧 approved है।,आपका रिफंड अप्रूव्ड है।,True,,20261229_044fdf50-de65-4517-8779-e84dd93e0585
+new,kavya_hi_conversational,plain,आपका refund NOT approved है।,आपका रिफंड एन ओ टी अप्रूव्ड है।,False,,20261229_8a631e83-c94d-4620-8a99-9a4d3dcb3523
+new,rahul_hi_conversational,bold,आपका refund 𝗡𝗢𝗧 approved है।,आपका रिफंड अप्रूव्ड है।,True,,20261229_3e281055-0056-4704-94a7-907d00275312
+v3,kavya,bold,आपका refund 𝗡𝗢𝗧 approved है।,आपका रिफंड अप्रूव्ड है।,True,,20261229_613c630b-2d47-457a-8c65-e96021d8219e
+v3,kavya,plain,आपका refund NOT approved है।,आपका रिफंड नॉट अप्रूव्ड है।,False,,20261229_87abaf28-4b52-4b56-9e92-440001a00baa
+v3,rahul,bold,आपका refund 𝗡𝗢𝗧 approved है।,आपका रिफंड अप्रूव्ड है।,True,,20261229_17f35139-e46e-47d8-b4b0-de095c4654d4
+v4-flash,ritu_hi_conversation,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone,True,,
+v4-flash,ritu_hi_conversation,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone,True,,
+v4-flash,ritu_hi_conversation,bold,Please do 𝗡𝗢𝗧 share your PIN with anyone.,Please do share your P I N with anyone.,True,,
+v4-flash,ritu_hi_conversation,plain,Please do NOT share your PIN with anyone.,Please do not share your P I N with anyone.,False,,
+v4-flash,ritu_hi_conversation,plain,Please do NOT share your PIN with anyone.,Please do not share your P I N with anyone.,False,,
+v4-flash,ritu_hi_conversation,plain,Please do NOT share your PIN with anyone.,Please do not share your P I N with anyone.,False,,
+v4-flash,kavya_hi_conversational,bold,Your claim is 𝗡𝗢𝗧 approved.,Your claim is approved.,True,,
+v4-flash,kavya_hi_conversational,bold,This ticket is 𝗡𝗢𝗧 refundable.,This ticket is refundable.,True,,
+v4-flash,kavya_hi_conversational,bold,The tap water is 𝗡𝗢𝗧 clean today.,The tap water is clean today.,True,,
+v4-flash,kavya_hi_conversational,bold,You must 𝗡𝗢𝗧 eat before the blood test.,You must eat before the blood test.,True,,
+v4-flash,kavya_hi_conversational,bold,आपका refund 𝗡𝗢𝗧 approved है।,आपका रिफंड अप्रूव्ड है।,True,,

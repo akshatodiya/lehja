@@ -1,0 +1,19 @@
+clip,voice,text,heard,heard_as_digits,lakh_or_crore_is_there,warning,request_id
+l5_kavya,kavya_hi_conversational,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,आपको ₹5 तक का लोन मिल सकता है।,False,,20261229_a7d15f12-c3ff-47bd-9f5f-47c6f415d750
+l5_rahul,rahul_hi_conversational,आपको ₹5lakh तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,आपको 5 रुपये तक का लोन मिल सकता है।,False,,20261229_f24ab101-efd4-4f6d-9e4c-a92b2f5956ff
+l6_ashok,ashok_hi_character,आपका बकाया ₹2lakh है।,आपका बकाया दो रुपये है।,आपका बकाया 2 रुपये है।,False,,20261229_c657169b-e969-4535-9c4a-cf8e255e98a9
+l7_rahul,rahul_hi_conversational,आपको ₹5crore तक का loan मिल सकता है।,आपको पाँच रुपये तक का लोन मिल सकता है।,आपको 5 रुपये तक का लोन मिल सकता है।,False,,20261229_162dde94-ed05-406f-8e7e-715108ddbf38
+l3_rahul,rahul_hi_conversational,आपको ₹5Cr तक का loan मिल सकता है।,आपको पाँच रुपये सी आर तक का लोन मिल सकता है।,आपको ₹5 सी आर तक का लोन मिल सकता है।,False,,20261229_3411987c-8bf8-4d1c-8abf-441612f15cf2
+l3_kavya,kavya_hi_conversational,आपको ₹5Cr तक का loan मिल सकता है।,आपको पाँच रुपये के आर तक का लोन मिल सकता है।,आपको ₹5 केआर तक का लोन मिल सकता है।,False,,20261229_a1add892-bfa2-448e-bd2c-bdb627efa939
+l3_ashok,ashok_hi_character,आपको ₹5Cr तक का loan मिल सकता है।,आपको पाँच रुपये सी आर तक का लोन मिल सकता है।,आपको 5 रुपये सी आर तक का लोन मिल सकता है।,False,,20261229_8535df20-547f-4057-ba6b-4d3a910e05cb
+l4_kavya,kavya_hi_conversational,आपका loan ₹1.5Cr का है।,आपका लोन एक दशमलव पाँच रुपये सी आर का है।,आपका लोन 1.5 रुपये सी.आर. का है।,False,,20261229_04264ed8-e8fd-4dd8-a66f-751750dd1fa7
+b4_kavya,kavya_hi_conversational,आपका loan ₹2.5L का है।,आपका लोन दो दशमलव पाँच रुपये एल का है।,आपका लोन 2.5 रुपये एल का है।,False,,20261229_b76d8a84-0dec-4137-96c4-5b2e2f6577d9
+l1_rahul,rahul_hi_conversational,आपका loan ₹2.5L का है।,आपका लोन दो दशमलव पाँच रुपये एल का है।,आपका लोन 2.5 रुपये एल का है।,False,,20261229_e5c28ada-16d1-4b6e-b159-0a3af645be21
+l2_kavya,kavya_hi_conversational,आपको ₹5L तक का loan मिल सकता है।,आपको पाँच रुपये एल तक का लोन मिल सकता है।,आपको ₹5 एल तक का लोन मिल सकता है।,False,,20261229_6bb20cc3-5730-414f-a429-b92512ce0d5d
+l2_rahul,rahul_hi_conversational,आपको ₹5L तक का loan मिल सकता है।,आपको पाँच रुपये एल तक का लोन मिल सकता है।,आपको 5 रुपये एल तक का लोन मिल सकता है।,False,,20261229_6b82a0ac-6b4d-4c0d-ad90-9314be92d15b
+l2s_kavya,kavya_hi_conversational,आपको ₹5 L तक का loan मिल सकता है।,आपको पाँच रुपये एल तक का लोन मिल सकता है।,आपको ₹5 एल तक का लोन मिल सकता है।,False,,20261229_2f0a56d4-5f6a-476a-b28f-c276981bc625
+l2c_rahul,rahul_hi_conversational,आपको ₹5 lakh तक का loan मिल सकता है।,आपको पाँच लाख रुपये तक का लोन मिल सकता है।,"आपको 5,00,000 रुपये तक का लोन मिल सकता है।",True,,20261229_410092c6-8b3c-43cd-be48-174f111c945f
+l3s_ashok,ashok_hi_character,आपको ₹5 crore तक का loan मिल सकता है।,आपको पाँच करोड़ रुपये तक का लोन मिल सकता है।,आपको 5 करोड़ रुपये तक का लोन मिल सकता है।,True,,20261229_ab2f4647-96c1-4c25-92d2-0a76d815e4f4
+l3s_rahul,rahul_hi_conversational,आपको ₹5 Cr तक का loan मिल सकता है।,आपको पाँच करोड़ रुपये तक का लोन मिल सकता है।,आपको 5 करोड़ रुपये तक का लोन मिल सकता है।,True,,20261229_7fe7222d-a307-4ba8-9c56-c22e198be807
+b3_kavya,kavya_hi_conversational,आपका loan ₹1.5 Cr का है।,आपका लोन एक दशमलव पाँच करोड़ रुपये का है।,आपका लोन 1.5 करोड़ रुपये का है।,True,,20261229_a053b394-0506-4c57-bf8d-3c6fcc9f15fa
+b2_kavya,kavya_hi_conversational,आपका loan ₹1.25 लाख का है।,आपका लोन एक दशमलव दो पाँच लाख रुपये का है।,आपका लोन 1.25 लाख रुपये का है।,True,,20261229_98f67235-0783-4f8b-9b3b-6806591055c1

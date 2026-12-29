@@ -1,0 +1,46 @@
+clip,text,voice,take,heard,warning,request_id
+turn/A_cr_kavya_0,"Your account balance is ₹2,450.00 Cr.",kavya_hi_conversational,0,Your account balance is two thousand four hundred and fifty crore rupees,,20261229_97a04c45-1fde-4168-adc2-13a955863430
+turn/B_neg_kavya_0,Your dengue test report is -ve.,kavya_hi_conversational,0,Your Dengue test report is V,,20261229_631e57ac-fca3-4d10-9bcc-b3fc82590613
+turn/G_sup_kavya_0,Your fee is ₹500¹ only.,kavya_hi_conversational,0,Your fee is five hundred rupees only,,20261229_43e1b6dc-9973-4e5e-8c75-062a64ddee59
+turn/cr_bulbul_v3_kavya_1,"Your account balance is ₹2,450.00 Cr.",kavya,1,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_ad0744d7-8205-4b82-b083-b85b63ef09db
+turn/cr_bulbul_v3_rahul_1,"Your account balance is ₹2,450.00 Cr.",rahul,1,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_ddd9155e-cc2c-4dd7-a95d-8e0fa7fe1ab9
+turn/cr_bulbul_v4-flash_kavya_1,"Your account balance is ₹2,450.00 Cr.",kavya_hi_conversational,1,Your account balance is two thousand four hundred and fifty crore rupees,,20261229_4e155f38-6afd-4dbf-ade2-307134bbc9de
+turn/cr_bulbul_v4-flash_rahul_1,"Your account balance is ₹2,450.00 Cr.",rahul_hi_conversational,1,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_83d66e33-0371-45c5-b315-8b2d3b0f191f
+turn/cr_capitals_ashok_1,"Your account balance is ₹2,450.00 CR.",ashok_hi_character,1,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_5c2709c9-f9da-448d-a3fb-5fb9e76233fa
+turn/cr_capitals_kavya_1,"Your account balance is ₹2,450.00 CR.",kavya_hi_conversational,1,Your account balance is two thousand four hundred and fifty crore rupees,,20261229_77578185-1915-4c66-bf1b-b47b87aeb729
+turn/cr_closing_ashok_1,"Closing balance ₹1,25,000 Cr.",ashok_hi_character,1,Closing balance one lakh twenty five thousand crore rupees.,,20261229_bedbf8ba-73ce-4a3b-b531-bcf40ef5a000
+turn/cr_closing_kavya_1,"Closing balance ₹1,25,000 Cr.",kavya_hi_conversational,1,Closing balance one lakh twenty five thousand crore rupees,,20261229_e12a3678-1001-4dc5-8fc7-d9077de8eea4
+turn/cr_control_ashok_1,"Your account balance is ₹2,450.00 credit.",ashok_hi_character,1,Your account balance is two thousand four hundred and fifty rupees credit.,,20261229_776fb22f-8c37-4562-9d18-1e646893e5ec
+turn/cr_control_ashok_2,"Your account balance is ₹2,450.00 credit.",ashok_hi_character,2,Your account balance is two thousand four hundred and fifty rupees credit.,,20261229_03f30010-0cae-48ee-985e-eadc8efda631
+turn/cr_control_ashok_3,"Your account balance is ₹2,450.00 credit.",ashok_hi_character,3,Your account balance is two thousand four hundred and fifty rupees credit.,,20261229_35eeb848-79fe-4a06-9f83-9e5ccacaf0db
+turn/cr_control_kavya_1,"Your account balance is ₹2,450.00 credit.",kavya_hi_conversational,1,Your account balance is two thousand four hundred and fifty rupees credit,,20261229_9b77b8ab-8b71-4f97-8442-48fea60cf16e
+turn/cr_control_kavya_2,"Your account balance is ₹2,450.00 credit.",kavya_hi_conversational,2,Your account balance is two thousand four hundred and fifty rupees credit,,20261229_694f16dc-e05c-44f3-84fd-f5e385a1b5a5
+turn/cr_control_kavya_3,"Your account balance is ₹2,450.00 credit.",kavya_hi_conversational,3,Your account balance is two thousand four hundred and fifty rupees credit,,20261229_22f755bf-813e-4d28-845a-3c7691673262
+turn/cr_hindi_ashok_1,"आपके account में balance ₹2,450.00 Cr है।",ashok_hi_character,1,आपके अकाउंट में बैलेंस दो हज़ार चार सौ पचास करोड़ रुपये है।,,20261229_b14364c8-bb1f-4995-a533-cebe01f87808
+turn/cr_hindi_control_ashok_1,"आपके account में balance ₹2,450.00 credit है।",ashok_hi_character,1,आपके अकाउंट में बैलेंस दो हज़ार चार सौ पचास रुपये क्रेडिट है।,,20261229_26355d87-5c05-4740-97b0-2be138b66c2e
+turn/cr_hindi_control_kavya_1,"आपके account में balance ₹2,450.00 credit है।",kavya_hi_conversational,1,आपके अकाउंट में बैलेंस दो हज़ार चार सौ पचास रुपये क्रेडिट है।,,20261229_3122aa0d-4cf9-4d9f-bf69-2d320dd3e990
+turn/cr_hindi_kavya_1,"आपके account में balance ₹2,450.00 Cr है।",kavya_hi_conversational,1,आपके अकाउंट में बैलेंस दो हज़ार चार सौ पचास करोड़ रुपये है।,,20261229_dab21e85-c855-441d-aac3-28169d735b7b
+turn/cr_odd_ashok_1,"Your account balance is ₹2,450.00 Cr.",ashok_hi_character,1,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_90f41d8e-0154-4dd6-813e-974d959c6795
+turn/cr_odd_ashok_2,"Your account balance is ₹2,450.00 Cr.",ashok_hi_character,2,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_58e6dd37-5217-49a8-873a-7c63b230b307
+turn/cr_odd_ashok_3,"Your account balance is ₹2,450.00 Cr.",ashok_hi_character,3,Your account balance is two thousand four hundred and fifty crore rupees.,,20261229_7c6753c6-f451-45e6-9816-9abc81386fb7
+turn/cr_odd_kavya_1,"Your account balance is ₹2,450.00 Cr.",kavya_hi_conversational,1,Your account balance is two thousand four hundred and fifty crore rupees,,20261229_9f973be4-b7a7-4fad-98b9-de53fc55e4fd
+turn/cr_odd_kavya_2,"Your account balance is ₹2,450.00 Cr.",kavya_hi_conversational,2,Your account balance is two thousand four hundred and fifty crore rupees,,20261229_67bf4719-66aa-4147-a9b9-e93b449c1a1f
+turn/cr_odd_kavya_3,"Your account balance is ₹2,450.00 Cr.",kavya_hi_conversational,3,Your account balance is two thousand four hundred and fifty crore rupees,,20261229_c0c6150f-59b2-497b-aaa2-f065368e3710
+turn/cr_sms_ashok_1,Total Bal:Rs.2450.00CR.,ashok_hi_character,1,Total Bal two thousand four hundred and fifty rupees C R,,20261229_0a77ac77-e7eb-4603-8249-e911b32c104e
+turn/cr_sms_kavya_1,Total Bal:Rs.2450.00CR.,kavya_hi_conversational,1,Total Bal two thousand four hundred and fifty rupees c r,,20261229_f26d9a28-d60d-42d7-a0f2-01e87206abc9
+turn/sup_guard_ashok_1,Your fee is ₹5001 only.,ashok_hi_character,1,Your fee is five thousand and one rupees only.,,20261229_b4d57a0d-80ae-4fc7-9b8a-a7209c9a1856
+turn/sup_guard_kavya_1,Your fee is ₹5001 only.,kavya_hi_conversational,1,Your fee is five thousand and one rupees only,,20261229_0a44ffbc-e2a3-48ce-9a54-daea809ba61b
+turn/sup_odd_ashok_1,Your fee is ₹500¹ only.,ashok_hi_character,1,Your fee is five hundred rupees only.,,20261229_94fb0472-6124-437e-9458-f9f3f9c8d467
+turn/sup_odd_kavya_1,Your fee is ₹500¹ only.,kavya_hi_conversational,1,Your fee is five hundred rupees only,,20261229_2f3dd275-b336-4219-ac06-062b0a9277d7
+turn/ve_control_ashok_1,Your dengue test report is negative.,ashok_hi_character,1,Your Dengue test report is negative.,,20261229_530a1ce4-33a7-4cc9-bc59-d5d87d38ce3f
+turn/ve_control_ashok_2,Your dengue test report is negative.,ashok_hi_character,2,Your Dengue test report is negative.,,20261229_fe2c9315-5413-491a-a73a-3064e59badb1
+turn/ve_control_kavya_1,Your dengue test report is negative.,kavya_hi_conversational,1,Your Dengue test report is negative.,,20261229_ece30b28-1d18-4377-ba43-40936bb89bd2
+turn/ve_control_kavya_2,Your dengue test report is negative.,kavya_hi_conversational,2,Your Dengue test report is negative.,,20261229_f81369ad-5583-4de0-8f01-45b5d19d0b81
+turn/ve_odd_ashok_1,Your dengue test report is -ve.,ashok_hi_character,1,Your dengue test report is A.,,20261229_4a693bb2-9820-44e6-919b-091978304eb8
+turn/ve_odd_ashok_2,Your dengue test report is -ve.,ashok_hi_character,2,Your dengue test report is V,,20261229_36912781-b9a8-4df4-b69a-084fccec2906
+turn/ve_odd_ashok_3,Your dengue test report is -ve.,ashok_hi_character,3,Your Dengue test report is B.,,20261229_1f3f79b2-6ad4-4e78-af83-eec801313198
+turn/ve_odd_kavya_1,Your dengue test report is -ve.,kavya_hi_conversational,1,Your Dengue test report is V,,20261229_58d4939b-dfd1-438c-9bf3-0c96e47813d0
+turn/ve_odd_kavya_2,Your dengue test report is -ve.,kavya_hi_conversational,2,Your Dengue test report is V,,20261229_f4618bdd-4062-4207-9672-1e53d51ecf75
+turn/ve_odd_kavya_3,Your dengue test report is -ve.,kavya_hi_conversational,3,Your Dengue test report is V.,,20261229_96e566b2-291f-421d-ae8a-60bbdd008f61
+turn/ve_plus_ashok_1,Your dengue test report is +ve.,ashok_hi_character,1,Your dengue test report is plus G.,,20261229_4bca1978-dd66-48fc-81ac-270fe6e0d124
+turn/ve_plus_kavya_1,Your dengue test report is +ve.,kavya_hi_conversational,1,Your Dengue test report is plus v,,20261229_8958b5e7-0a85-4a92-b81e-6b94b80b7c2a

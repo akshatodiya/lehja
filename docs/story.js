@@ -92,7 +92,8 @@ $("#try form").onsubmit = async event => {
 choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $("#lost .heard").textContent = `“${c.said}”`; })(EX.lost[0]);
 choices($("#marks"), EX.asked, "the line", c => c.label, "en", c => { $("#asks mark").textContent = c.tag; $("#asks .heard").textContent = `“${c.meaning}”`; })(EX.asked[0]);
 choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
-choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);
+choices($("#amounts"), EX.amounts, "the line", c => c.text, "hi", c => { $("#money .said").textContent = "You hear: " + c.said; })(EX.amounts[0]);
+choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $("#slips~.said").textContent = "You hear: " + c.said; })(EX.slips[0]);
 
 // The held note, from longest_hold() in harness.py: 4.8 s within one semitone
 const seconds = EX.stuck[0].seconds;

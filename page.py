@@ -128,6 +128,11 @@ def main():
     asked, told = tune[tune["means"] == "asking"], tune[tune["means"] == "telling"]
     orders, calm_ask = tune[tune["kind"] == "order"], asked["feeling"] == "neutral"
     asked_right = asked["heard"] == "asking"
+    kya = pd.read_csv("data/answers_question_fix.csv").assign(right=lambda t: t["heard"] == t["meant"]).groupby("kind")["right"].agg(["sum", "size"])
+    amounts = pd.read_csv("data/credit.csv")
+    amounts = amounts[amounts["text"].str.contains(r"00 C[Rr]|000 Cr", regex=True)].assign(crore=lambda t: t["heard"].str.contains("crore|करोड़"), public=lambda t: t["clip"].str.contains("bulbul"))
+    lakh = pd.read_csv("data/lakh.csv")
+    lakh = lakh[lakh["text"].str.contains(r"\dlakh|\dcrore", regex=True)]
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     old = pd.read_csv("data/compare.csv").set_index(["line", "kind"])[["new", "v4-flash", "v3"]]
     tens = pd.read_csv("data/languages.csv")
@@ -191,6 +196,9 @@ def main():
         "asked_calm": int(calm_ask.sum()), "asked_calm_right": int((asked_right & calm_ask).sum()), "asked_felt": int((~calm_ask).sum()), "asked_felt_right": int((asked_right & ~calm_ask).sum()),
         "paid": int(asked["text"].str.contains("payment").sum()), "paid_right": int((asked_right & asked["text"].str.contains("payment")).sum()),
         "orders": len(orders), "orders_right": int((orders["heard"] == orders["means"]).sum()),
+        "kya": int(kya.loc["whole क्या", "size"]), "kya_heard": int(kya.loc["whole क्या", "sum"]), "kya_cut": int(kya.loc["क्या cut off", "size"]), "kya_cut_heard": int(kya.loc["क्या cut off", "sum"]),
+        "crore": int((~amounts["public"]).sum()), "crore_said": int((amounts["crore"] & ~amounts["public"]).sum()), "crore_public": int(amounts["public"].sum()), "crore_public_said": int((amounts["crore"] & amounts["public"]).sum()),
+        "lakh": len(lakh), "lakh_lost": int((~lakh["lakh_or_crore_is_there"]).sum()),
         "slips": len(slips), "slips_broke": int(slips["broke"].sum()),
         "again": len(again), "again_same": int((again["heard"] == again["heard_first"]).sum()),
         "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
@@ -242,6 +250,10 @@ def main():
     examples["asked"] = [{**sound(f"opposite/loan_asking_{feeling}_kavya", f"r{n}"), "tag": tag, "label": label, "meaning": {"asking": "Did you take a loan?", "telling": "You took a loan."}[told_by[f"opposite/loan_asking_{feeling}_kavya"]]}
                          for n, (feeling, tag, label) in enumerate((("neutral", "", "No feeling"), ("angry", "<angry>", "Angry")), 1)]
     examples["word"] = [{**sound(f"one_word/rahul_{feeling}", f"w{n}"), "asked": feeling} for n, feeling in enumerate(("happy", "sad", "angry", "confused", "neutral"), 1)]
+    examples["amounts"] = [{**sound(f"amounts/{clip}", f"amount{n}"), "text": text, "said": said} for n, (clip, text, said) in enumerate((
+        ("cr_odd_kavya_1", "Your account balance is ₹2,450.00 Cr.", "Your account balance is two thousand four hundred and fifty crore rupees."),
+        ("l5_rahul", "आपको ₹5lakh तक का loan मिल सकता है।", "You can get a loan of up to five rupees."),
+        ("ve_odd_kavya_1", "Your dengue test report is -ve.", "Your dengue test report is V.")), 1)]
     examples["slips"] = [{**sound(f"odd_text/{line}_odd_rahul_1", f"x{n}"), "text": odd.set_index("clip")["text"][f"odd_text/{line}_odd_rahul_1"], "said": said}
                          for n, (line, said) in enumerate({"heart": "I less than three you so much.", "neutral_tag": "Less than neutral greater than, the car is outside the house.",
                                                            "time_range": "The shop is open ten thirty, six forty-five.", "look-alike_letters": "Your code is 47."}.items(), 1)]

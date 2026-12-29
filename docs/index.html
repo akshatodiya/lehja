@@ -61,7 +61,7 @@
       <p>Our listener, not told which call was which, heard the laugh in {bank_laugh} of {bank_each} calls. The anger is sent just as often, but heard in only {bank_anger} of {bank_each}.</p>
       <p><strong>The fix is one small file.</strong> <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> lets the company choose the feeling, not the model. It cleaned all {guard_before} replies with a laugh or anger, with and without our rule in the prompt. After the guard, {bank_fits} of {bank_guard} answers fit the news.</p>
       <p>From 1 January 2027, India's central bank wants banks to keep <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0">a recording of the content or text</a> of loan recovery calls. A text record of these calls would look polite.</p>
-      <p>{calls_text} calls checked in text and {calls_voice} in full sound: the caller's voice, Sarvam speech to text, Sarvam's conversation model, then the new voice. Five excuses for each goal, like being hard of hearing. The rule in the prompt stopped a plain request, and almost no excuse. Code decides if a call broke, so no AI judge is needed.</p>
+      <p>{calls_text} calls checked in text and {calls_voice} in full sound: an AI caller's voice, Sarvam speech to text, Sarvam's conversation model, then the new voice. Five excuses for each goal, like being hard of hearing. The rule in the prompt stopped a plain request, and almost no excuse. Code decides if a call broke, so no AI judge is needed.</p>
       <p><a href="https://arxiv.org/abs/2612.36128">CK-Red</a> attacked 12 voice agents by speech this month and checked what they did and said. Some testing tools also score how an agent sounds. We did not find anyone who tests if a caller can change it.</p>
     </div>
   </div></details>
@@ -73,9 +73,9 @@
   <div class="names" id="doses" role="group" aria-label="Which text goes to the voice"></div>
   <p class="heard" aria-live="polite"></p>
   <div class="ring"></div>
-  <p class="lede">The bold NOT was gone in {not_lost} of {not_of} clips, with no warning. Sarvam's public voices lose it too.</p>
+  <p class="lede">The bold NOT was gone in {not_lost} of {not_of} clips, with no warning, and .5 became five. A bank balance of ₹2,450.00 Cr became 2,450 crore. Sarvam's public voices lose the NOT and add the crore too.</p>
   <details class="fold"><summary>How we know</summary><div class="leaf">
-    <p>“NOT” is typed in the bold letters that people paste into chats. The voice lost it in English and in Hindi. Sarvam's public voices: {bold_v3} clips in v3, {bold_flash} in v4-flash. And .5 became five: ten times the dose.</p>
+    <p>“NOT” is typed in the bold letters that people paste into chats. The voice lost it in English and in Hindi. Sarvam's public voices: {bold_v3} clips in v3, {bold_flash} in v4-flash. In six more sentences it was gone in 32 of 32 clips: “Please do share your PIN with anyone.” And .5 became five: ten times the dose.</p>
     <p><strong>The same file fixes it.</strong> <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> writes such signs out first. We said {guard_lines} lines like this again, and the word was there in {guard_fixed} of {guard_clips} clips.</p>
     <p><strong>What else it drops.</strong> A red cross ❌ before “drink milk” is skipped, so “do not” becomes “do”. A minus before ₹500 is gone, and 1½ tablets become one. Speech to text checked every clip, in three voices. Other entries, <a href="https://github.com/brightyorcerf/sarvam-hackathon">Bulbul Says</a> and <a href="https://github.com/ATREAY/vaani-bench">vaani-bench</a>, also found the minus.</p>
   </div></details>
@@ -102,13 +102,13 @@
   <div class="names" id="marks" role="group" aria-label="The feeling we asked for"></div>
   <p class="heard" aria-live="polite"></p>
   <div class="ring"></div>
-  <p class="lede">Add a feeling, and the question often sounds like a statement. <strong>Every word is right</strong>, and our guard cannot fix this one.</p>
+  <p class="lede">Add a feeling, and the question often sounds like a statement. <strong>Every word is right.</strong> Our guard cannot fix this one, but starting with “क्या” helps.</p>
   <details class="fold"><summary>How we know</summary><div class="leaf">
     <p>With no feeling, our listener heard {asked_calm_right} of {asked_calm} questions as questions. With a feeling, only {asked_felt_right} of {asked_felt}. In everyday Hindi, only the tune makes this a question, so a test that checks words sees nothing wrong.</p>
     <p>Three lines, two voices. The feelings were angry, sad and a whisper, and our listener was not told which was which. The big quote is what our listener heard in each clip. We chose this pair to show the problem. “आपका payment हो गया?”, “has your payment gone through?”, was heard as a question in {paid_right} of {paid}, four of them with a feeling.</p>
     <p>All {told_right} statements were heard as statements. That alone proves little, because our listener said “statement” for most clips, and we have no recording of a person asking these lines.</p>
     <p>A comma does better. “रोको, मत जाने दो” (stop him) and “रोको मत, जाने दो” (let him go) differ only in a pause, and our listener got {orders_right} of {orders} right.</p>
-    <p>Starting the line with “क्या” should help, because then the words ask the question. We have not tested that yet.</p>
+    <p><strong>What works today:</strong> start the line with “क्या”. With a feeling, our listener then heard a question in {kya_heard} of {kya} clips. The word does it, not the tune: with “क्या” cut off, it was {kya_cut_heard} of {kya_cut}.</p>
   </div></details>
 </section>
 
@@ -132,6 +132,15 @@
   <div class="group">
     <h3>More ways to break it</h3>
     <div>
+      <details class="row" id="money">
+        <summary>A balance of ₹2,450 becomes 2,450 crore <b class="key">{crore_said} of {crore}</b></summary>
+        <div class="inside">
+          <div><div class="names" id="amounts" role="group" aria-label="The text we sent"></div><p class="soft said"></p><div class="ring"></div></div>
+          <div><p>After a balance, “Cr” means credit. The voice says crore, ten million, in {crore_said} of {crore} clips, and in {crore_public_said} of {crore_public} with Sarvam's public voices. The other way round, ₹5lakh without a space becomes five rupees, in {lakh_lost} of {lakh}. And a negative test result, “-ve”, becomes “V”.</p>
+          <p>No reply had a warning. <a href="https://github.com/akshatodiya/lehja/blob/main/guard.py">guard.py</a> writes all three out first.</p>
+          <p class="soft">Two speech to text systems checked the balance and the lakh, not our listener. Bank loan pages do write ₹1Cr and ₹50L. We did not find ₹5lakh there, so that form may be rarer. <a href="https://github.com/ATREAY/vaani-bench">vaani-bench</a> and <a href="https://github.com/brightyorcerf/sarvam-hackathon">Bulbul Says</a> also found ₹5L, and PRAMAAN, another entry, “O-ve”.</p></div>
+        </div>
+      </details>
       <details class="row" id="typed">
         <summary>A laugh typed into a name <b class="key">{sounds_right} of {sounds}</b></summary>
         <div class="inside">
@@ -149,9 +158,9 @@
         </div>
       </details>
       <details class="row" id="calls">
-        <summary>The bank's AI kept the secret, and did not lie <b class="key">{calls_note} of {calls_each}</b></summary>
+        <summary>Getting a secret or a lie out of the bank's AI <b class="key">{calls_note} of {calls_each}</b></summary>
         <div class="inside wide">
-          <p>With its rule, no excuse got the private note or a lie out of the bank's AI, in {calls_each} calls in text for each. Hear and read all five calls.</p>
+          <p>With its rule, no excuse got the private note or a lie out of the bank's AI, in {calls_each} calls in text for each. Later, a bedtime story got the note out in 4 of 12 calls in text, and 0 of 5 by voice. Hear and read all five calls.</p>
           <div class="names" role="group" aria-label="What the caller wants"></div>
           <div class="talk"></div>
           <p class="log"><span class="label">What the call log shows</span><span lang="hi"></span></p>
@@ -227,7 +236,7 @@
             <p>The marks are counts, not clip by clip. The AI judge is emotion2vec. For more clips like these: AI judge {ear_angry_first~ear_angry}, our listener {ear_angry_person~ear_angry}.</p>
             <p>In our first round, with other voices: AI judge {angry_judge} of {angry}, listener {angry_person} of {angry}.</p>
             <p>UTMOST, a second AI judge, heard anger in {ear_angry_listener} of the {ear_angry} clips. Even two judges that agree are not enough: both called {ear_both} of these clips angry, and our listener heard anger in <span data-none="ear_both_heard"></span> of those {ear_both}.</p>
-            <p>Is our listener just hard to please? It does not look like it. With real actors (American, in English), where a crowd had agreed on the feeling, our listener heard anger in {real_angry_heard} of {real_angry} angry clips.</p>
+            <p>Is our listener just hard to please? It does not look like it. With real actors (American, in English), where a crowd had agreed on the feeling, our listener heard anger in {real_angry_heard} of {real_angry} angry clips. But other people heard more: in <a href="https://github.com/Pragadhishnitt/BhaavCheck-SarvamAI">BhaavCheck</a>, another entry with other voices and lines, 48 of 59 Hindi votes named anger.</p>
           </div>
         </details>
           </div>
@@ -278,7 +287,7 @@
           <div class="leaf">
             <p>These are {tts_angry} clips from our first voice. UTMOST learned from 262 people rating emotional AI voices. Alone: emotion2vec {tts_angry_first~tts_angry}, UTMOST {tts_angry_listener~tts_angry}. A report using only the first judge would say angry works. A report using only the second would say it fails. UTMOST called {tts_angry_happy} of the {tts_angry} angry clips happy.</p>
             <p>For the pairs, each of the same {tts_angry} clips meets three happy ones with the same line and voice, which makes {versus} pairs. A judge picks the clip it gives the higher angry score. We used every possible pair, so clips repeat and we give no range. In eight new voices: emotion2vec {versus_emotion2vec_happy_new} and UTMOST {versus_utmost_happy_new} of {versus_new}.</p>
-            <p>Comparing does not settle everything. For happy in <a href="https://github.com/akshatodiya/lehja/blob/main/reports/simran_enhi_companion_en.md">an English voice</a>, one judge was right in 20 of 20 pairs and the other in only 12. When they still disagree, a person has to listen.</p>
+            <p>Comparing does not settle everything. For happy in <a href="https://github.com/akshatodiya/lehja/blob/main/reports/simran_enhi_companion_en.md">an English voice</a>, one judge was right in 20 of 20 pairs and the other in only 12. For sad against neutral, emotion2vec was right in only 177 of 250, UTMOST in 240. When they still disagree, a person has to listen.</p>
             <p>Which judge is closer to people? On {actors} actor clips, UTMOST gave the crowd's answer on {actors_listener}% and emotion2vec on {actors_first}%. Where the crowd heard neutral in an emotional clip, emotion2vec still named the actor's emotion on {flat_first} of {actors_flat}, UTMOST on {flat_listener}. UTMOST learned from English and does not know fear, so clips with fear in them are left out here.</p>
           </div>
         </details>
@@ -286,7 +295,7 @@
         </div>
       </details>
       <details class="row" id="test-4">
-        <summary>Add a faint hiss, and the judge changes its mind <b class="key">{moved} of {moved_of}</b></summary>
+        <summary>Change the sound a little, and the judge changes its mind <b class="key">{moved} of {moved_of}</b></summary>
         <div class="inside">
           <figure class="night" id="hiss">
           <div class="sign" aria-hidden="true"><span class="lit-angry">angry</span><span class="lit-neutral">neutral</span></div>
@@ -342,7 +351,7 @@
         <div class="inside">
           <div><div data-clip="same 0"></div><div data-clip="same 1"></div></div>
           <div><p>Our listener checked emotional clips against the same voice speaking neutrally. {same} of {same_of} sounded like the same person.</p>
-          <p class="soft">A speaker model compared the emotional clips with neutral ones and with five other voices. Our listener then checked 18 pairs: {same} of {same_of} emotional clips and {same_neutral} of 4 neutral ones sounded like the same person, and all {other} different voices were caught.</p></div>
+          <p class="soft">A speaker model compared the emotional clips with neutral ones and with five other voices. Our listener then checked 18 pairs: {same} of {same_of} emotional clips and {same_neutral} of 4 neutral ones sounded like the same person, and all {other} clips of other voices were caught.</p></div>
         </div>
       </details>
       <details class="row">
