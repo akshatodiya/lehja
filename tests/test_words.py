@@ -1,5 +1,8 @@
 """Run with: uv run --with pytest --with numpy --with pandas --with praat-parselmouth pytest"""
 import csv
+import os
+import subprocess
+import sys
 
 import numpy as np
 import parselmouth
@@ -8,6 +11,11 @@ import listen_normal
 import listen_pairs
 import listen_scenes
 from harness import longest_hold, plain, word_errors
+
+
+def test_without_a_model_say_warns_that_tags_are_read_aloud():
+    env = {k: v for k, v in os.environ.items() if k != "TTS_MODEL"} | {"SARVAM_API_KEY": "none"}
+    assert "tags aloud" in subprocess.run([sys.executable, "-c", "import say"], env=env, capture_output=True, text=True).stderr
 
 
 def test_both_spellings_are_correct():

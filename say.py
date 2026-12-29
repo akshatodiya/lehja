@@ -15,7 +15,7 @@ EMOTIONS = ["neutral", "happy", "sad", "angry", "fear"]
 VOICE = "ritu_hi_conversation"
 MODEL = os.environ.get("TTS_MODEL", "bulbul:v4-flash")
 if "TTS_MODEL" not in os.environ and "SARVAM_API_KEY" in os.environ:
-    print(f"TTS_MODEL is not set, so this uses the public model {MODEL}.", file=sys.stderr)
+    print(f"TTS_MODEL is not set, so this uses the public model {MODEL}. It reads feeling tags aloud, so the word check fails on every line with a feeling.", file=sys.stderr)
 
 
 def call(path, body, content_type="application/json"):

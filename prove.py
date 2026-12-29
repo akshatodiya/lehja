@@ -101,6 +101,7 @@ def hidden_changes():
 
 def main():
     failed = False
+    print("The solver is looking for a mistake that we would miss. About 30 seconds.", flush=True)
     for name, (rule, longest) in RULES.items():
         started, broken = time.time(), list(broken_sizes(rule, longest))
         failed |= bool(broken)
