@@ -30,8 +30,12 @@ Lehja (लहजा, "leh-ja") is Hindi and Urdu for tone of voice. It is a test
 
 ```python
 from guard import clean, allow
-line = f"{clean(customer_name)} जी, आपका loan reject हो गया है।"   # text from a customer: no tags at all
-line = allow(model_reply, ["sad"])                                # text from a model: only the feelings you chose
+
+# Text from a customer: no tags at all
+line = f"{clean(customer_name)} जी, आपका loan reject हो गया है।"
+
+# Text from a language model: only the feelings you chose
+line = allow(model_reply, ["sad"])
 ```
 
 It also writes out what the voice would drop: NOT, .5, ½, a minus, ₹5lakh. The tests try 614,003 short texts and 40 attacks.
