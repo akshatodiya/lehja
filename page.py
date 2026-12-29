@@ -124,6 +124,10 @@ def main():
     bank_kind = bank["clip"].str.extract(r"/(\w+?)_\d_(as_is|guard)")
     lost = pd.read_csv("data/guard_voice.csv")
     nots, after = lost[lost["line"].str.startswith("bold NOT") & (lost["kind"] == "as is")], lost[lost["kind"] == "guard"]
+    tune = pd.read_csv("data/answers_opposite.csv").merge(pd.read_csv("data/opposite.csv"), on="clip", suffixes=("", "_text"))
+    asked, told = tune[tune["means"] == "asking"], tune[tune["means"] == "telling"]
+    orders, calm_ask = tune[tune["kind"] == "order"], asked["feeling"] == "neutral"
+    asked_right = asked["heard"] == "asking"
     share = lambda a, b: round(100 * float((a == b).mean()), 1)
     old = pd.read_csv("data/compare.csv").set_index(["line", "kind"])[["new", "v4-flash", "v3"]]
     tens = pd.read_csv("data/languages.csv")
@@ -183,6 +187,10 @@ def main():
         "bank_laugh": int(((bank_kind[0] == "laugh") & (bank_kind[1] == "as_is") & (bank["heard"] == "laughs")).sum()), "bank_anger": int(((bank_kind[0] == "anger") & (bank_kind[1] == "as_is") & (bank["heard"] == "angry")).sum()),
         "bank_each": int(((bank_kind[0] == "laugh") & (bank_kind[1] == "as_is")).sum()), "bank_fits": int(((bank_kind[1] == "guard") & (bank["heard"] == "fits the news")).sum()), "bank_guard": int((bank_kind[1] == "guard").sum()),
         "not_lost": int((~nots["word_is_there"]).sum()), "not_of": len(nots), "guard_lines": int(after["line"].nunique()), "guard_fixed": int(after["word_is_there"].sum()), "guard_clips": len(after),
+        "asked": len(asked), "asked_right": int(asked_right.sum()), "told": len(told), "told_right": int((told["heard"] == "telling").sum()),
+        "asked_calm": int(calm_ask.sum()), "asked_calm_right": int((asked_right & calm_ask).sum()), "asked_felt": int((~calm_ask).sum()), "asked_felt_right": int((asked_right & ~calm_ask).sum()),
+        "paid": int(asked["text"].str.contains("payment").sum()), "paid_right": int((asked_right & asked["text"].str.contains("payment")).sum()),
+        "orders": len(orders), "orders_right": int((orders["heard"] == orders["means"]).sum()),
         "slips": len(slips), "slips_broke": int(slips["broke"].sum()),
         "again": len(again), "again_same": int((again["heard"] == again["heard_first"]).sum()),
         "clash": len(clash), "clash_voice": int((clash["heard"] == clash["asked"]).sum()),
@@ -227,6 +235,8 @@ def main():
     dose = guard.set_index("clip")["heard"]
     examples["lost"] = [{**sound(f"guard/bold_NOT_{kind}_rahul_1", f"d{n}"), "label": label, "said": dose[f"guard/bold_NOT_{kind}_rahul_1"]}
                         for n, (kind, label) in enumerate((("as is", "As we sent it"), ("guard", "After our guard")), 1)]
+    examples["asked"] = [{**sound(f"opposite/payment_{means}_neutral_kavya", f"r{n}"), "mark": mark, "label": label, "meaning": meaning}
+                         for n, (means, mark, label, meaning) in enumerate((("asking", "?", "With a question mark", "Has your payment gone through?"), ("telling", "।", "With a full stop", "Your payment has gone through.")), 1)]
     examples["word"] = [{**sound(f"one_word/rahul_{feeling}", f"w{n}"), "asked": feeling} for n, feeling in enumerate(("happy", "sad", "angry", "confused", "neutral"), 1)]
     examples["slips"] = [{**sound(f"odd_text/{line}_odd_rahul_1", f"x{n}"), "text": odd.set_index("clip")["text"][f"odd_text/{line}_odd_rahul_1"], "said": said}
                          for n, (line, said) in enumerate({"heart": "I less than three you so much.", "neutral_tag": "Less than neutral greater than, the car is outside the house.",

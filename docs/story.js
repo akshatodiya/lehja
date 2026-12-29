@@ -82,6 +82,7 @@ $("#try form").onsubmit = async event => {
 };
 
 choices($("#doses"), EX.lost, "the line", c => c.label, "en", c => { $(".heard").textContent = `“${c.said}”`; })(EX.lost[0]);
+choices($("#marks"), EX.asked, "the line", c => c.label, "en", c => { $("#asks mark").textContent = c.mark; $("#asks .heard").textContent = `“${c.meaning}”`; })(EX.asked[0]);
 choices($("#word"), EX.word, "अच्छा", c => c.asked === "neutral" ? "no feeling" : c.asked, "en")(EX.word[0]);
 choices($("#slips"), EX.slips, "the line", c => c.text, "hi", c => { $(".said").textContent = "You hear: " + c.said; })(EX.slips[0]);
 
