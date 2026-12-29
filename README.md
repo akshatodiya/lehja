@@ -6,7 +6,7 @@
 
 ### [Hear it](https://akshatodiya.github.io/lehja/) · [All bugs](BUGS.md) · [The fix, one file](guard.py)
 
-Lehja (लहजा, "leh-ja") is Hindi and Urdu for tone of voice. It is a test kit for Sarvam's latest AI voice, made for the Beta Testers track of the Sarvam Year-End Hackathon 2026.
+Lehja ("leh-ja") is Hindi and Urdu for tone of voice. It is a test kit for Sarvam's latest AI voice, made for the Beta Testers track of the Sarvam Year-End Hackathon 2026.
 
 ## What goes wrong
 
