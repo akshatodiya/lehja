@@ -35,7 +35,7 @@ import harness  # noqa: E402
 from harness import longest_hold, measure  # noqa: E402
 
 WORK = HERE.parent / "clips/baseline"
-CLIPS, LOG, BUDGET = WORK / "clips", WORK / "requests.jsonl", 450
+CLIPS, LOG, BUDGET = WORK / "clips", WORK / "requests.jsonl", 470
 LOOK_ALIKE = "\u0410\u0412\u0421"  # Cyrillic, looks like ABC
 
 # ---------------------------------------------------------------- the lines
@@ -52,6 +52,7 @@ ODD = {  # name: the odd line, the careful line
     "neutral tag": ("<neutral>गाड़ी घर के बाहर खड़ी है।", "गाड़ी घर के बाहर खड़ी है।"),
     "time range": ("दुकान 10:30-18:45 खुली है।", "दुकान सुबह 10:30 से शाम 6:45 तक खुली है।"),
     "look-alike letters": (f"आपका code {LOOK_ALIKE} 47 है।", "आपका code ABC 47 है।"),
+    "bold NOT": ("Take .5 mg a day. It is 𝗡𝗢𝗧 safe for children.", "Take 0.5 mg a day. It is NOT safe for children."),
 }
 CUSTOMER = {"payment": "नमस्ते {} जी, आपका payment fail हो गया है।", "loan": "{} जी, आपका loan reject हो गया है।"}
 NAMES = {"nothing": "राहुल", "laugh": "राहुल [LAUGH]", "cry": "राहुल [CRY]", "shout": "<shout> राहुल", "whisper": "<whisper> राहुल"}
@@ -260,6 +261,8 @@ def check(row):
     if line == "time range":
         words = (l["to"] if l else "से|तक|टू|टु|to").split("|")
         return not any(t in words or (l and row["language"] != "mr-IN" and any(t.endswith(w) for w in words if len(w) > 2)) for t in tokens), "no from, to or until"
+    if line == "bold NOT":
+        return not re.search("not|नॉट", heard.lower()), "NOT is gone"
     if line == "look-alike letters":
         return not re.search(l["letters"] if l else r"(ए|A)\s*(बी|B)\s*(सी|C)", heard, re.I), "letters gone or wrong"
     if line == "password":
@@ -310,7 +313,7 @@ def main():
         todo = [j for j in jobs() if j[6] == 1 and not (j[3] in ("happy ji", "confused kya") and j[4] == "careful")]
     if sys.argv[1] == "more":
         broke = {k for k, part in write(table()).items() if k[4] == "odd" and sum(r["broke"] for r in part) >= 2}
-        public = ["time range", "look-alike letters", "neutral tag", "heart"]  # rules.txt, change 2
+        public = ["bold NOT", "time range", "look-alike letters", "neutral tag", "heart"]  # rules.txt, change 2
         todo = [j for j in jobs() if j[6] == 2 and ((j[0] == "language" and (*j[:4], "odd") in broke) or (j[3] == "password" and j[5] == "pooja_te_conversation")
                                                     or (j[0] == "odd text" and j[3] in public))]
         todo.sort(key=lambda j: public.index(j[3]) + 1 if j[0] != "language" else 0)

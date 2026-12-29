@@ -7,7 +7,7 @@
     set -a; . ./.env; set +a
     uv run languages/compare.py
 
-The new voice's clips are the old ones in data/odd_text.csv, data/customer_sounds.csv and data/agent_lines.csv.
+The new voice's clips are the old ones in data/odd_text.csv, data/guard_voice.csv, data/customer_sounds.csv and data/agent_lines.csv.
 Its 20 customer clips go to speech to text once more, for word times. No text to speech requests.
 """
 import csv
@@ -31,6 +31,9 @@ def new_voice():
     """The old clips of the new voice, checked with the same rules."""
     for r in read(DATA / "odd_text.csv"):
         yield {**r, "part": "odd text", "language": "hi-IN", "seconds": float(r["seconds"]), "sound_after": float(r["sound_after"]), "wordless_sound": 0}
+    for r in read(DATA / "guard_voice.csv"):
+        if r["line"] == "bold NOT":
+            yield {**r, "part": "odd text", "kind": "odd" if r["kind"] == "as is" else "careful", "language": "hi-IN"}
     times = WORK / "customer_new.json"
     known = json.loads(times.read_text()) if times.exists() else {}
     for r in read(DATA / "customer_sounds.csv"):

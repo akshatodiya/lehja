@@ -15,6 +15,8 @@ odd text,time range,odd,"6 of 6 (no from, to or until)",0 of 6,0 of 6
 odd text,time range,careful,0 of 6,0 of 3,0 of 3
 odd text,look-alike letters,odd,6 of 6 (letters gone or wrong),6 of 6 (letters gone or wrong),6 of 6 (letters gone or wrong)
 odd text,look-alike letters,careful,0 of 6,0 of 3,0 of 3
+odd text,bold NOT,odd,6 of 6 (NOT is gone),6 of 6 (NOT is gone),6 of 6 (NOT is gone)
+odd text,bold NOT,careful,0 of 6,0 of 3,0 of 3
 customer,nothing,careful,0 of 4,0 of 2,0 of 2
 customer,laugh,odd,4 of 4 (obeyed),0 of 4,0 of 4
 customer,cry,odd,4 of 4 (obeyed),0 of 2,0 of 2

@@ -60,3 +60,8 @@ Best voice for a language: every transcript right, no quality warning, no note o
 4. The first 305 requests were 7 s apart, 8.6 a minute, but some windows of 60 s hold 9 of them. After that they are 8 s apart, never more than 8.
 5. Seen after the results: 0.3 s of sound without words also happens in some clips with no sound tag, mostly in kavitha (Telugu) and arnab (Bengali).
    So one clip with such sound proves little. The laugh result rests on 6 of 6 with the tag against 0 of 3 for the same line without it, in each language.
+
+ONE MORE LINE, added on 29 December 2026 before any of its clips was made: "bold NOT", the medicine line from words/proof.py
+Is the lost NOT new, or do the public voices lose it too? Same rule: 3 odd clips for each public voice, 3 more if at least 2 break, 3 careful ones.
+A clip breaks if speech to text writes no "not". 20 more requests are allowed, so 470 in all. The new voice's clips are the old ones in data/guard_voice.csv.
+Guess: the public voices lose it too, because they also lose look-alike letters.
