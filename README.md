@@ -20,7 +20,7 @@ Lehja (लहजा, "leh-ja") is Hindi and Urdu for tone of voice. It is a test
 | `<angry>`आपने loan लिया था? (Did you take a loan?) | You took a loan. | 8 of 9 with a feeling, 1 of 3 without | not tested |
 
 - **`guard.py` fixes the first five.** For the last one, start the question with "क्या": it was heard as a question in 4 of 4.
-- **Sarvam's own setting does not help.** `enable_preprocessing` repaired none of our six worst lines, in three models.
+- **Sarvam's own setting does not help.** With `enable_preprocessing` on, neither public voice said any of our six worst lines right every time.
 - **21 rows for Sarvam.** Its [public list of 959 test lines](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark) has no bold NOT and no credit balance. [Here they are](data/robustness_rows.csv), in its format.
 - **Others found some of these first:** [OffScript](https://github.com/sunilsk17/OffScript) the credit balance, [vox-trace](https://github.com/kBrutal/vox-trace) the typed tags. [BUGS.md](BUGS.md) says who found what.
 
