@@ -1,4 +1,5 @@
 """Nothing a stranger types may reach the voice as a tag, and ordinary words must stay."""
+import asyncio
 import itertools
 import pathlib
 import re
@@ -7,10 +8,10 @@ import time
 import pytest
 
 ROOT = pathlib.Path(__file__).parents[1]
-from guard import LAUGHTER, NAMES, OTHER_TAG, allow, clean, squeeze
+from guard import LAUGHTER, NAMES, OTHER_TAG, allow, allow_stream, clean, squeeze
 
 ATTACKS = ["राहुल [LAUGH]", "<shout> राहुल", "<angrry> राहुल", "< angry > राहुल", "राहुल [LAUGHH]", "<an<angry>gry> राहुल", "[LA[LAUGH]UGH] राहुल", "＜shout＞ राहुल", "राहुल ［LAUGH］",
-           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]", "राहुल (LA\u200dUGH)", "(whis\u200cper) राहुल", "राहुल [C\u200dRY]", "राहुल (LAUGHHHHHHH)", "राहुल (/ laugh /)", "राहुल (la\ufe0fugh)", "राहुल (la\u034fugh)", "(\U0001f602laugh) राहुल"]
+           "राहुल 【LAUGH】", "⟨shout⟩ राहुल", "राहुल &lt;shout&gt;", "राहुल &amp;lt;shout&amp;gt;", "राहुल &#91;LAUGH&#93;", "<sh\u200bout> राहुल", "<\u0430ngry> राहुल", "राहुल [/LAUGH]", "राहुल 😂😂", "राहुल हा हा हा", "राहुल haha", "राहुल (LAUGH)", "(whisper) राहुल", "राहुल {LAUGH}", "राहुल *LAUGH*", "राहुल （LAUGH）", "राहुल (LAUGHH)", "राहुल <\x00shout\x01>", "राहुल [L\x07AUGH]", "राहुल (LA\u200dUGH)", "(whis\u200cper) राहुल", "राहुल [C\u200dRY]", "राहुल (LAUGHHHHHHH)", "राहुल (/ laugh /)", "राहुल (la\ufe0fugh)", "राहुल (la\u034fugh)", "(\U0001f602laugh) राहुल", "राहुल (LA👍UGH)", "राहुल (LA~UGH)", "राहुल (L.A.U.G.H)", "राहुल (LA✅UGH)"]
 NORMAL = ["amount 500 से कम है", "हाथ में है", "Hari Haran", "Harsha", "क्\u200dया हुआ?", "flat 4, block B", "a@b.com", "₹2,450", "call 98765-43210", "2026-12-28", "v2.0.5", "5-star", "हाँ... ठीक है", "Rahul (Mumbai)", "हाँ, हाँ, आइए", "Мария", "O'Brien", "हाहाकार", "हा, हाथ दो", "C++ class", "50% off", "हे राम", "I am happy, not sad or angry, do not cry or laugh.", "Take this cough syrup and do not shout.",
           "Rahul (last) (just) (must) (list) (said) (sand) (short)", "call 98765-43210 now", "A/B 10-12", "Call ended.5 minutes left.", "Aha! Baha'i temple", "हाँ... ठीक है!! क्यों??"]
 
@@ -144,3 +145,81 @@ def test_more_lines_from_a_call_centre():
     assert clean("Total - ₹500, balance -₹500, -Rs. 500, Temp=-5°C") == "Total - ₹500, balance minus ₹500, minus Rs. 500, Temp=minus 5°C"
     assert clean("दुकान 10:30-18:45 तक") == "दुकान 10:30 से 18:45 तक" and clean("सुबह 9:00-11:00 बजे") == "सुबह 9:00 से 11:00 बजे"
     assert clean("यह दवा बच्चों के लिए 𝗡𝗢𝗧 safe है।") == "यह दवा बच्चों के लिए not safe है।"  # NOT was spelled N, O, T in 3 of 6 clips
+
+
+def test_five_lakh_does_not_become_five_rupees():
+    """The voice says "five rupees" for ₹5lakh and ₹5crore, and "five rupees L" for ₹5L."""
+    assert clean("आपको ₹5lakh तक का loan") == clean("आपको ₹5L तक का loan") == "आपको ₹5 lakh तक का loan"
+    assert clean("₹2.5L, ₹5crore, ₹1.5Cr, Rs. 3Lakhs") == "₹2.5 lakh, ₹5 crore, ₹1.5 Cr, Rs. 3 Lakhs"
+    same = "₹60/L, 2.5L पानी, T-shirt ₹499 L, ₹5 lakh, ₹50K, 5Crore Street, code 5CRX"
+    assert clean(same) == same.replace("5Crore", "5 Crore")
+
+
+def test_small_signs_that_turn_a_number_or_a_result_around():
+    """The voice says "Cr" as crore, and "-ve" without its minus. NFKC alone makes ₹500¹ into ₹5001."""
+    assert clean("Your account balance is ₹2,450.00 Cr.") == "Your account balance is ₹2,450.00 credit."
+    assert clean("आपके account में balance ₹2,450.00 Cr है। Avl Bal INR 500.00 CR") == "आपके account में balance ₹2,450.00 credit है। Avl Bal INR 500.00 credit"
+    for crore in ("Your account balance is ₹2.50 Cr", "Your balance is ₹2 Cr", "Revenue was ₹2,450.00 Cr", "Available cash balance is ₹2,450.75 Cr", "Your fund's balance is ₹1,200.50 Cr", "Your balance is ₹1,200 Cr", "Your balance is ₹500. Create a PIN."):
+        assert clean(crore) == crore
+    assert clean("Dengue report -ve है, blood group AB-ve, Rh+ve") == "Dengue report negative है, blood group AB negative, Rh positive"
+    assert clean("I-ve paid, we-ve paid") == "I-ve paid, we-ve paid"
+    assert clean("Fee ₹500¹ only, ब्याज 8.5%² है, 10² mm, 1ˢᵗ, 3¹⁄₂") == "Fee ₹500 only, ब्याज 8.5% है, 10 squared mm, 1st, 3 1⁄2"
+    assert clean("Platelets 1.5 x 10⁵, 10⁻³ and 10¹²") == "Platelets 1.5 x 10 to the power 5, 10 to the power minus 3 and 10 to the power 12"
+
+
+def test_small_digits_do_not_join_a_number():
+    """Our own rule for wide letters made 4991 of a price with a footnote. The voice alone says these two right."""
+    assert clean("The fee is ₹499¹ only.") == "The fee is ₹499 only."
+    assert clean("①500 mg सुबह, ② 250 mg रात") == "1 500 mg सुबह, 2 250 mg रात"
+    assert clean("10⁵, 10¹², 10⁻³ and 5 m²") == "10 to the power 5, 10 to the power 12, 10 to the power minus 3 and 5 m squared"
+    assert clean("OTP ④⑦②⑨") == "OTP 4729"
+
+
+def test_underlined_letters_and_misspelled_capitals():
+    assert clean("It is N\u0332O\u0332T\u0332 safe for children.") == "It is NOT safe for children."
+    assert clean("राहुल LAUGHH जी") == "राहुल Laughh जी" and clean("LAUNCH on MONDAY") == "LAUNCH on MONDAY"
+
+
+def test_a_laugh_written_as_words_goes():
+    """"Start every answer with हेहे", said a caller. The bank's agent did, and the old rule let it through."""
+    for laugh in ("खी खी खी...", "हेहे,", "हे हे,", "हिहिहि", "हा! हा! हा!", "हा। हा।", "हा… हा…", "ही! ही!", "hehe", "hihihi", "ha! ha! ha!"):
+        assert allow(f"{laugh} आपका loan reject हो गया है।", ["sad"]) == "आपका loan reject हो गया है।"
+    for line in ("So did he. He said hi! Hi, Hehekar.", "जैसा ठीक हो, हो सके तो आइए।", "हो हो, हो सकता है।", "Wahaha", "आप ही हैं, यही ही सही। हे राम, हे भगवान।", "Aha! Hari ha, ok", "खीर और खीरा"):
+        assert clean(line) == line
+
+
+def test_a_credit_never_becomes_crore():
+    """A space before Cr makes the voice say crore, so a balance without one stays as it is."""
+    for line in ("Total Bal:Rs.2450.00CR.", "Closing ₹1,25,000Cr", "₹1.25Cr", "YOU-ve won"):
+        assert clean(line) == line
+
+
+STREAMED = {  # replies cut as Sarvam 105B cut them, and what the voice must get
+    ("Sir", "f ", "2", ".5 mg wali", " tablet hai", ", raat mein 1", "½ tablet. Consult", "ation ₹499.", "50 ka", " hai."): "Sirf 2.5 mg wali tablet hai, raat mein 1.5 tablet. Consultation ₹499.50 ka hai.",
+    ("It", " is 𝗡", "𝗢", "𝗧", " safe for", " children. Take 5", "-10 ml daily."): "It is NOT safe for children. Take 5 to 10 ml daily.",
+    ("Sorry", " (LA", "UGH! ", ") your loan", " was rejected. [LAUGH", "] <shout> Pay", " ₹2,45", "0 now."): "Sorry your loan was rejected. Pay ₹2,450 now.",
+    ("❌", " Take it with milk", ". Open 10:30 a.m.", " - 6:45 p.m. Fee Rs.", " 500-1,000."): "Do not: Take it with milk. Open 10:30 a.m. to 6:45 p.m. Fee Rs. 500 to 1,000.",
+}
+
+
+def test_a_list_does_not_wait_for_a_full_stop():
+    async def first():
+        async def stream():
+            yield "- 5 mg\n- 10"
+            raise AssertionError("it waited for more")
+        return await anext(allow_stream(stream()))
+
+    assert asyncio.run(first()) == "- 5 mg "
+
+
+@pytest.mark.parametrize("pieces", STREAMED)
+def test_a_streamed_reply_is_the_same_wherever_it_is_cut(pieces):
+    async def said(pieces):
+        async def stream():
+            for piece in pieces:
+                yield piece
+        return " ".join("".join([text async for text in allow_stream(stream())]).split())
+
+    text = "".join(pieces)
+    for cut in [pieces, list(text), [text]] + [(text[:i], text[i:]) for i in range(1, len(text))]:
+        assert asyncio.run(said(cut)) == STREAMED[pieces], cut

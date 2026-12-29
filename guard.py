@@ -24,11 +24,14 @@ TAG = re.compile(r"[<\[][\s/]*([^<>\[\]\s/][^<>\[\]]{0,19}?)[\s/]*[>\]]")
 OTHER_TAG = re.compile(r"([({*])[({*]*(?:[\s/.,!?]|\x00/?\w+\x01)*([A-Za-z]{3,})(?:[\s/.,!?]|\x00/?\w+\x01)*[)}*]+")  # the voice also obeys (LAUGH), {LAUGH} and *LAUGH*
 BRACKETS = str.maketrans("⟨⟩‹›〈〉《》«»【】〔〕⟦⟧⁅⁆", "<><><><><>[][][][]")
 LOOK_ALIKE = str.maketrans("АВЕЗІЈКМНОРСТХУЅаеіјорсухѕΑΒΕΖΗΙΚΜΝΟΡΤΥΧο", "ABE3IJKMHOPCTXYSaeijopcyxsABEZHIKMNOPTYXo")
-LAUGHTER = re.compile(rf"\b(?:ha[\s,-]*){{2,}}h?\b|(?<![{HINDI}])(?:(?:हा[\s,-]*){{2,}}|(?:ही[\s,-]*){{2,}}|(?:हे[\s,-]*){{3,}})(?![{HINDI}])|[😀-😆😂🤣]", re.I)
+GAP = r"[\s,.!।-]*"
+LAUGHTER = re.compile(rf"\b(?:ha(?:{GAP}ha)+h?|(?:he){{2,}}h?|(?:hi){{2,}})\b|(?<![{HINDI}])(हा|ही|हि|हे|खी|खि)(?:{GAP}\1)+(?![{HINDI}])|[😀-😆😂🤣]", re.I)  # "he. He" and "हो हो" can be words
 NUMBER = r"\d[\d,]*(?:\.\d+)?"
 MONEY = r"(?:[₹$€£]|\bRs\.?)\s?"
+RAISED = "⁰¹²³⁴-⁹"
+BALANCE = r"\b(?:your|avl|avlbl|available|account|a/c|आपका|आपके|खाते)\b(?:(?!cash|fund|compan)[^\d\n।]){0,20}\b(?:bal|balance|बैलेंस)\b[^\d\n।]{0,12}"
 CLOCK = r"\d{1,2}(?::\d\d(?:\s?[AaPp]\.?[Mm]\b\.?)?|(?:\.\d\d)?\s?[AaPp]\.?[Mm]\b\.?)"
-INVISIBLE = re.compile("[\ufe00-\ufe0f\u034f\u115f\u1160\u3164\u2800\U000e0100-\U000e01ef]")
+INVISIBLE = re.compile("[\u0332\u0333\u035f\ufe00-\ufe0f\u034f\u115f\u1160\u3164\u2800\U000e0100-\U000e01ef]")
 PAIR = r"<(?![^<>]* (?:and|or|और|या) )[^<>,]{1,22}>"  # like a tag, and not like "a < b, c > 5"
 COMPARE = {"<": ("less than {}", "{} से कम"), ">": ("more than {}", "{} से ज़्यादा"), "<=": ("at most {}", "{} या उससे कम"), ">=": ("at least {}", "{} या उससे ज़्यादा")}
 NO = re.compile(rf"^(?!.*\b(?:if|when|unless|अगर)\b).*(?:\b(?:not?|never|cannot|(?:do|does|did|ca|wo|is|are|was)n['’]?t|avoid|fail(?:ed)?|reject(?:ed)?|declined|denied|cancell?ed|expired|blocked|invalid|wrong)\b|(?<![{HINDI}])(?:न|ना|नहीं|मत|मना|गलत|फेल|रद्द)(?![{HINDI}]))", re.I)
@@ -59,12 +62,18 @@ def flat(text):
     text = re.sub("[ᴀ-ᴢɢɪɴʀʙʜʟʏꜰꜱ🅐-🅩🅰-🆉]", lambda m: unicodedata.name(m[0])[-1], text)  # ɴᴏᴛ and 🅽🅾🆃, which NFKC leaves
     # before NFKC, which turns 1½ into 11⁄2 and 10² into 102
     text = re.sub(r"((?<![\d.,])(?:1[0-2]|\d)\s|\d+(?:,\d+)*)?([¼-¾⅐-⅞])", lambda m: f"{int((m[1] or '0').replace(',', '')) + unicodedata.numeric(m[2]):.3f}".rstrip("0"), text)
+    text = re.sub(rf"(?<=\d)(?=[{RAISED}]+[⁄/][₀-₉])", " ", text)  # 3¹⁄₂ is not 31⁄2
+    text = re.sub(rf"({MONEY}(?!10[{RAISED}]){NUMBER}|%)\s?[{RAISED}]+|(?<=[^\W{RAISED}])¹(?![{RAISED}])", lambda m: m[1] or "", text)  # the ¹ of a footnote: ₹500¹ is not ₹5001
+    text = re.sub(rf"(?<=\d)(?![²³](?![{RAISED}]))[⁺⁻]?[{RAISED}]+", lambda m: " to the power " + unicodedata.normalize("NFKC", m[0]), text)  # 10⁵ is not 105
+    text = re.sub(r"(?<=\d)(?=[①-⒛])|(?<=[①-⒛])(?=\d)", " ", text)  # ①500 mg is not 1500 mg
     text = re.sub(r"(?<=\w)[²³]", lambda m: " squared" if m[0] == "²" else " cubed", text)
     text = unicodedata.normalize("NFKC", text).translate(BRACKETS)
     text = "".join(c for c in text if c.isspace() or c in "\u200c\u200d" or unicodedata.category(c) not in ("Cf", "Cc"))
     text = re.sub("(?<![\u0900-\u0dff])[\u200c\u200d]", "", text)  # these two join letters in Indian scripts, and hide a tag in English
     swap = lambda m: m[0].translate(LOOK_ALIKE) if m[0].translate(LOOK_ALIKE).isascii() else m[0]
-    return re.sub(r"[^\W\d_]+", swap, text)
+    text = re.sub(r"[^\W\d_]+", swap, text)
+    join = lambda m: letters if tag_name(letters := re.sub(r"[^A-Za-z]", "", m[0])) else m[0]
+    return re.sub(r"[A-Za-z]+(?:[^\w\s<>()\[\]{}\0\1]+[A-Za-z]+)+", join, text)  # the voice drops the sign in (LA👍UGH) and laughs
 
 
 def is_range(m):
@@ -81,6 +90,10 @@ def spoken(text):
     if hindi:
         text = re.sub(r"\b(?:DO )?NOT\b", lambda m: m[0].lower(), text)  # in a Hindi line the voice spells it: N, O, T
     text = re.sub(r"\bI <3(?= (?:you|u|my|your|this|it|the)\b|[.!?](?!\d)|$)", "I love", text, flags=re.I)  # but not "Stage I <3 cm"
+    text = re.sub(rf"({BALANCE}\d[\d,]*\d\d\.\d\d)\s?cr\b", r"\1 credit", text, flags=re.I)  # the voice says 2,450 crore. "₹2.50 Cr" is one
+    text = re.sub(r"(?i)(?<=\d)(?=(?:lakhs?|lacs?|crores?)\b)|(?<![\d,.])(\d{1,3}(?:\.\d)?)(?=cr\b)", r"\1 ", text)  # ₹5lakh is read as "five rupees". 2450.00CR is a credit: leave it
+    text = re.sub(rf"({MONEY}{NUMBER})[Ll]\b", r"\1 lakh", text)  # ₹5L is read as "five rupees L"
+    text = re.sub(r"(?<![A-Za-z])((?!(?:I|YOU|WE|THEY)\b)[A-Z]{1,5}|Rh)?\s?([-−–+])ve\b", lambda m: f"{m[1] or ''} {'positive' if m[2] == '+' else 'negative'}", text)  # a lab report, "O-ve"
     text = text.replace("≤", "<=").replace("≥", ">=")
     text = re.sub(rf"(?<![\w.{HINDI}])\.(?=\d)", "0.", text)
     text = re.sub(rf"({MONEY}{NUMBER})\s?/[-–](?=[\s,.;!?)।]|$)", r"\1", text)  # ₹361/- is read as "361 rupees by"
@@ -123,8 +136,18 @@ def allow(text, tags=(), keep_words=False):
         if "laugh" not in tags:
             text = LAUGHTER.sub(" ", text)
         text = re.sub(r"\s+([,।.?!])", r"\1", " ".join(text.split())).lstrip(",।.?! ")
-    text = re.sub(r"\b[A-Z]{3,}\b", lambda m: m[0].capitalize() if m[0].lower() in SOUNDS + EMOTIONS else m[0], text)  # COUGH syrup loses its cough
+    text = re.sub(r"\b[A-Z]{3,}\b", lambda m: m[0].capitalize() if tag_name(m[0]) else m[0], text)  # COUGH syrup loses its cough, LAUGHH adds a sound
     return re.sub("\0(.*?)\1", lambda m: f"[{m[1].upper()}]" if m[1] in SOUNDS else f"<{m[1]}>", text)
+
+
+async def allow_stream(pieces, tags=()):
+    """allow() for a reply that arrives in pieces: it waits for the end of a sentence. Piece by piece, "5" and "-10 ml" become "5 minus 10 ml"."""
+    text = ""
+    async for piece in pieces:
+        *ready, text = re.split(r"(?:(?<=[^\s({*.,!?][।!?])\s|(?<=\w{3}\.)\s|(?<=[^\s({*])\n)\s*(?=[^\s)}*.,!?])", text + piece)  # not after "Rs." or "a.m."
+        for sentence in ready:
+            yield allow(sentence, tags) + " "
+    yield allow(text, tags)
 
 
 def clean(text):
