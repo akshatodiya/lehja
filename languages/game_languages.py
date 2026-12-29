@@ -35,8 +35,7 @@ VOICES = {
     "bn": ("roopa_bn_conversational", "roopa_bn_conversational"),
     "mr": ("mrunal_mr_narration", "ishita_mr_conversational"),
 }
-# A Tamil speaker found a word ending missing in one translated line, and unclear words in one clip. Both are new here,
-# with new names, so that guesses about the old sound do not count for them. PLAN.md, part 19
+# A Tamil speaker corrected these two lines. They have new names, because the first clips had other words
 AGAIN = {"ta_09": ("ta_19", "Driver downstairs-ல wait பண்ணிட்டு இருக்காரு."), "ta_05": ("ta_15", "நான் laptop-அ shut down பண்ணிட்டேன்.")}
 FEELINGS = ["angry"] * 4 + ["sad"] * 2 + ["happy"] * 2 + ["neutral"] * 2
 

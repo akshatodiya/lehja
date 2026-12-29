@@ -2,7 +2,7 @@
 # requires-python = ">=3.11,<3.14"
 # dependencies = ["numpy", "praat-parselmouth"]
 # ///
-"""A warning in brackets, the end of a whisper, and a date with two readings. PLAN.md, part 20. Writes call_centre.csv.
+"""A warning in brackets, the end of a whisper, and a date with two readings. Writes call_centre.csv.
 
     set -a; . ./.env; set +a
     uv run words/call_centre.py

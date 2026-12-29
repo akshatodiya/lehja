@@ -59,7 +59,7 @@ def test_signs_that_mean_something_become_words():
 
 
 def test_hidden_control_signs_do_not_open_a_tag():
-    """guard.py marks allowed tags with \\0 and \\1. A caller who sends these signs must not get a tag. Found by a review."""
+    """guard.py marks allowed tags with \\0 and \\1. A caller who sends these signs must not get a tag."""
     assert clean("Hello \x00laugh\x01 Rahul") == allow("Hello \x00laugh\x01 Rahul", ["sad"]) == "Hello laugh Rahul"
     assert allow("&#0;shout&#1; Rahul", ["shout"]).count("<") == 0
 
@@ -93,7 +93,7 @@ def test_no_bracket_survives_in_any_short_text():
 
 
 def test_no_rule_undoes_another():
-    """A finite automaton of the rules, made in a review, found the first three. The rest is every text of up to 6 pieces."""
+    """The first three came from a finite automaton of the rules. The rest is every text of up to 6 pieces."""
     assert clean("(<laugh)") == clean("(.......laugh)") == clean("(\U0001f602laugh)") == ""
     for size in range(1, 7):
         for pieces in itertools.product(("(", ")", "<", "*", ".", "\U0001f602", "laugh"), repeat=size):
@@ -119,7 +119,7 @@ def test_made_up_tags_are_not_read_aloud():
 
 
 def test_the_fix_does_not_change_the_meaning():
-    """Found on 29 December by a new round of attacks, with lines a call centre would send."""
+    """Lines that a call centre would send."""
     assert clean("❌ Do not share your OTP") == "Do not share your OTP" and clean("❌ OTP किसी को न बताएं") == "OTP किसी को न बताएं"
     assert clean("❌ Take with milk, not water") == "Do not: Take with milk, not water"
     assert clean("Dolo 650 ½ tablet") == "Dolo 650 0.5 tablet" and clean("Take 2, ½ at night") == "Take 2, 0.5 at night"

@@ -1,4 +1,4 @@
-"""Does it help to know the person's normal voice? PLAN.md, part 5.
+"""Does it help to know the person's normal voice?
 
     python3 listening/listen_normal.py your_name
 

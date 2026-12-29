@@ -45,7 +45,7 @@ const right = {you: r => r.mine === r.clip.asked, ai: r => r.clip.judge === r.cl
 
 const LIVE = location.hostname === "akshatodiya.github.io";
 
-// One anonymous count for each clip and answer, once for each browser. guesses.py reads them
+// One anonymous count for each clip and answer, once for each browser
 function vote(clip, mine) {
   if (!LIVE) return;
   try {

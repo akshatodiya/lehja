@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["numpy", "pandas"]
 # ///
-"""In which voices do angry and happy come apart? Follows PLAN.md, part 1. Writes voice_gap.csv.
+"""In which voices do angry and happy come apart? Writes voice_gap.csv.
 
     uv run feelings/sharpness.py
     uv run feelings/voice_gap.py

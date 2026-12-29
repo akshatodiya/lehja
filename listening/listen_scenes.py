@@ -3,7 +3,7 @@
     python3 listening/listen_scenes.py your_name scenes   words against voice, Hindi against English
     python3 listening/listen_scenes.py your_name pieces   single lines cut from the switch and fade clips
     python3 listening/listen_scenes.py your_name fixes    ways to make a weak emotion stronger
-    python3 listening/listen_scenes.py your_name voices   the 40 clips from PLAN.md, part 2
+    python3 listening/listen_scenes.py your_name voices   angry and happy, the voice with the widest gap and the one with the smallest
 
 Answer for the voice, not the words. The clips are picked evenly from every case, at
 random, without looking at what the judge said. Answers go to answers_scenes.csv.

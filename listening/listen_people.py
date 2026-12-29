@@ -1,4 +1,4 @@
-"""Can our listener hear feelings in real people? PLAN.md, part 6.
+"""Can our listener hear feelings in real people?
 
     python3 listening/listen_people.py your_name
 

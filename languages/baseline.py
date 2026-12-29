@@ -313,7 +313,7 @@ def main():
         todo = [j for j in jobs() if j[6] == 1 and not (j[3] in ("happy ji", "confused kya") and j[4] == "careful")]
     if sys.argv[1] == "more":
         broke = {k for k, part in write(table()).items() if k[4] == "odd" and sum(r["broke"] for r in part) >= 2}
-        public = ["bold NOT", "time range", "look-alike letters", "neutral tag", "heart"]  # rules.txt, change 2
+        public = ["bold NOT", "time range", "look-alike letters", "neutral tag", "heart"]
         todo = [j for j in jobs() if j[6] == 2 and ((j[0] == "language" and (*j[:4], "odd") in broke) or (j[3] == "password" and j[5] == "pooja_te_conversation")
                                                     or (j[0] == "odd text" and j[3] in public))]
         todo.sort(key=lambda j: public.index(j[3]) + 1 if j[0] != "language" else 0)

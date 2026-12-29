@@ -1,4 +1,4 @@
-"""Which of these two sounds more angry, or more sad? PLAN.md, part 4.
+"""Which of these two sounds more angry, or more sad?
 
     python3 listening/listen_pairs.py your_name
 

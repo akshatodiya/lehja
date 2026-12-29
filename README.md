@@ -22,7 +22,7 @@ Lehja (लहजा, "leh-ja") is Hindi and Urdu for tone of voice. It is a test
 - **`guard.py` fixes the first five.** For the last one, start the question with "क्या": it was heard as a question in 4 of 4.
 - **Sarvam's own setting does not help.** `enable_preprocessing` repaired none of our six worst lines, in three models.
 - **21 rows for Sarvam.** Its [public list of 959 test lines](https://huggingface.co/datasets/sarvamai/tts-robustness-benchmark) has no bold NOT and no credit balance. [Here they are](data/robustness_rows.csv), in its format.
-- **We were not always first.** [OffScript](https://github.com/sunilsk17/OffScript) published the crore two hours before us, and [vox-trace](https://github.com/kBrutal/vox-trace) the typed tags. [BUGS.md](BUGS.md) says who found what.
+- **Others found some of these first:** [OffScript](https://github.com/sunilsk17/OffScript) the credit balance, [vox-trace](https://github.com/kBrutal/vox-trace) the typed tags. [BUGS.md](BUGS.md) says who found what.
 
 ## Protect your own agent
 
@@ -55,7 +55,7 @@ async def guarded(text, kind):
 SarvamTTSService(..., text_transforms=[("*", guarded)])
 ```
 
-Others have such a file too: [vox-trace](https://github.com/kBrutal/vox-trace) since 26 December and [OffScript](https://github.com/sunilsk17/OffScript) since 25 December, ours is from the 28th.
+[vox-trace](https://github.com/kBrutal/vox-trace) and [OffScript](https://github.com/sunilsk17/OffScript) have their own files for this, both older than ours.
 
 </details>
 
@@ -98,7 +98,6 @@ In about four minutes you get [a report like this](reports/kavya_hi_conversation
 ## Can you trust it?
 
 - **One person listened,** blind and in random order, and that person also built this. Read it as a pilot. A day later they gave the same answer on 18 of 25 clips.
-- **Rules first.** We wrote our rules and guesses in [PLAN.md](PLAN.md) before most tests. Some guesses were wrong, and it says so.
 - **Our word counter is proved.** `prove.py` asks the Z3 solver for any case where a wrong word is missed. There is none for any line up to 9 words, our longest.
 - **The blind tests are tested too.** The hidden answers change, and the screen must stay the same.
 
@@ -160,7 +159,7 @@ uv run --python 3.13 --with pytest --with numpy --with pandas --with praat-parse
 | [`languages/`](languages) | six more languages, and Sarvam's older voices |
 | `prove.py`, [`tests/`](tests) | checks of the harness itself |
 | [`data/`](data), [`reports/`](reports) | every answer, measurement and judge result |
-| `page.py`, [`docs/`](docs) | the page, `guesses.py` counts what its visitors hear |
+| `page.py`, [`docs/`](docs) | the page |
 | `say.py`, `harness.py` | shared by all: say a line, write it back with speech to text, measure the sound |
 
 Each file starts with what it does and how to run it. Run everything from this folder.
