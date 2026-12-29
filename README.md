@@ -43,7 +43,7 @@ uv run check.py kavya_hi_conversational
 
 In about four minutes you get a report like [this one](reports/kavya_hi_conversational_hi.md). It says five plain lines in four feelings, twice, saves the numbers for every clip in `data/`, and then:
 
-- **Rules for a voice agent:** the voice never gets stuck on one note, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). A broken rule comes with its worst clip to play.
+- **Rules for a voice agent:** the voice never gets stuck on one note, stops when the words stop, and a feeling never changes the words (Sarvam speech to text writes each clip back). Extra sound counts from 0.15 s after the last word. A broken rule comes with its worst clip to play.
 - **In short:** one plain sentence for each feeling, at the top.
 - **Compare:** two AI judges hear two clips of the same line and pick the one with the feeling.
 - **Listen:** add `--listen your_name` and a person hears single clips, blind. On Linux and Windows it plays them with ffmpeg, which we have not tried.
@@ -77,7 +77,7 @@ line = allow(model_reply, ["sad"])                                # text from a 
 A scoring bug can make any report wrong. [It has happened to a famous benchmark](https://huggingface.co/blog/open-llm-leaderboard-drop). So we check the checker:
 
 - **A wrong word cannot be hidden: proved.** `prove.py` gives our real word counter to the Z3 solver with unknown words, and asks for any case where a mistake is missed. There is none for any line up to 9 words, our longest. It also tries 175,986 one-letter changes to our own lines, and all are caught. This covers our counting, not what speech to text hears.
-- **The blind test cannot give the answer away on screen: tested.** `tests/test_blind.py` runs every listening script again and again with the hidden answers in another order. The screen must stay the same.
+- **The blind test cannot give the answer away on screen: tested.** `tests/test_blind.py` runs 14 of our 15 listening scripts, and the one in `check.py`, with the hidden answers in another order. The screen must stay the same. The last script shows choices that fit the line, so there we check that a line and its opposite show the same ones.
 - **No tag can be left behind by `guard.py`: true for a text of any length.** Each rule takes out at least one visible sign when it finds something, and no rule adds one. They run again and again until none of them finds anything, so nothing is left that looks like a tag to them. Our first version missed this: a finite automaton of the rules turned `(<laugh)` into `( laugh)`, which the voice may obey. This covers the forms of a tag that we know about, not one that nobody has found yet.
 
 You cannot prove an AI voice, so for the voice we only write "held in N of M".

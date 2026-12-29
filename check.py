@@ -66,12 +66,13 @@ def make(row, say, made_with):
 
     wav = pathlib.Path(f"clips/{row['clip']}.wav")
     note = wav.with_suffix(".json")
-    if not note.exists() or json.loads(note.read_text()).get("made_with", made_with) != made_with:
+    made = {"made_with": made_with, "text": row["text"]}  # another voice, model or line needs a new clip
+    if not note.exists() or made != {k: json.loads(note.read_text()).get(k, made[k]) for k in made}:
         started = time.time()
         audio, request_id, warnings = say(row["text"], row["asked"], row["voice"], row["language"])
         heard = transcribe(audio, row["language"])
         wav.write_bytes(audio)
-        note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings, "request_id": request_id, "made_with": made_with}, ensure_ascii=False))
+        note.write_text(json.dumps({"heard": heard["transcript"], "words": heard["words"], "warnings": warnings, "request_id": request_id, **made}, ensure_ascii=False))
         time.sleep(max(0, 9.5 - (time.time() - started)))  # three at a time, under 20 requests a minute
     found = json.loads(note.read_text())
     return {**row, "word_errors": word_errors(row["line_options"], found["heard"]), "warning": bool(found["warnings"]), "hold": longest_hold(wav),
@@ -222,7 +223,7 @@ def main():
     args.add_argument("--voice", metavar="FILE", help="a Python file that speaks with another voice")
     args.add_argument("--listen", metavar="NAME", help="a person listens, blind")
     args.add_argument("--gate", action="store_true", help="exit code 1 if a rule breaks")
-    args.add_argument("--against", metavar="NAME", help="with --gate: fail if a rule breaks more often than in this earlier check, or if a feeling got lost")
+    args.add_argument("--against", metavar="NAME", help="gate against this earlier check: fail if a rule breaks more often than in it, or if a feeling got lost")
     args = args.parse_args()
     rows, voice = rows_for(args.name, args.language), speaker(args.voice)
     with ThreadPoolExecutor(3) as pool:
@@ -233,10 +234,12 @@ def main():
 
     old = pd.read_csv(f"data/check_{args.against}_{args.language[:2]}.csv") if args.against else None  # before a check with the same name replaces it
     clips = judge(rows)
-    clips.drop(columns=["line_options"]).to_csv(f"data/check_{args.name}_{args.language[:2]}.csv", index=False, float_format="%.6g")
+    gated = args.gate or args.against
+    worse = gate(clips, old) if gated else []
+    if not (worse and args.name == args.against):  # a failed check never becomes the one to beat, or a second try would pass
+        clips.drop(columns=["line_options"]).to_csv(f"data/check_{args.name}_{args.language[:2]}.csv", index=False)
     report(clips, args.name, args.language)
-    if args.gate:
-        worse = gate(clips, old)
+    if gated:
         print("\nGATE:", "do not ship. " + "; ".join(worse) if worse else "nothing got worse. A person should still listen.")
         sys.exit(bool(worse))
 
@@ -245,4 +248,4 @@ if __name__ == "__main__":
     try:
         main()
     except KeyboardInterrupt:
-        print("\nSaved. Run the same command to carry on.")
+        sys.exit("\nSaved. Run the same command to carry on.")  # not 0, or a stopped --gate would pass

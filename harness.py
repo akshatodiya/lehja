@@ -23,14 +23,14 @@ import wave
 
 import numpy as np
 
-from say import EMOTIONS, call, say
+from say import EMOTIONS, MODEL, call, say
 
 CLIPS = pathlib.Path("clips")
 
 
 def plain(word):
     """Drop case, punctuation and spelling marks that do not change the word."""
-    word = unicodedata.normalize("NFD", word.lower()).replace("\u0901", "\u0902")
+    word = unicodedata.normalize("NFD", word.lower()).replace("\u0901", "\u0902").replace("\u2212", "-")
     word = "".join(str(unicodedata.digit(c)) if c.isdigit() else c for c in word)  # ५ and 5 are the same
     keep = {m.start() for m in re.finditer(r"[.:,-](?=\d)", word)}  # 2.5 is not 25, and -5 is not 5
     return "".join(c for i, c in enumerate(word) if i in keep or c.isalnum() or (unicodedata.category(c) in ("Mn", "Mc") and c != "\u093c"))
@@ -69,7 +69,7 @@ def distance(differs, heard, smallest=min):
 
 
 def measure(audio, words):
-    """Pitch, breathiness, loudness and speed of the spoken part, and any sound after the last word.
+    """Pitch, breathiness, loudness and speed of the spoken part, and any sound from 0.15 s after the last word.
 
     Pitch is in semitones above 100 Hz. clear_voice is harmonics-to-noise in dB: lower means breathier.
     """
@@ -123,13 +123,14 @@ def longest_hold(path):
 def make(line, name, emotion):
     """Generate and transcribe one clip, or load it if this line was already done."""
     wav, note = CLIPS / f"{name}.wav", CLIPS / f"{name}.json"
-    if not note.exists() or json.loads(note.read_text())["line"] != line:
+    made = {"line": line, "model": MODEL}
+    if not note.exists() or made != {k: json.loads(note.read_text()).get(k, made[k]) for k in made}:
         started = time.time()
         text = " ".join(token.split("|")[0] for token in line.split())
         audio, request_id, warnings = say(text, emotion)
         heard = transcribe(audio)
         wav.write_bytes(audio)
-        note.write_text(json.dumps({"line": line, "request_id": request_id, "warnings": warnings, "heard": heard["transcript"], "words": heard["words"]}, ensure_ascii=False))
+        note.write_text(json.dumps({**made, "request_id": request_id, "warnings": warnings, "heard": heard["transcript"], "words": heard["words"]}, ensure_ascii=False))
         time.sleep(max(0, 3.2 - (time.time() - started)))  # 20 requests a minute
     return wav.read_bytes(), json.loads(note.read_text())
 

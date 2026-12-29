@@ -1,4 +1,5 @@
 """The release gate stops a voice that got worse. The checks are the saved ones in data/."""
+import pathlib
 import shutil
 
 import pandas as pd
@@ -36,6 +37,15 @@ def test_checking_the_same_name_again_still_sees_the_old_result(tmp_path, monkey
     for name, fake in {"rows_for": [], "speaker": (None, ""), "judge": flat, "report": None}.items():
         monkeypatch.setattr(check, name, lambda *_, fake=fake: fake)
     monkeypatch.setattr("sys.argv", ["check.py", "nightly", "--gate", "--against", "nightly"])
-    with pytest.raises(SystemExit) as stopped:
-        check.main()
-    assert stopped.value.code == 1
+    for _ in range(2):  # trying again must not pass either
+        with pytest.raises(SystemExit) as stopped:
+            check.main()
+        assert stopped.value.code == 1
+
+
+@pytest.mark.parametrize("report", sorted(pathlib.Path("reports").glob("*.md")), ids=lambda path: path.stem)
+def test_a_saved_report_says_what_its_numbers_say(report):
+    clips, text = saved(report.stem), report.read_text()
+    for feeling, other in (("angry", "neutral"), ("angry", "happy"), ("happy", "neutral"), ("sad", "neutral")):
+        first, second = (check.compare(clips, judge, feeling, other)[0] for judge in ("e_", "u_"))
+        assert f"| {feeling} | {other} | {first} of 20 | {second} of 20 |" in text

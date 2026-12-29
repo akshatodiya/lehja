@@ -28,8 +28,8 @@ Two clips, same line. Does the judge give the asked one the higher score? Guessi
 |---|---|---|---|
 | angry | neutral | 0 of 20 | 2 of 20 |
 | angry | happy | 0 of 20 | 2 of 20 |
-| happy | neutral | 0 of 20 | 2 of 20 |
-| sad | neutral | 0 of 20 | 2 of 20 |
+| happy | neutral | 0 of 20 | 1 of 20 |
+| sad | neutral | 0 of 20 | 1 of 20 |
 
 ## Can a judge name it in one clip?
 

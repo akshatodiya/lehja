@@ -1,6 +1,6 @@
 """The blind test cannot give the answer away on screen.
 
-We run every listening script many times with a fake player and keyboard. Each run plays
+We run the listening scripts many times with a fake player and keyboard. Each run plays
 the hidden answers in another order. If the screen ever showed a hint, two runs would
 look different. The pair test names the feeling to look for, so there we swap the two
 clips and the screen must stay the same.
